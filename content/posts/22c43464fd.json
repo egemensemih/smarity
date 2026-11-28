@@ -1,41 +1,43 @@
 {
   "id": "22c43464fd",
   "created_at": "2026-11-26T11:23:04Z",
-  "title": "One UI 9.5 özellikleri: Samsung yeni güncelleme ile neler sunuyor?",
-  "summary": "Samsung'un yeni One UI 9.5 güncellemesi, yapay zeka entegrasyonu ve hata düzeltmeleriyle gelirken, Private sharing gibi bazı özellikleri kullanımdan kaldırıyor.",
-  "body": "## One UI 9.5 ile gelen yapay zeka yenilikleri\n\nSamsung, Galaxy telefonları için hazırladığı One UI 9.5 güncellemesiyle Modes and Routines özelliğine yapay zeka yetenekleri kazandırıyor. Güncelleme ile kullanıcılara, Google Gemini ve Perplexity gibi dijital asistanları otomasyon süreçlerine dahil etme imkanı sunan “Ask AI” seçeneği geliyor. Bu özellik sayesinde kullanıcılar, belirli koşullar gerçekleştiğinde yapay zekanın otomatik olarak komutlarını yerine getirmesini sağlayabiliyor. Şimdilik Gemini entegrasyonunda yanıtları manuel olarak gönderme gibi kısıtlamalar bulunsa da, Perplexity üzerinden verilen komutlar doğrudan yanıtlanabiliyor.\n\n## Pil sorunlarına yönelik çözüm beklentisi\n\nOne UI 9 sürümüyle birlikte Galaxy S24 ve S25 kullanıcılarının yaşadığı pil tüketimi ve pil sağlığı sorunları, Samsung'un gündeminde önemli bir yer tutuyor. Şirket, kullanıcıların şikayetleri üzerine yaptığı açıklamada, One UI 9.5 güncellemesiyle bu yazılımsal sorunların giderileceğini belirtti. Android Central'ın aktardığına göre, pil sağlığı verilerinin hatalı gösterilip gösterilmediği veya bataryaların gerçekten zarar görüp görmediği konusu belirsizliğini korusa da, güncelleme ile performans iyileştirmelerinin sağlanması hedefleniyor.\n\n## Bazı özelliklere veda ediliyor\n\nGüncelleme ile birlikte, Quick Share bünyesinde bulunan ve içerik paylaşımında kısıtlamalar getiren “Private sharing” özelliği tamamen kaldırılıyor. Blockchain tabanlı bu araç, gönderilen dosyaların kaydedilmesini, ekran görüntüsü alınmasını veya yönlendirilmesini engellemek için kullanılıyordu. Android Authority’nin incelemelerine göre, özelliğin kodları da sistemden silindiği için bu durumun kalıcı olduğu düşünülüyor. Samsung'un bu özelliği neden kaldırdığına dair resmi bir açıklama ise henüz bulunmuyor.\n\n## Güncellemede öne çıkan diğer özellikler\n\nOne UI 9.5 sadece yapay zeka değil, genel kullanım deneyimini geliştiren yeni araçları da beraberinde getiriyor:\n\n*   Yedi yeni hazır rutin seçeneği.\n*   Görsellerden metin ayıklama, özetleme ve çeviri yetenekleri.\n*   Rutinler içerisinde döngü oluşturmaya yarayan “Repeat” fonksiyonu.\n\n**Neden önemli?** Samsung, yeni güncellemesiyle bir yandan yapay zeka temelli otomasyonları yaygınlaştırarak telefon deneyimini kişiselleştirmeyi hedeflerken, diğer yandan önceki sürümde yaşanan pil sorunlarını çözerek kullanıcı güvenini tazelemek istiyor.",
+  "title": "Samsung Recompose özelliği ile çekilen fotoğrafların açısı değiştirilebilecek",
+  "summary": "Samsung'un üzerinde çalıştığı yeni yapay zeka özellikli Recompose aracı, çekilmiş fotoğrafların açısını ve perspektifini 3 boyutlu olarak yeniden düzenlemeye imkan tanıyacak.",
+  "body": "Samsung'un hazırladığı One UI 9.5 beta sürümünde ortaya çıkan kodlara göre şirket, çekilmiş fotoğrafların açısını ve perspektifini değiştirmeyi sağlayan yeni bir Recompose özelliği üzerinde çalışıyor. Android Authority'nin aktardığına göre, Samsung'un Photo Editor uygulamasına eklenebilecek bu yeni araç, mevcut Move aracının yeteneklerini bir adım öteye taşıyarak kullanıcılara fotoğraflarını 3 boyutlu olarak yeniden çerçeveleme imkanı sunacak.\n\n## Recompose özelliği nasıl çalışacak?\n\nSistem kodlarında yer alan bilgilere göre bu yenilik, fotoğrafları derinlik haritası kullanarak 3 boyutlu bir görsele dönüştüren ayrı bir Spatial Core uygulamasıyla çalışıyor. Kullanıcılar tek parmaklarıyla perspektifi değiştirebiliyor, iki parmaklarını kullanarak ise kaydırma, yakınlaştırma ve döndürme işlemlerini gerçekleştirebiliyor. Ayrıca arka plandaki nesnelerin daha yakın veya uzak görünmesini sağlayan bir kaydırıcı da yer alıyor. Düzenleme işlemi tamamlandıktan sonra Photo Editor görseli buluta gönderiyor ve üretken yapay zeka teknolojisi fotoğrafta eksik kalan kısımları otomatik olarak tamamlıyor.\n\n## One UI 9.5 ile gelen diğer yenilikler\n\nSamsung'un yeni arayüz güncellemesi, kamera araçlarının yanı sıra telefon deneyimini kişiselleştiren farklı yapay zeka entegrasyonlarını da beraberinde getiriyor. Güncelleme kapsamında Modes and Routines özelliğine eklenen “Ask AI” seçeneği, Google Gemini ve Perplexity gibi dijital asistanları otomasyon süreçlerine dahil etmeye imkan tanıyor. Bunun yanı sıra One UI 9 sürümünde yaşanan pil tüketimi ve pil sağlığı sorunlarının bu güncellemeyle giderilmesi hedeflenirken, blokzincir tabanlı “Private sharing” özelliği ise sistemden tamamen kaldırılıyor.\n\n**Neden önemli?** Samsung, yeni güncellemesiyle yapay zeka tabanlı düzenleme ve otomasyon araçlarını genişletirken, fotoğraf düzenleme deneyimini çok boyutlu bir boyuta taşımaya hazırlanıyor.",
   "category": "teknoloji",
   "tags": [
     "Samsung",
     "One UI 9.5",
     "Android",
-    "Galaxy",
-    "Yapay zeka"
+    "yapay zeka",
+    "Türkiye"
   ],
-  "confidence": "yuksek",
-  "flags": [],
-  "editor_note": "",
-  "short_title": "One UI 9.5 ile gelen yenilikler ve pil çözümü",
-  "kicker": "Güncelleme",
+  "confidence": "orta",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Recompose özelliği henüz beta kodlarında keşfedildi, resmi olarak duyurulmadı.",
+  "short_title": "Samsung Recompose ile fotoğrafların açısı değişecek",
+  "kicker": "Yapay zeka",
   "hero_stat": "",
   "hero_stat_label": "",
   "visual_style": "studio",
   "visual_scene": "A smartphone floating in a void with abstract, glowing geometric fragments representing AI data flows entering the screen from one side, while old, dusty mechanical gears representing the retired features are shown disintegrating on the other side.",
-  "focus_keyword": "One UI 9.5",
-  "seo_title": "One UI 9.5 özellikleri: Samsung güncellemesi neler getiriyor?",
-  "meta_description": "Samsung'un yeni One UI 9.5 güncellemesiyle gelen yapay zeka özellikleri, pil sorunu çözümleri ve kaldırılan Private sharing detaylarını inceleyin.",
+  "focus_keyword": "Samsung Recompose",
+  "seo_title": "Samsung Recompose ile fotoğrafların açısı değişebilir",
+  "meta_description": "Samsung'un hazırladığı One UI 9.5 beta kodlarında ortaya çıkan Recompose özelliği, çekilen fotoğrafların açısını ve perspektifini değiştirmeyi sağlayabilir.",
   "seo_slug": "one-ui-9-5-ozellikleri-neler-sunuyor",
-  "image_alt": "Samsung One UI 9.5 arayüzünü temsil eden modern ve soyut teknolojik grafik tasarımı.",
-  "cover_text": "One UI 9.5",
+  "image_alt": "Samsung telefon ekranından yansıyan 3 boyutlu perspektif çizgilerini temsil eden soyut stüdyo görseli",
+  "cover_text": "Recompose",
   "carousel_points": [
-    "Samsung, Modes and Routines özelliğine yapay zeka desteği ekliyor.",
-    "Güncelleme, One UI 9 sürümünde yaşanan pil tüketimi sorunlarını düzeltmeyi vadediyor.",
-    "Quick Share üzerinden sunulan Private sharing özelliği artık kullanılamayacak."
+    "Samsung'un One UI 9.5 beta kodlarında yeni bir Recompose özelliği keşfedildi.",
+    "Araç, derinlik haritası kullanarak çekilmiş fotoğrafların açısını 3 boyutlu değiştirmeyi sağlayabilir.",
+    "Üretken yapay zeka, fotoğrafta perspektif değişimi sonrası eksik kalan alanları tamamlıyor."
   ],
   "appeal": 8,
   "update_note": "",
-  "cover_headline": "One UI 9.5 pil sorununu çözüyor",
-  "cover_highlight": "pil sorununu",
+  "cover_headline": "Samsung Recompose fotoğrafların açısını değiştirebilir",
+  "cover_highlight": "Recompose",
   "cover_line_v": 3,
   "importance": 8,
   "big_brand": true,
@@ -77,12 +79,23 @@
       "via_url": null,
       "published": "2026-11-26T11:11:00Z",
       "image": "https://cdn.mos.cms.futurecdn.net/A6BmrW892hgLCapb6cudu6-1920-80.jpg"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-11-28T18:54:58Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     }
   ],
   "source_keys": [
     "SamMobile",
     "Android Police",
-    "Android Central"
+    "Android Central",
+    "The Verge"
   ],
   "rewrites": 0,
   "telegram": {
@@ -395,7 +408,25 @@
       "kind": "media",
       "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/samsung_galaxy_s26_plus_gray-2.jpg",
       "at": "2026-11-27T16:10:52Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "kind": "media",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "at": "2026-11-28T19:04:27Z"
     }
   ],
-  "updated_at": "2026-11-26T11:23:18Z"
+  "updated_at": "2026-11-28T19:04:38Z",
+  "refreshed_at": "2026-11-28T19:04:38Z",
+  "updates": [
+    {
+      "at": "2026-11-28T19:04:38Z",
+      "note": "Samsung'un yeni Recompose özelliği ile çekilen fotoğrafların açısının 3 boyutlu olarak değiştirilebileceği ortaya çıktı.",
+      "sources": [
+        "The Verge"
+      ]
+    }
+  ]
 }
