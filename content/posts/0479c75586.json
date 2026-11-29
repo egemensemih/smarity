@@ -66,9 +66,12 @@
     "message_id": 2703
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "0479c75586-g0.webp",
+    "credit": "MacRumors",
+    "page": "https://www.macrumors.com/2026/10/25/instagram-launches-apple-tv-app/",
+    "src": "https://images.macrumors.com/article-new/2021/03/Instagram-Feature-1.jpg",
     "layout": "manset",
-    "palette": "teknoloji-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -109,5 +112,24 @@
     "format": "story",
     "at": "2026-11-27T05:01:41Z",
     "permalink": ""
-  }
+  },
+  "photos": [
+    {
+      "src": "https://images.macrumors.com/article-new/2021/03/Instagram-Feature-1.jpg",
+      "credit": "MacRumors",
+      "page": "https://www.macrumors.com/2026/10/25/instagram-launches-apple-tv-app/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1600,
+      "archive": true,
+      "file": "0479c75586-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-11-26T21:02:19Z"
 }
