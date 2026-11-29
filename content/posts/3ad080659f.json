@@ -66,9 +66,12 @@
     "message_id": 2295
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "3ad080659f-g0.webp",
+    "credit": "Webtekno",
+    "page": "https://www.webtekno.com/turkcell-tubitak-6g-is-birligi-h227029.html",
+    "src": "https://imgrosetta.webtekno.com/file/692467/1200xauto.jpg",
     "layout": "manset",
-    "palette": "inovasyon-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -85,7 +88,7 @@
     "at": "2026-11-14T13:17:18Z"
   },
   "photos_filled": "2026-11-28T12:41:11Z",
-  "photos_tried": "2026-11-26T13:23:46Z",
+  "photos_tried": "2026-11-29T13:24:40Z",
   "coverage": [
     {
       "name": "ShiftDelete.Net",
@@ -111,5 +114,24 @@
       "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-15_11-50-38_OX1gP-660x371.jpg",
       "at": "2026-11-15T09:09:45Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://imgrosetta.webtekno.com/file/692467/1200xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/turkcell-tubitak-6g-is-birligi-h227029.html",
+      "alt": "tk",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1200,
+      "archive": true,
+      "file": "3ad080659f-g0.webp",
+      "w": 1200,
+      "h": 675
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-11-14T13:17:15Z"
 }
