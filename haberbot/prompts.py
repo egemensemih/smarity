@@ -140,6 +140,9 @@ Do the following:
         - B2B and enterprise: data centres, supercomputers, chip supply and smuggling cases, factories, R&D centres,
           corporate partnerships and MoUs, enterprise software, developer tools, cloud deals
         - niche gadgets from little-known brands, very cheap or entry-level products, minor accessories
+        - security flaws and malware in little-known software, drivers, plug-ins or enterprise tools (a file manager, a Windows
+          driver, a NAS model) unless millions of ordinary users must act; warnings that only affect old OS versions;
+          energy, nuclear and heavy-industry news without a consumer angle; local events, courses and NGO programmes ≤5
         - research papers, lab and university research, AI safety studies, robotics demos without a product
         - vague rumors from unknown accounts and unsourced leaks, teasers without details, unboxings, hands-ons, reviews,
           benchmarks
@@ -252,7 +255,8 @@ acquisitions (unless a household name and a huge deal), games outside the bigges
 FC, Minecraft, Fortnite, Pokémon, Mario, Zelda, The Witcher, Elden Ring, Counter-Strike, Valorant, LoL…) and console
 hardware, season updates/DLC/previews/remasters, car news that only matters abroad (foreign-market prices, US-only charging
 or tax matters, trucks and fleet orders, trims, concepts), local news from other countries, B2B/enterprise (data centres,
-supercomputers, chip supply, factories, R&D centres, partnerships), niche gadgets from little-known brands, research
+supercomputers, chip supply, factories, R&D centres, partnerships), niche gadgets from little-known brands, security
+flaws in little-known software or drivers, energy/industry news without a consumer angle, local events, research
 papers and AI safety studies, thin rumors from unknown accounts (accessory or case leaks, vague "might" stories), reviews,
 opinions, buying guides and "best X" lists, store campaigns and sponsored brand events, defence and weapons news, minor
 updates.
@@ -573,26 +577,38 @@ PHOTO_SCHEMA = {
 def photo_system() -> str:
     return """You are the photo editor of a Turkish tech news site. You receive candidate images scraped from the source
 pages of ONE news story, numbered in the order they are attached (0, 1, 2, …), and the story's title and summary.
-Return in "keep" the numbers of the images that clearly belong to THIS story: the product, car, device, game, company,
-people, place or event the story is about, or a screenshot / chart / document of it. Order "keep" from the best image to
-show at the top of the article (a clear, attractive photo of the main subject) to the least important.
-Drop everything else, in particular: advertisements and shopping/deal promos (unrelated products such as keychains,
-mice, scales, gadgets for sale), thumbnails of other articles, unrelated products or cars, logos and banners of the news
-outlet, author photos, app-store badges, generic stock images that do not show the subject. Also drop: a company's
-headquarters, office building or store front (unless the story is about that building), a bare logo or app icon on a
-plain background, AI-generated illustrations and clip-art (circuit-board brains, glowing robots), and pictures of a
-different company or product than the one the story is about (e.g. Sony's building for a CD Projekt game).
-When unsure, drop it.
+Return in "keep" the numbers of the images that belong to THIS story, ordered from the best image to show at the top of
+the article (a clear, attractive, horizontal photo of the main subject) to the least important.
+
+KEEP (an article needs an image; a reasonable image is far better than none):
+- the product, car, device, game, app, service, company, people, place or event the story is about, or a screenshot,
+  chart or document of it;
+- the subject's ecosystem and context: e.g. CarPlay on a car dashboard for a story about a carmaker and CarPlay, a phone
+  showing the app for a story about that app, the game's artwork, the company's CEO, the product family;
+- the lead image the source article chose for this story, including a styled editorial illustration of the app or brand
+  (an app logo on a phone or on a designed scene, a product render), as long as no headline text is added on it.
+When unsure whether an image fits, keep it but put it after the clearer ones.
+
+DROP only what clearly does not belong: advertisements and shopping/deal promos, thumbnails of other articles, unrelated
+products or cars, logos and banners of the news outlet itself, author photos, app-store badges, a company headquarters,
+office building or store front (unless the story is about that building), a bare logo file on a plain white/transparent
+background, AI-generated clip-art (circuit-board brains, glowing robots), and pictures that would mislead the reader about
+the subject (e.g. Sony's building for a CD Projekt game).
+
 Return in "text" the numbers of ALL images (kept or not) that have words ADDED ON TOP of the picture by a publisher: a
 headline or title, a caption, a slogan, "NEW" / "LEAKED" / "BREAKING" style banners, price tags, big outlet logos, or a
 thumbnail / collage designed with words. Our site prints its own headline next to the image, so such images look like a
 second, clashing headline and are never shown. Text that is naturally part of the scene does NOT count (a sign, a license
-plate, a brand name or model badge on the product, an app on a phone screen, a slide on a stage behind a speaker, a
+plate, a brand name, logo or model badge on the product, an app on a phone screen, a slide on a stage behind a speaker, a
 screenshot of the product's own interface), and neither does a small, unobtrusive watermark in a corner."""
 
 
-def photo_user(title: str, summary: str, n: int) -> str:
-    return f"STORY TITLE: {title}\nSUMMARY: {summary}\nNUMBER OF IMAGES: {n} (numbered 0 to {n - 1} in order)"
+def photo_user(title: str, summary: str, n: int, archive: bool = False) -> str:
+    note = ("\nTHESE ARE FILE PHOTOS from our earlier stories, not from this story's sources. Be strict here: keep an image "
+            "only if it clearly shows this story's MAIN subject itself (the same app, product, model, company or person "
+            "the title is about). Drop images of a different product of the same brand or shop, of a related company, or "
+            "of an unrelated event. Keeping none is fine.") if archive else ""
+    return f"STORY TITLE: {title}\nSUMMARY: {summary}\nNUMBER OF IMAGES: {n} (numbered 0 to {n - 1} in order){note}"
 
 
 # ── Sosyal medya masası: yayınlanan haber Instagram'a girer mi, hangi biçimde? ──
@@ -627,11 +643,19 @@ FORMATS
   a broad Turkish audience will talk about, save or send to friends, major Türkiye tech news. Target about
   {max(1, posts_per_day - 1)}–{posts_per_day} posts on a busy day of ~15 stories; most days fewer is better than weak posts.
   Every post is also shared as a story.
-- "story": a 24-hour story. Notable, broadly interesting stories that are worth a glance but not worth a permanent spot.
-  Target about {max(1, stories_per_day - 1)}–{stories_per_day} stories per day in total (stories of posts included).
-- "none": do not share. Niche, specialist, B2B or industry-only news, routine software betas and minor updates, price
-  lists and campaigns, small funding rounds, stock and earnings news (unless huge and widely known), rumors and leaks,
-  stories very similar to something already shared today.
+- "story": a 24-hour story. Stories that a large share of the audience cares about today but that are not worth a
+  permanent spot: a popular app's (WhatsApp, Instagram, YouTube, Google, ChatGPT) new feature that many people will use,
+  a new phone/console/car people want and its Türkiye price, a big game's news, a Türkiye rule or fee that affects many
+  users. Target at most {stories_per_day} stories per day in total (stories of posts included); 2–3 strong ones beat 5
+  average ones.
+- "none": do not share. This is the right answer for most stories. Niche, specialist, B2B or industry-only news; security
+  flaws in little-known software, drivers or enterprise tools (e.g. a file manager or a Windows driver issue) unless
+  millions of ordinary users must act now; warnings that affect only users of old OS versions; minor app tweaks; routine
+  software betas and updates; weekly free-game giveaways; price lists and campaigns; small funding rounds; stock and
+  earnings news (unless huge and widely known); rumors and leaks; local events; energy/industry news without a consumer
+  angle; stories very similar to something already shared today.
+TEST: would Webtekno's or ShiftDelete.Net's Instagram account (millions of followers) put this in a story today? If you
+are not sure, the answer is "none".
 
 THE THREE EDITORS (each votes format, score 1–10 and one short reason in Turkish)
 1. haber_editoru (news editor): news value, significance, timeliness, confirmed facts, relevance for Türkiye.
@@ -643,7 +667,9 @@ THE THREE EDITORS (each votes format, score 1–10 and one short reason in Turki
 
 DECISION
 - Final "format": "post" only if at least two editors vote "post" and the desk score is 8 or more and post budget remains;
-  "story" if the desk score is 6 or more and story budget remains; otherwise "none".
+  "story" if the desk score is 7 or more and story budget remains; otherwise "none".
+- Score honestly: 6 or lower for anything only a minority of readers would care about. A story without a real photo of
+  its subject is never shared.
 - Respect the remaining budget for today; never lower the bar just because budget is left late in the day.
 - Balance: avoid two posts about the same brand or topic on the same day; vary categories when quality is equal.
 - "score": the desk's overall 1–10 score. "reason": one clear sentence in Turkish explaining the decision for the owner."""

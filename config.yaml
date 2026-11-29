@@ -119,7 +119,7 @@ images:
   # Wikipedia görselleri; haber sitelerinin kendi fotoğrafları kullanılmaz, onların yerine habere özel kapak gelir.
   # any: kaynak haberin görselleri de kullanılır (eski davranış).
   photo_policy: any                # Kasım 2026: kullanıcı kararıyla kaynak fotoğraflarına geri dönüldü
-  photo_redo_since: "2026-11-24"  # bu tarihten beri yayımlanan fotoğrafsız / Wikipedia görselli haberler bir kez yeniden denenir
+  photo_redo_since: "2026-11-21"  # bu tarihten beri yayımlanan fotoğrafsız / Wikipedia görselli haberler bir kez yeniden denenir
   press_hosts: [apple.com, samsung.com, blog.google, googleblog.com, google.com, openai.com, anthropic.com,
                 microsoft.com, nvidia.com, sony.com, playstation.com, xbox.com, nintendo.com, tesla.com, togg.com.tr,
                 bmwgroup.com, mercedes-benz.com, volkswagen-newsroom.com, stellantis.com, hyundai.com, kia.com,
@@ -150,9 +150,9 @@ social:
   instagram_user_id: "17841405730803695"   # @smarityco hesap numarası (Meta panelinde hesabın altında yazar)
   instagram_every_post: false      # false: her haber paylaşılmaz; sosyal medya masası seçer (gönderi + hikâye / hikâye / hiç)
   instagram_daily_posts: 4         # günlük en fazla kalıcı gönderi (her gönderinin hikâyesi de atılır)
-  instagram_daily_stories: 7       # günlük en fazla hikâye (gönderilerin hikâyeleri dahil)
+  instagram_daily_stories: 5       # günlük en fazla hikâye (gönderilerin hikâyeleri dahil)
   instagram_post_min: 8            # masanın gönderi için istediği en düşük puan (1–10)
-  instagram_story_min: 6           # hikâye için en düşük puan
+  instagram_story_min: 7           # hikâye için en düşük puan (ayrıca önem ya da masa puanı 8+ ve gerçek fotoğraf)
   instagram_visual_check: true     # görsel yönetmen her kartı paylaşımdan önce inceler (uygun değilse başka hâli dener ya da paylaşmaz)
   instagram_visual_min: 7          # görsel kontrolünde geçmek için en düşük puan (1–10)
   instagram_story: true            # carousel'e ek olarak hikâye de paylaşılsın

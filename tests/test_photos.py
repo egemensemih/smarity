@@ -453,7 +453,7 @@ def test_recent_posts_get_their_photos_reselected(monkeypatch):
         assert [r["src"] for r in p1["photos"]] == ["https://cdn.ign.com/ps-plus.jpg"]      # kaynak fotoğrafı geldi
         assert not p2.get("photos") and p2["image"]["source"] == "cover"                     # bina görseli kalktı
         a.redo_recent_photos()                                                               # bir kez çalışır
-        assert sorted(a.state["photo_redo2"]) == ["p1", "p2"]
+        assert sorted(a.state["photo_redo3"]) == ["p1", "p2"]
 
 
 def test_sharp_large_photos_lead_and_blurry_ones_drop():
@@ -472,3 +472,81 @@ def test_sharp_large_photos_lead_and_blurry_ones_drop():
     if sharpness(blurry) < SHARP_BAD:
         assert "bulanik" not in [g["src"] for g in got]                # başka seçenek varken bulanık hiç kullanılmaz
     assert [g["src"] for g in photos_by_quality([rec(blurry, "bulanik")])] == ["bulanik"]   # tek seçenekse kalır
+
+
+def test_source_lead_image_kept_when_editor_drops_all():
+    # editör hiçbir görseli seçmezse kaynağın bu haber için seçtiği ana görsel (og / besleme) kalır; yazılı olan kalmaz
+    with _App() as (cfg, a):
+        class Strict:
+            def json(self, model, system, user, schema, max_tokens=0, effort=None, images=None):
+                return {"keep": [], "text": []}
+        a.llm = Strict()
+        got = [{"image": _photo("#446", seed=i), "src": f"https://x/{i}.jpg", "kind": k}
+               for i, k in enumerate(["body", "og", "feed"])]
+        assert [g["src"] for g in a._vet_photos({"id": "d1", "title": "T", "summary": ""}, got)] == ["https://x/1.jpg"]
+
+        class StrictText(Strict):
+            def json(self, *a_, **k):
+                return {"keep": [], "text": [1, 2]}
+        a.llm = StrictText()
+        assert a._vet_photos({"id": "d1", "title": "T", "summary": ""}, got) == []
+
+
+def test_portrait_photos_rank_low_and_are_shown_whole():
+    from haberbot.app import photos_by_quality
+    from haberbot.site import SiteBuilder
+    tall = _photo("#446", (900, 1600), seed=4)
+    wide = _photo("#644", (1600, 900), seed=5)
+    rec = lambda im, name: {"image": im, "src": name, **photos.classify(im)}  # noqa: E731
+    assert photos.is_portrait({"w": 900, "h": 1600}) and not photos.is_portrait({"w": 1600, "h": 900})
+    assert [g["src"] for g in photos_by_quality([rec(tall, "dikey"), rec(wide, "yatay")])] == ["yatay", "dikey"]
+    with _App() as (cfg, a):
+        cfg.images_dir.mkdir(parents=True, exist_ok=True)
+        tall.save(cfg.images_dir / "p1-g0.webp")
+        p = _post(photos=[{"file": "p1-g0.webp", "w": 900, "h": 1600, "credit": "Wikipedia", "src": "s", "page": "p"}],
+                  image={"source": "photo", "photo": "p1-g0.webp"})
+        disp = SiteBuilder(cfg)._display(p)
+        assert disp["kind"] == "photo" and disp["fit"]                 # kırpılmaz, bulanık zeminle bütün gösterilir
+
+
+def test_archive_photo_only_when_editor_confirms_main_subject(monkeypatch):
+    # kaynakta görsel yoksa aynı konudaki eski haberimizin net, yatay fotoğrafı aday olur; editör onaylamazsa kullanılmaz
+    with _App() as (cfg, a):
+        cfg.images_dir.mkdir(parents=True, exist_ok=True)
+        old = _photo("#446", (1600, 900), seed=11)
+        old.save(cfg.images_dir / "old1-g0.webp")
+        a.store.save_post(_post(id="old1", slug="eski", title="Paribu ve Circle iş birliği yaptı", entities=["Paribu"],
+                                published_at=iso(now_utc() - __import__("datetime").timedelta(days=3)),
+                                photos=[{"file": "old1-g0.webp", "w": 1600, "h": 900, "credit": "Egirisim",
+                                         "src": "https://egirisim.com/p.jpg", "page": "https://egirisim.com/a",
+                                         "cover_ok": True, "sharp": 40.0}]))
+        d = _post(id="new1", slug="yeni", title="Paribu SPK onayı aldı", entities=["Paribu", "SPK"])
+        a.store.save_post(d)
+        monkeypatch.setattr(appmod.photos, "gather", lambda *a_, **k: [])
+        monkeypatch.setattr(appmod.photos, "wiki_photo", lambda names: None)
+        seen = []
+
+        class Editor:
+            def __init__(self, keep):
+                self.keep = keep
+
+            def json(self, model, system, user, schema, max_tokens=0, effort=None, images=None):
+                seen.append(user)
+                return {"keep": self.keep, "text": []}
+        a.llm = Editor([])
+        assert not a._attach_photos(d, draft=False)                     # editör uygun bulmadı → arşivden de yok
+        assert "FILE PHOTOS" in seen[-1]
+        a.llm = Editor([0])
+        assert a._attach_photos(d, draft=False)
+        assert d["photos"][0]["archive"] and d["photos"][0]["credit"] == "Egirisim"
+        from haberbot.site import SiteBuilder
+        assert SiteBuilder(cfg)._photos(d, "x")[0]["credit"] == "Egirisim (arşiv)"
+
+
+def test_plain_edge_for_product_shots(tmp_path):
+    shot = Image.new("RGB", (900, 1600), "white")
+    ImageDraw.Draw(shot).rectangle([300, 300, 600, 1300], fill=(20, 20, 20))
+    shot.save(tmp_path / "urun.webp")
+    _photo("#446", (1600, 900), seed=2).save(tmp_path / "foto.webp")
+    assert photos.plain_edge(tmp_path / "urun.webp") == "#ffffff"
+    assert photos.plain_edge(tmp_path / "foto.webp") is None

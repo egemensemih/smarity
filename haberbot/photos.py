@@ -265,12 +265,42 @@ def sharpness(im: Image.Image) -> float:
     return round(sum(tiles[:5]) / 5, 1)
 
 
+def is_portrait(rec: dict) -> bool:
+    """Dikey ya da kareye yakın görsel: yatay kapak alanında kırpılınca yalnızca bir şerit kalır (ör. ayakta duran konsol)."""
+    w, h = rec.get("w") or 0, rec.get("h") or 0
+    if not (w and h) and rec.get("image") is not None:
+        w, h = rec["image"].size
+    return bool(w and h and h > w * 0.9)
+
+
+def plain_edge(path) -> str | None:
+    """Görselin kenarları tek renk mi (ör. beyaz zeminli ürün fotoğrafı)? Öyleyse o renk (#rrggbb): sığdırılan görselin
+    arkasına bulanık kopyası yerine bu düz renk konur, görsel çerçeveyle kesintisiz birleşir."""
+    try:
+        with Image.open(path) as im:
+            im = im.convert("RGB")
+            im.thumbnail((200, 200))
+            w, h = im.size
+            px = im.load()
+            edge = [px[x, y] for x in range(w) for y in (0, 1, h - 2, h - 1)] + \
+                   [px[x, y] for y in range(h) for x in (0, 1, w - 2, w - 1)]
+    except Exception:  # noqa: BLE001
+        return None
+    n = len(edge)
+    mean = [sum(c[i] for c in edge) / n for i in range(3)]
+    spread = max((sum((c[i] - mean[i]) ** 2 for c in edge) / n) ** 0.5 for i in range(3))
+    if spread > 10:
+        return None
+    return "#%02x%02x%02x" % tuple(round(v) for v in mean)
+
+
 def hero_rank(rec: dict) -> int:
-    """Kapak / manşet sırası: 0 büyük ve net gerçek fotoğraf · 1 net ama küçük · 2 bulanık · 3 ekran görüntüsü / grafik."""
+    """Kapak / manşet sırası: 0 büyük ve net yatay gerçek fotoğraf · 1 net ama küçük · 2 bulanık ya da dikey ·
+    3 ekran görüntüsü / grafik."""
     if rec.get("graphic"):
         return 3
     sharp = rec.get("sharp")
-    if sharp is not None and sharp < SHARP_MIN:
+    if (sharp is not None and sharp < SHARP_MIN) or is_portrait(rec):
         return 2
     return 0 if (rec.get("w") or 0) >= HERO_W and rec.get("cover_ok", True) else 1
 

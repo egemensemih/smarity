@@ -2479,12 +2479,24 @@ class App:
                 out = self._social_fallback(post, bool(ph))
         fmt, score = out.get("format"), int(out.get("score") or 0)
         post_min = int(self._ig_cfg("instagram_post_min", 8) or 0)
-        story_min = int(self._ig_cfg("instagram_story_min", 6) or 0)
-        if fmt == "post" and (not posts_left or score < post_min):
+        story_min = int(self._ig_cfg("instagram_story_min", 7) or 0)
+        imp = int(post.get("importance") or 0)
+        real_photo = bool(ph) and not ph.get("graphic")
+        note = ""
+        if fmt == "post" and (not posts_left or score < post_min or not real_photo):
             fmt = "story"
         if fmt == "story" and (not stories_left or score < story_min):
             fmt = "none"
+        elif fmt == "story" and score < 8 and imp < 8:
+            # hikâye de seçkidir: geniş kitleyi ilgilendirmeyen, orta önemdeki haber (ör. az bilinen bir yazılımın
+            # güvenlik sorunu, sürücü hatası, küçük uygulama uyarısı) paylaşılmaz
+            fmt, note = "none", "Önem ve ilgi puanı hikâye için yetersiz."
+        if fmt in IG_FORMATS and not real_photo and score < 9:
+            # fotoğrafsız (yalnızca yazılı) ya da ekran görüntülü kart Instagram'da zayıf durur
+            fmt, note = "none", "Gerçek fotoğrafı olmadığı için Instagram'a gönderilmedi."
         reason = clip(str(out.get("reason") or "").strip(), 300)
+        if note:
+            reason = clip(f"{note} {reason}".strip(), 300)
         votes = [{"role": v.get("role"), "format": v.get("format"), "score": v.get("score"),
                   "reason": clip(str(v.get("reason") or ""), 200)} for v in out.get("votes") or [] if isinstance(v, dict)]
         post["social"] = {"format": fmt, "score": score, "reason": reason, "votes": votes, "at": iso(now_utc())}
@@ -2988,7 +3000,7 @@ class App:
                 log.warning("Fotoğraflı kapak üretilemedi (%s), yazılı kapak kullanılacak: %s", d.get("id"), e)
         d["image"] = self.vis.make_hero(d, hero)
 
-    def _vet_photos(self, d: dict, got: list[dict]) -> list[dict]:
+    def _vet_photos(self, d: dict, got: list[dict], archive: bool = False) -> list[dict]:
         """Yapay zeka fotoğraf editörü: kaynak sayfadan gelen görsellerden habere ait olmayanları (reklam, alışveriş
         önerisi, başka haberin küçük resmi…) ve üstüne başlık / yazı basılmış olanları ayıklar, en iyi görseli başa alır.
         Yanıt alınamazsa liste olduğu gibi kalır."""
@@ -2997,7 +3009,7 @@ class App:
         try:
             thumbs = [photos.thumb_jpeg(g["image"]) for g in got]
             out = self.llm.json(self.cfg.get("ai", "triage_model", "gemini-flash-lite-latest"), photo_system(),
-                                photo_user(d.get("title", ""), d.get("summary", ""), len(got)), PHOTO_SCHEMA,
+                                photo_user(d.get("title", ""), d.get("summary", ""), len(got), archive), PHOTO_SCHEMA,
                                 max_tokens=800, images=thumbs)
         except Exception as e:  # noqa: BLE001
             log.warning("Fotoğraf editörü yanıt vermedi, fotoğraflar ayıklanmadan kullanılacak: %s", str(e)[:160])
@@ -3005,6 +3017,12 @@ class App:
         idx = lambda xs: [int(i) for i in xs or [] if str(i).lstrip("-").isdigit() and 0 <= int(i) < len(got)]  # noqa: E731
         texty, wanted = set(idx(out.get("text"))), list(dict.fromkeys(idx(out.get("keep"))))
         keep = [i for i in wanted if i not in texty]
+        if not keep:
+            # Editör hiçbirini seçmediyse kaynak haberin bu haber için seçtiği ana görsel (og / besleme görseli) kalır:
+            # yayıncının kendi kapağıdır, konuyla ilgisi kesindir. Üzerinde başlık yazısı olan yine kullanılmaz.
+            keep = [i for i, g in enumerate(got) if g.get("kind") in ("og", "feed") and i not in texty][:1]
+            if keep:
+                log.info("Fotoğraf editörü görsel seçmedi; kaynağın ana görseli kullanılıyor (%s)", d.get("id"))
         if len(keep) < len(got):
             log.info("Fotoğraf editörü %d görseli ayıkladı: %d ilgisiz, %d üzerinde yazı var (%s)", len(got) - len(keep),
                      len(set(range(len(got))) - set(wanted) - texty), len(texty), d.get("id"))
@@ -3125,11 +3143,16 @@ class App:
         since = str(self.cfg.get("images", "photo_redo_since", "") or "")
         if not since:
             return
-        done = self.state.setdefault("photo_redo2", [])      # 2: bulanık kapaklar da (netlik ölçümü eklendi)
+        # 3: fotoğraf editörü gevşetildi, kaynağın ana görseli ve arşiv görseli eklendi; fotoğrafsız, dikey kapaklı,
+        # yalnızca Wikipedia görselli ya da bulanık kapaklı haberler yeniden denenir
+        done = self.state.setdefault("photo_redo3", [])
+        folder = self.cfg.images_dir
         todo = [p for p in self.store.posts()
                 if (p.get("published_at") or "") >= since and p["id"] not in done and not p.get("photos_removed")
                 and (p.get("image") or {}).get("source") != "ai"
-                and (all(r.get("credit") == "Wikipedia" for r in p.get("photos") or []) or self._cover_blurry(p))][:per_run]
+                and (not self._has_display_photo(p, folder) or self._cover_portrait(p)
+                     or all(r.get("credit") == "Wikipedia" for r in p.get("photos") or [])
+                     or self._cover_blurry(p))][:per_run]
         for p in todo:
             done.append(p["id"])
             old = list(p.get("photos") or [])
@@ -3148,6 +3171,14 @@ class App:
                 log.info("Uygunsuz Wikipedia görseli kaldırıldı: %s", p["id"])
             self.store.save_post(p)
         del done[:-400]
+
+    def _cover_portrait(self, p: dict) -> bool:
+        """Sitede kapak olarak gösterilen fotoğraf dikey mi (yatay alanda yalnızca bir şeridi görünür)."""
+        f = (p.get("image") or {}).get("photo")
+        rec = next((r for r in p.get("photos") or [] if f and r.get("file") == f), None)
+        if rec is None:
+            rec = next((r for r in p.get("photos") or [] if r.get("file")), None)
+        return bool(rec) and photos.is_portrait(rec)
 
     def _cover_blurry(self, p: dict) -> bool:
         """Sitedeki kapak fotoğrafı bulanık ya da küçük mü (kayıtlı dosyadan ölçülür)."""
@@ -3215,6 +3246,10 @@ class App:
                 w = None
             vetted = self._vet_photos(d, [w]) if w else []
         got = photos_by_quality(vetted)
+        if not got or all(not g.get("graphic") and photos.is_portrait(g) for g in got):
+            # son çare: aynı konudaki yakın tarihli haberimizin net, yatay fotoğrafı (yalnızca dikey görsel varsa öne geçer)
+            arch = self._archive_photo(d)
+            got = ([arch] if arch else []) + got
         if not got:
             return False
         folder = self._photo_dir(draft)
@@ -3228,6 +3263,8 @@ class App:
             rec = {"src": p["src"], "credit": p["credit"], "page": p["page"], "alt": p["alt"], "kind": p.get("kind", ""),
                    "graphic": bool(p.get("graphic")), "cover_ok": bool(p.get("cover_ok", not p.get("graphic"))),
                    "sharp": p.get("sharp"), "src_w": p["image"].width}
+            if p.get("archive"):
+                rec["archive"] = True
             if len([r for r in recs if r.get("file")]) < keep:
                 name = f"{d['id']}-g{len([r for r in recs if r.get('file')])}.webp"
                 w, h = photos.save_webp(p["image"], folder / name, 1600, 80 if p.get("graphic") else 78)
@@ -3244,6 +3281,56 @@ class App:
         if not draft:
             self._make_og(d)
         return True
+
+    def _archive_photo(self, d: dict, days: int = 120, limit: int = 4) -> dict | None:
+        """Kaynaklarda da Wikipedia'da da uygun görsel yoksa: aynı şirket / ürün / kişi hakkındaki yakın tarihli
+        haberlerimizin net, yatay, yazısız fotoğrafları aday olur (arşiv görseli; sitede "arşiv" notuyla, sahibi yine
+        belirtilir). Fotoğraf editörü yalnızca bu haberin asıl konusunu gösteren adayı seçer (ör. PlayStation 5 haberine
+        aynı marketin drone fotoğrafı ya da Telegram haberine HomePod fotoğrafı gelmez); uygun aday yoksa hiçbiri."""
+        from PIL import Image
+        keys = [guidesmod._low(n).strip() for n in self._photo_names(d)[:2] if n and len(n.strip()) >= 3]
+        if not keys:
+            return None
+        folder = self.cfg.images_dir
+        found: list[tuple[int, dict, dict]] = []
+        for p in self.store.posts():
+            if p["id"] == d.get("id"):
+                continue
+            if hours_since(p.get("published_at")) > 24 * days or len(found) >= 12:
+                break
+            ents = {guidesmod._low(e).strip() for e in p.get("entities") or []}
+            title = guidesmod._low(p.get("title", ""))
+            rank = next((i for i, k in enumerate(keys)
+                         if k in ents or re.search(r"(?<![\w])" + re.escape(k) + r"(?![\w])", title)), None)
+            if rank is None:
+                continue
+            for r in p.get("photos") or []:
+                w, h = r.get("w") or 0, r.get("h") or 0
+                if (not r.get("file") or r.get("graphic") or r.get("archive") or not r.get("cover_ok", True)
+                        or w < photos.HERO_W or not h or w < h * 1.3
+                        or (r.get("sharp") is not None and r["sharp"] < photos.SHARP_MIN)
+                        or (r.get("credit") == "Wikipedia" and photos.wiki_bad(r.get("src", ""), r.get("alt", "")))
+                        or not (folder / r["file"]).exists()):
+                    continue
+                found.append((rank, r, p))
+                break
+        found.sort(key=lambda x: x[0])              # kararlı: aynı sırada en yeni haber önce
+        cands = []
+        for rank, r, p in found[:limit]:
+            try:
+                im = Image.open(folder / r["file"]).convert("RGB")
+            except OSError:
+                continue
+            cands.append({"image": im, "src": r.get("src") or "", "credit": r.get("credit") or "",
+                          "page": r.get("page") or "", "alt": r.get("alt") or "", "kind": "archive", "graphic": False,
+                          "cover_ok": True, "sharp": r.get("sharp"), "archive": True, "from": p["id"]})
+        if not cands or not self.llm:
+            return None                      # arşiv görseli editör onayı olmadan kullanılmaz
+        kept = self._vet_photos(d, cands, archive=True)
+        if kept is cands or not kept:
+            return None
+        log.info("Fotoğraf: arşivden kullanıldı (%s ← %s, %s)", d.get("id"), kept[0]["from"], kept[0]["credit"])
+        return kept[0]
 
     def _reorder_photos(self, d: dict, where: str, order: list[dict]) -> None:
         """Fotoğraf sırasını değiştir (dosyalar yeniden adlandırılır, yeniden sıkıştırılmaz) ve kapağı yenile."""

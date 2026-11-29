@@ -1,4 +1,5 @@
 """Instagram otomatik paylaşım testleri (ağ yok: Instagram istemcisi sahte)."""
+import re
 import sys
 import tempfile
 from datetime import timedelta
@@ -493,3 +494,31 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_social_desk_shares_only_broad_stories_with_real_photos():
+    """Hikâye de seçkidir: düşük puanlı, orta önemli ya da gerçek fotoğrafı olmayan haber Instagram'a gitmez."""
+    appmod.Instagram, appmod.head_ok = FakeIG, (lambda url: 200)
+    with tempfile.TemporaryDirectory() as t:
+        a = _app(Path(t))
+        a.cfg.raw["social"].update({"instagram_every_post": False, "instagram_daily_posts": 4, "instagram_daily_stories": 9})
+        a.vis.best_photo = lambda d: d.get("ph")
+
+        class Desk:
+            def json(self, model, system, user, schema, max_tokens=0, effort=None, images=None):
+                assert "Webtekno" in system
+                score = int(re.search(r"Sosyal haber \d+ \[(\d+)\]", user).group(1))
+                return {"format": "story", "score": score, "reason": "Gerekçe.", "votes": []}
+        a.llm = Desk()
+        photo, shot = {"credit": "K", "w": 1600, "h": 900}, {"credit": "K", "w": 1600, "h": 900, "graphic": True}
+        cases = [(1, 6, 8, photo), (2, 7, 7, photo), (3, 7, 8, photo), (4, 8, 7, photo), (5, 8, 8, None),
+                 (6, 8, 8, shot), (7, 9, 9, None)]
+        for i, score, imp, ph in cases:
+            p = _pub(i, 1, imp, ph=ph)
+            p["title"] = f"Sosyal haber {i} [{score}]"
+            a.store.save_post(p)
+            a.social_desk(p)
+        got = {x["id"]: x["format"] for x in a.state["ig_queue"]}
+        assert got == {"s3": "story", "s4": "story", "s7": "story"}
+        assert "fotoğraf" in a.store.load_post("s5")["social"]["reason"]
+        assert "yetersiz" in a.store.load_post("s2")["social"]["reason"]
