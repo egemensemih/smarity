@@ -870,18 +870,18 @@
       "updated": 2
     },
     "2026-11-29": {
-      "tok_in": 292950,
-      "tok_out": 23416,
+      "tok_in": 296235,
+      "tok_out": 23450,
       "cost_usd": 0.0,
       "drafts": 4,
       "published": 4,
       "auto": 4,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-11-29T06:52:18Z",
+  "last_build": "2026-11-29T07:11:57Z",
   "build_sig": "b74606399c5a23e6",
   "commands_version": 6,
   "queue": [],
@@ -2532,29 +2532,7 @@
     "93bde74dd2:1075e7d4",
     "0251d12963:1075e7d4"
   ],
-  "ig_queue": [
-    {
-      "id": "67a4838ffc",
-      "queued_at": "2026-11-29T06:41:33Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Popüler Windows araçlarındaki güvenlik açığı kullanıcılar için önemli bir uyarı niteliğinde olduğundan sadece hikaye formatında paylaşılması uygundur.",
-      "mid": 2755,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel haberin içeriğiyle tam uyumlu ve metinler güvenli alan içinde sorunsuz okunuyor.",
-        "at": "2026-11-29T06:46:28Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-23": [
@@ -2812,7 +2790,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-11-29T06:47:44Z",
+  "ig_last_at": "2026-11-29T07:07:22Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3020,6 +2998,13 @@
     {
       "id": "f5656c2391",
       "at": "2026-11-29T06:47:44Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "67a4838ffc",
+      "at": "2026-11-29T07:07:22Z",
       "permalink": "",
       "story": true,
       "format": "story"
