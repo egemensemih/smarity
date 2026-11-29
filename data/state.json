@@ -876,20 +876,17 @@
       "drafts": 4,
       "published": 4,
       "auto": 4,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-11-29T06:46:28Z",
+  "last_build": "2026-11-29T06:52:18Z",
   "build_sig": "b74606399c5a23e6",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/11/epic-games-store-ucretsiz-oyunlari-aciklandi/",
-    "https://smarity.com.tr/teknoloji/2026/11/q-dir-zararli-yazilim-dagitimi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2537,27 +2534,6 @@
   ],
   "ig_queue": [
     {
-      "id": "f5656c2391",
-      "queued_at": "2026-11-29T06:41:20Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Epic Games'in ücretsiz oyun duyurusu oyuncu kitlesi için ilgi çekici bir içerik olduğundan story formatında paylaşılmasına karar verildi.",
-      "mid": 2753,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-11-29T06:46:22Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "67a4838ffc",
       "queued_at": "2026-11-29T06:41:33Z",
       "tries": 0,
@@ -2836,7 +2812,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-11-29T05:17:21Z",
+  "ig_last_at": "2026-11-29T06:47:44Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3037,6 +3013,13 @@
     {
       "id": "16fb147afc",
       "at": "2026-11-29T05:17:21Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "f5656c2391",
+      "at": "2026-11-29T06:47:44Z",
       "permalink": "",
       "story": true,
       "format": "story"
