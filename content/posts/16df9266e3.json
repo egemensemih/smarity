@@ -67,25 +67,55 @@
   },
   "photos": [
     {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Apple_TV_4K_%283rd_Generation%2C_2022%29_with_Siri_Remote_%28cropped%29.jpg/960px-Apple_TV_4K_%283rd_Generation%2C_2022%29_with_Siri_Remote_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "credit": "Wikipedia",
-      "page": "https://tr.wikipedia.org/wiki/Apple_TV_(cihaz)",
-      "alt": "Apple TV (cihaz)",
-      "kind": "wiki",
+      "src": "https://cdn.mos.cms.futurecdn.net/pHjTgS94AjUjSpBapT3bEN-1920-80.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/entertainment/apple-tv/everything-new-on-apple-tv-in-december-2026-justin-timberlake-doc-fraggle-rock-holiday-special-and-more",
+      "alt": "",
+      "kind": "feed",
       "graphic": false,
       "cover_ok": true,
+      "sharp": 30.9,
+      "src_w": 1920,
       "file": "16df9266e3-g0.webp",
-      "w": 960,
-      "h": 538
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:250,cw:1500,ch:1125,q:80,w:1500/pHjTgS94AjUjSpBapT3bEN.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/entertainment/apple-tv/everything-new-on-apple-tv-in-december-2026-justin-timberlake-doc-fraggle-rock-holiday-special-and-more",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 28.4,
+      "src_w": 1500,
+      "file": "16df9266e3-g1.webp",
+      "w": 1500,
+      "h": 1125
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:437,cw:1125,ch:1125,q:80,w:1125/pHjTgS94AjUjSpBapT3bEN.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/entertainment/apple-tv/everything-new-on-apple-tv-in-december-2026-justin-timberlake-doc-fraggle-rock-holiday-special-and-more",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 26.0,
+      "src_w": 1125,
+      "file": "16df9266e3-g2.webp",
+      "w": 1125,
+      "h": 1125
     }
   ],
   "photos_v": 2,
   "image": {
     "source": "photo",
     "photo": "16df9266e3-g0.webp",
-    "credit": "Wikipedia",
-    "page": "https://tr.wikipedia.org/wiki/Apple_TV_(cihaz)",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Apple_TV_4K_%283rd_Generation%2C_2022%29_with_Siri_Remote_%28cropped%29.jpg/960px-Apple_TV_4K_%283rd_Generation%2C_2022%29_with_Siri_Remote_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Tom's Guide",
+    "page": "https://www.tomsguide.com/entertainment/apple-tv/everything-new-on-apple-tv-in-december-2026-justin-timberlake-doc-fraggle-rock-holiday-special-and-more",
+    "src": "https://cdn.mos.cms.futurecdn.net/pHjTgS94AjUjSpBapT3bEN-1920-80.jpg",
     "layout": "manset",
     "cover_v": 2
   },
@@ -132,5 +162,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/pHjTgS94AjUjSpBapT3bEN-1920-80.jpg",
       "at": "2026-11-25T05:17:32Z"
     }
-  ]
+  ],
+  "updated_at": "2026-11-23T06:06:19Z"
 }

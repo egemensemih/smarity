@@ -68,26 +68,53 @@
   },
   "photos": [
     {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/960px-Samsung_headquarters.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "credit": "Wikipedia",
-      "page": "https://tr.wikipedia.org/wiki/Samsung",
-      "alt": "Samsung",
-      "kind": "wiki",
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261124191653&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213345/samsung-whatsapp-taki-dolandiricilik-aramalarini-da-tespit-edecek213345_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/samsung-whatsapp-taki-dolandiricilik-aramalarini-da-tespit-edecek--213345",
+      "alt": "",
+      "kind": "body",
       "graphic": false,
       "cover_ok": true,
+      "sharp": 33.6,
+      "src_w": 720,
       "file": "d51071b7d8-g0.webp",
-      "w": 960,
-      "h": 761
+      "w": 720,
+      "h": 540
+    },
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Scam-Detection-in-other-apps_2.jpg.webp",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/samsung-one-ui-9-5-scam-detection-third-party-apps-apk-teardown-3738222/",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 23.8,
+      "src_w": 876,
+      "file": "d51071b7d8-g1.webp",
+      "w": 876,
+      "h": 456
+    },
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/One-UI-9.5-Scam-Detection-in-other-apps_1.jpg.webp",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/samsung-one-ui-9-5-scam-detection-third-party-apps-apk-teardown-3738222/",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 27.3,
+      "src_w": 876,
+      "file": "d51071b7d8-g2.webp",
+      "w": 876,
+      "h": 456
     }
   ],
   "photos_v": 2,
   "image": {
-    "source": "photo",
-    "photo": "d51071b7d8-g0.webp",
-    "credit": "Wikipedia",
-    "page": "https://tr.wikipedia.org/wiki/Samsung",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/960px-Samsung_headquarters.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "cover",
     "layout": "manset",
+    "palette": "super-zeka-1",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -133,5 +160,6 @@
       "image": "https://www.donanimhaber.com/images/images/haber/213345/1200x675samsung-whatsapp-taki-dolandiricilik-aramalarini-da-tespit-edecek.jpg",
       "at": "2026-11-25T09:36:49Z"
     }
-  ]
+  ],
+  "updated_at": "2026-11-23T11:50:50Z"
 }
