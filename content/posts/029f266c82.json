@@ -1,0 +1,110 @@
+{
+  "id": "029f266c82",
+  "created_at": "2026-11-29T16:33:14Z",
+  "title": "2 milyara yakın kullanıcı bilgisi internette açıkta kaldı",
+  "summary": "Güvenlik araştırmacısı Jeremiah Fowler, Gmail, Amazon ve Netflix gibi dev platformlara ait yaklaşık 2 milyar giriş kaydının şifresiz şekilde sızdırıldığını açıkladı.",
+  "body": "Wccftech'in aktardığına göre, güvenlik araştırmacısı Jeremiah Fowler tarafından keşfedilen şifresiz ve halka açık bir veritabanı, dünya genelinde milyonlarca kullanıcıyı etkileyen devasa bir veri sızıntısını gün ışığına çıkardı. Gmail, Google Hizmetleri, Facebook, Roblox, Amazon, X, Instagram, Discord, Netflix, YouTube, PayPal, Microsoft, Spotify ve OpenAI gibi popüler platformlara ait yaklaşık 2 milyar oturum açma kaydının yer aldığı bu birikimin, şimdiye kadar tespit edilen en büyük kimlik bilgisi sızıntısı olduğu belirtiliyor.\n\n## Hangi veriler sızdırıldı?\n\nExpressVPN iş birliğiyle yürütülen araştırmada ortaya çıkan veri kümesinde, mükerrer kayıtlar ve eski şifreler de bulunmasına rağmen milyonlarca hesaba ait bilgiler yer alıyor. Wccftech'in paylaştığı tahmini kayıtlardan bazıları şu şekildedir:\n\n- Gmail: 608,48 milyon\n- Facebook: 88,01 milyon\n- Amazon: 36,64 milyon\n- Netflix: 19,83 milyon\n- .gov uzantılı e-postalar: 61,42 milyon\n\nSöz konusu şirketlerin doğrudan iç sistemlerinin hacklendiğine dair bir kanıt bulunmuyor. Uzmanlar, bu devasa arşivin bilgi hırsızı zararlı yazılımlar dahil olmak üzere çeşitli kaynaklardan toplanarak derlendiğini ifade ediyor.\n\n## İki aşamalı doğrulama neden tehlikede?\n\nSızıntının en endişe verici yönlerinden biri, sadece kullanıcı adı ve şifrelerin değil, aynı zamanda tarayıcı çerezleri ile oturum belirteçlerinin de ele geçirilmiş olması. Yaklaşık 400 bin belgenin gelişmiş zararlı yazılımlar aracılığıyla toplandığını belirten uzmanlar, bu durumun iki aşamalı doğrulama (2FA) korumasını aşabileceğine dikkat çekiyor. Çalınan kimlik doğrulama çerezleri sayesinde siber suçlular, ek bir doğrulama adımına gerek kalmadan halihazırda oturum açmış kullanıcıları taklit edebilir.\n\n## Alınabilecek önlemler\n\nAraştırmacılar, potansiyel tehlike altındaki kullanıcıların cihazlarını zararlı yazılımlara karşı taratmasını, şifrelerini güvenli ve farklı bir cihazdan değiştirmesini, aktif oturumları sonlandırmasını ve yabancı cihazları kaldırmasını tavsiye ediyor. Bildirimin ardından veritabanına olan kamu erişimi kapatılırken, verilerin sahibinin kim olduğu ve üçüncü taraflarca kopyalanıp kopyalanmadığı henüz bilinmiyor. Türkiye'deki kullanıcıların etkilendiğine dair resmi bir açıklama veya Türkiye'ye özel fiyat ve erişim bilgisi yer almıyor.\n\n**Neden önemli?** Tek bir bilgisayarın dahi onlarca çevrimiçi hesabı tehlikeye atabilmesi, kişisel cihazlarımızın güvenliğinin en az hesapların kendisi kadar kritik olduğunu bir kez daha gösteriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Google",
+    "Amazon",
+    "Netflix",
+    "PayPal",
+    "OpenAI"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "2 milyara yakın kullanıcı bilgisi sızdırıldı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "2 milyar",
+  "hero_stat_label": "açıkta kalan kayıt",
+  "visual_style": "studio",
+  "visual_scene": "a tall stack of translucent frosted-glass cubes rising like a bar chart, the top cube glowing warm amber, tiny ceramic spheres rolling off the edge onto a soft surface",
+  "focus_keyword": "kullanıcı bilgisi sızdırıldı",
+  "seo_title": "2 milyara yakın kullanıcı bilgisi internette açıkta kaldı",
+  "meta_description": "Güvenlik araştırmacısı Jeremiah Fowler, Gmail ve Amazon dahil yaklaşık 2 milyar giriş kaydının şifresiz şekilde sızdırıldığını duyurdu.",
+  "seo_slug": "2-milyara-yakin-kullanici-bilgisi-sizdirildi",
+  "image_alt": "Şeffaf buzlu cam küplerden oluşan grafik görseli",
+  "cover_text": "2 milyar kayıt",
+  "carousel_points": [
+    "Yaklaşık 2 milyar giriş kaydı şifresiz olarak internette açıkta kaldı.",
+    "Sızıntı Gmail, Amazon, Netflix ve PayPal gibi dev platformları etkiliyor.",
+    "Çalınan oturum çerezleri iki aşamalı doğrulama korumasını geçersiz kılabilir."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "2 milyar kullanıcı kaydı açıkta kaldı",
+  "cover_highlight": "2 milyar",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Milyarlarca kullanıcıyı etkileyen devasa şifre sızıntısı büyük güvenlik riski taşıyor.",
+  "entities": [
+    "Amazon",
+    "Google",
+    "Netflix"
+  ],
+  "topic": "Massive credential leak exposes 2 billion login records",
+  "sources": [
+    {
+      "name": "Wccftech",
+      "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
+      "title": "Massive Password Leak Exposes Nearly 2 Billion Login Records, Including Amazon, Google, Netflix, And PayPal Credentials; Even 2FA May Not Be Enough",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-11-29T16:30:17Z",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-85-1456x819.jpg"
+    }
+  ],
+  "source_keys": [
+    "Wccftech"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2769
+  },
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-3",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "2-milyara-yakin-kullanici-bilgisi-sizdirildi",
+  "published_at": "2026-11-29T16:33:27Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/11/2-milyara-yakin-kullanici-bilgisi-sizdirildi",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Görsel eksikliği ve sızıntının net kullanıcı aksiyonu gerektirmemesi nedeniyle paylaşılmamıştır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Haberin kapsamı çok büyük ancak detaylar belirsiz ve somut bir resmi açıklama yok."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Görsel ve net bir kullanıcı yönlendirmesi eksik olduğundan kitleyi alarma geçirmek gereksiz panik yaratır."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 3,
+        "reason": "Elimizde gerçek bir fotoğraf yok, sadece düz renk arka plan mevcut ve bu da paylaşım kalitesini düşürür."
+      }
+    ],
+    "at": "2026-11-29T16:33:31Z"
+  },
+  "photos_filled": "2026-11-29T16:34:12Z",
+  "photos_tried": "2026-11-29T16:34:23Z"
+}
