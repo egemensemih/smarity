@@ -1,0 +1,108 @@
+{
+  "id": "be075a5a94",
+  "created_at": "2026-11-29T17:34:01Z",
+  "title": "NVIDIA ekran kartı sürücüsü SSD'ye 27 TB veri yazdı",
+  "summary": "Wccftech'in aktardığına göre, bir kullanıcının oyun dizüstü bilgisayarındaki NVIDIA sürücü hatası, SSD'sine kısa sürede 27 TB veri yazılmasına neden oldu.",
+  "body": "Wccftech'in aktardığına göre, bir oyuncunun dizüstü bilgisayarındaki NVIDIA ekran kartı sürücüsü hatası, NVContainer sürecinin aşırı veri yazması nedeniyle 2 TB kapasiteli Micron NVMe SSD'nin sağlığını tehlikeye attı. Reddit'te paylaşılan bilgilere göre, günlük kullanım sırasında sürücünün arka plan işlemleri kısa süre içinde yaklaşık 27 TB veri yazarak yeni sayılabilecek diskin ömrünü ve sağlığını olumsuz etkiledi.\n\n## Sürücü hataları ve veri yazma sorunu\n\n## Diskin sağlık durumu düştü\n\nPaylaşılan telemetri verilerine göre, cihazda binlerce saatlik çalışma süresi boyunca aşırı miktarda ana bilgisayar yazma işlemi gerçekleştirildi. Kullanıcının bilgisayarı ağırlıklı olarak Steam ile GOG oyunları ve hafif Python kodlama için kullandığı belirtilirken, bu durumun normal şartlarda bu denli yüksek bir yazma hacmine ulaşmaması gerektiği vurgulandı. Daha önce yayınlanan 621.35 sürüm numaralı hotfix güncellemesinin de bu sorunu çözemediği, ancak 621.40 sürümünün ve bazı eski sürümlerin sorunu ortadan kaldırdığı ifade edildi. Sorundan etkilenmek istemeyen kullanıcılar, arka plandaki bazı NVIDIA servislerini devre dışı bırakma ve ekran kayıt araçları için Windows Game Bar kullanma gibi geçici önlemlere başvurdu.\n\n**Neden önemli?** Donanım fiyatlarının yüksek olduğu ve depolama bileşenlerinin maliyetlerinin hissedildiği bir dönemde, yazılım hatalarının donanım ömrünü kısaltması büyük şirketlerin arka plan yazılımlarını daha dikkatli geliştirmesi gerektiğini gösteriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "NVIDIA",
+    "SSD",
+    "Reddit"
+  ],
+  "confidence": "orta",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "NVIDIA sürücüsü SSD'ye 27 TB veri yazdı",
+  "kicker": "Donanım",
+  "hero_stat": "27 TB",
+  "hero_stat_label": "SSD'ye yazılan veri",
+  "visual_style": "macro",
+  "visual_scene": "a macro close-up of a high-speed internal solid-state drive circuit board resting on a dark slate surface, with soft warm light catching the metallic controller chip and memory modules",
+  "focus_keyword": "NVIDIA ekran kartı sürücüsü",
+  "seo_title": "NVIDIA ekran kartı sürücüsü SSD'ye 27 TB veri yazdı",
+  "meta_description": "NVIDIA ekran kartı sürücüsü hatası nedeniyle bir kullanıcının SSD'sine kısa sürede 27 TB veri yazıldığı ve diskin zarar gördüğü açıklandı.",
+  "seo_slug": "nvidia-ekran-karti-surucusu-ssdye-veri-yazdi",
+  "image_alt": "NVIDIA ekran kartı sürücüsü hatası nedeniyle SSD'ye aşırı veri yazıldığını gösteren yakın plan donanım görseli",
+  "cover_text": "NVIDIA",
+  "carousel_points": [
+    "NVIDIA ekran kartı sürücüsündeki bir hata SSD'ye 27 TB veri yazdı.",
+    "Kısa sürede aşırı veri yazılması diskin sağlığını olumsuz etkiledi.",
+    "Kullanıcılar arka plan servislerini kapatarak önlem almaya çalışıyor."
+  ],
+  "appeal": 6,
+  "update_note": "",
+  "cover_headline": "NVIDIA sürücüsü SSD'ye 27 TB veri yazdı",
+  "cover_highlight": "27 TB",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "NVIDIA ekran kartı sürücüsünün SSD'leri aşındıran hatası ortaya çıktı.",
+  "entities": [
+    "NVIDIA",
+    "Micron"
+  ],
+  "topic": "NVIDIA driver bug writes 27TB on SSD",
+  "sources": [
+    {
+      "name": "Wccftech",
+      "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
+      "title": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-11-29T17:30:43Z",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-app-1456x819.jpg"
+    }
+  ],
+  "source_keys": [
+    "Wccftech"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2773
+  },
+  "photos": [
+    {
+      "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-app-1456x819.jpg",
+      "credit": "Wccftech",
+      "page": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 59.2,
+      "src_w": 1456,
+      "file": "be075a5a94-g0.webp",
+      "w": 1456,
+      "h": 819
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "be075a5a94-g0.webp",
+    "credit": "Wccftech",
+    "page": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
+    "src": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-app-1456x819.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "nvidia-ekran-karti-surucusu-ssdye-veri-yazdi",
+  "published_at": "2026-11-29T17:34:06Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/11/nvidia-ekran-karti-surucusu-ssdye-veri-yazdi",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-11-29T17:34:09Z"
+  },
+  "photos_vetted": "2026-11-29T17:34:12Z",
+  "photos_vet_v": 2
+}
