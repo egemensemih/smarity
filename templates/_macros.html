@@ -21,7 +21,7 @@
 
 {% macro rcard(p) %}
 <a class="rcard" href="{{ p.url }}" style="--c:{{ p.cat_color }}" data-id="{{ p.id }}" data-ts="{{ p.ts }}">
-  {{ img(p) }}
+  <span class="rcard-ph">{{ img(p) }}</span>
   <div class="rcard-body">
     <span class="card-top"><span class="eyebrow sm">{{ p.cat_label }}</span></span>
     <h3>{{ p.title_disp }}</h3>
