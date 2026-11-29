@@ -1,0 +1,139 @@
+{
+  "id": "732fb14ae9",
+  "created_at": "2026-11-29T11:09:28Z",
+  "title": "Microsoft, Windows Telnet istemcisini sistemden tamamen kaldırıyor",
+  "summary": "Microsoft, kökeni 1969 yılına uzanan 50 yıllık Telnet istemcisini güvenlik gerekçesiyle gelecekteki Windows sürümlerinden tamamen kaldırma kararı aldı.",
+  "body": "Microsoft, Windows işletim sisteminde uzun yıllardır yer alan **Windows Telnet istemcisi** aracını gelecek sürümlerle birlikte tamamen kaldırma kararı aldı. DonanımHaber'in aktardığı bilgilere göre, kökeni 1969 yılına kadar uzanan bu protokol, Microsoft'un bir şirket olarak kurulmasından bile önceki döneme dayanıyor.\n\n## Windows Telnet istemcisi neden kaldırılıyor?\n\nİlk olarak bilgisayarlara uzaktan bağlanıp komut satırı arayüzü üzerinden işlem gerçekleştirmek amacıyla geliştirilen Telnet, 1970'lerden 1990'lara kadar ağ cihazlarının ve sistemlerin yönetilmesinde oldukça yaygın bir biçimde tercih ediliyordu. Ancak aracın güvenlik mimarisi modern standartların gerisinde kaldı.\n\nTelnet bağlantıları sırasında aktarılan veriler varsayılan olarak şifrelenmediği için kullanıcı adı ve şifre gibi hassas bilgiler ağ üzerinde açık halde iletiliyor. Bu durum ciddi güvenlik açıkları yarattığı için teknoloji zamanla yerini veri iletimini şifreleyen **SSH** (Secure Shell) protokolüne bıraktı.\n\n## İsteğe bağlı özellik dönemi sona eriyor\n\nGünümüzde yaygın bir kullanım alanı kalmayan Telnet, eski cihazlarla uyumluluk sağlamak ve ağ bağlantılarını test etmek isteyen kullanıcılar için Windows içerisinde isteğe bağlı bir özellik olarak varlığını sürdürüyordu. Microsoft'un aldığı son kararla birlikte yarım asırlık bu aracın Windows sürümlerindeki varlığı tamamen sona erdirilecek.\n\n**Neden önemli?** Microsoft'un 50 yılı aşkın geçmişe sahip emektar bir protokolü işletim sisteminden silmesi, modern yazılım dünyasında şifrelenmemiş veri iletimine artık hiçbir alanda izin verilmediğini gösteriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Microsoft",
+    "Windows",
+    "Telnet",
+    "siber güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Microsoft 50 yıllık Telnet'i Windows'tan siliyor",
+  "kicker": "Yazılım",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "a vintage terminal keyboard sculpted from dark slate, with a faint glowing red thread running through its keys that gradually dissolves into light dust",
+  "focus_keyword": "Windows Telnet istemcisi",
+  "seo_title": "Windows Telnet istemcisi Microsoft tarafından kaldırılıyor",
+  "meta_description": "Microsoft, 1969 yılına dayanan şifresiz Windows Telnet istemcisini güvenlik gerekçesiyle gelecekteki Windows sürümlerinden tamamen kaldırıyor.",
+  "seo_slug": "windows-telnet-istemcisi-sistemden-kaldiriliyor",
+  "image_alt": "Koyu renkli taş klavye tuşlarının arasından geçen ve toza dönüşerek kaybolan kırmızı ışık çizgisi",
+  "cover_text": "Telnet",
+  "carousel_points": [
+    "Microsoft, 1969 yılına dayanan Telnet istemcisini Windows'tan tamamen kaldırıyor.",
+    "Şifreleme sunmayan Telnet, veri güvenliği riski oluşturduğu için yerini SSH teknolojisine bıraktı.",
+    "İsteğe bağlı bir araç olarak tutulan Telnet, gelecek Windows güncellemeleriyle tamamen silinecek."
+  ],
+  "appeal": 6,
+  "update_note": "",
+  "cover_headline": "Microsoft 50 yıllık Telnet'i siliyor",
+  "cover_highlight": "50 yıllık Telnet'i",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Windows'tan 50 yıllık simge bir özelliğin kaldırılması dikkat çekici.",
+  "entities": [
+    "Microsoft",
+    "Windows"
+  ],
+  "topic": "Microsoft to remove a long-standing technology from Windows",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/50-yillik-teknoloji-windows-tan-kaldiriliyor--213532",
+      "title": "50 yıllık teknoloji Windows'tan kaldırılıyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-11-29T11:00:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/213532/1200x67550-yillik-teknoloji-windows-tan-kaldiriliyor.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2761
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261129135555&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213532/50-yillik-teknoloji-windows-tan-kaldiriliyor213532_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/50-yillik-teknoloji-windows-tan-kaldiriliyor--213532",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 48.5,
+      "src_w": 720,
+      "file": "732fb14ae9-g0.webp",
+      "w": 720,
+      "h": 405
+    },
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261129135555&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213532/50-yillik-teknoloji-windows-tan-kaldiriliyor213532_1.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/50-yillik-teknoloji-windows-tan-kaldiriliyor--213532",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 63.0,
+      "src_w": 720,
+      "file": "732fb14ae9-g1.webp",
+      "w": 720,
+      "h": 368
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-3",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "windows-telnet-istemcisi-sistemden-kaldiriliyor",
+  "published_at": "2026-11-29T11:09:37Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/11/windows-telnet-istemcisi-sistemden-kaldiriliyor",
+  "social": {
+    "format": "none",
+    "score": 4,
+    "reason": "Telnet istemcisinin kaldırılması yalnızca teknik ve profesyonel kullanıcıları ilgilendiren niş bir gelişme olduğu için paylaşıma uygun bulunmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 4,
+        "reason": "Telnet modern kullanıcılar tarafından kullanılmayan, sadece BT uzmanlarını ve sistem yöneticilerini ilgilendiren niş bir haber."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 3,
+        "reason": "Genel Instagram kitlesinin dikkatini çekmeyecek ve kaydetme/paylaşma isteği uyandırmayacak teknik bir gelişme."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Görsel açıdan güçlü bir içerik vaat etmiyor ve ekran görüntüsü/kod odaklı kaldığı için akışa uygun değil."
+      }
+    ],
+    "at": "2026-11-29T11:09:47Z"
+  },
+  "photos_vetted": "2026-11-29T11:09:54Z",
+  "photos_vet_v": 2
+}
