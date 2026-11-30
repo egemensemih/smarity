@@ -66,9 +66,12 @@
     "message_id": 1453
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "41213ae125-g0.webp",
+    "credit": "Nintendo Life",
+    "page": "https://www.nintendolife.com/news/2026/11/switch-2-surpasses-26-million-units-sold-hardware-sales-down-by-37-4percent",
+    "src": "https://images.nintendolife.com/f973b0a777507/1280x720.jpg",
     "layout": "manset",
-    "palette": "gaming-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -77,6 +80,25 @@
   "published_at": "2026-10-20T10:38:14Z",
   "publish_mode": "auto",
   "path": "gaming/2026/10/nintendo-switch-2-v2-donanim-degisiklikleri-belli-oldu",
-  "photos_filled": "2026-11-27T10:11:31Z",
-  "photos_tried": "2026-11-28T11:12:45Z"
+  "photos_filled": "2026-11-30T10:17:35Z",
+  "photos_tried": "2026-11-28T11:12:45Z",
+  "photos": [
+    {
+      "src": "https://images.nintendolife.com/f973b0a777507/1280x720.jpg",
+      "credit": "Nintendo Life",
+      "page": "https://www.nintendolife.com/news/2026/11/switch-2-surpasses-26-million-units-sold-hardware-sales-down-by-37-4percent",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1280,
+      "archive": true,
+      "file": "41213ae125-g0.webp",
+      "w": 1280,
+      "h": 720
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-10-20T10:38:14Z"
 }
