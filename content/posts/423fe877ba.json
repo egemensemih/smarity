@@ -62,9 +62,12 @@
   },
   "photos_v": 2,
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "423fe877ba-g0.webp",
+    "credit": "Nintendo Life",
+    "page": "https://www.nintendolife.com/news/2026/11/icymi-call-of-duty-warzone-is-now-available-for-switch-2",
+    "src": "https://images.nintendolife.com/61f542c60d887/1280x720.jpg",
     "layout": "manset",
-    "palette": "gaming-3",
     "cover_v": 2
   },
   "home": "pin",
@@ -76,6 +79,23 @@
   "photos_vetted": "2026-10-04T12:01:29Z",
   "photos_vet_v": 2,
   "updated_at": "2026-10-04T12:01:37Z",
-  "photos_filled": "2026-11-27T12:50:42Z",
-  "photos_tried": "2026-11-27T12:56:37Z"
+  "photos_filled": "2026-11-30T12:53:10Z",
+  "photos_tried": "2026-11-27T12:56:37Z",
+  "photos": [
+    {
+      "src": "https://images.nintendolife.com/61f542c60d887/1280x720.jpg",
+      "credit": "Nintendo Life",
+      "page": "https://www.nintendolife.com/news/2026/11/icymi-call-of-duty-warzone-is-now-available-for-switch-2",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1280,
+      "archive": true,
+      "file": "423fe877ba-g0.webp",
+      "w": 1280,
+      "h": 720
+    }
+  ]
 }
