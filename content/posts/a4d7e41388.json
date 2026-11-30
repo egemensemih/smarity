@@ -1,0 +1,160 @@
+{
+  "id": "a4d7e41388",
+  "created_at": "2026-11-30T14:44:39Z",
+  "title": "Amazon yapay zekâ çiplerini doğrudan satışa sunmaya hazırlanıyor",
+  "summary": "Amazon, bugüne kadar yalnızca kendi bulut altyapısında kullandığı Trainium yapay zekâ işlemcilerini 2027'nin sonlarından itibaren dış müşterilere satmaya başlayacak.",
+  "body": "Amazon, yapay zekâ çipi pazarındaki rekabeti büyütmek amacıyla kendi geliştirdiği Trainium işlemcilerini doğrudan dış şirketlere satmaya hazırlanıyor. DonanımHaber ve Webrazzi'nin aktardığı bilgilere göre, daha önce yalnızca Amazon Web Services bulut altyapısı üzerinden işlem gücü olarak kiralanabilen bu donanımlar, 2027'nin sonlarından itibaren hazır sistemler halinde AWS dışındaki veri merkezlerinde de kullanılmak üzere sevk edilmeye başlanacak.\n\n## Nvidia ile maliyet ve yazılım rekabeti\n\nAmazon'un bu hamlesi, özellikle pazarın hâkimi olan Nvidia karşısında güçlü bir alternatif oluşturmayı hedefliyor. SemiAnalysis raporuna göre Trainium3 işlemcilerinin başlangıç maliyeti 20 bin ila 25 bin dolar arasında değişirken, Nvidia'nın benzer sınıf GB200 işlemcisinin fiyatı yaklaşık 53 bin dolara ulaşıyor. Ancak elektrik tüketimi, işletme giderleri ve yazılım uyumluluğu gibi etkenler hesaba katıldığında maliyet avantajı daralabiliyor. Nvidia'nın CUDA yazılım ekosistemine karşı Amazon, geliştiricilerin mevcut PyTorch kodlarını doğrudan çalıştırmasını sağlayan TorchNeuron aracını sunuyor. Şirket ayrıca İsrailli yapay zekâ girişimi Decart'ın optimizasyon teknolojisini ve ekibini bünyesine katmak için 7,5 milyar dolarlık bir anlaşma yürütüyor.\n\n## Üretim kapasitesi ve büyüme hedefleri\n\nŞirket CEO'su Andy Jassy, çip faaliyetlerinin yıllıklandırılmış gelirinin 20 milyar doları aştığını ve potansiyel olarak çok daha yüksek bir hacme ulaşabileceğini belirtiyor. Günümüzde Pinterest, Uber ve Nasdaq gibi önemli müşteriler Trainium altyapısından yararlanıyor. Buna karşın, gelişmiş çip üretiminin büyük bölümünü üstlenen Tayvan merkezli TSMC'nin sınırlı kapasitesi, artan talebin karşılanmasında en önemli engellerden biri olarak duruyor. Amazon, bulut hizmetlerinin büyümesini sekteye uğratmadan kapasiteyi AWS ihtiyaçları ile dış müşteriler arasında paylaştıracak.\n\n**Neden önemli?** Amazon'un bulut odaklı yapay zekâ donanımlarını harici veri merkezlerine açması, yapay zekâ pazarındaki donanım tekeli dengelerini değiştirebilecek büyük bir stratejik adım niteliği taşıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Amazon",
+    "Nvidia",
+    "AWS",
+    "TSMC"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Amazon Trainium çiplerini dış pazara satacak",
+  "kicker": "Yapay zekâ donanımı",
+  "hero_stat": "2027",
+  "hero_stat_label": "ilk harici sevkiyat tarihi",
+  "visual_style": "studio",
+  "visual_scene": "a monolithic dark grey server blade standing vertically on a polished concrete surface, a single subtle amber LED glowing near the base, casting a soft warm light onto the minimalist background",
+  "focus_keyword": "Amazon yapay zekâ çiplerini",
+  "seo_title": "Amazon yapay zekâ çiplerini doğrudan satışa sunacak",
+  "meta_description": "Amazon, Trainium yapay zekâ işlemcilerini 2027 sonundan itibaren dış müşterilere satarak Nvidia ile rekabeti büyütecek. Detaylar haberimizde.",
+  "seo_slug": "amazon-yapay-zeka-ciplerini-satis-sunacak",
+  "image_alt": "Gri sunucu bloku ve üzerinde parlayan amber LED ışık",
+  "cover_text": "Trainium",
+  "carousel_points": [
+    "Amazon, Trainium çiplerini 2027 sonundan itibaren dış müşterilere satacak.",
+    "Hamle, Nvidia'nın hâkim olduğu yapay zekâ donanım pazarında rekabeti kızıştıracak.",
+    "Şirketin önündeki en büyük zorluklar yazılım uyumluluğu ve TSMC üretim kapasitesi."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Amazon Trainium çiplerini dışarıya satıyor",
+  "cover_highlight": "Trainium çiplerini",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Amazon, Nvidia'ya rakip olmak için Trainium çiplerini satacak.",
+  "entities": [
+    "Amazon",
+    "NVIDIA",
+    "AWS"
+  ],
+  "topic": "Amazon to sell custom Trainium AI chips to rival Nvidia",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/amazon-yapay-zeka-ciplerini-baska-sirketlere-de-satacak--213572",
+      "title": "Amazon, Nvidia'ya rakip oluyor: Kendi yapay zekâ çiplerini başka şirketlere satacak",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-11-30T13:53:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/213572/1200x675amazon-yapay-zeka-ciplerini-baska-sirketlere-de-satacak.jpg"
+    },
+    {
+      "name": "Webrazzi",
+      "url": "https://webrazzi.com/2026/11/30/amazon-nvidiaya-rakip-olmak-icin-yapay-zeka-ciplerini-diger-sirketlere-satmaya-hazirlaniyor/",
+      "title": "Amazon, Nvidia'ya rakip olmak için yapay zeka çiplerini diğer şirketlere satmaya hazırlanıyor",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://webrazzi.com/2026/11/30/amazon-nvidiaya-rakip-olmak-icin-yapay-zeka-ciplerini-diger-sirketlere-satmaya-hazirlaniyor/#comments",
+      "published": "2026-11-30T13:30:00Z",
+      "image": "https://cdn.webrazzi.com/uploads/2026/11/amazon-nvidia-828.png"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/#respond",
+      "published": "2026-11-30T13:56:35Z",
+      "image": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot.png"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber",
+    "Webrazzi",
+    "The Decoder"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2809
+  },
+  "photos": [
+    {
+      "src": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot.png",
+      "credit": "The Decoder",
+      "page": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 40.2,
+      "src_w": 3840,
+      "file": "a4d7e41388-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.webrazzi.com/uploads/2026/11/amazon-nvidia-828.png",
+      "credit": "Webrazzi",
+      "page": "https://webrazzi.com/2026/11/30/amazon-nvidiaya-rakip-olmak-icin-yapay-zeka-ciplerini-diger-sirketlere-satmaya-hazirlaniyor/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.3,
+      "src_w": 1280,
+      "file": "a4d7e41388-g1.webp",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261130150018&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213572/amazon-yapay-zeka-ciplerini-baska-sirketlere-de-satacak213572_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/amazon-yapay-zeka-ciplerini-baska-sirketlere-de-satacak--213572",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 33.7,
+      "src_w": 720,
+      "file": "a4d7e41388-g2.webp",
+      "w": 720,
+      "h": 480
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "a4d7e41388-g0.webp",
+    "credit": "The Decoder",
+    "page": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+    "src": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot.png",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "amazon-yapay-zeka-ciplerini-satis-sunacak",
+  "published_at": "2026-11-30T14:44:47Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/11/amazon-yapay-zeka-ciplerini-satis-sunacak",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-11-30T14:44:49Z"
+  },
+  "photos_vetted": "2026-11-30T14:45:08Z",
+  "photos_vet_v": 2
+}
