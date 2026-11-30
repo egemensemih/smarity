@@ -1,0 +1,125 @@
+{
+  "id": "dd259c8b8d",
+  "created_at": "2026-11-30T18:50:08Z",
+  "title": "Anthropic, kuantum şifrelemesini kırdığını duyurmaya hazırlanıyor",
+  "summary": "Claude yapay zeka modelinin geliştiricisi Anthropic, gelecekteki kuantum bilgisayarlara karşı koruma sağlayan bir şifreleme standardını kırmanın yolunu bulduğunu duyurmaya hazırlanıyor.",
+  "body": "Anthropic firmasının, geleceğin kuantum bilgisayarlarına karşı koruma sağlamak amacıyla geliştirilen güçlü bir şifreleme standardını kırmanın bir yolunu keşfettiği bildirildi. The Guardian'ın aktardığına göre, Claude yapay zeka sohbet botunun arkasındaki şirket, ABD Ulusal Standartlar ve Teknoloji Enstitüsü tarafından desteklenen ve yaygın olarak kullanılan ML-KEM şifreleme standardını etkileyen yeni bir algoritma buldu. \n\n## Kuantum şifrelemesi ve yeni algoritma\n\nML-KEM standardı, banka havüleleri, diplomatik yazışmalar ve kişisel mesajlar gibi hassas bilgileri korumak için geliştirilen eski algoritmaları gelecekte kuantum bilgisayarların kırmasına karşı güvenli tutmak amacıyla tasarlanmıştı. Anthropic'in bulduğu algoritmanın çalışması için bir kuantum bilgisayara ihtiyaç duyulması nedeniyle, bu durumun anında bir kaosa yol açması beklenmiyor. Ancak bulgu; bulut sağlayıcıları, sanal özel ağlar (VPN) ve Signal gibi mesajlaşma uygulamalarının verileri güvende tutmak için yeni yollar bulmasını gerektirecek. Cryptographer Nadim Kobeissi, X platformunda yaptığı açıklamada, son derece dikkat çekici bu kriptografik sonucun tamamen Claude modeliyle yapılan komutlar (prompting) sonucunda keşfedilmiş gibi göründüğünü belirtti.\n\n## Yeni yapay zeka modelinde güvenlik ertelemesi\n\nBu gelişmeyle eş zamanlı olarak Anthropic Üst Yöneticisi Dario Amodei, şirketin bir sonraki yapay zeka modelinin geliştirme sürecini en az altı hafta ertelediğini duyurdu. Amodei, yayımladığı blog yazısında, yapay zeka sistemlerinin insan değerlerine uyum sağlamasını ve güvenliğini artırmak amacıyla ön eğitimin kasım ayından ocak ayına ertelendiğini kaydetti. Amodei, rekabetin yoğun olduğu bir sektörde bu gecikmenin çok önemli olduğunu, ancak kararın herhangi bir güvenlik olayından ötürü değil proaktif olarak alındığını vurguladı.\n\n**Neden önemli?** Anthropic'in kuantum güvenli şifreleme standardını kırabilecek bir algoritma bulması ve yapay zeka modellerinin güvenlik standartlarını yükseltmek için eğitimi ertelemesi, hızlı gelişen yapay zeka teknolojilerinin güvenliği konusundaki tartışmaları hızlandırıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "yapay zeka",
+    "şifreleme",
+    "güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Anthropic kuantum şifresini kırdığını duyuracak",
+  "kicker": "Kriptografi",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a dark minimalist studio setting featuring a stack of glowing translucent glass blocks with intricate geometric fracture lines running through the center, soft ethereal light reflecting off the smooth surfaces",
+  "focus_keyword": "Anthropic kuantum şifrelemesi",
+  "seo_title": "Anthropic kuantum şifrelemesini kırdığını duyuruyor",
+  "meta_description": "Anthropic, gelecekteki kuantum bilgisayarlara karşı koruma sağlayan ML-KEM şifreleme standardını kırmanın yolunu bulduğunu duyurmaya hazırlanıyor.",
+  "seo_slug": "anthropic-kuantum-sifrelemesini-kirdi",
+  "image_alt": "Kırık çizgileri olan ışık geçiren cam blokları temsil eden minimalist stüdyo görseli",
+  "cover_text": "Anthropic",
+  "carousel_points": [
+    "Anthropic, geleceğin kuantum bilgisayarlarına karşı koruma sağlayan bir şifreleme standardını kırdığını duyurmaya hazırlanıyor.",
+    "Keşfedilen yeni algoritma, bulut sağlayıcıları ve mesajlaşma uygulamalarının güvenlik yöntemlerini gözden geçirmesini…",
+    "Şirket, yapay zeka modelinin eğitimini güvenlik ve uyum standartlarını artırmak amacıyla en az altı hafta erteledi."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Anthropic kuantum şifrelemesini kırdı",
+  "cover_highlight": "kuantum şifrelemesini",
+  "cover_line_v": 3,
+  "importance": 10,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Anthropic yapay zeka ile kuantum kırma güvencesini kırdı.",
+  "entities": [
+    "Anthropic",
+    "Claude"
+  ],
+  "topic": "Anthropic breaks quantum-safe encryption",
+  "sources": [
+    {
+      "name": "The Guardian Teknoloji",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "title": "Anthropic to announce it has cracked encryption designed to protect against quantum computers",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-11-30T18:30:45Z",
+      "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=700&quality=85&auto=format&fit=max&s=12d5650e3e181c6a49a79c795d2a91fd"
+    }
+  ],
+  "source_keys": [
+    "The Guardian Teknoloji"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2820
+  },
+  "photos": [
+    {
+      "src": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=700&quality=85&auto=format&fit=max&s=12d5650e3e181c6a49a79c795d2a91fd",
+      "credit": "The Guardian Teknoloji",
+      "page": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 47.5,
+      "src_w": 700,
+      "file": "dd259c8b8d-g0.webp",
+      "w": 700,
+      "h": 560
+    },
+    {
+      "src": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=a994fa8fd07a7c4960cf10f9fb522788",
+      "credit": "The Guardian Teknoloji",
+      "page": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.1,
+      "src_w": 1200,
+      "file": "dd259c8b8d-g1.webp",
+      "w": 1200,
+      "h": 1200
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "dd259c8b8d-g1.webp",
+    "credit": "The Guardian Teknoloji",
+    "page": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+    "src": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=a994fa8fd07a7c4960cf10f9fb522788",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "anthropic-kuantum-sifrelemesini-kirdi",
+  "published_at": "2026-11-30T18:50:15Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/11/anthropic-kuantum-sifrelemesini-kirdi",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-11-30T18:50:17Z"
+  },
+  "photos_vetted": "2026-11-30T18:50:21Z",
+  "photos_vet_v": 2,
+  "updated_at": "2026-11-30T18:50:15Z"
+}
