@@ -192,11 +192,12 @@ def test_attach_cover_slides_inline_and_buttons():
         assert view["hero_stat"] == ""                                     # "15 bin €" yurtdışı fiyatı öne çıkarılmaz
         assert view["cover_photo"]["file"] == "p1-g0.webp" and view["disp"]["file"] == "p1-g0.webp"
         assert view["img"] == "/img/p1-g0.webp" and view["slides"] == []
-        assert view["body_html"].count('<figure class="inl') == 4 and 'class="inl graphic"' in view["body_html"]
+        # kaynağın sunucusundan gösterilecek 5. görsel (grafik) sitede gösterilmez: kırık görsel riski
+        assert view["body_html"].count('<figure class="inl') == 3 and 'class="inl graphic"' not in view["body_html"]
         SiteBuilder(cfg).build()
         assert not (cfg.out_dir / "img" / "p1.webp").exists()            # yazılı kapak sitede kullanılmıyor
         html = (cfg.out_dir / cfg.post_path(p) / "index.html").read_text(encoding="utf-8")
-        assert "/img/p1-g3.webp" in html and "Görsel: Marka" in html and "https://x/doc.jpg" in html
+        assert "/img/p1-g3.webp" in html and "Görsel: Marka" in html and "https://x/doc.jpg" not in html
         assert html.index("/img/p1-g0.webp") < html.index('class="art-body"') < html.index("/img/p1-g1.webp")
         # düğmeler: başka foto, yazılı kapak, fotoğrafsız
         assert [b["callback_data"][0] for b in a._visual_buttons(p)] == ["g", "v", "n"]
@@ -210,7 +211,7 @@ def test_attach_cover_slides_inline_and_buttons():
         assert a._visual_buttons(p)[0]["text"].endswith("Fotoğraflı kapak")
         view = SiteBuilder(cfg)._post_view(p)
         assert view["cover_photo"]["file"] == "p1-g0.webp" and view["disp"]["kind"] == "photo"   # sitede yine fotoğraf
-        assert view["body_html"].count('<figure class="inl') == 4
+        assert view["body_html"].count('<figure class="inl') == 3
         a._on_button("g", "p1")                                # fotoğraflı kapağa dönüş
         assert a.store.load_post("p1")["image"]["source"] == "photo"
         a._on_button("n", "p1")                                # fotoğrafsız

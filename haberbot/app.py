@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 import requests
 
 from . import guides as guidesmod
+from . import markets as marketsmod
 from . import photos, policy
 from . import report as reportmod
 from .config import CATEGORIES, DEFAULT_CATEGORY, Config, category_label, indexnow_key
@@ -901,6 +902,32 @@ class App:
                     log.warning("Paylaşım görseli yenilenemedi (%s): %s", p["id"], e)
             st.save_post(p)
             log.info("Haber düzeltildi: %s (%s)", p["id"], ", ".join(ch))
+        # fix_text: {haber_id: [[eski, yeni], …]} → başlık, özet, metin ve paylaşım metinlerinde birebir değiştirme (bir kez)
+        for pid, pairs in (m.get("fix_text") or {}).items():
+            p = st.load_post(str(pid))
+            if not p or not isinstance(pairs, list):
+                continue
+            key = f"{pid}:t:{short_hash(json.dumps(pairs, ensure_ascii=False), n=8)}"
+            if key in done:
+                continue
+            done.append(key)
+            changed = []
+            for pair in pairs:
+                if not (isinstance(pair, (list, tuple)) and len(pair) == 2 and pair[0]):
+                    continue
+                old_s, new_s = str(pair[0]), str(pair[1])
+                for k in ("title", "short_title", "seo_title", "summary", "meta_description", "body"):
+                    if isinstance(p.get(k), str) and old_s in p[k]:
+                        p[k] = p[k].replace(old_s, new_s)
+                        changed.append(k)
+                if isinstance(p.get("carousel_points"), list):
+                    pts = [x.replace(old_s, new_s) if isinstance(x, str) else x for x in p["carousel_points"]]
+                    if pts != p["carousel_points"]:
+                        p["carousel_points"] = pts
+                        changed.append("carousel_points")
+            if changed:
+                st.save_post(p)
+                log.info("Haber metni düzeltildi: %s (%s)", p["id"], ", ".join(dict.fromkeys(changed)))
         for pid, title in (m.get("retitle") or {}).items():
             p = st.load_post(str(pid))
             title = clip(str(title or "").strip(), 120)
@@ -3534,6 +3561,11 @@ class App:
         self.maybe_summary()
         self.maybe_weekly_report()
         self.listen(int(self.cfg.get("schedule", "listen_seconds", 120) or 0))
+        if not (self.cfg.mock or self.cfg.fixtures_dir):
+            try:
+                marketsmod.update(self.state)       # ana sayfadaki piyasa şeridi sayfaya gerçek değerlerle basılsın
+            except Exception as e:  # noqa: BLE001
+                log.warning("Piyasa verisi güncellenemedi: %s", e)
         self.store.save()
         if self._vis:
             self._vis.close()

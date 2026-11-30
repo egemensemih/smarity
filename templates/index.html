@@ -31,13 +31,16 @@
     <p class="live" role="status"><span class="dot" aria-hidden="true"></span>Son haber <b><time datetime="{{ latest_iso }}" data-rel data-live>{{ latest_str }}</time></b>{% if site.today_count %} · Bugün <b>{{ site.today_count }}</b> gelişme{% endif %}</p>
     {% endif %}
   </div>
-  {# Canlı piyasalar: veri gelene kadar iskelet görünür (sayfa kaymaz), hiç veri gelmezse kaybolur #}
-  <div class="mkt loading" data-mkt role="list" aria-label="Piyasalar">
-    {% for k, name, sym, col in [("USD", "Dolar", "$", "#16A34A"), ("EUR", "Euro", "€", "#2563EB"), ("GBP", "Sterlin", "£", "#7C3AED"),
-                                 ("GRA", "Gram altın", "Au", "#C9930A"), ("XU100", "BIST 100", "B", "#E11D48"), ("BTC", "Bitcoin", "₿", "#F7931A")] %}
-    <div class="mkt-item" role="listitem" data-k="{{ k }}" style="--ic:{{ col }}">
+  {# Canlı piyasalar: site üretilirken alınan gerçek değerlerle basılır, tarayıcı dakikada bir günceller.
+     Değer yoksa şerit iskelet olarak bekler (rakam yazmaz); tarayıcı da veri alamazsa tamamen kaybolur. #}
+  {% set mk = {} %}{% for it in markets["items"] %}{% set _ = mk.update({it.k: it}) %}{% endfor %}
+  <div class="mkt{{ '' if mk else ' loading' }}" data-mkt data-at="{{ markets['at'] }}" role="list" aria-label="Piyasalar">
+    {% for k, name, sym in [("USD", "Dolar", "$"), ("EUR", "Euro", "€"), ("GBP", "Sterlin", "£"),
+                            ("GRA", "Gram altın", "Au"), ("XU100", "BIST 100", "B"), ("BTC", "Bitcoin", "₿")] %}
+    {% set it = mk.get(k) %}
+    <div class="mkt-item" role="listitem" data-k="{{ k }}"{% if mk and not it %} hidden{% endif %}{% if it %} data-srv="1"{% endif %}>
       <span class="mkt-ic" aria-hidden="true">{{ sym }}</span>
-      <span class="mkt-tx"><span class="mkt-n">{{ name }}</span><span class="mkt-v"><b>00,00</b><i></i></span></span>
+      <span class="mkt-tx"><span class="mkt-n">{{ name }}</span><span class="mkt-v"><b>{{ it.v if it else '' }}</b><i{% if it and it.cls %} class="{{ it.cls }}"{% endif %}>{{ it.ch if it else '' }}</i></span></span>
     </div>
     {% endfor %}
   </div>

@@ -109,6 +109,7 @@ button { font: inherit; color: inherit; }
 .mkt.loading .mkt-v b { color: transparent; border-radius: 6px; background: linear-gradient(90deg, #E6E6EB 0%, #F2F2F5 50%, #E6E6EB 100%);
   background-size: 200% 100%; animation: shimmer 1.3s linear infinite; }
 @keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+.mkt.loading .mkt-v b:empty { display: inline-block; width: 4.4em; height: 1.15em; vertical-align: middle; }
 @media (max-width: 1099px) {
   .mkt { display: flex; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; gap: 0;
     -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
@@ -469,6 +470,12 @@ img.is-fit { object-fit: contain !important; background: var(--fit-edge, transpa
 .prose ul { padding-left: 1.2em; }
 .prose li { margin: 8px 0; }
 .prose h3 { font-size: 21px; letter-spacing: -.02em; margin: 28px 0 8px; }
+/* Hakkında: rakamlarla */
+.prose .about-facts { list-style: none; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.prose .about-facts li { margin: 0; padding: 18px 16px; border-radius: var(--r-md); background: var(--bg-alt); display: grid; gap: 6px; align-content: start; }
+.about-facts b { font-size: clamp(28px, 4vw, 38px); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.about-facts span { font-size: 14px; line-height: 1.35; color: var(--ink-2); }
+@media (max-width: 699px) { .prose .about-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .kunye { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; font-size: 17px; margin: 16px 0; }
 .kunye dt { color: var(--muted); }
 .kunye dd { margin: 0; }

@@ -14,13 +14,14 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from .config import CATEGORIES, DEFAULT_CATEGORY, ROOT, Config, category_color, category_label, category_seo, indexnow_key
 from .covers import art_style
 from .guides import load_guides
+from .markets import view as markets_view
 from .guides import matches as guide_matches
 from .photos import is_portrait, plain_edge
 from .store import Store
 from .textfix import primary_key, tag_display
 from .util import clip, hours_since, iso, local, log, now_utc, parse_iso, slugify, tr_date
 
-ASSET_V = "25"
+ASSET_V = "26"
 FOREIGN_PRICE = re.compile(r"(?=.*fiyat)(?=.*(\$|€|£|¥|dolar|euro|avro|sterlin|yuan|yen\b))", re.I)
 WHY_RE = re.compile(r"<p><strong>Neden önemli\?</strong>\s*(.*?)</p>", re.S)
 H2_RE = re.compile(r"<h[1-3]>(.*?)</h[1-3]>", re.S)
@@ -147,6 +148,16 @@ def follow_links(site: dict) -> list[dict]:
         out.append({"key": "x", "label": "X", "handle": "@" + x, "url": f"https://x.com/{x}"})
     out.append({"key": "rss", "label": "RSS", "handle": "Besleme", "url": f"{site.get('url', '')}/feed.xml"})
     return out
+
+
+# Türkçe yayın yapan kaynaklar (Hakkında sayfasındaki sayım için)
+TR_SOURCES = {"Webrazzi", "Egirisim", "Webtekno", "ShiftDelete.Net", "DonanımHaber", "LOG", "Anadolu Ajansı", "Teknoseyir",
+              "Technopat", "Donanım Arşivi", "Chip Online", "Swipeline"}
+
+
+def news_age(p: dict) -> float:
+    """Haberin yaşı (saat): yayın ya da son güncelleme, hangisi daha yeniyse."""
+    return max(0.0, min(hours_since(p.get("published_at")), hours_since(p.get("refreshed_at") or p.get("published_at"))))
 
 
 def hot(p: dict, now=None) -> float:
@@ -376,7 +387,9 @@ class SiteBuilder:
         out = []
         for i, r in enumerate(p.get("photos") or []):
             local = bool(r.get("file")) and (cfg.images_dir / r["file"]).exists()
-            if not local and not r.get("src"):
+            if not local:
+                # kaynağın sunucusundan gösterilen ek görseller gösterilmez: kaynak siteler başka siteden gösterimi
+                # engelleyebiliyor (kırık görsel) ve bu fazlalar çoğu zaman kaynağın kendi "ilgili haber" görselleri
                 continue
             out.append({
                 "file": r.get("file") or "",
@@ -472,7 +485,12 @@ class SiteBuilder:
         (ör. otomobil fuarı günü manşet otomobil haberiyle dolmaz)."""
         visible = [p for p in posts if p["hot"] >= 0]
         ranked = sorted(visible, key=lambda p: -p["hot"])
-        fresh = [p for p in ranked if hours_since(p.get("published_at")) <= 72 or p["hot"] >= 100]  # sabitlenen her zaman
+
+        def within(pool: list[dict], hours: float) -> list[dict]:
+            # ana sayfada eski haber durmaz: yayın ya da son güncelleme bu kadar saat içinde olmalı (sabitlenen her zaman)
+            return [p for p in pool if p["hot"] >= 100 or news_age(p) <= hours]
+        fresh = within(ranked, 48)
+        fresh += [p for p in within(ranked, 72) if p not in fresh]
         # Vitrinde (manşet + öne çıkanlar) her şirketten tek haber: aynı şirketin ikinci haberi aşağıdaki listelerde kalır
         used: set[str] = set()
 
@@ -499,14 +517,14 @@ class SiteBuilder:
             # vitrin (manşet, öne çıkanlar) fotoğraflı haberlerle dolar; fotoğrafsız haber yalnızca yer kalırsa girer
             has = [p for p in pool if (p.get("disp") or {}).get("kind", "photo") != "art"]
             return has + [p for p in pool if p not in has]
-        featured = pick(photo_first(fresh + [p for p in ranked if p not in fresh]), n_feat, set(), max_per_cat)
+        featured = pick(photo_first(fresh), n_feat, set(), max_per_cat)
         shown = {p["id"] for p in featured}
-        top = pick(photo_first(ranked), 6, shown, min(2, max_per_cat) if max_per_cat else 0)
+        top = pick(photo_first(within(ranked, 72)), 6, shown, min(2, max_per_cat) if max_per_cat else 0)
         shown |= {p["id"] for p in top}
         latest = [p for p in visible if p["id"] not in shown and hours_since(p.get("published_at")) <= 48][:6]
         shown |= {p["id"] for p in latest}
         # "Kaçırmış olabilirsin": son iki haftanın ilgi çekici haberlerinden her ziyarette farklı dördü (tarayıcıda seçilir)
-        pool = sorted((p for p in visible if p["id"] not in shown and hours_since(p.get("published_at")) <= 24 * 14),
+        pool = sorted((p for p in visible if p["id"] not in shown and news_age(p) <= 24 * 5),
                       key=lambda p: (-(p.get("appeal") or 5), -p["ts"]))[:16]
         return {"featured": featured, "top": top, "latest": latest, "discover": pool, "shown": shown,
                 "ranked": ranked}
@@ -614,14 +632,15 @@ class SiteBuilder:
         shown = set(home["shown"])
         rails = []
         for c in sorted(cats, key=lambda c: -c["count"]):
-            cp = [p for p in home["ranked"] if p["category"] == c["slug"] and p["id"] not in shown][:8]
+            cp = [p for p in home["ranked"] if p["category"] == c["slug"] and p["id"] not in shown
+                  and news_age(p) <= 24 * 5][:8]
             if len(cp) >= 3 and len(rails) < 3:
                 rails.append({"cat": c, "posts": cp})
         per = int(cfg.site.get("posts_per_page", 18))
         pages = max(1, (len(posts) + per - 1) // per)
         self._write("index.html", self.env.get_template("index.html").render(
             **ctx, featured=featured, top=home["top"], latest=home["latest"], discover=home["discover"],
-            rails=rails, tags=site["top_tags"],
+            rails=rails, tags=site["top_tags"], markets=markets_view(store.state),
             latest_iso=max((q["iso"] for q in posts), default=site["built_iso"]),
             latest_str=tr_date(max((q.get("published_at") or "" for q in posts), default=None), cfg.tz),
             all_url=f"{b}/haberler/", canonical=cfg.site_url + "/"))
@@ -689,9 +708,18 @@ class SiteBuilder:
             self._write("rehber/index.html", self.env.get_template("guides.html").render(
                 **ctx, guides=guides, canonical=f"{cfg.site_url}/rehber/"))
 
+        # Hakkında: rakamlar site her üretildiğinde güncel verilerden hesaplanır (elle yazılmış, eskiyen sayı yok)
+        first = min((q.get("published_at") or "" for q in posts if q.get("published_at")), default="")
+        src_tr = [s for s in cfg.sources if s.get("name") in TR_SOURCES]
+        about = {"posts": len(posts), "sources": len(cfg.sources), "sources_tr": len(src_tr),
+                 "sources_official": sum(1 for s in cfg.sources if s.get("kind") == "official"),
+                 "since": tr_date(first, cfg.tz, with_time=False) if first else "",
+                 "updated": sum(1 for q in posts if q.get("update_list")),
+                 "claims": sum(1 for q in posts if "iddia" in (q.get("flags") or []))}
         self._write("hakkinda/index.html", self.env.get_template("about.html").render(
-            **ctx, canonical=f"{cfg.site_url}/hakkinda/",
-            sources=[s for s in cfg.sources]))
+            **ctx, canonical=f"{cfg.site_url}/hakkinda/", about=about,
+            sources=[s for s in cfg.sources if s.get("kind") != "official"],
+            official=[s for s in cfg.sources if s.get("kind") == "official"]))
         self._write("gizlilik/index.html", self.env.get_template("privacy.html").render(
             **ctx, canonical=f"{cfg.site_url}/gizlilik/"))
         self._write("iletisim/index.html", self.env.get_template("contact.html").render(

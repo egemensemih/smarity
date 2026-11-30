@@ -322,14 +322,22 @@
           ["USD", "EUR", "GBP"].forEach(function (k) { if (j.rates && j.rates[k]) put(k, 1 / j.rates[k], NaN, 2); });
         }).catch(function () {});
       });
-      var btc = get("https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT").then(function (j) {
-        put("BTC", num(j.lastPrice), num(j.priceChangePercent), 0, "$");
-      }).catch(function () {});
+      var onBtc = function (j) { put("BTC", num(j.lastPrice), num(j.priceChangePercent), 0, "$"); };
+      var btc = get("https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT").then(onBtc).catch(function () {
+        return get("https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT").then(onBtc).catch(function () {});
+      });
       Promise.all([fx, btc]).then(function () {
-        if (!mkt.classList.contains("loading")) return;
+        // tarayıcı güncelleyemediği kalemde sayfayla gelen değer 3 saatten eskiyse gizlenir; hiç değer yoksa şerit kaybolur
+        var at = Date.parse(mkt.getAttribute("data-at") || "");
+        var srvFresh = isFinite(at) && Date.now() - at < 3 * 3600 * 1000;
         mkt.classList.remove("loading");
-        mkt.querySelectorAll("[data-k]").forEach(function (it) { if (!seenK[it.getAttribute("data-k")]) it.hidden = true; });
-        if (!Object.keys(seenK).length) mkt.classList.add("gone");
+        var shown = 0;
+        mkt.querySelectorAll("[data-k]").forEach(function (it) {
+          var ok = seenK[it.getAttribute("data-k")] || (srvFresh && it.hasAttribute("data-srv"));
+          it.hidden = !ok;
+          if (ok) shown++;
+        });
+        mkt.classList.toggle("gone", !shown);
       });
     };
     loadMkt();

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}Hakkında ve yayın ilkeleri | {{ site.name }}{% endblock %}
-{% block description %}{{ site.name }} nasıl çalışır? Kaynak gösterme, doğruluk ve düzeltme ilkelerimiz, takip ettiğimiz teknoloji kaynakları.{% endblock %}
+{% block description %}{{ site.name }} nasıl çalışır? Takip ettiğimiz kaynaklar, haberleri nasıl seçip yazdığımız, kaynak gösterme, doğruluk ve düzeltme ilkelerimiz.{% endblock %}
 {% block main %}
 <header class="page-head wrap" style="--c:#6E6E73">
   <span class="eyebrow">Hakkında</span>
@@ -8,25 +8,59 @@
   <p>{{ site.description }}</p>
 </header>
 <article class="narrow prose">
+  <ul class="about-facts" aria-label="Rakamlarla {{ site.name }}">
+    <li><b>{{ "{:,}".format(about.posts).replace(",", ".") }}</b><span>yayımlanan haber{% if about.since %}<br>{{ about.since }} tarihinden beri{% endif %}</span></li>
+    <li><b>{{ about.sources }}</b><span>takip edilen kaynak<br>({{ about.sources_tr }} Türkçe, {{ about.sources - about.sources_tr }} yabancı)</span></li>
+    <li><b>{{ about.sources_official }}</b><span>şirketin resmi<br>duyuru sayfası</span></li>
+    <li><b>15 dk</b><span>yeni haberlere<br>bakma sıklığı</span></li>
+  </ul>
+
+  <h2>{{ site.name }} nedir?</h2>
+  <p>{{ site.name }}, dünyadan ve Türkiye'den teknoloji haberlerini Türkçe ve kaynağıyla aktaran bir haber sitesidir. Yeni telefonlar ve bilgisayarlar, yapay zeka, otomobil, oyun, uygulamalar, girişimler ve Türkiye'nin teknoloji gündemi başlıca konularımızdır. Her haberde bilginin nereden geldiği adıyla ve bağlantısıyla yazar.</p>
+
   <h2>Nasıl çalışıyoruz?</h2>
-  <p>{{ site.name }}, teknoloji şirketlerinin resmi duyurularını; dünyanın ve Türkiye'nin saygın teknoloji, girişim, otomobil ve oyun yayınlarını düzenli olarak tarar. Gerçekten yeni ve önemli olan gelişmeler yapay zeka destekli yayın masasında seçilir ve Türkçe olarak özgün biçimde yazılır. Haberlerin bir kısmı doğruluk kurallarına göre otomatik, bir kısmı editör onayıyla yayımlanır; hangisi olduğu her haberin altında yazar.</p>
+  <p>{{ site.name }}, yapay zeka destekli bir yayın masasıyla çalışır. Haberler şu adımlardan geçer:</p>
+  <ol>
+    <li><strong>Tarama.</strong> Teknoloji şirketlerinin resmi duyuru sayfaları ile Türkiye'nin ve dünyanın teknoloji, otomobil, oyun ve girişim yayınları on beş dakikada bir taranır.</li>
+    <li><strong>Birleştirme.</strong> Aynı olayı veren farklı yayınlar tek haberde toplanır. Böylece bir gelişme sitede bir kez yer alır ve haberin altında onu veren tüm kaynaklar görünür.</li>
+    <li><strong>Seçme.</strong> Yayın masası her gelişmeyi önem ve okur ilgisine göre değerlendirir. Okurlarımızın gerçekten bilmek isteyeceği haberler seçilir; tanıtım içerikleri, kaynağı belirsiz söylentiler ve küçük güncellemeler elenir.</li>
+    <li><strong>Yazma.</strong> Seçilen haber, kaynaklardaki bilgilerle Türkçe olarak özgün biçimde yazılır. Kaynak metinler çevrilip kopyalanmaz.</li>
+    <li><strong>Güncelleme.</strong> Yayımlanmış bir habere önemli yeni bilgi gelirse ayrı haber açılmaz; haber güncellenir ve neyin değiştiği tarihiyle haberin başında yazar.</li>
+  </ol>
+  <p>Haberler yayın masasının doğruluk kuralları çerçevesinde yayımlanır; bu durum her haberin altında belirtilir. Editör yayındaki haberleri izler, hatalı bulduklarını düzeltir ya da kaldırır.</p>
+
+  <h2>Etiketler</h2>
+  <ul>
+    <li><strong>İddia.</strong> Resmî olarak doğrulanmamış, ancak tanınmış bir kaynağa dayanan bilgiler (ör. bilinen bir sızıntı kaynağı, sertifika kayıtları, büyük bir yayının haberi) bu etiketle verilir; başlıkta da bunun bir iddia olduğu belli edilir ve bilgi kaynağına atfedilir.</li>
+    <li><strong>Güncellendi.</strong> Yayımlandıktan sonra yeni gelişmeyle güncellenen haberlerde görünür. Haberin başında güncellemenin tarihi ve kısa açıklaması yer alır.</li>
+    <li><strong>Yeni.</strong> Son ziyaretinden bu yana yayımlanan haberleri gösterir.</li>
+  </ul>
+
   <h2 id="ilkeler">Yayın ilkelerimiz</h2>
   <ul>
     <li><strong>Her haberde kaynak.</strong> Haberin dayandığı tüm kaynaklar adıyla ve bağlantısıyla belirtilir.</li>
     <li><strong>Kopyalama yok.</strong> Kaynak metinler çevrilip aktarılmaz; bilgiler özetlenip kendi cümlelerimizle yazılır.</li>
-    <li><strong>Uydurma yok.</strong> Kaynaklarda olmayan rakam, tarih, alıntı ya da iddia eklenmez. Doğrulanmamış bilgiler kaynağına atfedilir.</li>
-    <li><strong>Fotoğraflar kaynağıyla.</strong> Haberlerdeki fotoğraflar, öncelikle ilgili şirketin basın için yayımladığı görsellerdir; bunlar yoksa haberin kaynağında yayımlanan görseller kullanılır. Her fotoğrafın altında kaynağı ve bağlantısı yer alır. Kaynakta uygun görsel yoksa aynı konudaki önceki haberlerimizden birinin fotoğrafı kullanılabilir; bu fotoğrafların notunda “arşiv” yazar. Fotoğraf bulunamayan haberlerde habere özel renkli bir zemin kullanılır; yapay zeka ile üretilmiş temsili görseller altında belirtilir.</li>
+    <li><strong>Uydurma yok.</strong> Kaynaklarda olmayan rakam, tarih, alıntı ya da bilgi eklenmez.</li>
+    <li><strong>Söylentiye yer yok.</strong> Kaynağı belirsiz söylentiler ve kaynakları birbiriyle çelişen haberler yayımlanmaz. Tanınmış bir kaynağa dayanan doğrulanmamış bilgiler yalnızca "İddia" etiketiyle ve kaynağına açıkça atfedilerek verilir.</li>
+    <li><strong>Fotoğraflar kaynağıyla.</strong> Haberlerde öncelikle ilgili şirketin yayımladığı görseller, bunlar yoksa haberin kaynağında yayımlanan görseller kullanılır. Her fotoğrafın altında sahibi ve bağlantısı yer alır. Kaynakta uygun görsel yoksa aynı konudaki önceki haberlerimizden birinin fotoğrafı kullanılabilir; bu fotoğrafların notunda “arşiv” yazar. Fotoğraf bulunamayan haberlerde habere özel renkli bir zemin kullanılır.</li>
     <li><strong>Kaldırma talepleri.</strong> Bir fotoğrafın ya da metnin hak sahibiysen ve kaldırılmasını istiyorsan {% if site.contact_email %}<strong>{{ site.contact_email }}</strong> adresine{% else %}bize{% endif %} yaz; talebini hızla değerlendiririz.</li>
-    <li><strong>Yapay zeka destekli yayın masası.</strong> Haberler yapay zeka destekli yayın masasında seçilir ve yazılır; bu durum her haberin altında belirtilir. Doğrulanmamış iddialar, söylentiler ve kaynakları çelişen haberler yayımlanmaz; resmi olmayan bilgiler ancak kaynağına açıkça atfedilerek aktarılır. Editör, yayındaki haberleri izler; hatalı bulunanları düzeltir ya da kaldırır.</li>
-    <li id="duzeltme"><strong>Düzeltme.</strong> Hatalı bir bilgi fark edersek haberi güncelleriz ya da kaldırırız; güncellenen haberlerde neyin değiştiği ve tarihi haberin başında yazar. Hata bildirimlerini {% if site.contact_email %}<strong>{{ site.contact_email }}</strong> adresinden{% else %}iletişim sayfasından{% endif %} alırız.</li>
-    <li><strong>Az ama dolu.</strong> Her gelişmeyi değil, okurlarımızın gerçekten bilmek isteyeceği haberleri yayımlarız. Tek bir yayının iddiasına dayanan haberler, başka bir kaynak da doğrulayana kadar beklenir; şirketlerin resmi duyuruları bunun dışındadır.</li>
+    <li id="duzeltme"><strong>Düzeltme.</strong> Hatalı bir bilgi fark edersek haberi düzeltir ya da kaldırırız; güncellenen haberlerde neyin değiştiği ve tarihi haberin başında yazar. Hata bildirimlerini {% if site.contact_email %}<strong>{{ site.contact_email }}</strong> adresinden{% else %}iletişim sayfasından{% endif %} alırız.</li>
   </ul>
+
   {% if legal.owner %}
   <h2>Sorumlu editör</h2>
   <p>{{ site.name }}'nin yayın ilkelerini belirleyen ve yayımlanan haberlerden sorumlu olan editör <strong>{{ legal.owner }}</strong>'dir. Yayın masasının seçtiği ve yazdığı haberler bu ilkelere göre yayımlanır; editör yayındaki haberleri izler, gerektiğinde düzeltir ya da kaldırır.</p>
   {% endif %}
+
   <h2>Takip ettiğimiz kaynaklar</h2>
+  {% if official %}<h3>Şirketlerin resmi duyuruları</h3>
+  <p>{% for s in official %}{{ s.name }}{{ ', ' if not loop.last }}{% endfor %}.</p>{% endif %}
+  <h3>Yayınlar</h3>
   <p>{% for s in sources %}{{ s.name }}{{ ', ' if not loop.last }}{% endfor %}.</p>
+
+  <h2>Takip et</h2>
+  <p>Haberlerin seçkisini {% if site.instagram %}Instagram'da <a href="https://www.instagram.com/{{ site.instagram }}/" rel="noopener">@{{ site.instagram }}</a> hesabımızdan ve {% endif %}<a href="{{ site.base }}/feed.xml">RSS beslememizden</a> takip edebilirsin.</p>
+
   <h2>İletişim</h2>
   <p>{% if site.contact_email %}Hata bildirimi, öneri ve telif talepleri için: <strong>{{ site.contact_email }}</strong>. {% endif %}Künye ve ayrıntılar: <a href="{{ site.base }}/iletisim/">İletişim ve künye</a> · <a href="{{ site.base }}/gizlilik/">Gizlilik ve çerez politikası</a>.</p>
 </article>

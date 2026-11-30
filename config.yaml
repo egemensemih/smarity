@@ -187,13 +187,32 @@ maintenance:
     - ["3bf4a255f6", "ff53f9557d"]   # Volvo ES90 Türkiye fiyatı (7 Eki ↔ 30 Eyl)
     - ["c70726c28f", "b99febacda"]   # GTA 6 lansman fragmanı (19 Eki ↔ 15 Eki)
     - ["346e3cd8ab", "b99febacda"]   # GTA 6 lansman fragmanı (23 Eki ↔ 15 Eki)
+    - ["ec45de1bfb", "ca6bf131f2"]   # OpenAI'ın Apple'a karşı davası (27 Kas ↔ 30 Kas, aynı dava; yeni haber kalır)
   relaunch:                          # ön izleme olarak açılıp asıl gelişmeyle güncellenen haber: yeni haber olarak yeniden yayınla
     - "248dd99ad3"                   # Tesla Roadster tanıtıldı (14 Eki "tanıtım tarihi" haberi olarak açılmıştı)
   retitle:
     "95a0ae8187": "Uygun fiyatlı elektrikli Dacia Hipster 2027'de geliyor"   # başlıkta yurtdışı fiyatı vardı
+  fix_text:                          # metin içi birebir düzeltmeler (başlık, özet, metin, paylaşım metni; bir kez uygulanır)
+    "dd259c8b8d": [["havüleleri", "havaleleri"]]
+    "8090aaa5fd": [["sınır sistem", "sinir sistem"], ["Sınır sistem", "Sinir sistem"]]
+    "90f92d6497": [["30# Çikolata", "30# Choco-SEB"]]
+    "df06500275": [["0.5 ms", "0,5 ms"]]
+    "a4d7e41388": [["yapay zekâ", "yapay zeka"]]
+    "a6411f26f6": [["Billboard Top 200", "Billboard 200"]]
+    "0b8d0c3c6f": [["cD Projekt Red", "CD Projekt Red"]]
   unpublish:                         # doğrulanmamış söylenti (tam otonomda yayımlanmamalıydı)
     - "1ede6986ae"                   # "Yenilenen MacBook Pro tasarımı ortaya çıktı" (27 Eki, sızıntı)
   fix_posts:                         # yazım, büyük-küçük harf, kategori düzeltmeleri (bir kez uygulanır; adres değişmez)
+    # 30 Kasım video öncesi denetim: anlatım bozukluğu, yanlış ifade, eksik bilgi
+    "dd259c8b8d": {title: "Anthropic'in kuantum sonrası şifrelemeyi kırmanın yolunu bulduğu bildirildi", short_title: "Anthropic'ten kuantum sonrası şifreleme bulgusu", seo_title: "Anthropic'in ML-KEM şifrelemesini kırdığı bildirildi"}
+    "8090aaa5fd": {title: "Biyonik el teknolojisinde bir ilk: Dokunma hissi veren protez evde kullanılmaya başlandı"}
+    "f5656c2391": {title: "Epic Games Store'un bu haftaki ücretsiz oyunu Strange Antiquities", seo_title: "Epic Games ücretsiz oyun: Strange Antiquities (3-10 Aralık)", summary: "Epic Games Store, bulmaca macera oyunu Strange Antiquities'i 3-10 Aralık tarihleri arasında ücretsiz sunacak. Bu sürede kütüphaneye eklenen oyun hesapta kalıcı olarak kalacak."}
+    "e096ecc690": {title: "BMW, CarPlay Ultra'yı neden desteklemeyeceğini açıkladı"}
+    "ec131d857e": {title: "WhatsApp iOS desteği sona erdi: Eski iPhone'larda çalışmayacak"}
+    "e5e6b9c9db": {title: "Türkiye'de erişime engellenen Steam oyunu sayısı 1.281'e yükseldi", seo_title: "Türkiye'de engellenen Steam oyunu sayısı 1.281'e yükseldi"}
+    "016ec6bb17": {title: "Lenovo, dahili bataryalı taşınabilir akıllı monitörünü tanıttı", seo_title: "Lenovo Lecoo AI taşınabilir akıllı monitör tanıtıldı"}
+    "3e93c1756e": {title: "Kutudan virüslü çıkan Android telefonların sayısı hızla artıyor", summary: "Kullanıcıya ulaşmadan önce Android telefonlara yüklenen zararlı yazılımlar yaygınlaşıyor. Cihazın yazılımına yerleşen bu tehditler klasik yöntemlerle kolayca temizlenemiyor."}
+    "4d4b788c5c": {title: "Neuralink, ALS hastaları için LINK klinik çalışmasına hasta kabul etmeye başladı"}
     "73c7bf9f15": {title: "Mercedes-AMG GT SUV tanıtıldı: 1.153 beygir gücünde elektrikli SUV", seo_title: "Mercedes-AMG GT SUV tanıtıldı: 1.153 beygirlik elektrikli"}
     "787a9bdf1d": {title: "iPhone Duo tamir ücretleri açıklandı"}
     "21a6c2a8ef": {title: "SpaceX Starship yörünge testi için hazırlıkları tamamladı", seo_title: "Starship yörünge testi 28 Eylül'de yapılacak"}
@@ -425,10 +444,6 @@ sources:
   - name: Wccftech
     url: https://wccftech.com/feed/
     kind: media
-  - name: VideoCardz
-    url: https://videocardz.com/feed
-    kind: media
-    browser_ua: true      # bot kimliğini reddediyor
   - name: The Next Web
     url: https://thenextweb.com/feed
     kind: media
@@ -531,10 +546,6 @@ sources:
   - name: The Drive
     url: https://www.thedrive.com/feed
     kind: media
-  - name: Autoblog
-    url: https://www.autoblog.com/rss.xml
-    kind: media
-    browser_ua: true      # bot kimliğini reddediyor
   - name: Teslarati
     url: https://www.teslarati.com/feed/
     kind: media
@@ -569,9 +580,6 @@ sources:
   - name: The Decoder
     url: https://the-decoder.com/feed/
     kind: media
-  - name: VentureBeat
-    url: https://venturebeat.com/category/ai/feed/
-    kind: media
 
   # ── Uzay ──
   - name: SpaceNews
@@ -579,10 +587,6 @@ sources:
     kind: media
 
   # ── Türkiye (ek) ──
-  - name: Teknoseyir
-    url: https://teknoseyir.com/feed
-    kind: media
-    browser_ua: true      # bot kimliğini reddediyor
   - name: Technopat
     url: https://www.technopat.net/feed/
     kind: media
