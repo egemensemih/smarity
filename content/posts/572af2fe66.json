@@ -1,40 +1,41 @@
 {
   "id": "572af2fe66",
   "created_at": "2026-11-30T04:36:19Z",
-  "title": "Google Antigravity kullanan yazılımcıların hesapları kapanıyor",
-  "summary": "Üçüncü taraf kodlama araçları arasında yer alan Google Antigravity'yi kullanan yazılımcılar, beklenmedik Google hesap yasaklarıyla karşılaşıyor.",
-  "body": "Yazılımcıların sıklıkla tercih ettiği Google Antigravity kullanan bazı kullanıcılar, Google hesaplarının kapatılmasıyla ilgili beklenmedik sorunlar yaşıyor. ShiftDelete.Net'in aktardığına göre, üçüncü taraf kodlama araçlarını tercih eden geliştiriciler bu durum nedeniyle ciddi erişim engelleriyle karşılaşıyor.\n\n## Yazılımcıların yaşadığı erişim engelleri\n\nGeliştirme süreçlerinde harici yazılımlar ve kodlama yardımcıları kullanan yazılımcılar, son dönemde hesap güvenliği ve erişimi konusunda sıkıntılarla karşılaşıyor. Antigravity gibi üçüncü taraf araçların entegrasyonu sırasında ortaya çıkan bu durum, kullanıcıların Gmail ve Drive gibi temel Google servislerine ulaşmasını engelliyor.\n\n## Hesap güvenliği ve platform politikaları\n\nGoogle'ın bu araçları kullanan kişilere yönelik neden böyle bir engelleme uyguladığına dair resmi bir detay henüz paylaşılmadı. Ancak platformun güvenlik protokolleri ile üçüncü taraf yazılımların çalışma biçimleri arasındaki uyumsuzlukların bu hesap kapatma işlemlerine yol açmış olabileceği değerlendiriliyor.\n\nTürkiye'deki kullanıcılar için konuyla ilgili henüz resmi bir açıklama yapılmazken, benzer araçları kullanan geliştiricilerin dikkatli olması öneriliyor.\n\n**Neden önemli?** Yazılım geliştiricilerin iş akışlarında kullandıkları üçüncü taraf araçların hesap güvenliğini nasıl etkilediğini göstermesi açısından bu durum önem taşıyor.",
+  "title": "Google hesap engeli vakalarında hatasını kabul etti: SMS doğrulaması geliyor",
+  "summary": "Google, hesap engelleme vakalarının yapay zeka kullanımıyla ilgisi olmadığını ve hatadan kaynaklandığını açıkladı. Sorunlar için SMS doğrulaması geliyor.",
+  "body": "Google, son günlerde gündeme gelen ve geliştiricilerin hesaplarının erişime kapatılmasına yol açan **Google hesap engeli** vakalarıyla ilgili resmi açıklama yaptı. Şirket, yaşanan erişim sorunlarının Antigravity veya yapay zeka araçlarının kullanımıyla bir ilgisi olmadığını, güvenlik filtrelerindeki bir hatadan kaynaklandığını bildirdi.\n\n## Güvenlik filtreleri yanlış alarm verdi\n\nOlay, Noah adındaki bir yazılımcının 28 Kasım'da X platformunda hesabının askıya alındığını duyurmasıyla ortaya çıktı. Ekran görüntülerinde hesabın bot faaliyeti veya çoklu hesap ihlali gerekçesiyle engellendiği görüldü. Yazılımcının paylaşımının viral olması ve Google DeepMind çalışanlarının devreye girmesiyle erişim aynı gün yeniden sağlandı.\n\nGoogle, yaşanan durumun hesap ele geçirme sinyallerine karşı çalışan otomatik güvenlik sistemlerinin ürettiği bir yanlış alarm olduğunu kabul etti. Şirket CEO'su Sundar Pichai de konuyla ilgili paylaşım yaparak engellemenin otomatik güvenlik filtreleri tarafından tetiklendiğini doğruladı. Google yetkilileri, bu güvenlik filtrelerinin bankaların şüpheli işlemleri izleme sistemlerine benzediğini ve nadiren de olsa hatalı engellemelere yol açabildiğini belirtti.\n\n## SMS ile kimlik doğrulama geliyor\n\nGoogle, benzer erişim sorunlarının önüne geçmek için SMS doğrulama sistemini kapsamlı biçimde genişleteceğini duyurdu. 1 Aralık tarihinden itibaren kademeli olarak kullanıma sunulacak olan yeni sistem sayesinde, yanlış alarm nedeniyle kilitlenen hesaplar SMS koduyla hızlıca açılabilecek.\n\nŞirket tarafından paylaşılan detaylar şöyle:\n* **Neden:** Otomatik hesap güvenliği sistemlerindeki yanlış alarmlar\n* **Çözüm:** SMS ile kimlik doğrulama seçeneğinin genişletilmesi\n* **Tarih:** 1 Aralık tarihinden itibaren kademeli dağıtım\n\nTürkiye'deki kullanıcılar ve dünya genelindeki hesap sahipleri için SMS doğrulaması genişletilse de özelliğin hangi ülkelere ilk olarak ulaşacağı henüz açıklanmadı. Şirket, geçici hesap kilitlenmelerinde e-postaların, fotoğrafların veya dosyaların silinmediğini vurgularken, kullanıcıların kurtarma telefon numaralarını güncel tutmalarını öneriyor.\n\n**Neden önemli?** Milyarlarca kişinin dijital verilerini barındıran platformlarda otomatik güvenlik algoritmalarının sebep olduğu hatalar, kullanıcıların tüm dijital erişimini anında kesebiliyor. Şirketin hatayı kabul edip SMS doğrulamasını devreye sokması, benzer mağduriyetlerin hızlıca çözülmesini sağlayacak.",
   "category": "teknoloji",
   "tags": [
     "Google",
-    "Antigravity",
     "Gmail",
-    "Türkiye"
+    "Sundar Pichai",
+    "Google DeepMind",
+    "Antigravity"
   ],
-  "confidence": "orta",
+  "confidence": "yuksek",
   "flags": [],
   "editor_note": "",
-  "short_title": "Google Antigravity hesap kapatma sorunu",
+  "short_title": "Google hesap kapatma hatasını kabul etti",
   "kicker": "Güvenlik",
   "hero_stat": "",
   "hero_stat_label": "",
   "visual_style": "studio",
   "visual_scene": "a glowing glass monolith on a dark surface with sharp geometric code lines etched into its translucent sides, soft neon blue light emanating from within",
-  "focus_keyword": "Google Antigravity",
-  "seo_title": "Google Antigravity kullananlara hesap yasağı",
-  "meta_description": "Üçüncü taraf kodlama araçları arasında yer alan Google Antigravity kullanan yazılımcılar beklenmedik Google hesap kapatma sorunlarıyla karşılaşıyor.",
+  "focus_keyword": "Google hesap engeli",
+  "seo_title": "Google hesap engeli vakalarında hatasını kabul etti",
+  "meta_description": "Google, kullanıcı hesaplarının kilitlenmesine yol açan güvenlik filtresi hatasını kabul etti. Sorunu çözmek için SMS doğrulaması genişletiliyor.",
   "seo_slug": "google-antigravity-hesap-kapatma-sorunu",
-  "image_alt": "Karanlık bir zeminde parlayan ve üzerinde geometrik kod çizgileri bulunan şeffaf cam monolit",
-  "cover_text": "Google Antigravity",
+  "image_alt": "Karanlık bir zemin üzerinde kilit ve şifre simgelerini temsil eden saydam cam obje",
+  "cover_text": "Google",
   "carousel_points": [
-    "Google Antigravity kullanan yazılımcılar hesap kapatma sorunu yaşıyor.",
-    "Üçüncü taraf kodlama araçlarını tercih edenler erişim engeliyle karşılaşıyor.",
-    "Sorunun detayları ve Google'ın adımları henüz netleşmedi."
+    "Google, hesap kilitlenmelerinin yapay zeka kullanımıyla ilişkili olmadığını bildirdi.",
+    "Otomatik güvenlik filtrelerinin yanlış alarm vermesi nedeniyle hesaplar kilitlendi.",
+    "Erişim sorunlarını çözmek için 1 Aralık'tan itibaren SMS doğrulaması genişletiliyor."
   ],
-  "appeal": 6,
+  "appeal": 7,
   "update_note": "",
-  "cover_headline": "Google Antigravity kullananların hesapları kapanıyor",
-  "cover_highlight": "hesapları kapanıyor",
+  "cover_headline": "Google hesap engeli hatasını kabul etti",
+  "cover_highlight": "hatasını kabul etti",
   "cover_line_v": 3,
   "importance": 7,
   "big_brand": true,
@@ -56,10 +57,21 @@
       "via_url": null,
       "published": "2026-11-30T04:23:41Z",
       "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/google-gemini-kapak-1711.webp"
+    },
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/google-thought-this-developer-was-a-bot-then-it-locked-him-out-of-everything/",
+      "title": "Google thought this developer was a bot. Then it locked him out of everything",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-11-30T09:19:59Z",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-account.jpg?resize=440%2C292&ssl=1"
     }
   ],
   "source_keys": [
-    "ShiftDelete.Net"
+    "ShiftDelete.Net",
+    "Digital Trends"
   ],
   "rewrites": 0,
   "telegram": {
@@ -125,5 +137,25 @@
   },
   "photos_vetted": "2026-11-30T04:36:30Z",
   "photos_vet_v": 2,
-  "updated_at": "2026-11-30T04:36:23Z"
+  "updated_at": "2026-11-30T09:28:47Z",
+  "coverage": [
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/google-thought-this-developer-was-a-bot-then-it-locked-him-out-of-everything/",
+      "title": "Google thought this developer was a bot. Then it locked him out of everything",
+      "kind": "media",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-account.jpg?resize=440%2C292&ssl=1",
+      "at": "2026-11-30T09:25:41Z"
+    }
+  ],
+  "refreshed_at": "2026-11-30T09:28:47Z",
+  "updates": [
+    {
+      "at": "2026-11-30T09:28:47Z",
+      "note": "Google, hesap kapatma sorunlarının Antigravity veya yapay zeka kullanımıyla ilgisi olmadığını ve otomatik güvenlik sistemlerinden kaynaklandığını açıkladı.",
+      "sources": [
+        "Digital Trends"
+      ]
+    }
+  ]
 }
