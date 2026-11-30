@@ -870,26 +870,24 @@
       "instagram": 1
     },
     "2026-11-30": {
-      "tok_in": 498585,
-      "tok_out": 42683,
+      "tok_in": 505494,
+      "tok_out": 42725,
       "cost_usd": 0.0,
       "drafts": 9,
       "published": 8,
       "auto": 8,
       "dropped": 1,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-11-30T07:45:58Z",
+  "last_build": "2026-11-30T07:52:05Z",
   "build_sig": "abac284bc5fd0694",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/11/tapuda-guvenli-odeme-zorunlu-oluyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2535,29 +2533,7 @@
     "93bde74dd2:1075e7d4",
     "0251d12963:1075e7d4"
   ],
-  "ig_queue": [
-    {
-      "id": "c9097d3ede",
-      "queued_at": "2026-11-30T07:41:09Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Tapuda güvenli ödeme zorunluluğu tüm vatandaşları ilgilendiren kritik bir kural olduğu için 24 saatlik hikaye formatında paylaşılmalıdır.",
-      "mid": 2787,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve kategori uyumlu, güvenli alan kurallarına tam uygun ve yayına hazır.",
-        "at": "2026-11-30T07:45:57Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-24": [
@@ -2797,7 +2773,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-11-30T06:44:28Z",
+  "ig_last_at": "2026-11-30T07:47:24Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3033,6 +3009,13 @@
     {
       "id": "27b6010b00",
       "at": "2026-11-30T06:44:28Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "c9097d3ede",
+      "at": "2026-11-30T07:47:24Z",
       "permalink": "",
       "story": true,
       "format": "story"
