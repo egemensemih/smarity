@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-11-30T13:40:10Z",
+  "last_collect": "2026-11-30T13:56:05Z",
   "last_summary_date": "2026-11-29",
   "mode_override": null,
   "paused": false,
@@ -107,315 +107,314 @@
   "source_health": {
     "Apple": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:38Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:38Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "Samsung": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 50,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "Google": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "OpenAI": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 1430,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "Anthropic": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 22,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "TechCrunch": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "The Verge": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 10,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "Engadget": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "WIRED": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 50,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "Ars Technica": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "GSMArena": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "MIT Technology Review": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 10,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "New Atlas": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:39Z",
+      "last_ok": "2026-11-30T13:55:58Z",
       "count": 60,
-      "last_try": "2026-11-30T13:25:39Z"
+      "last_try": "2026-11-30T13:55:58Z"
     },
     "Interesting Engineering": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Electrek": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 150,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Carscoops": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Autocar": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 37,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "IGN": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Polygon": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "VGC": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "GamesIndustry.biz": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 100,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Webrazzi": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Egirisim": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Webtekno": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
-      "count": 17,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_ok": "2026-11-30T13:56:05Z",
+      "count": 19,
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "ShiftDelete.Net": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "DonanımHaber": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "LOG": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Anadolu Ajansı": {
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 30,
-      "last_try": "2026-11-30T13:25:43Z"
+      "last_try": "2026-11-30T13:56:05Z"
     },
     "Crunchbase News": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Microsoft": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Meta": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Google DeepMind": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 100
     },
     "PlayStation Blog": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Xbox Wire": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "NASA": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "9to5Mac": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 100
     },
     "MacRumors": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "AppleInsider": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "9to5Google": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 100
     },
     "Android Authority": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 80
     },
     "Android Police": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Android Central": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "SamMobile": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "XDA": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Tom's Guide": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "TechRadar": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "Digital Trends": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 30
     },
     "CNET": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 25
     },
     "ZDNET": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 25
     },
     "Gizmodo": {
-      "last_try": "2026-11-30T13:25:43Z",
-      "fails": 3,
-      "last_ok": "2026-11-30T12:19:57Z",
-      "count": 20,
-      "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://gizmodo.com/rss"
+      "last_try": "2026-11-30T13:56:05Z",
+      "fails": 0,
+      "last_ok": "2026-11-30T13:56:05Z",
+      "count": 20
     },
     "Tom's Hardware": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "Wccftech": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "VideoCardz": {
@@ -424,153 +423,154 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://videocardz.com/feed"
     },
     "The Next Web": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Pocket-lint": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Stuff": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 71
     },
     "T3": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "BBC Teknoloji": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 21
     },
     "The Guardian Teknoloji": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 32
     },
     "New York Times Teknoloji": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
-      "count": 24
+      "last_ok": "2026-11-30T13:56:05Z",
+      "count": 23
     },
     "Bloomberg Teknoloji": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "CNBC Teknoloji": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 30
     },
     "Yanko Design": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 16
     },
     "Dezeen Teknoloji": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "designboom Teknoloji": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "DPReview": {
-      "last_try": "2026-11-30T13:25:43Z",
-      "fails": 0,
+      "last_try": "2026-11-30T13:56:05Z",
+      "fails": 1,
       "last_ok": "2026-11-30T13:25:43Z",
-      "count": 30
+      "count": 30,
+      "last_error": "HTTPError: 404 Client Error: Not Found for url: https://www.dpreview.com/feeds/news.xml"
     },
     "PetaPixel": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "Digital Camera World": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "Fstoppers": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 30
     },
     "DIY Photography": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "DroneDJ": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 25
     },
     "Photo Rumors": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "Sony Alpha Rumors": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 7
     },
     "Canon Rumors": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Nikon Rumors": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "Fuji Rumors": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 5
     },
     "What Hi-Fi": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "SoundGuys": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Wareable": {
@@ -579,34 +579,34 @@
       "last_error": "HTTPError: 404 Client Error: Not Found for url: https://www.wareable.com/rss.xml"
     },
     "DC Rainmaker": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 8
     },
     "Motor1": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "InsideEVs": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "Car and Driver": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 49
     },
     "The Drive": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
-      "count": 6
+      "last_ok": "2026-11-30T13:56:05Z",
+      "count": 5
     },
     "Autoblog": {
       "last_try": "2026-11-30T11:13:33Z",
@@ -616,63 +616,63 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.autoblog.com/rss.xml"
     },
     "Teslarati": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "CarNewsChina": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "Eurogamer": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 100
     },
     "PC Gamer": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "Kotaku": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 20
     },
     "GameSpot": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 30
     },
     "Rock Paper Shotgun": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 100
     },
     "Nintendo Life": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 25
     },
     "Game Developer": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "The Decoder": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 10
     },
     "VentureBeat": {
@@ -687,9 +687,9 @@
       "count": 0
     },
     "SpaceNews": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 12
     },
     "Teknoseyir": {
@@ -712,15 +712,15 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://donanimarsivi.com/feed/"
     },
     "Chip Online": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 50
     },
     "Swipeline": {
-      "last_try": "2026-11-30T13:25:43Z",
+      "last_try": "2026-11-30T13:56:05Z",
       "fails": 0,
-      "last_ok": "2026-11-30T13:25:43Z",
+      "last_ok": "2026-11-30T13:56:05Z",
       "count": 1485
     }
   },
@@ -870,12 +870,12 @@
       "instagram": 1
     },
     "2026-11-30": {
-      "tok_in": 1100791,
-      "tok_out": 115006,
+      "tok_in": 1140400,
+      "tok_out": 125237,
       "cost_usd": 0.0,
-      "drafts": 25,
-      "published": 24,
-      "auto": 24,
+      "drafts": 26,
+      "published": 25,
+      "auto": 25,
       "dropped": 1,
       "instagram_story": 5,
       "updates": 2,
@@ -884,144 +884,78 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-11-30T13:50:04Z",
+  "last_build": "2026-11-30T14:01:33Z",
   "build_sig": "abac284bc5fd0694",
   "commands_version": 6,
-  "queue": [],
+  "queue": [
+    {
+      "story": {
+        "item_ids": [
+          "i5",
+          "i47"
+        ],
+        "topic": "Amazon to sell custom Trainium AI chips to rival Nvidia",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 8,
+        "category": "super-zeka",
+        "entities": [
+          "Amazon",
+          "NVIDIA",
+          "AWS"
+        ],
+        "reason": "Amazon'un yapay zeka çiplerini bağımsız bir iş koluna dönüştürüp Nvidia'ya rakip olması büyük gelişme.",
+        "must_read": 8,
+        "big_brand": true,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": "Amazon Nvidia rakibi yapay zeka çiplerini satacak."
+      },
+      "items": [
+        {
+          "key": "51c7b51226f4ce57",
+          "source": "DonanımHaber",
+          "kind": "media",
+          "credit": "DonanımHaber",
+          "url": "https://www.donanimhaber.com/amazon-yapay-zeka-ciplerini-baska-sirketlere-de-satacak--213572",
+          "via": null,
+          "via_url": null,
+          "title": "Amazon, Nvidia'ya rakip oluyor: Kendi yapay zekâ çiplerini başka şirketlere satacak",
+          "summary": "Amazon, kendi yapay zeka çiplerini bağımsız bir iş koluna dönüştürmeye hazırlanıyor. Şirket, daha düşük maliyetli Trainium işlemcileriyle Nvidia'ya rakip olmayı hedefliyor.",
+          "published": "2026-11-30T13:53:00Z",
+          "html_source": false,
+          "image": "https://www.donanimhaber.com/images/images/haber/213572/1200x675amazon-yapay-zeka-ciplerini-baska-sirketlere-de-satacak.jpg",
+          "tid": "i5"
+        },
+        {
+          "key": "1848538bd94251c2",
+          "source": "Webrazzi",
+          "kind": "media",
+          "credit": "Webrazzi",
+          "url": "https://webrazzi.com/2026/11/30/amazon-nvidiaya-rakip-olmak-icin-yapay-zeka-ciplerini-diger-sirketlere-satmaya-hazirlaniyor/",
+          "via": null,
+          "via_url": "https://webrazzi.com/2026/11/30/amazon-nvidiaya-rakip-olmak-icin-yapay-zeka-ciplerini-diger-sirketlere-satmaya-hazirlaniyor/#comments",
+          "title": "Amazon, Nvidia'ya rakip olmak için yapay zeka çiplerini diğer şirketlere satmaya hazırlanıyor",
+          "summary": "Amazon, yapay zeka çipleri pazarında Nvidia ile rekabetini yeni bir aşamaya taşımaya hazırlanıyor. Şirket, bugüne kadar Amazon Web Services (AWS) veri merkezlerinde kullanılan Trainium adlı yapay zeka...",
+          "published": "2026-11-30T13:30:00Z",
+          "html_source": false,
+          "image": "https://cdn.webrazzi.com/uploads/2026/11/amazon-nvidia-828.png",
+          "tid": "i47"
+        }
+      ],
+      "at": "2026-11-30T13:56:21Z",
+      "holds": 1,
+      "held_at": "2026-11-30T13:56:26Z"
+    }
+  ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [],
+  "indexnow_queue": [
+    "https://smarity.com.tr/teknoloji/2026/11/super-lig-yayin-ihalesi-bein-sports/"
+  ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
   "edit_log": [
-    {
-      "t": "2026-11-29T13:44:20Z",
-      "topic": "Samsung first humanoid robot CES 2027",
-      "action": "skip",
-      "score": 6,
-      "reason": "Daha önce yayınlanan haberle tamamen aynı.",
-      "target": "7c23bc5784"
-    },
-    {
-      "t": "2026-11-29T14:13:01Z",
-      "topic": "BMW CarPlay Ultra reasoning",
-      "action": "skip",
-      "score": 5,
-      "reason": "Daha önce işlenen BMW CarPlay haberinin aynısı.",
-      "target": "e096ecc690"
-    },
-    {
-      "t": "2026-11-29T14:13:01Z",
-      "topic": "GTA 6 in-game social media feature",
-      "action": "skip",
-      "score": 6,
-      "reason": "GTA 6 içi sosyal medya detayı geniş kitleler için ikincil.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T14:13:01Z",
-      "topic": "Galaxy A58 processor leak",
-      "action": "skip",
-      "score": 5,
-      "reason": "Mevcut Galaxy A58 işlemci sızıntısı haberinin tekrarı.",
-      "target": "ca04a6d5a6"
-    },
-    {
-      "t": "2026-11-29T14:13:01Z",
-      "topic": "Hera captures Dimorphos asteroid crater",
-      "action": "skip",
-      "score": 5,
-      "reason": "Uzay ve asteroit haberleri sıradan okuyucu için uzak.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T14:40:52Z",
-      "topic": "US import block threat for Galaxy S25 phones over camera patent",
-      "action": "skip",
-      "score": 5,
-      "reason": "Zaten yayımlanan Galaxy S25 ABD yasağı haberinin aynısı.",
-      "target": "288cecc34b"
-    },
-    {
-      "t": "2026-11-29T14:40:52Z",
-      "topic": "Malicious Windows malware found hidden inside AI models on Hugging Face",
-      "action": "skip",
-      "score": 5,
-      "reason": "Yapay zeka modellerindeki zararlı yazılım iddiaları kitleleri ilgilendirmez.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T14:40:52Z",
-      "topic": "GTA 6 running above 100 FPS on jailbroken PS5 Pro",
-      "action": "publish",
-      "score": 7,
-      "reason": "Jailbreak yapılmış PS5 Pro'da GTA 6 performans testi.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T15:11:18Z",
-      "topic": "RTX 5090 power connector melting incident",
-      "action": "publish",
-      "score": 7,
-      "reason": "RTX 5090 güç konnektörünün erimesi teknoloji severlerin ilgisini çeken önemli haber.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T15:11:18Z",
-      "topic": "GTA 6 gameplay impressions and pacing details",
-      "action": "skip",
-      "score": 5,
-      "reason": "Geliştirici röportajı ve oyun izlenimi haber değeri taşımayan içerik türündedir.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T15:29:06Z",
-      "topic": "GTA 6 graphics settings leak across consoles",
-      "action": "skip",
-      "score": 5,
-      "reason": "GTA 6 grafik tartışmaları hakkında sızıntılar, yeni bir gelişme sunmuyor.",
-      "target": "87071c4784"
-    },
-    {
-      "t": "2026-11-29T15:45:58Z",
-      "topic": "AI labs theoretical cryptography barrier breakthrough rumors",
-      "action": "skip",
-      "score": 5,
-      "reason": "Teorik kriptografi sızıntısı okuyucu için fazlasıyla soyut.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T15:45:58Z",
-      "topic": "iPhone Duo screen broken on live stream",
-      "action": "skip",
-      "score": 4,
-      "reason": "Canlı yayında kırılan telefon kazası haber değeri taşımıyor.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T15:45:58Z",
-      "topic": "US Air Force Cloud One computing platform hacked",
-      "action": "skip",
-      "score": 6,
-      "reason": "Askeri bulut platformu hacklenmesi genel tüketiciyi doğrudan ilgilendirmiyor.",
-      "target": ""
-    },
-    {
-      "t": "2026-11-29T16:01:12Z",
-      "topic": "Samsung first humanoid robot CES 2027 debut",
-      "action": "skip",
-      "score": 6,
-      "reason": "Daha önce işlenen robot haberiyle aynı.",
-      "target": "7c23bc5784"
-    },
-    {
-      "t": "2026-11-29T16:01:12Z",
-      "topic": "Claude Code benchmark study sabotage controversy",
-      "action": "skip",
-      "score": 5,
-      "reason": "Araştırma makalesi ve teknik iddia, okuyucuya hitap etmiyor.",
-      "target": ""
-    },
     {
       "t": "2026-11-29T16:01:12Z",
       "topic": "Apple App Store Turkey price increase for apps",
@@ -2493,6 +2427,134 @@
       "score": 6,
       "reason": "App Store Türkiye fiyat artışı haberi daha önce işlendi.",
       "target": "014aa61283"
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Amazon to sell custom Trainium AI chips to rival Nvidia",
+      "action": "hold",
+      "score": 8,
+      "reason": "Amazon Nvidia rakibi yapay zeka çiplerini satacak.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "beIN Media Group wins Turkish Süper Lig broadcasting rights",
+      "action": "publish",
+      "score": 8,
+      "reason": "Süper Lig ve 1. Lig yayın ihalesi sonuçlandı.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+      "action": "skip",
+      "score": 6,
+      "reason": "Daha önce işlenen Amazon Quick Docs haberi.",
+      "target": "35ba21b958"
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Apple announces new Product Red lineup including HomePod mini 2 and Apple Watch Series 12",
+      "action": "skip",
+      "score": 6,
+      "reason": "Daha önce yayınlanan Apple RED ürünleri haberi.",
+      "target": "35c36488d2"
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Turkish Ministry of Trade issues warning on used car fraud",
+      "action": "skip",
+      "score": 6,
+      "reason": "Ticaret Bakanlığı ikinci el araç dolandırıcılık uyarısı.",
+      "target": "136c033ca2"
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Samsung rolls out One UI 9.0 for Galaxy Tab S9 series globally",
+      "action": "skip",
+      "score": 6,
+      "reason": "Galaxy Tab S9 serisi için One UI 9 güncellemesi.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Acer Nitro V 17 gaming laptop with RTX 5060 launched",
+      "action": "skip",
+      "score": 6,
+      "reason": "RTX 5060 ekran kartlı yeni Acer Nitro V 17.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Google expands SMS verification to prevent automated account bans",
+      "action": "skip",
+      "score": 6,
+      "reason": "Daha önce yayınlanan Google SMS doğrulaması haberi.",
+      "target": "572af2fe66"
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "M4 iPad Air price drops for Cyber Monday",
+      "action": "skip",
+      "score": 5,
+      "reason": "Yurtdışı Cyber Monday iPad Air indirim kampanyası.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Rockstar releases massive update for GTA 6 with major fixes",
+      "action": "skip",
+      "score": 6,
+      "reason": "Daha önce paylaşılan GTA 6 güncelleme haberi.",
+      "target": "6f3dff829d"
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "AMD Zen 6 Medusa Point naming convention leaked with Ryzen AIR SKUs",
+      "action": "skip",
+      "score": 6,
+      "reason": "AMD Zen 6 Medusa Point işlemci sızıntısı.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Todd Howard gives progress update on The Elder Scrolls 6",
+      "action": "skip",
+      "score": 6,
+      "reason": "The Elder Scrolls 6 geliştirme süreci hakkında açıklama.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "Google continues Belgium AI data center construction without permit",
+      "action": "skip",
+      "score": 6,
+      "reason": "Google Belçika veri merkezi inşaatı izin krizi.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "About 15% of ChatGPT chats seek life advice, internal document shows",
+      "action": "skip",
+      "score": 6,
+      "reason": "ChatGPT sohbetlerinin kullanım istatistikleri raporu.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "China curbs export of certain humanoid robots over security concerns",
+      "action": "skip",
+      "score": 6,
+      "reason": "Çin'in insansı robot ihracat kısıtlamaları kararı.",
+      "target": ""
+    },
+    {
+      "t": "2026-11-30T13:56:26Z",
+      "topic": "AI chip startup Nuvacore valued at $2.2 billion in funding round",
+      "action": "skip",
+      "score": 5,
+      "reason": "Yabancı bir yapay zeka çip girişiminin yatırım turu.",
+      "target": ""
     }
   ],
   "reselect_try": 1,
