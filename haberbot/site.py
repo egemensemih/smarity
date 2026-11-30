@@ -524,7 +524,7 @@ class SiteBuilder:
         latest = [p for p in visible if p["id"] not in shown and hours_since(p.get("published_at")) <= 48][:6]
         shown |= {p["id"] for p in latest}
         # "Kaçırmış olabilirsin": son iki haftanın ilgi çekici haberlerinden her ziyarette farklı dördü (tarayıcıda seçilir)
-        pool = sorted((p for p in visible if p["id"] not in shown and news_age(p) <= 24 * 5),
+        pool = sorted((p for p in visible if p["id"] not in shown and news_age(p) <= 24 * 3),
                       key=lambda p: (-(p.get("appeal") or 5), -p["ts"]))[:16]
         return {"featured": featured, "top": top, "latest": latest, "discover": pool, "shown": shown,
                 "ranked": ranked}
@@ -633,7 +633,7 @@ class SiteBuilder:
         rails = []
         for c in sorted(cats, key=lambda c: -c["count"]):
             cp = [p for p in home["ranked"] if p["category"] == c["slug"] and p["id"] not in shown
-                  and news_age(p) <= 24 * 5][:8]
+                  and news_age(p) <= 24 * 3][:8]
             if len(cp) >= 3 and len(rails) < 3:
                 rails.append({"cat": c, "posts": cp})
         per = int(cfg.site.get("posts_per_page", 18))
