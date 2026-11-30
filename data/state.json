@@ -877,19 +877,17 @@
       "published": 5,
       "auto": 5,
       "dropped": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-11-30T06:43:12Z",
+  "last_build": "2026-11-30T06:48:55Z",
   "build_sig": "abac284bc5fd0694",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/11/oyak-renault-turkiye-yatirim-sozunu-tuttu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2535,29 +2533,7 @@
     "93bde74dd2:1075e7d4",
     "0251d12963:1075e7d4"
   ],
-  "ig_queue": [
-    {
-      "id": "27b6010b00",
-      "queued_at": "2026-11-30T06:38:33Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Oyak Renault'nun yatırım haberi otomotiv sektörü ve yerli üretim açısından önemli olsa da, genel kitleyi kalıcı post düzeyinde sürüklemeyeceği için 24 saatlik hikaye olarak paylaşılmasına karar verildi.",
-      "mid": 2783,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, kategori çipi ve güvenli alan yerleşimi marka kimliğimize tamamen uygun ve sorunsuz.",
-        "at": "2026-11-30T06:43:12Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-24": [
@@ -2791,7 +2767,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-11-30T06:12:02Z",
+  "ig_last_at": "2026-11-30T06:44:28Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3020,6 +2996,13 @@
     {
       "id": "e5e6b9c9db",
       "at": "2026-11-30T06:12:02Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "27b6010b00",
+      "at": "2026-11-30T06:44:28Z",
       "permalink": "",
       "story": true,
       "format": "story"
