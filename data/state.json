@@ -870,8 +870,8 @@
       "instagram": 1
     },
     "2026-11-30": {
-      "tok_in": 1591930,
-      "tok_out": 215343,
+      "tok_in": 1593578,
+      "tok_out": 215872,
       "cost_usd": 0.0,
       "drafts": 40,
       "published": 39,
@@ -884,13 +884,14 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-11-30T20:11:01Z",
-  "build_sig": "abac284bc5fd0694",
+  "last_build": "2026-11-30T20:16:53Z",
+  "build_sig": "a4b308895c9e2218",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
   "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/11/openai-superzeka-insan-kontrolu-cagrisi/"
+    "https://smarity.com.tr/teknoloji/2026/11/openai-apple-karsi-ticari-sir-davasi/",
+    "https://smarity.com.tr/gaming/2026/11/the-witcher-4-coklu-platform-olacak/"
   ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
@@ -2535,7 +2536,23 @@
     "b58951c070:1075e7d4",
     "4624a73fba:b77cadb4",
     "93bde74dd2:1075e7d4",
-    "0251d12963:1075e7d4"
+    "0251d12963:1075e7d4",
+    "dd259c8b8d:74468481",
+    "8090aaa5fd:bb7a83bd",
+    "f5656c2391:ff6eab31",
+    "e096ecc690:9104f416",
+    "ec131d857e:d19aa1bd",
+    "e5e6b9c9db:a43e8902",
+    "016ec6bb17:87c054dd",
+    "3e93c1756e:9ca3b3fa",
+    "4d4b788c5c:c93c23e0",
+    "dd259c8b8d:t:57f81cdf",
+    "8090aaa5fd:t:4d02bd05",
+    "90f92d6497:t:1664fc2f",
+    "df06500275:t:6b8f7fc0",
+    "a4d7e41388:t:293b48eb",
+    "a6411f26f6:t:af65728e",
+    "0b8d0c3c6f:t:3763b676"
   ],
   "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
@@ -3154,5 +3171,35 @@
     "90ba2fbf0c",
     "dd259c8b8d"
   ],
-  "last_weekly": "2026-11-30"
+  "last_weekly": "2026-11-30",
+  "markets": {
+    "tried": "2026-11-30T20:16:25Z",
+    "at": "2026-11-30T20:16:26Z",
+    "data": {
+      "USD": {
+        "v": 50.8058,
+        "ch": 0.07
+      },
+      "EUR": {
+        "v": 55.3951,
+        "ch": -0.37
+      },
+      "GBP": {
+        "v": 66.3336,
+        "ch": -0.35
+      },
+      "GRA": {
+        "v": 5927.51,
+        "ch": -0.63
+      },
+      "XU100": {
+        "v": 10944.88,
+        "ch": -0.29
+      },
+      "BTC": {
+        "v": 57996.01,
+        "ch": -3.933
+      }
+    }
+  }
 }
