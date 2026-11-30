@@ -68,9 +68,12 @@
     "message_id": 2769
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "029f266c82-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/2-milyar-giris-bilgisi-acikta-google-amazon-netflix",
+    "src": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/siber-operasyon-merkezi-kapak-2411.webp",
     "layout": "manset",
-    "palette": "teknoloji-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -105,7 +108,7 @@
     ],
     "at": "2026-11-29T16:33:31Z"
   },
-  "photos_filled": "2026-11-30T06:49:57Z",
+  "photos_filled": "2026-11-30T08:53:57Z",
   "photos_tried": "2026-11-29T16:34:23Z",
   "coverage": [
     {
@@ -116,5 +119,23 @@
       "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/siber-operasyon-merkezi-kapak-2411.webp",
       "at": "2026-11-30T08:39:27Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/siber-operasyon-merkezi-kapak-2411.webp",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/2-milyar-giris-bilgisi-acikta-google-amazon-netflix",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 49.7,
+      "src_w": 1200,
+      "file": "029f266c82-g0.webp",
+      "w": 1200,
+      "h": 675
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-11-29T16:33:27Z"
 }
