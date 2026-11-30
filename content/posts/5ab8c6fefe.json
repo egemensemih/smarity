@@ -53,15 +53,18 @@
     "message_id": 13
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "5ab8c6fefe-g0.webp",
+    "credit": "Chip Online",
+    "page": "https://www.chip.com.tr/guncel/claude-kontrolden-cikinca-anthropic-internet-erisimini-kesti_184509.html",
+    "src": "https://img.chip.com.tr/storage/files/images/2026/10/10/screenshot-1004-chq3.jpg",
     "layout": "manset",
-    "palette": "inovasyon-2",
     "cover_v": 2
   },
   "slug": "claude-yeni-enzim-sistemi-kesfetti",
   "published_at": "2026-09-25T13:14:36Z",
   "publish_mode": "manual",
-  "photos_tried": "2026-11-27T14:26:56Z",
+  "photos_tried": "2026-11-30T14:29:26Z",
   "updated_at": "2026-10-04T13:28:09Z",
   "photos_v": 2,
   "appeal": 8,
@@ -71,5 +74,22 @@
   "path": "inovasyon/2026/09/claude-yeni-enzim-sistemi-kesfetti",
   "photos_vetted": "2026-10-04T13:28:02Z",
   "photos_vet_v": 2,
-  "photos_filled": "2026-11-27T14:41:32Z"
+  "photos_filled": "2026-11-27T14:41:32Z",
+  "photos": [
+    {
+      "src": "https://img.chip.com.tr/storage/files/images/2026/10/10/screenshot-1004-chq3.jpg",
+      "credit": "Chip Online",
+      "page": "https://www.chip.com.tr/guncel/claude-kontrolden-cikinca-anthropic-internet-erisimini-kesti_184509.html",
+      "alt": "claude",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1600,
+      "archive": true,
+      "file": "5ab8c6fefe-g0.webp",
+      "w": 1600,
+      "h": 1117
+    }
+  ]
 }
