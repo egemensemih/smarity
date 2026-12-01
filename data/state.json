@@ -871,8 +871,8 @@
       "updated": 2
     },
     "2026-12-01": {
-      "tok_in": 426308,
-      "tok_out": 64840,
+      "tok_in": 433231,
+      "tok_out": 64874,
       "cost_usd": 0.0,
       "drafts": 10,
       "published": 10,
@@ -880,13 +880,13 @@
       "updates": 3,
       "updated": 3,
       "instagram": 2,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-01T07:16:00Z",
-  "build_sig": "e4123fbc4aad8e05",
+  "last_build": "2026-12-01T07:21:41Z",
+  "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [
     {
@@ -934,7 +934,8 @@
   ],
   "last_activity": "2026-11-25T13:55:43Z",
   "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/benzin-ve-motorine-otv-zammi-yapildi/"
+    "https://smarity.com.tr/teknoloji/2026/12/google-authenticator-ios-guncellemesi-coktu/",
+    "https://smarity.com.tr/super-zeka/2026/11/openai-superzeka-insan-kontrolu-cagrisi/"
   ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
@@ -2595,32 +2596,11 @@
     "df06500275:t:6b8f7fc0",
     "a4d7e41388:t:293b48eb",
     "a6411f26f6:t:af65728e",
-    "0b8d0c3c6f:t:3763b676"
+    "0b8d0c3c6f:t:3763b676",
+    "6f3dff829d:t:37d4f15a",
+    "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "94a62f68f0",
-      "queued_at": "2026-12-01T07:11:18Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Genis halk kitlelerini dogrudan etkileyen onemli akaryakit zammi, gunluk hikaye kotamiz icerisinde mutlaka yer almalidir.",
-      "mid": 2840,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel, Smarity marka kimliğine ve kurallarına tamamen uygun şekilde tasarlanmıştır.",
-        "at": "2026-12-01T07:16:00Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-25": [
@@ -2854,7 +2834,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-01T05:35:18Z",
+  "ig_last_at": "2026-12-01T07:17:15Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3132,6 +3112,13 @@
     {
       "id": "b5abe3a6ea",
       "at": "2026-12-01T05:35:18Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "94a62f68f0",
+      "at": "2026-12-01T07:17:15Z",
       "permalink": "",
       "story": true,
       "format": "story"
