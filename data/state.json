@@ -879,13 +879,13 @@
       "auto": 5,
       "updates": 3,
       "updated": 3,
-      "instagram": 1,
-      "instagram_story": 1
+      "instagram": 2,
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-01T05:16:20Z",
+  "last_build": "2026-12-01T05:23:06Z",
   "build_sig": "e4123fbc4aad8e05",
   "commands_version": 6,
   "queue": [
@@ -2596,29 +2596,7 @@
     "a6411f26f6:t:af65728e",
     "0b8d0c3c6f:t:3763b676"
   ],
-  "ig_queue": [
-    {
-      "id": "716508f6ef",
-      "queued_at": "2026-12-01T00:12:32Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Rockstar Games'in yeni üretim stratejisi geniş bir oyuncu kitlesinin ilgisini çekecek güçte ve görsel açıdan desteklenebilir bir içeriğe sahip.",
-      "mid": 2833,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller ve metinler Smarity marka kimliğine ve Instagram tasarım kurallarına tamamen uygun.",
-        "at": "2026-12-01T00:17:22Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-25": [
@@ -2840,7 +2818,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-01T05:01:27Z",
+  "ig_last_at": "2026-12-01T05:18:16Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3107,6 +3085,13 @@
       "permalink": "",
       "story": true,
       "format": "post"
+    },
+    {
+      "id": "716508f6ef",
+      "at": "2026-12-01T05:18:24Z",
+      "permalink": "",
+      "story": true,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -3215,32 +3200,32 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-01T05:11:05Z",
-    "at": "2026-12-01T04:59:46Z",
+    "tried": "2026-12-01T05:22:24Z",
+    "at": "2026-12-01T05:22:26Z",
     "data": {
       "USD": {
-        "v": 50.8432,
+        "v": 50.8422,
         "ch": 0.08
       },
       "EUR": {
-        "v": 55.4547,
-        "ch": 0.15
+        "v": 55.4561,
+        "ch": 0.14
       },
       "GBP": {
-        "v": 66.4415,
-        "ch": 0.18
+        "v": 66.435,
+        "ch": 0.17
       },
       "GRA": {
-        "v": 5952.39,
-        "ch": 0.5
+        "v": 5937.63,
+        "ch": 0.25
       },
       "XU100": {
         "v": 10944.88,
         "ch": -0.29
       },
       "BTC": {
-        "v": 60551.46,
-        "ch": 0.344
+        "v": 60597.82,
+        "ch": 0.419
       }
     }
   }
