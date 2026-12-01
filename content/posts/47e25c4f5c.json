@@ -1,0 +1,90 @@
+{
+  "id": "47e25c4f5c",
+  "created_at": "2026-12-01T10:37:55Z",
+  "title": "Apple App Store'da aylarca gizlenen casus yazılım keşfedildi",
+  "summary": "Apple'ın App Store mağazasında hız testi kılığına girerek aylarca gizlenen MySupport adlı casus yazılım ortaya çıkarıldı.",
+  "body": "DonanımHaber'in aktardığına göre, Apple'ın resmi uygulama mağazası App Store'da aylarca gizlenmeyi başaran **MySupport** adlı tehlikeli bir casus yazılım keşfedildi. İtalyan bir firma tarafından geliştirilen bu zararlı yazılım, internet hız testi yapma bahanesiyle kullanıcıları kandırarak konum, mikrofon, WhatsApp verileri, fotoğraf galerisi ve kişi listesine erişim sağladı.\n\n## Hız testi kılığıyla nasıl gizlendi?\n\nUltraMob adlı İtalyan şirket tarafından geliştirilen uygulama, kullanıcılara internet hız testleri sunma iddiasıyla mağazada yer aldı. Araştırmacıların tespitlerine göre uygulama, ses testi bahanesiyle mikrofona erişim istedi ve arka planda sürekli çalışan sessiz bir MP3 dosyası kullandı. iPhone'un kilidi açıldığında kaydı duraklaştıran sistem, bu sayede kullanıcıların turuncu mikrofon göstergesini fark etmesini engelledi. Ayrıca uygulama, galeriye ve kişi listesine sızmak için kullanıcılara kişileri ve fotoğrafları yinelenenlerden çıkarma önerisinde bulundu. Casus yazılımın tam olarak kaç cihaza bulaştığı bilinmezken, beş binden az indirme aldığı tahmin ediliyor.\n\n## Özel kodla devreye giriyordu\n\nUygulamanın standart kullanıcılarda zararsız bir yüz sergilediği, ancak hedef alınan kişilere SMS veya telefon araması yoluyla iletilen özel bir aktivasyon koduyla **Pro** sürüme geçirildiğinde asıl casus özelliklerinin aktif olduğu anlaşıldı. Araştırma ekibinin bildirmesi üzerine Apple, uygulamanın ne yaptığını açıklamadan veri elde edebilecek gizli kod içerdiğini tespit ederek Eylül ayında App Store'dan kaldırdı. Türkiye'deki kullanıcıları doğrudan etkileyen bu durumla ilgili resmi bir yerel açıklama henüz yapılmadı.\n\n**Neden önemli?** Popüler uygulama mağazalarının güvenlik önlemlerine rağmen zararlı yazılımların kullanıcı verilerine sızabilmesi, dijital gizlilik ve cihaz güvenliği konusundaki risklerin sürdüğünü bir kez daha gösteriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Apple",
+    "App Store",
+    "iPhone",
+    "WhatsApp",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "App Store'da gizlenen casus yazılım",
+  "kicker": "Güvenlik",
+  "hero_stat": "5.000",
+  "hero_stat_label": "tahmini indirme sayısı",
+  "visual_style": "studio",
+  "visual_scene": "a sleek modern smartphone resting on a dark concrete surface, with a faint translucent digital lock floating above the screen, surrounded by minimal shadows and soft dramatic lighting",
+  "focus_keyword": "Apple App Store",
+  "seo_title": "Apple App Store'da aylarca gizlenen casus yazılım",
+  "meta_description": "Apple App Store'da hız testi kılığına girerek aylarca gizlenen ve kullanıcıların verilerine sızan MySupport casus yazılımı keşfedildi.",
+  "seo_slug": "apple-app-store-da-gizlenen-casus-yazilim",
+  "image_alt": "Karanlık bir zeminde duran akıllı telefon ve üzerinde dijital güvenlik simgesi",
+  "cover_text": "MySupport",
+  "carousel_points": [
+    "Apple App Store'da hız testi kılığına giren MySupport adlı casus yazılım keşfedildi.",
+    "Uygulama arka planda mikrofonu gizleyerek WhatsApp, konum ve galeri verilerine ulaştı.",
+    "Özel bir aktivasyon koduyla Pro sürüme geçen yazılım Eylül ayında mağazadan silindi."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "App Store'da aylarca gizlenen casus yazılım",
+  "cover_highlight": "casus yazılım",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "App Store'da aylarca kalan casus yazılım.",
+  "entities": [
+    "Apple",
+    "App Store"
+  ],
+  "topic": "Spyware discovered hidden in Apple App Store for months",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/apple-app-store-da-aylarca-gizlenmis-casus-yazilim-kesfedildi--213600",
+      "title": "Apple App Store'da aylarca gizlenmiş casus yazılım keşfedildi",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-01T10:29:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/213600/1200x675apple-app-store-da-aylarca-gizlenmis-casus-yazilim-kesfedildi.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2852
+  },
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "apple-app-store-da-gizlenen-casus-yazilim",
+  "published_at": "2026-12-01T10:38:16Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/apple-app-store-da-gizlenen-casus-yazilim",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-01T10:38:18Z"
+  },
+  "photos_filled": "2026-12-01T10:38:51Z",
+  "photos_tried": "2026-12-01T10:39:10Z"
+}
