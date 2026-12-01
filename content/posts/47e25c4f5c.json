@@ -67,9 +67,12 @@
     "message_id": 2852
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "47e25c4f5c-g0.webp",
+    "credit": "Digital Trends",
+    "page": "https://www.digitaltrends.com/phones/spyware-slipped-past-apples-app-store-review-and-stayed-there-for-half-a-year/",
+    "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/my-support-spyware-app-store-screenshot.jpg?resize=1600%2C876&ssl=1",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -85,7 +88,7 @@
     "votes": [],
     "at": "2026-12-01T10:38:18Z"
   },
-  "photos_filled": "2026-12-01T10:38:51Z",
+  "photos_filled": "2026-12-01T12:43:31Z",
   "photos_tried": "2026-12-01T10:39:10Z",
   "coverage": [
     {
@@ -96,5 +99,23 @@
       "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/07/Apple-App-Store-Apps-tab-on-an-iPhone.jpg?resize=440%2C292&ssl=1",
       "at": "2026-12-01T10:50:13Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/my-support-spyware-app-store-screenshot.jpg?resize=1600%2C876&ssl=1",
+      "credit": "Digital Trends",
+      "page": "https://www.digitaltrends.com/phones/spyware-slipped-past-apples-app-store-review-and-stayed-there-for-half-a-year/",
+      "alt": "my-support-spyware-app-store-screenshot",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 54.7,
+      "src_w": 1600,
+      "file": "47e25c4f5c-g0.webp",
+      "w": 1600,
+      "h": 876
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-01T10:38:16Z"
 }
