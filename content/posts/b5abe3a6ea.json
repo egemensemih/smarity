@@ -1,0 +1,173 @@
+{
+  "id": "b5abe3a6ea",
+  "created_at": "2026-12-01T05:24:41Z",
+  "title": "Google Authenticator iOS güncellemesi çökmelere yol açtı",
+  "summary": "Google Authenticator'ın iOS için çıkardığı 5.2.2 sürümü açılışta çöküyor. Kullanıcıların iki aşamalı doğrulama kodlarına erişimi kesildi.",
+  "body": "Android Authority ve 9to5Google gibi teknoloji kaynaklarının aktardığına göre, **Google Authenticator** uygulamasının iOS için yayınlanan 5.2.2 sürümü cihazlarda açılışta hemen kapanma sorunu yaratıyor. iPhone ve iPad kullanıcılarını etkileyen bu hata yüzünden pek çok kişi iki aşamalı doğrulama (2FA) kodlarına ulaşmakta zorlanıyor.\n\n## Hangi sorunlar yaşanıyor?\n\n30 Kasım 2026 tarihinde kullanıma sunulan sürüm, logo ekranının ardından doğrudan kapanarak kullanıcıların e-posta, bankacılık ve iş hesaplarına giriş yapmasını engelliyor. Android sürümünde herhangi bir sorun rapor edilmezken, çökme sorununun belirli bir iPhone modeline veya iOS sürümüne bağlı olmadığı, farklı cihazlarda görüldüğü belirtiliyor.\n\n## Uzmanlardan uyarılar ve öneriler\n\nHep aynı hatayla karşılaşan kullanıcılar için uzmanların paylaştığı bazı önemli uyarılar bulunuyor:\n\n- Henüz 5.2.2 sürümüne geçmeyenlerin otomatik güncellemeleri geçici olarak kapatması tavsiye ediliyor.\n- Uygulamayı halihazırda güncelleyenlerin ise silmemesi isteniyor; aksı takdirde henüz Google hesabıyla senkronize edilmemiş yerel kodlar kalıcı olarak silinebilir.\n- 9to5Mac'in son aktardığı bilgilere göre Google, sorunu çözmek amacıyla App Store üzerinden 5.2.3 sürümünü kullanıma sundu.\n\n**Neden önemli?** İki aşamalı doğrulama kodlarının yer aldığı uygulamalardaki bu tür erişim kesintileri, kullanıcıların günlük dijital hesaplarına giriş yapamamasına ve güvenlik süreçlerinin aksamasına neden oluyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Google",
+    "iPhone",
+    "iPad",
+    "iOS"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Google Authenticator iOS sürümü çöktü",
+  "kicker": "Uygulama hatası",
+  "hero_stat": "5.2.2",
+  "hero_stat_label": "sorunlu sürüm",
+  "visual_style": "studio",
+  "visual_scene": "a sleek modern smartphone resting on a neutral gray studio surface, with a glowing abstract digital shield icon hovering above the screen, crafted from frosted glass and soft blue light",
+  "focus_keyword": "Google Authenticator",
+  "seo_title": "Google Authenticator iOS güncellemesi çökmelere yol açtı",
+  "meta_description": "Google Authenticator iOS 5.2.2 sürümü açılışta çöküyor. iPhone kullanıcıları için iki aşamalı doğrulama kodlarına erişim sorununun detayları.",
+  "seo_slug": "google-authenticator-ios-guncellemesi-coktu",
+  "image_alt": "Google Authenticator uygulamasının iOS çökme sorununu temsil eden akıllı telefon görseli",
+  "cover_text": "Google Authenticator",
+  "carousel_points": [
+    "Google Authenticator 5.2.2 sürümü iOS cihazlarda açılışta çöküyor.",
+    "İki aşamalı doğrulama kodlarına erişemeyen kullanıcılar kilitlendi.",
+    "Uzmanlar uygulamayı silmemeyi ve yeni güncellemeyi beklemeyi öneriyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Google Authenticator iOS sürümü açılışta çöküyor",
+  "cover_highlight": "açılışta çöküyor",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Google Authenticator güncellemesi iPhone kullanıcılarını uygulamadan kilitliyor.",
+  "entities": [
+    "Google",
+    "Google Authenticator",
+    "Apple"
+  ],
+  "topic": "Google Authenticator update 5.2.2 crashes on iOS",
+  "sources": [
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/google-authenticator-app-crashing-3741541/",
+      "title": "PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://www.androidauthority.com/google-authenticator-app-crashing-3741541/#respond",
+      "published": "2026-12-01T04:47:23Z",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2023/05/Google-Authenticator-logo-on-smartphone-next-to-other-accessories-Stock-photo-4.jpg"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2026/11/30/google-authenticator-ios-crash/",
+      "title": "Google Authenticator update crashes on iOS, while new Translate icon rolls out",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://9to5google.com/2026/11/30/google-authenticator-ios-crash/#comments",
+      "published": "2026-12-01T04:12:05Z",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/11/Google-Authenticator-cover.jpg?quality=82&#038;strip=all&#038;w=1600"
+    },
+    {
+      "name": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/google-authenticator-ios-27",
+      "title": "Google Authenticator 5.2.2, iOS 27'de açılışta çöküyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-01T03:15:02Z",
+      "image": "https://ares.shiftdelete.net/2022/07/Google-Authenticator.jpg"
+    },
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/",
+      "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/#respond",
+      "published": "2026-12-01T02:46:27Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/google-authenticator.jpg?quality=82&#038;strip=all&#038;w=1600"
+    }
+  ],
+  "source_keys": [
+    "Android Authority",
+    "9to5Google",
+    "ShiftDelete.Net",
+    "9to5Mac"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2834
+  },
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/2022/07/Google-Authenticator.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/google-authenticator-ios-27",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 37.8,
+      "src_w": 1280,
+      "file": "b5abe3a6ea-g0.webp",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "src": "https://9to5google.com/wp-content/uploads/sites/4/2024/11/Google-Authenticator-cover.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "credit": "9to5Google",
+      "page": "https://9to5google.com/2026/11/30/google-authenticator-ios-crash/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 27.0,
+      "src_w": 2500,
+      "file": "b5abe3a6ea-g1.webp",
+      "w": 1600,
+      "h": 800
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "google-authenticator-ios-guncellemesi-coktu",
+  "published_at": "2026-12-01T05:24:45Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/google-authenticator-ios-guncellemesi-coktu",
+  "social": {
+    "format": "story",
+    "score": 7,
+    "reason": "Google Authenticator uygulamasındaki çökme sorunu birçok kullanıcıyı etkilediği için 24 saatlik hikaye formatında paylaşılmaya uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Milyonlarca kullanıcıyı etkileyen bir iki aşamalı doğrulama sorunu ancak nispeten niş bir hata haberi."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "iPhone kullanıcılarının hızlıca haberdar olması gereken önemli bir teknik aksaklık, hikaye için uygun."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Uygulama çökme sorunu kalıcı post için yeterli görsel zenginliğe sahip değil, ancak hikayede kullanılabilir."
+      }
+    ],
+    "at": "2026-12-01T05:24:48Z"
+  },
+  "photos_vetted": "2026-12-01T05:24:51Z",
+  "photos_vet_v": 2
+}
