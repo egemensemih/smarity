@@ -25,6 +25,10 @@ def test_textfix():
     assert fx.text("EFootball 2027 duyuruldu") == "eFootball 2027 duyuruldu"
     assert fx.text("Al Gore konuştu, one more thing") == "Al Gore konuştu, one more thing"   # özel ad ve İngilizce dokunulmaz
     assert fx.text("Cikis tarihi belli oldu") == "Çıkış tarihi belli oldu"                        # cümle başı büyük harf
+    fx2 = Fixer(["Aksı takdirde veri silinir."])           # yanlış yazımı öğrenmiş olsa bile
+    assert fx2.text("Standart getirilmeli, aksı takdirde şirketler hiç bir şey yapmaz. Herşey şuan belli.") == \
+        "Standart getirilmeli, aksi takdirde şirketler hiçbir şey yapmaz. Her şey şu an belli."
+    assert fx2.text("Aksi takdirde bir çok oyunculu mod ve hiç biri") == "Aksi takdirde bir çok oyunculu mod ve hiç biri"
     p = {"title": "Oyun cikis tarihi aciklandi", "tags": ["akilli gozluk", "Apple"], "body": "Metin."}
     assert set(fx.post(p)) == {"title", "tags"} and p["tags"][0] == "akıllı gözlük"
     assert missing_turkish("Bu oyun yarin tum platformlarda cikiyor ve fiyati belli oldu")

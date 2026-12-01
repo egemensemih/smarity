@@ -33,6 +33,7 @@ Mayıs Ağustos tarihi tarihinde çıkış tarihi ilgili ilgi dikkat değişikli
 ülke ülkede ülkeler bölge bölgesinde önemli öne öncelik ödeme ödül ölçek ölçüde örnek örneğin ücretli üst ünlü ünvanı
 güncel güney kuzey doğu batı ışık işık süre süreç sürecinde süresi sürdürülebilir sağlık sağlıyor sağladı sağlayacak
 Çin Çinli Japonya Güney Kore Avrupa Birliği yapımcı yapımı yönetici yönetim yöntem yöntemi çözüm çözümü çözümler
+aksi
 """
 SHORT_OK = {"cok": "çok", "uc": "üç", "guc": "güç", "hiz": "hız", "ise": None, "ic": "iç", "dis": "dış"}
 LOWER_BRANDS = """iPhone iPad iPadOS iOS iMac iCloud iMessage iTunes iPod macOS watchOS visionOS tvOS eSIM eFootball eVTOL eBay
@@ -125,7 +126,7 @@ class Fixer:
         return re.sub(r"\b[A-ZİÇĞÖŞÜ][A-Z][A-Za-z0-9]*\b", fix, text or "")
 
     def text(self, s: str) -> str:
-        return self.brands_case(self.diacritics(s)) if s else s
+        return slips(self.brands_case(self.diacritics(s))) if s else s
 
     def post(self, p: dict) -> list[str]:
         """Bir haberin metin alanlarını düzelt; değişen alan adlarını döndür."""
@@ -147,6 +148,19 @@ class Fixer:
                     p[k] = nv
                     changed.append(k)
         return changed
+
+
+# Yazarın ara sıra yaptığı, anlamı değiştirmeden her zaman düzeltilebilecek yazım kaymaları
+SLIPS = ((re.compile(r"\b([Aa])ksı takdirde"), r"\1ksi takdirde"),
+         (re.compile(r"\b([Hh])erşey"), r"\1er şey"), (re.compile(r"\b([Bb])irşey"), r"\1ir şey"),
+         (re.compile(r"\b([Hh])iç bir\b"), r"\1içbir"), (re.compile(r"\b([Mm])alesef\b"), r"\1aalesef"),
+         (re.compile(r"\b([Şş])uan\b"), r"\1u an"), (re.compile(r"\b([Yy])anlız"), r"\1alnız"))
+
+
+def slips(text: str) -> str:
+    for pat, rep in SLIPS:
+        text = pat.sub(rep, text)
+    return text
 
 
 def missing_turkish(text: str) -> bool:
