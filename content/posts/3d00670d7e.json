@@ -68,9 +68,12 @@
   },
   "photos_v": 2,
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "3d00670d7e-g0.webp",
+    "credit": "Interesting Engineering",
+    "page": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+    "src": "https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fred-starfish-shaped-soft-robot.jpg&w=3840&q=75",
     "layout": "manset",
-    "palette": "super-zeka-1",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -108,6 +111,36 @@
   "photos_vetted": "2026-12-01T05:56:07Z",
   "photos_vet_v": 2,
   "updated_at": "2026-12-01T05:56:14Z",
-  "photos_filled": "2026-12-01T14:03:08Z",
-  "photos_tried": "2026-12-01T05:56:37Z"
+  "photos_filled": "2026-12-01T16:06:17Z",
+  "photos_tried": "2026-12-01T05:56:37Z",
+  "photos": [
+    {
+      "src": "https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fred-starfish-shaped-soft-robot.jpg&w=3840&q=75",
+      "credit": "Interesting Engineering",
+      "page": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+      "alt": "Octopus-inspired robot can navigate spacecraft, rugged asteroid surfaces",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 61.8,
+      "src_w": 1920,
+      "file": "3d00670d7e-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Untitled-Design-50.jpg",
+      "credit": "Interesting Engineering",
+      "page": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 31.3,
+      "src_w": 1920,
+      "file": "3d00670d7e-g1.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ]
 }
