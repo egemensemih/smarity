@@ -1,0 +1,90 @@
+{
+  "id": "a218c8186c",
+  "created_at": "2026-12-01T13:12:25Z",
+  "title": "Codex tarayıcı ve masaüstü kontrolü kazandı",
+  "summary": "OpenAI'ın yapay zeka kodlama ajanı Codex, tarayıcı ve masaüstü kontrol yetenekleri sayesinde web uygulamalarını tamamen otonom olarak inşa edip test edebiliyor.",
+  "body": "OpenAI'ın duyurusuna göre yapay zeka kodlama ajanı Codex, tarayıcı ve masaüstü kontrol yeteneği kazanarak Codex Cloud üzerinden web uygulamalarını otonom bir şekilde inşa edip test etmeye başladı. The Decoder'ın aktardığına göre bu yeni özellik, kullanıcıların dizüstü bilgisayarlarını kapatsalar bile arka planda çalışan sanal makineler üzerinde işlemlerin devam etmesini sağlıyor.\n\n## Codex Cloud ile otonom geliştirme\n\nCodex, yeni yetenekleri sayesinde sıfırdan bir web uygulaması oluşturabiliyor veya müşteri destek biletlerindeki hata bildirimlerini tarayıcı ve masaüstü ortamını kullanarak teşhis edebiliyor. Kullanıcılar yapay zekanın çalışmalarını gerçek zamanlı olarak izleyebilirken, tamamlanan uygulamaları özel bir ön izleme bağlantısı üzerinden test edebiliyor veya doğrudan sanal makineye bağlanabiliyor. OpenAI dokümantasyonuna göre bu tarayıcı ve masaüstü erişimi her bulut görevi için kullanılabilir durumda değil.\n\n## Yeni platform entegrasyonları ve özellikler\n\nPlus, Pro ve Business aboneleri, web veya masaüstü uygulamasını kullanarak herhangi bir kod deposuna ihtiyaç duymadan standart bir ortam başlatabiliyor. OpenAI ayrıca DevDay sonrasında GitLab ve GitHub Enterprise Cloud depoları için Codex Cloud desteğini genişlettiğini, dahili veritabanları için Tailscale erişimi ve kısa ömürlü kimlik bilgileri sunduğunu belirtti. Daha önce yerel makinelerde Nisan ayından beri bilgisayar kullanımı desteklenirken, yeniden kullanılabilir bulut ortamları ilk kez Eylül sonundaki DevDay etkinliğinde gösterilmişti.\n\n**Neden önemli?** Yapay zeka ajanlarının yerel ve bulut ortamlarında kendi başlarına tarayıcı ve masaüstü işlemlerini gerçekleştirebilmesi, yazılım geliştirme süreçlerinde insan müdahalesini azaltarak test ve hata giderme işlerini otomatikleştiren önemli bir adım olarak öne çıkıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "OpenAI",
+    "Codex",
+    "GitHub",
+    "GitLab",
+    "Tailscale"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Codex tarayıcı ve masaüstü kontrolü kazandı",
+  "kicker": "Yapay zeka",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a minimalist desk setup with a glowing translucent glass terminal interface showing floating data nodes, surrounded by soft neutral shadows and subtle light refractions",
+  "focus_keyword": "Codex",
+  "seo_title": "Codex tarayıcı ve masaüstü kontrolü kazandı",
+  "meta_description": "OpenAI kodlama ajanı Codex, yeni tarayıcı ve masaüstü kontrol yetenekleriyle web uygulamalarını otonom olarak inşa edip test edebiliyor.",
+  "seo_slug": "codex-tarayici-ve-masustu-kontrolu-kazandi",
+  "image_alt": "Codex yapay zeka aracının tarayıcı ve masaüstü kontrol özelliklerini temsil eden soyut cam arayüz görseli",
+  "cover_text": "Codex",
+  "carousel_points": [
+    "OpenAI'ın kodlama ajanı Codex, tarayıcı ve masaüstü kontrol yeteneği kazandı.",
+    "Sanal makine üzerinde çalışan ajan, dizüstü bilgisayar kapalıyken bile görevlere devam edebiliyor.",
+    "Plus, Pro ve Business aboneleri kod deposuna ihtiyaç duymadan standart ortam başlatabiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Codex web uygulamalarını otonom inşa ediyor",
+  "cover_highlight": "otonom inşa",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "OpenAI Codex tarayıcı ve masaüstü kontrolü kazanarak otonom çalışabilecek.",
+  "entities": [
+    "OpenAI",
+    "Codex"
+  ],
+  "topic": "OpenAI Codex gains browser and desktop control",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/#respond",
+      "published": "2026-12-01T12:28:12Z",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png"
+    }
+  ],
+  "source_keys": [
+    "The Decoder"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2859
+  },
+  "image": {
+    "source": "cover",
+    "layout": "isik",
+    "palette": "super-zeka-3",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "codex-tarayici-ve-masustu-kontrolu-kazandi",
+  "published_at": "2026-12-01T13:12:40Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/codex-tarayici-ve-masustu-kontrolu-kazandi",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-01T13:12:43Z"
+  },
+  "photos_filled": "2026-12-01T13:12:58Z",
+  "photos_tried": "2026-12-01T13:13:11Z"
+}
