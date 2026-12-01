@@ -880,12 +880,12 @@
       "updates": 3,
       "updated": 3,
       "instagram": 2,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-01T05:29:31Z",
+  "last_build": "2026-12-01T05:40:03Z",
   "build_sig": "e4123fbc4aad8e05",
   "commands_version": 6,
   "queue": [
@@ -3618,29 +3618,7 @@
     "a6411f26f6:t:af65728e",
     "0b8d0c3c6f:t:3763b676"
   ],
-  "ig_queue": [
-    {
-      "id": "b5abe3a6ea",
-      "queued_at": "2026-12-01T05:24:48Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Google Authenticator uygulamasındaki çökme sorunu birçok kullanıcıyı etkilediği için 24 saatlik hikaye formatında paylaşılmaya uygundur.",
-      "mid": 2835,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity'nin marka kimliğine ve hikaye güvenli alan kurallarına tamamen uygun.",
-        "at": "2026-12-01T05:29:30Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-25": [
@@ -3868,7 +3846,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-01T05:18:16Z",
+  "ig_last_at": "2026-12-01T05:35:18Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4142,6 +4120,13 @@
       "permalink": "",
       "story": true,
       "format": "post"
+    },
+    {
+      "id": "b5abe3a6ea",
+      "at": "2026-12-01T05:35:18Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
