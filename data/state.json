@@ -874,8 +874,8 @@
       "instagram_story": 5
     },
     "2026-12-02": {
-      "tok_in": 219258,
-      "tok_out": 33846,
+      "tok_in": 226163,
+      "tok_out": 33876,
       "cost_usd": 0.0,
       "drafts": 3,
       "published": 3,
@@ -886,14 +886,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-01T23:24:27Z",
+  "last_build": "2026-12-01T23:30:35Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/warren-buffett-hayatini-kaybetti/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3196,32 +3194,32 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-01T23:17:59Z",
-    "at": "2026-12-01T23:18:01Z",
+    "tried": "2026-12-01T23:29:50Z",
+    "at": "2026-12-01T23:29:51Z",
     "data": {
       "USD": {
-        "v": 50.8611,
+        "v": 50.8626,
         "ch": 0.03
       },
       "EUR": {
-        "v": 55.3123,
+        "v": 55.3117,
         "ch": 0.06
       },
       "GBP": {
-        "v": 66.2868,
+        "v": 66.2862,
         "ch": 0.07
       },
       "GRA": {
-        "v": 5897.35,
-        "ch": -0.05
+        "v": 5888.02,
+        "ch": -0.21
       },
       "XU100": {
         "v": 11140.63,
         "ch": 1.79
       },
       "BTC": {
-        "v": 59736.03,
-        "ch": -0.012
+        "v": 59676.0,
+        "ch": 0.091
       }
     }
   }
