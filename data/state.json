@@ -878,12 +878,14 @@
       "published": 5,
       "auto": 5,
       "updates": 3,
-      "updated": 3
+      "updated": 3,
+      "instagram": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-01T04:25:27Z",
+  "last_build": "2026-12-01T05:06:02Z",
   "build_sig": "e4123fbc4aad8e05",
   "commands_version": 6,
   "queue": [
@@ -2596,27 +2598,6 @@
   ],
   "ig_queue": [
     {
-      "id": "82df12c650",
-      "queued_at": "2026-11-30T22:13:02Z",
-      "tries": 0,
-      "format": "post",
-      "note": "SpaceX ve Tesla'nin olasi birlesmesi devasa bir kuresel gelisme oldugu icin tum sartlari karsilayarak dogrudan post olarak paylasiliyor.",
-      "mid": 2828,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller ve içerik marka kimliğine tamamen uygun, okunabilirlik ve yerleşim kuralları eksiksiz şekilde uygulanmış.",
-        "at": "2026-11-30T22:18:23Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "716508f6ef",
       "queued_at": "2026-12-01T00:12:32Z",
       "tries": 0,
@@ -2859,7 +2840,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-11-30T11:03:19Z",
+  "ig_last_at": "2026-12-01T05:01:27Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3119,6 +3100,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "82df12c650",
+      "at": "2026-12-01T05:01:37Z",
+      "permalink": "",
+      "story": true,
+      "format": "post"
     }
   ],
   "guide_tried": {
