@@ -1,0 +1,129 @@
+{
+  "id": "edc97e5cd3",
+  "created_at": "2026-12-01T21:02:28Z",
+  "title": "Amazon Ergo: Yazılım geliştirme odaklı yeni yapay zeka modeli duyuruldu",
+  "summary": "Amazon, yazılım geliştirme ve otonom görevler için tasarladığı 1,1 trilyon parametreli açık ağırlıklı yeni yapay zeka modeli Ergo'yu tanıttı.",
+  "body": "Amazon, yazılım geliştirme ve otonom görevler için optimize edilen yeni yapay zeka modeli Ergo'yu duyurdu. 1,1 trilyon parametre kapasitesine sahip olan model, her bir belirteç (token) için 55 milyar parametreyi aktif hale getiriyor ve 1 milyon belirteçlik geniş bir bağlam penceresi sunuyor. Şirketin açıklamasına göre Ergo, özellikle kodlama odaklı değerlendirme testlerinde öne çıkıyor.\n\n## Yazılım geliştirme ve performans\n\nAmazon'un verdiği bilgilere göre Ergo, DeepSWE ve AutomationBench-AA gibi kodlama ve iş yeri görevleri testlerinde yüksek başarı göstererek Opus 5.5 ve GPT-6 Astra gibi kapalı kaynak kodlu modelleri geride bırakıyor. Model, Amazon'un kendi yazılım mühendisliği benchmark testlerinde bir görevi ortalama 14,3 dakikada ve 1,41 dolar maliyetle tamamlıyor. Şirket, bu performansın Kimi K3.1 Pro modelinden yüzde 50 daha hızlı ve yaklaşık yüzde 10 daha uygun maliyetli olduğunu belirtiyor.\n\n## Kullanım ve lisanslama\n\nErgo modeli, SGLang veya vLLM gibi araçlar aracılığıyla yerel olarak çalıştırılabiliyor. Ayrıca Claude Code, Codex, OpenCode ve Amazon'un kendi aracı olan Kiro üzerinde de destekleniyor. Model, Amazon Bedrock üzerinde 1 milyon girdi belirteci için 1 dolar, 1 milyon çıktı belirteci için ise 3 dolar fiyatlandırma ile sunuluyor.\n\nAmazon'un sağladığı \"Ergo Açık Ağırlıklı Lisans\" ücretsiz ticari kullanıma izin veriyor. Ancak, bu modeli bir hizmet olarak sunan (AI as a Service) ve 12 aylık dönemde 20 milyon doların üzerinde brüt gelir elde eden yapay zeka sağlayıcılarının, Amazon ile özel bir yazılı anlaşma yapması gerekiyor. Şirketlerin kendi ürünleri içerisinde veya dahili kullanımlarında bu kısıtlama uygulanmıyor.\n\n**Neden önemli?** Amazon'un Ergo'yu açık ağırlıklı bir model olarak sunması, özellikle yazılım geliştirme alanında Çinli modellere karşı bir seçenek oluşturmayı hedeflediğini gösteriyor. Model, performans verileriyle sektördeki gelişmiş kapalı modelleri zorlamayı amaçlıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Amazon",
+    "yapay zeka",
+    "yazılım",
+    "Ergo",
+    "bulut bilişim"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Amazon Ergo modeli duyuruldu",
+  "kicker": "Yeni model",
+  "hero_stat": "1,1 trilyon",
+  "hero_stat_label": "toplam parametre sayısı",
+  "visual_style": "studio",
+  "visual_scene": "A series of interconnected, translucent glass pillars of varying heights, arranged in a circular formation. Each pillar glows with a soft, cool blue light, representing layers of a neural network. Fine, golden particles float between the pillars like data streams in a dark, clean studio environment.",
+  "focus_keyword": "Amazon Ergo",
+  "seo_title": "Amazon Ergo: Yazılım geliştirme odaklı yapay zeka modeli",
+  "meta_description": "Amazon, yazılım geliştirme ve otonom görevler için 1,1 trilyon parametreli açık ağırlıklı yapay zeka modeli Ergo'yu tanıttı. İşte modelin özellikleri.",
+  "seo_slug": "amazon-ergo-yazilim-gelistirme-yapay-zeka",
+  "image_alt": "Soyut cam sütunlardan oluşan ve veriyi temsil eden parlayan bir yapay zeka modeli görseli",
+  "cover_text": "Amazon Ergo",
+  "carousel_points": [
+    "Amazon, yazılım geliştirme ve otonom görevler için 1,1 trilyon parametreli Ergo modelini duyurdu.",
+    "Model, popüler kodlama testlerinde üstün performans göstererek bazı kapalı modelleri geride bırakıyor.",
+    "Lisans kurallarına göre, 20 milyon doların üzerinde geliri olan AI sağlayıcılarının Amazon ile anlaşması gerekiyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Amazon Ergo yazılım için devrim vadediyor",
+  "cover_highlight": "Amazon Ergo",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Amazon açık ağırlıklı yeni Ergo yapay zeka modelini duyurdu.",
+  "entities": [
+    "Amazon"
+  ],
+  "topic": "Amazon introduces open-weight Ergo AI model to compete with Chinese models",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/#respond",
+      "published": "2026-12-01T20:34:41Z",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png"
+    }
+  ],
+  "source_keys": [
+    "The Decoder"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2882
+  },
+  "photos": [
+    {
+      "src": "https://swipeline.co/cdn/2026/11/d-22.webp",
+      "credit": "Swipeline",
+      "page": "https://swipeline.co/amazon-decart-kurucu-ekibini-ve-teknolojisini-7-5-milyar-dolara-bunyesine-katiyor/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1600,
+      "archive": true,
+      "file": "edc97e5cd3-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "edc97e5cd3-g0.webp",
+    "credit": "Swipeline",
+    "page": "https://swipeline.co/amazon-decart-kurucu-ekibini-ve-teknolojisini-7-5-milyar-dolara-bunyesine-katiyor/",
+    "src": "https://swipeline.co/cdn/2026/11/d-22.webp",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "amazon-ergo-yazilim-gelistirme-yapay-zeka",
+  "published_at": "2026-12-01T21:02:33Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/amazon-ergo-yazilim-gelistirme-yapay-zeka",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Teknoloji meraklılarının ilgisini çekecek önemli bir gelişme, ancak genel kitleye hitap eden bir ürün olmadığı için hikaye formatında paylaşılması daha doğru.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Amazon'un devasa bir parametre gücüne sahip yeni modeli yazılım dünyası için önemli ancak genel kitle için fazla teknik bir konu."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zeka meraklıları için ilgi çekici ancak genel Instagram kitlesinin kodlama odaklı bir modele etkileşim verme oranı düşük."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Elimizdeki görsel yeterli, ancak yazı ağırlıklı bir içerik olduğu için post yerine hikaye formatına daha uygun."
+      }
+    ],
+    "at": "2026-12-01T21:03:54Z"
+  },
+  "photos_vetted": "2026-12-01T21:03:57Z",
+  "photos_vet_v": 2
+}
