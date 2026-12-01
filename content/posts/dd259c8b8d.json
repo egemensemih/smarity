@@ -1,41 +1,41 @@
 {
   "id": "dd259c8b8d",
   "created_at": "2026-11-30T18:50:08Z",
-  "title": "Anthropic'in kuantum sonrası şifrelemeyi kırmanın yolunu bulduğu bildirildi",
-  "summary": "Claude yapay zeka modelinin geliştiricisi Anthropic, gelecekteki kuantum bilgisayarlara karşı koruma sağlayan bir şifreleme standardını kırmanın yolunu bulduğunu duyurmaya hazırlanıyor.",
-  "body": "Anthropic firmasının, geleceğin kuantum bilgisayarlarına karşı koruma sağlamak amacıyla geliştirilen güçlü bir şifreleme standardını kırmanın bir yolunu keşfettiği bildirildi. The Guardian'ın aktardığına göre, Claude yapay zeka sohbet botunun arkasındaki şirket, ABD Ulusal Standartlar ve Teknoloji Enstitüsü tarafından desteklenen ve yaygın olarak kullanılan ML-KEM şifreleme standardını etkileyen yeni bir algoritma buldu. \n\n## Kuantum şifrelemesi ve yeni algoritma\n\nML-KEM standardı, banka havüleleri, diplomatik yazışmalar ve kişisel mesajlar gibi hassas bilgileri korumak için geliştirilen eski algoritmaları gelecekte kuantum bilgisayarların kırmasına karşı güvenli tutmak amacıyla tasarlanmıştı. Anthropic'in bulduğu algoritmanın çalışması için bir kuantum bilgisayara ihtiyaç duyulması nedeniyle, bu durumun anında bir kaosa yol açması beklenmiyor. Ancak bulgu; bulut sağlayıcıları, sanal özel ağlar (VPN) ve Signal gibi mesajlaşma uygulamalarının verileri güvende tutmak için yeni yollar bulmasını gerektirecek. Cryptographer Nadim Kobeissi, X platformunda yaptığı açıklamada, son derece dikkat çekici bu kriptografik sonucun tamamen Claude modeliyle yapılan komutlar (prompting) sonucunda keşfedilmiş gibi göründüğünü belirtti.\n\n## Yeni yapay zeka modelinde güvenlik ertelemesi\n\nBu gelişmeyle eş zamanlı olarak Anthropic Üst Yöneticisi Dario Amodei, şirketin bir sonraki yapay zeka modelinin geliştirme sürecini en az altı hafta ertelediğini duyurdu. Amodei, yayımladığı blog yazısında, yapay zeka sistemlerinin insan değerlerine uyum sağlamasını ve güvenliğini artırmak amacıyla ön eğitimin kasım ayından ocak ayına ertelendiğini kaydetti. Amodei, rekabetin yoğun olduğu bir sektörde bu gecikmenin çok önemli olduğunu, ancak kararın herhangi bir güvenlik olayından ötürü değil proaktif olarak alındığını vurguladı.\n\n**Neden önemli?** Anthropic'in kuantum güvenli şifreleme standardını kırabilecek bir algoritma bulması ve yapay zeka modellerinin güvenlik standartlarını yükseltmek için eğitimi ertelemesi, hızlı gelişen yapay zeka teknolojilerinin güvenliği konusundaki tartışmaları hızlandırıyor.",
+  "title": "Anthropic şifreleme yöntemlerinde teorik açık tespit etti",
+  "summary": "Yapay zeka şirketi Anthropic, internet güvenliğinde kullanılan şifreleme sistemlerinde teorik açık keşfettiğini ve matematik problemlerini çözmek için yeni bir yöntem geliştirdiğini duyurdu.",
+  "body": "Anadolu Ajansı'nın aktardığına göre yapay zeka şirketi Anthropic, internet güvenliğini sağlayan şifreleme sistemlerinde teorik bir açık keşfettiğini ve bu sistemlerin dayandığı karmaşık matematik problemlerini çözmek için yeni bir yöntem geliştirdiğini duyurdu.\n\n## Kafes tabanlı kriptografi çalışmaları\n\nAnthropic, X platformu üzerinden yaptığı açıklamada, verilerin korunmasında kullanılan kafes tabanlı kriptografiye ilişkin dört bilimsel çalışma yayımladığını bildirdi. Açıklamada, şifreleme sistemlerinin dayandığı karmaşık matematik problemlerinin çözümüne yönelik yeni bir yöntem geliştirilerek bu sistemlerde teorik bir açık tespit edildiği belirtildi.\n\n## Güvenlik önlemleri ve uzmanlarla paylaşım\n\nBulguların henüz kamuoyuna sunulmamış yapay zeka modelleri kullanılarak elde edildiği aktarılan açıklamada, araştırma sonuçlarının yayımlanmadan önce bağımsız kriptografi uzmanları ve ABD hükümetiyle paylaşıldığı kaydedildi. Çalışmanın şifreleme sistemlerini olası siber saldırılara karşı daha dayanıklı hale getirmek amacıyla yürütüldüğü vurgulanırken, bu sonuçların günümüzde kullanılan güvenlik sistemleri üzerinde pratikte herhangi bir etkisi bulunmadığı ifade edildi.\n\n**Neden önemli?** Giderek gelişen yapay zeka modellerinin güvenlik açıklarını keşfetmeye başlaması, mevcut şifreleme yöntemlerinin uzun vadeli güvenliğine ilişkin soru işaretlerini artırıyor.",
   "category": "super-zeka",
   "tags": [
     "Anthropic",
     "Claude",
-    "yapay zeka",
-    "şifreleme",
-    "güvenlik"
+    "siber-güvenlik",
+    "kriptografi",
+    "ABD"
   ],
   "confidence": "yuksek",
   "flags": [],
   "editor_note": "",
-  "short_title": "Anthropic'ten kuantum sonrası şifreleme bulgusu",
-  "kicker": "Kriptografi",
-  "hero_stat": "",
-  "hero_stat_label": "",
+  "short_title": "Anthropic şifrelemede teorik açık buldu",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "4",
+  "hero_stat_label": "bilimsel çalışma",
   "visual_style": "studio",
   "visual_scene": "a dark minimalist studio setting featuring a stack of glowing translucent glass blocks with intricate geometric fracture lines running through the center, soft ethereal light reflecting off the smooth surfaces",
-  "focus_keyword": "Anthropic kuantum şifrelemesi",
-  "seo_title": "Anthropic'in ML-KEM şifrelemesini kırdığı bildirildi",
-  "meta_description": "Anthropic, gelecekteki kuantum bilgisayarlara karşı koruma sağlayan ML-KEM şifreleme standardını kırmanın yolunu bulduğunu duyurmaya hazırlanıyor.",
+  "focus_keyword": "Anthropic şifreleme",
+  "seo_title": "Anthropic şifreleme yöntemlerinde teorik açık tespit etti",
+  "meta_description": "Anthropic, internet güvenliğinde kullanılan şifreleme sistemlerinde teorik açık keşfettiğini ve yeni bir yöntem geliştirdiğini duyurdu.",
   "seo_slug": "anthropic-kuantum-sifrelemesini-kirdi",
-  "image_alt": "Kırık çizgileri olan ışık geçiren cam blokları temsil eden minimalist stüdyo görseli",
+  "image_alt": "Karanlık zemin üzerinde parlayan dijital ağ çizgileriyle birbirine bağlanan şeffaf geometrik cam bloklar",
   "cover_text": "Anthropic",
   "carousel_points": [
-    "Anthropic, geleceğin kuantum bilgisayarlarına karşı koruma sağlayan bir şifreleme standardını kırdığını duyurmaya hazırlanıyor.",
-    "Keşfedilen yeni algoritma, bulut sağlayıcıları ve mesajlaşma uygulamalarının güvenlik yöntemlerini gözden geçirmesini…",
-    "Şirket, yapay zeka modelinin eğitimini güvenlik ve uyum standartlarını artırmak amacıyla en az altı hafta erteledi."
+    "Anthropic, şifreleme sistemlerinde teorik bir açık keşfettiğini duyurdu.",
+    "Matematik problemlerini çözmek için yeni bir yöntem geliştirildi.",
+    "Bulgular, henüz çıkmamış yapay zeka modelleri kullanılarak elde edildi."
   ],
   "appeal": 8,
   "update_note": "",
-  "cover_headline": "Anthropic kuantum şifresini kırdığını duyurabilir",
-  "cover_highlight": "kuantum şifresini kırdığını",
+  "cover_headline": "Anthropic şifrelemede teorik açık buldu",
+  "cover_highlight": "teorik açık",
   "importance": 10,
   "big_brand": true,
   "preview": false,
@@ -56,10 +56,21 @@
       "via_url": null,
       "published": "2026-11-30T18:30:45Z",
       "image": "https://i.guim.co.uk/img/media/3486cb82d2c381d9c49126061ec15341b15336de/21_0_3606_2885/master/3606.jpg?width=700&quality=85&auto=format&fit=max&s=12d5650e3e181c6a49a79c795d2a91fd"
+    },
+    {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-internet-guvenligini-saglayan-sifreleme-yontemlerinde-teorik-acik-tespit-etti/4143528",
+      "title": "Anthropic, internet güvenliğini sağlayan şifreleme yöntemlerinde teorik açık tespit etti",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-01T07:29:57Z",
+      "image": null
     }
   ],
   "source_keys": [
-    "The Guardian Teknoloji"
+    "The Guardian Teknoloji",
+    "Anadolu Ajansı"
   ],
   "rewrites": 0,
   "telegram": {
@@ -120,7 +131,7 @@
   },
   "photos_vetted": "2026-11-30T18:50:21Z",
   "photos_vet_v": 2,
-  "updated_at": "2026-11-30T18:50:15Z",
+  "updated_at": "2026-12-01T07:43:31Z",
   "cover_line_v": 3,
   "coverage": [
     {
@@ -154,6 +165,24 @@
       "kind": "media",
       "image": "https://www.donanimhaber.com/images/images/haber/213593/1200x675anthropic-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti.jpg",
       "at": "2026-12-01T07:10:59Z"
+    },
+    {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-internet-guvenligini-saglayan-sifreleme-yontemlerinde-teorik-acik-tespit-etti/4143528",
+      "title": "Anthropic, internet güvenliğini sağlayan şifreleme yöntemlerinde teorik açık tespit etti",
+      "kind": "media",
+      "image": null,
+      "at": "2026-12-01T07:43:06Z"
+    }
+  ],
+  "refreshed_at": "2026-12-01T07:43:31Z",
+  "updates": [
+    {
+      "at": "2026-12-01T07:43:31Z",
+      "note": "Anthropic, kafes tabanlı kriptografiye ilişkin 4 bilimsel çalışma yayımlayarak şifreleme sistemlerinde teorik açık tespit ettiğini resmi olarak duyurdu.",
+      "sources": [
+        "Anadolu Ajansı"
+      ]
     }
   ]
 }
