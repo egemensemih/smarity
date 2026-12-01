@@ -1,40 +1,41 @@
 {
   "id": "b5abe3a6ea",
   "created_at": "2026-12-01T05:24:41Z",
-  "title": "Google Authenticator iOS güncellemesi çökmelere yol açtı",
-  "summary": "Google Authenticator'ın iOS için çıkardığı 5.2.2 sürümü açılışta çöküyor. Kullanıcıların iki aşamalı doğrulama kodlarına erişimi kesildi.",
-  "body": "Android Authority ve 9to5Google gibi teknoloji kaynaklarının aktardığına göre, **Google Authenticator** uygulamasının iOS için yayınlanan 5.2.2 sürümü cihazlarda açılışta hemen kapanma sorunu yaratıyor. iPhone ve iPad kullanıcılarını etkileyen bu hata yüzünden pek çok kişi iki aşamalı doğrulama (2FA) kodlarına ulaşmakta zorlanıyor.\n\n## Hangi sorunlar yaşanıyor?\n\n30 Kasım 2026 tarihinde kullanıma sunulan sürüm, logo ekranının ardından doğrudan kapanarak kullanıcıların e-posta, bankacılık ve iş hesaplarına giriş yapmasını engelliyor. Android sürümünde herhangi bir sorun rapor edilmezken, çökme sorununun belirli bir iPhone modeline veya iOS sürümüne bağlı olmadığı, farklı cihazlarda görüldüğü belirtiliyor.\n\n## Uzmanlardan uyarılar ve öneriler\n\nHep aynı hatayla karşılaşan kullanıcılar için uzmanların paylaştığı bazı önemli uyarılar bulunuyor:\n\n- Henüz 5.2.2 sürümüne geçmeyenlerin otomatik güncellemeleri geçici olarak kapatması tavsiye ediliyor.\n- Uygulamayı halihazırda güncelleyenlerin ise silmemesi isteniyor; aksi takdirde henüz Google hesabıyla senkronize edilmemiş yerel kodlar kalıcı olarak silinebilir.\n- 9to5Mac'in son aktardığı bilgilere göre Google, sorunu çözmek amacıyla App Store üzerinden 5.2.3 sürümünü kullanıma sundu.\n\n**Neden önemli?** İki aşamalı doğrulama kodlarının yer aldığı uygulamalardaki bu tür erişim kesintileri, kullanıcıların günlük dijital hesaplarına giriş yapamamasına ve güvenlik süreçlerinin aksamasına neden oluyor.",
+  "title": "Google Authenticator iOS çökme sorunu çözüldü",
+  "summary": "Google, iPhone kullanıcılarının iki aşamalı doğrulama kodlarına erişimini engelleyen Google Authenticator çökme sorununu yeni bir güncellemeyle düzeltti.",
+  "body": "Google Authenticator iOS çökme sorunu için yayınlanan yeni App Store güncellemesiyle ortadan kalktı. AppleInsider'ın aktardığına göre, daha önceki 5.2.2 sürümünde yaşanan ve iPhone kullanıcılarının uygulamayı açamamasına yol açan hata, Google'ın yayınladığı yeni yamayla giderildi.\n\n## Güncelleme sorunu nasıl çözüyor?\n\nPazartesi günü kullanıma sunulan 5.2.2 sürümü, uygulamanın açılışta sürekli kapanmasına neden olarak iki aşamalı doğrulama kodlarına ulaşımı engellemişti. Yaşanan aksaklığın ardından Google, aynı günün geç saatlerinde yeni bir güncelleme yayınlayarak hatayı çözüme kavuşturdu. \n\n## Kullanıcılar ne yapmalı?\n\nSorunu yaşayan iPhone kullanıcılarının erişimi yeniden sağlaması için App Store üzerinden uygulamayı güncellemesi gerekiyor. Uzmanlar, daha önce otomatik güncellemeleri kapatmayan veya uygulamayı silmeyen kullanıcıların güncellemeyi yükleyerek kodlarına sorunsuz bir şekilde tekrar ulaşabileceğini belirtiyor.\n\n**Neden önemli?** İki aşamalı doğrulama araçlarındaki erişim kesintileri, kullanıcıların günlük dijital hesaplarına giriş yapmasını engelleyerek güvenlik süreçlerini doğrudan aksatıyor.",
   "category": "teknoloji",
   "tags": [
     "Google",
     "iPhone",
-    "iPad",
-    "iOS"
+    "App Store",
+    "iOS",
+    "Türkiye"
   ],
   "confidence": "yuksek",
   "flags": [],
   "editor_note": "",
-  "short_title": "Google Authenticator iOS sürümü çöktü",
-  "kicker": "Uygulama hatası",
+  "short_title": "Google Authenticator iOS çökme sorunu çözüldü",
+  "kicker": "Güncelleme",
   "hero_stat": "5.2.2",
   "hero_stat_label": "sorunlu sürüm",
   "visual_style": "studio",
   "visual_scene": "a sleek modern smartphone resting on a neutral gray studio surface, with a glowing abstract digital shield icon hovering above the screen, crafted from frosted glass and soft blue light",
-  "focus_keyword": "Google Authenticator",
-  "seo_title": "Google Authenticator iOS güncellemesi çökmelere yol açtı",
-  "meta_description": "Google Authenticator iOS 5.2.2 sürümü açılışta çöküyor. iPhone kullanıcıları için iki aşamalı doğrulama kodlarına erişim sorununun detayları.",
+  "focus_keyword": "Google Authenticator iOS",
+  "seo_title": "Google Authenticator iOS çökme sorunu çözüldü",
+  "meta_description": "Google, iPhone kullanıcılarının iki aşamalı doğrulama kodlarına erişimini engelleyen Google Authenticator çökme sorununu güncellemeyle düzeltti.",
   "seo_slug": "google-authenticator-ios-guncellemesi-coktu",
-  "image_alt": "Google Authenticator uygulamasının iOS çökme sorununu temsil eden akıllı telefon görseli",
+  "image_alt": "Minimalist beyaz zemin üzerinde duran ve ekrandan hafif ışık yayan akıllı telefon görseli",
   "cover_text": "Google Authenticator",
   "carousel_points": [
-    "Google Authenticator 5.2.2 sürümü iOS cihazlarda açılışta çöküyor.",
-    "İki aşamalı doğrulama kodlarına erişemeyen kullanıcılar kilitlendi.",
-    "Uzmanlar uygulamayı silmemeyi ve yeni güncellemeyi beklemeyi öneriyor."
+    "Google Authenticator'ın iOS sürümünde yaşanan çökme sorunu giderildi.",
+    "Pazartesi günü yayınlanan güncelleme ile kullanıcıların kodlara erişimi kesilmişti.",
+    "App Store üzerinden yapılan yeni güncellemeyle uygulama tekrar çalışır hale geldi."
   ],
   "appeal": 7,
   "update_note": "",
-  "cover_headline": "Google Authenticator iOS sürümü açılışta çöküyor",
-  "cover_highlight": "açılışta çöküyor",
+  "cover_headline": "Google Authenticator iOS çökme sorunu çözüldü",
+  "cover_highlight": "çökme sorunu",
   "cover_line_v": 3,
   "importance": 8,
   "big_brand": true,
@@ -87,13 +88,24 @@
       "via_url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/#respond",
       "published": "2026-12-01T02:46:27Z",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/google-authenticator.jpg?quality=82&#038;strip=all&#038;w=1600"
+    },
+    {
+      "name": "AppleInsider",
+      "url": "https://appleinsider.com/articles/26/12/01/google-authenticator-is-working-again-on-ios-27-after-an-app-store-update?utm_source=rss",
+      "title": "Google Authenticator is working again on iOS 27 after an App Store update",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-01T15:02:57Z",
+      "image": "https://media.appleinsider.com/gallery/70083-147724-gabg-xl.jpg"
     }
   ],
   "source_keys": [
     "Android Authority",
     "9to5Google",
     "ShiftDelete.Net",
-    "9to5Mac"
+    "9to5Mac",
+    "AppleInsider"
   ],
   "rewrites": 0,
   "telegram": {
@@ -175,7 +187,7 @@
     "at": "2026-12-01T05:35:18Z",
     "permalink": ""
   },
-  "updated_at": "2026-12-01T05:24:45Z",
+  "updated_at": "2026-12-01T15:20:15Z",
   "coverage": [
     {
       "name": "Digital Trends",
@@ -184,6 +196,24 @@
       "kind": "media",
       "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-authenticator.jpg?resize=440%2C292&ssl=1",
       "at": "2026-12-01T13:30:09Z"
+    },
+    {
+      "name": "AppleInsider",
+      "url": "https://appleinsider.com/articles/26/12/01/google-authenticator-is-working-again-on-ios-27-after-an-app-store-update?utm_source=rss",
+      "title": "Google Authenticator is working again on iOS 27 after an App Store update",
+      "kind": "media",
+      "image": "https://media.appleinsider.com/gallery/70083-147724-gabg-xl.jpg",
+      "at": "2026-12-01T15:19:42Z"
+    }
+  ],
+  "refreshed_at": "2026-12-01T15:20:15Z",
+  "updates": [
+    {
+      "at": "2026-12-01T15:20:15Z",
+      "note": "Google, iOS'ta yaşanan Google Authenticator çökme sorununu yayınladığı yeni App Store güncellemesiyle düzeltti.",
+      "sources": [
+        "AppleInsider"
+      ]
     }
   ]
 }
