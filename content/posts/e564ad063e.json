@@ -1,0 +1,108 @@
+{
+  "id": "e564ad063e",
+  "created_at": "2026-12-02T19:49:07Z",
+  "title": "TZRat Android zararlısı sahte düşük pil uyarısıyla finansal bilgileri çalıyor",
+  "summary": "ESET'in keşfettiği TZRat adlı yeni bir Android zararlısı, sahte düşük pil ve güncelleme ekranlarının arkasına gizlenerek finansal verileri hedef alıyor.",
+  "body": "TZRat Android zararlısı, kullanıcıların finansal bilgilerini ele geçirmek amacıyla geliştirilen yeni bir tehdit olarak ortaya çıktı. ESET araştırmacılarının 29 Eylül'de keşfettiği bu zararlı yazılım, ekran etkinliklerini gizlemek için sahte boş ekranlar, sistem güncellemeleri veya düşük pil uyarıları kullanıyor. Telefonun kilit ekranı şifrelerini çalabilen ve cihazı uzaktan açabilen yazılım, aynı zamanda kendi kendine izin verebiliyor.\n\n## 100'den fazla komut çalıştırabiliyor\nESET'in aktardığına göre TZRat, telefon kamerasından fotoğraf çekmek, mikrofonla ses kaydetmek, ekran faaliyetlerini yakalamak ve konum takip etmek dahil olmak üzere yüzden fazla komut yürütebiliyor. Android Debug Bridge adı verilen geliştirici aracını kötüye kullanan zararlı, cihazlara kurulduktan sonra Erişilebilirlik Hizmetleri'nin etkinleştirilmesini istiyor ve Chrome tarayıcısı kılığına girebiliyor. Kurulum tamamlandığında ise İngilizce dilinde bir Romanya kripto para satın alma web sitesi gösteriyor.\n\n## Nasıl bulaşıyor ve kimler hedefte?\nZararlı yazılım hiçbir zaman resmi uygulama mağazası olan Google Play üzerinde yer almadı. Araştırmacılar dağıtım yöntemini tam olarak belirleyemese de, uygulamanın üçüncü taraf uygulama mağazaları, APK siteleri ve oltalama girişimleri yoluyla bulaştığını gözlemledi. Yazılımın kodlarında ve yönetim panelinde Çince karakterlerin bulunması nedeniyle saldırının arkasında Çince konuşan bir tehdit aktörünün olabileceği düşünülüyor. Şu ana kadar Romanya ve Birleşik Arap Emirlikleri'ndeki cihazlarda tespit edilen zararlıya karşı uzmanlar resmi uygulama mağazası korumalarının açık tutulmasını ve şüpheli ekran uyarılarına dikkat edilmesini öneriyor.\n\n**Neden önemli?** TZRat, kendi izinlerini verebilmesi, kilit şifrelerini ele geçirmesi ve kendisini kaldırma girişimlerini engellemesi nedeniyle Android kullanıcıları için yeni ve gelişmiş bir tehdit seviyesini temsil ediyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Android",
+    "ESET",
+    "Google Play",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "TZRat Android zararlısı finansal verileri hedef alıyor",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "100",
+  "hero_stat_label": "çalıştırabildiği komut sayısı",
+  "visual_style": "studio",
+  "visual_scene": "a sleek dark smartphone casting a soft red warning glow against a minimal concrete backdrop, with geometric translucent glass prisms floating nearby to represent hidden digital threats",
+  "focus_keyword": "TZRat Android zararlısı",
+  "seo_title": "TZRat Android zararlısı sahte pil uyarısıyla veri çalıyor",
+  "meta_description": "ESET tarafından keşfedilen TZRat Android zararlısı, sahte düşük pil uyarıları ve güncellemeler arkasına gizlenerek finansal bilgileri hedef alıyor.",
+  "seo_slug": "tzrat-android-zararlisi-finansal-verileri-caliyor",
+  "image_alt": "Karanlık arka planda hafif kırmızı uyarı ışığı yayan akıllı telefon ve cam prizmalar",
+  "cover_text": "TZRat zararlısı",
+  "carousel_points": [
+    "TZRat adlı yeni Android zararlısı finansal verileri hedef alıyor.",
+    "Faaliyetlerini gizlemek için sahte düşük pil ve güncelleme ekranları kullanıyor.",
+    "Google Play'de yer almayan zararlı, üçüncü taraf siteler ve APK'lar aracılığıyla yayılıyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "TZRat zararlısı sahte pil uyarısıyla veri çalıyor",
+  "cover_highlight": "sahte pil uyarısıyla",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Yeni Android zararlısı finansal verileri hedef alıyor.",
+  "entities": [
+    "Android"
+  ],
+  "topic": "New TZRat Android malware uses fake low-battery warnings",
+  "sources": [
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/tzrat-android-malware-3742285/",
+      "title": "New Android malware uses fake low-battery warnings to steal financial data",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://www.androidauthority.com/tzrat-android-malware-3742285/#respond",
+      "published": "2026-12-02T19:23:00Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "Android Authority"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2938
+  },
+  "photos": [
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2025/11/android-malware.jpg",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/tzrat-android-malware-3742285/",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 19.9,
+      "src_w": 1280,
+      "file": "e564ad063e-g0.webp",
+      "w": 1280,
+      "h": 720
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "e564ad063e-g0.webp",
+    "credit": "Android Authority",
+    "page": "https://www.androidauthority.com/tzrat-android-malware-3742285/",
+    "src": "https://www.androidauthority.com/wp-content/uploads/2025/11/android-malware.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "tzrat-android-zararlisi-finansal-verileri-caliyor",
+  "published_at": "2026-12-02T19:49:14Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/tzrat-android-zararlisi-finansal-verileri-caliyor",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-02T19:49:16Z"
+  },
+  "photos_vetted": "2026-12-02T19:49:20Z",
+  "photos_vet_v": 2
+}
