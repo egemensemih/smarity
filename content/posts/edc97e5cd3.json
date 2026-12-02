@@ -1,35 +1,36 @@
 {
   "id": "edc97e5cd3",
   "created_at": "2026-12-01T21:02:28Z",
-  "title": "Amazon Ergo herkesin kullanımına açıldı",
-  "summary": "Amazon, yazılım geliştirme odaklı yapay zeka modeli Ergo'yu tamamen açık ağırlıklı olarak herkesin erişimine sundu.",
-  "body": "Amazon, yazılım geliştirme ve otonom görevler için tasarlanan yapay zeka modeli **Amazon Ergo**'yu açık ağırlıklı olarak yayınladı. ShiftDelete.Net'in aktardığına göre, daha önce duyurulan model artık ücretsiz olarak indirilebiliyor, kullanıcıların kendi donanımlarında çalıştırılabiliyor ve ticari ürünlerde kullanılabiliyor.\n\n## Ergo nasıl kullanılacak?\n\nÖnceki açıklamalara göre 1,1 trilyon parametre kapasitesine sahip olan ve her bir belirteç için 55 milyar parametreyi aktif hale getiren Ergo, 1 milyon belirteçlik geniş bir bağlam penceresi sunuyor. Model, SGLang veya vLLM gibi araçlar aracılığıyla yerel olarak çalıştırılabiliyor. Ayrıca Claude Code, Codex, OpenCode ve Amazon'un kendi aracı olan Kiro üzerinde de destekleniyor.\n\n## Lisans ve maliyet detayları\n\nAmazon'un sağladığı açık ağırlıklı lisans, ücretsiz ticari kullanıma izin veriyor. Ancak bu modeli bir hizmet olarak sunan ve 12 aylık dönemde 20 milyon doların üzerinde brüt gelir elde eden yapay zeka sağlayıcılarının Amazon ile özel bir yazılı anlaşma yapması gerekiyor. Şirketlerin kendi ürünleri içerisindeki veya dahili kullanımlarında bu kısıtlama uygulanmıyor. Öte yandan model, Amazon Bedrock üzerinde 1 milyon girdi belirteci için 1 dolar, 1 milyon çıktı belirteci için ise 3 dolar fiyatlandırma ile sunulmaya devam ediyor.\n\n**Neden önemli?** Amazon'un Ergo'yu herkesin kullanımına açması, geliştiricilerin güçlü bir yapay zeka modelini kendi altyapılarında özgürce çalıştırabilmesini sağlıyor.",
+  "title": "Amazon Ergo herkesin kullanımına açıldı: 1,1 trilyon parametreli yapay zeka",
+  "summary": "Amazon, yazılım geliştirme ve karmaşık görevler için geliştirdiği 1,1 trilyon parametreli yapay zeka modeli Ergo'yu tamamen açık ağırlıklı olarak erişime sundu.",
+  "body": "DonanımHaber'in aktardığına göre Amazon, yazılım geliştirme, otonom görevler ve kurumsal otomasyon için tasarlanan yapay zeka modeli **Amazon Ergo**'yu tamamen açık ağırlıklı olarak herkesin kullanımına açtı. Daha önce duyurulan model artık ücretsiz olarak indirilebiliyor, geliştiriciler tarafından kendi altyapılarında çalıştırılabiliyor ve ticari ürünlere entegre edilebiliyor.\n\n## Ergo'nun teknik özellikleri\n\nAmazon tarafından geliştirilen Ergo, Mixture of Experts mimarisini kullanıyor. Toplam 1,1 trilyon parametreye sahip olan sistem, her token işleme adımında bu parametrelerin yalnızca 55 milyarını etkinleştirerek düşük hesaplama maliyeti hedefliyor. Modelin sunduğu başlıca teknik kapasiteler şu şekilde:\n\n- Bağlam penceresi: 1 milyon token\n- Çıktı desteği: En fazla 128 bin token\n- Standart fiyatlandırma: 1 milyon giriş token'ı için 1 dolar, 1 milyon çıkış token'ı için 3 dolar\n\nGeliştiriciler modeli Hugging Face üzerinden indirebiliyor ve SGLang veya vLLM kullanarak çalıştırabiliyor. Model ayrıca Claude Code, Codex, OpenCode ve Kiro gibi araçlarla da uyumlu şekilde çalışıyor.\n\n## Lisans detayları ve maliyetler\n\nAmazon Ergo Open-Weights License kapsamında yayımlanan model, kabul edilebilir kullanım politikasına uyulması şartıyla ticari amaçlarla kullanılabiliyor, yeniden dağıtılabiliyor ve üzerinde ince ayar yapılabiliyor. Bununla birlikte, modeli bir hizmet olarak sunan ve 12 aylık dönemde 20 milyon doların üzerinde brüt gelir elde eden yapay zeka sağlayıcılarının Amazon ile özel bir yazılı anlaşma yapması gerekiyor. Şirketlerin kendi ürünleri içerisindeki veya dahili kullanımlarında bu kısıtlama uygulanmıyor. Ayrıca model, Amazon Bedrock üzerinden de erişilebilir durumda.\n\n**Neden önemli?** Amazon'un Ergo'yu herkesin kullanımına açması, yazılım geliştiricilerin güçlü bir yapay zeka modelini kendi altyapılarında özgürce çalıştırabilmesini ve ticari projelerinde maliyet avantajıyla kullanabilmesini sağlıyor.",
   "category": "super-zeka",
   "tags": [
     "Amazon",
-    "Amazon Ergo",
+    "Ergo",
     "yapay zeka",
-    "yazılım"
+    "Hugging Face",
+    "Amazon Bedrock"
   ],
   "confidence": "yuksek",
   "flags": [],
-  "editor_note": "",
-  "short_title": "Amazon Ergo modelini herkese açtı",
+  "editor_note": "DonanımHaber ve önceki haber kaynakları birleştirilerek güncellendi.",
+  "short_title": "Amazon Ergo herkesin kullanımına açıldı",
   "kicker": "Yapay zeka",
   "hero_stat": "1,1 trilyon",
-  "hero_stat_label": "parametre kapasitesi",
+  "hero_stat_label": "parametre sayısı",
   "visual_style": "studio",
   "visual_scene": "A series of interconnected, translucent glass pillars of varying heights, arranged in a circular formation. Each pillar glows with a soft, cool blue light, representing layers of a neural network. Fine, golden particles float between the pillars like data streams in a dark, clean studio environment.",
   "focus_keyword": "Amazon Ergo",
-  "seo_title": "Amazon Ergo açık ağırlıklı olarak herkese açıldı",
-  "meta_description": "Amazon, yazılım geliştirme odaklı yapay zeka modeli Ergo'yu açık ağırlıklı olarak herkesin kullanımına sundu. Detaylar haberimizde.",
+  "seo_title": "Amazon Ergo herkesin kullanımına açıldı",
+  "meta_description": "Amazon, 1,1 trilyon parametreli yapay zeka modeli Amazon Ergo'yu açık ağırlıklı olarak herkesin kullanımına sundu.",
   "seo_slug": "amazon-ergo-yazilim-gelistirme-yapay-zeka",
-  "image_alt": "Koyu zemin üzerinde dikey ışıkla aydınlatılan yarı saydam cam monolit",
+  "image_alt": "Işıldayan cam küplerle temsil edilen 1,1 trilyon parametreli Amazon Ergo yapay zeka modeli görseli",
   "cover_text": "Amazon Ergo",
   "carousel_points": [
-    "Amazon, yazılım geliştirme odaklı yapay zeka modeli Ergo'yu açık ağırlıklı olarak yayınladı.",
-    "Model ücretsiz indirilebiliyor, kendi donanımınızda çalıştırılabiliyor ve ticari ürünlerde kullanılabiliyor.",
-    "Belirli bir gelir sınırını aşan hizmet sağlayıcılar hariç ticari kullanım ücretsiz sunuluyor."
+    "Amazon, 1,1 trilyon parametreli yapay zeka modeli Ergo'yu açık ağırlıklı olarak erişime sundu.",
+    "Model, 1 milyon token bağlam penceresi ve yazılım geliştirme odaklı altyapı sunuyor.",
+    "Geliştiriciler modeli ücretsiz indirip kendi altyapılarında çalıştırabiliyor."
   ],
   "appeal": 8,
   "update_note": "",
@@ -65,11 +66,22 @@
       "via_url": null,
       "published": "2026-12-01T21:50:50Z",
       "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/amazon-ergo-kapak-0212.jpg"
+    },
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/amazon-ergo-chatgpt-ve-claude-a-acik-agirlikli-rakip--213651",
+      "title": "Amazon, Ergo ile büyük oynadı: ChatGPT ve Claude'a açık ağırlıklı rakip",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-02T15:34:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/213651/1200x675amazon-ergo-chatgpt-ve-claude-a-acik-agirlikli-rakip.jpg"
     }
   ],
   "source_keys": [
     "The Decoder",
-    "ShiftDelete.Net"
+    "ShiftDelete.Net",
+    "DonanımHaber"
   ],
   "rewrites": 0,
   "telegram": {
@@ -184,16 +196,31 @@
       "kind": "media",
       "image": "https://cdn.webrazzi.com/uploads/2026/12/amazon-trainium-ergo-343.png",
       "at": "2026-12-02T09:14:44Z"
+    },
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/amazon-ergo-chatgpt-ve-claude-a-acik-agirlikli-rakip--213651",
+      "title": "Amazon, Ergo ile büyük oynadı: ChatGPT ve Claude'a açık ağırlıklı rakip",
+      "kind": "media",
+      "image": "https://www.donanimhaber.com/images/images/haber/213651/1200x675amazon-ergo-chatgpt-ve-claude-a-acik-agirlikli-rakip.jpg",
+      "at": "2026-12-02T15:36:00Z"
     }
   ],
-  "updated_at": "2026-12-01T22:03:50Z",
-  "refreshed_at": "2026-12-01T22:03:50Z",
+  "updated_at": "2026-12-02T15:36:30Z",
+  "refreshed_at": "2026-12-02T15:36:30Z",
   "updates": [
     {
       "at": "2026-12-01T22:03:50Z",
       "note": "Amazon, Ergo modelini açık ağırlıklı olarak herkesin kullanımına sunduğunu duyurdu.",
       "sources": [
         "ShiftDelete.Net"
+      ]
+    },
+    {
+      "at": "2026-12-02T15:36:30Z",
+      "note": "Amazon Ergo modelinin tamamen açık ağırlıklı olarak herkesin kullanımına açıldığı detayları eklendi.",
+      "sources": [
+        "DonanımHaber"
       ]
     }
   ]
