@@ -1,0 +1,153 @@
+{
+  "id": "d47484737a",
+  "created_at": "2026-12-02T11:31:46Z",
+  "title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı",
+  "summary": "TÜBİTAK BİLGEM tarafından Türkçeyi merkeze alarak geliştirilen yerli yapay zeka modeli BİLGE, 11 Aralık 2026'da kullanıma açılıyor.",
+  "body": "DonanımHaber'in aktardığına göre, **TÜBİTAK** BİLGEM tarafından Türkçenin kültürel yapısı merkeze alınarak geliştirilen **BİLGE** yapay zeka modeli 11 Aralık 2026 Cuma günü saat 12.00'de genel kullanıma açılacak. Model, internet sitelerinden sunulan sohbet pencereleri yerine doğrudan bilgisayarlara ve yerel sunuculara indirilerek çalıştırılacak bir altyapıyla geliyor.\n\n## Beş farklı model ve yerel kullanım avantajı\n\nTÜBİTAK BİLGEM, farklı ihtiyaçlara yanıt verebilmek amacıyla BİLGE ailesi altında beş farklı model geliştirdi. Geliştiriciler ve kurumlar, bu modelleri bilge.gov.tr adresi üzerinden lisans şartlarını kabul ederek indirebilecek. İndirme işlemi sırasında herhangi bir kurum bilgisi verme zorunluluğu bulunmuyor.\n\nSistemin yerel sistemlere kurulabilmesi, veri gizliliği açısından büyük bir avantaj sunuyor. Kullanıcıların modele aktardığı tüm belgeler, komutlar ve veriler TÜBİTAK'a gönderilmiyor. Ayrıca kurum, modelin ürettiği yanıtlara da erişemiyor. Bu sayede kamu kurumları, hastaneler ve bankalar hassas verilerini kendi sistemleri dışına çıkarmadan güvenle yapay zeka uygulamaları geliştirebiliyor.\n\n## Türkçeye odaklanan altyapı ve yetenekler\n\nModelin geliştirilmesi sürecinde yaklaşık 1 trilyon Türkçe kelimeden oluşan devasa bir ham veri havuzu oluşturuldu. Bu havuz kitaplar, gazeteler, resmi belgeler ve internet kaynaklarıyla beslendi. Öne çıkan özelliklerden biri olan Embedding modeli, belgeleri yalnızca kelime bazlı değil anlam bakımından da eşleştirebiliyor.\n\nBenchmark testlerinde ise BİLGE modelleri benzer ölçekteki bazı rakiplerini geride bırakmayı başardı. Örneğin BİLGE 9B modeli gemma-2-9b, Qwen3-8B-Base ve glm-4-9b-hf gibi rakiplerini geçerken, en kapsamlı model olan BİLGE 27B ise gemma-3-27b-it'den daha iyi sonuçlar ortaya koydu. Kültürel çeviri testlerinde ise İngilizce \"Rice Pudding\" ifadesini \"Sütlaç\" olarak çevirebilen model, 100 üzerinden yaklaşık 44 puan aldı.\n\n**Neden önemli?** BİLGE, Türkiye'deki kurumların ve yazılımcıların dışa bağımlı kalmadan, kendi verilerini koruyarak Türkçe odaklı yapay zeka çözümleri geliştirmesini sağlayacak yerli bir altyapı sunuyor.",
+  "category": "super-zeka",
+  "tags": [
+    "TÜBİTAK",
+    "BİLGE",
+    "yapay zeka",
+    "Türkiye",
+    "yazılım"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE çıkıyor",
+  "kicker": "Yerli yapay zeka",
+  "hero_stat": "11 Aralık",
+  "hero_stat_label": "kullanıma açılış tarihi",
+  "visual_style": "studio",
+  "visual_scene": "a neat stack of dark slate-gray ceramic blocks resting on a light oak surface, the top block emitting a soft, warm indigo glow from its precise geometric grooves, representing data models and processing infrastructure",
+  "focus_keyword": "BİLGE yapay zeka",
+  "seo_title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE çıkış tarihi",
+  "meta_description": "TÜBİTAK BİLGEM'in geliştirdiği yerli Türkçe yapay zeka modeli BİLGE'nin çıkış tarihi açıklandı. Modeller 11 Aralık 2026'da erişime açılacak.",
+  "seo_slug": "tubitak-yerli-yapay-zeka-modeli-bilge-cikis-tarihi",
+  "image_alt": "Koyu renkli seramik bloklar ve üzerindeki ışık yansımasıyla BİLGE yapay zeka modelini temsil eden stüdyo ortamı görseli",
+  "cover_text": "BİLGE",
+  "carousel_points": [
+    "TÜBİTAK BİLGEM tarafından geliştirilen BİLGE, 11 Aralık 2026'da kullanıma açılacak.",
+    "Farklı ihtiyaçlar için beş ayrı model sunan yapı, yerel bilgisayarlara ve sunuculara kurulabilecek.",
+    "Yaklaşık 1 trilyon Türkçe kelimelik veriyle eğitilen model, kurumlara veri gizliliği avantajı sağlayacak."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "BİLGE yapay zeka 11 Aralık'ta açılıyor",
+  "cover_highlight": "11 Aralık",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "6dfb678a94",
+  "triage_reason": "asıl gelişme, ön izleme haberinin yerini alır: BİLGE modelinin çıkış tarihi haberi daha önce yayınlandı.",
+  "entities": [
+    "TÜBİTAK",
+    "BİLGE"
+  ],
+  "topic": "tubitak bilge ai model release date",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+      "title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-02T11:28:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/213674/1200x675tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2908
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261202142651&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213674/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi213674_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 62.9,
+      "src_w": 720,
+      "file": "d47484737a-g0.webp",
+      "w": 720,
+      "h": 400
+    },
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261202142651&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213674/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi213674_1.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 58.6,
+      "src_w": 720,
+      "file": "d47484737a-g1.webp",
+      "w": 720,
+      "h": 359
+    },
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261202142651&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213674/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi213674_2.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 60.3,
+      "src_w": 720,
+      "file": "d47484737a-g2.webp",
+      "w": 720,
+      "h": 522
+    },
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261202142651&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213674/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi213674_4.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 58.7,
+      "src_w": 720,
+      "file": "d47484737a-g3.webp",
+      "w": 720,
+      "h": 512
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "super-zeka-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "tubitak-yerli-yapay-zeka-modeli-bilge-cikis-tarihi",
+  "published_at": "2026-12-02T11:32:00Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/tubitak-yerli-yapay-zeka-modeli-bilge-cikis-tarihi",
+  "old_paths": [
+    "super-zeka/2026/12/bilge-yapay-zeka-11-aralikta-aciliyor",
+    "haber/bilge-yapay-zeka-11-aralikta-aciliyor"
+  ],
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-02T11:32:02Z"
+  },
+  "photos_vetted": "2026-12-02T11:32:08Z",
+  "photos_vet_v": 2
+}
