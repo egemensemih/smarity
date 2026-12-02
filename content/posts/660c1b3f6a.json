@@ -1,0 +1,110 @@
+{
+  "id": "660c1b3f6a",
+  "created_at": "2026-12-02T17:37:48Z",
+  "title": "Patientdesk.ai, yeni Türkçe ses modelleri Alania ve Duyu'yu duyurdu",
+  "summary": "Türk girişimcilerin kurduğu Y Combinator destekli Patientdesk.ai, yazıyı sese dönüştüren Alania ile konuşmayı yazıya döken Duyu modellerini kullanıma açtı.",
+  "body": "Türk girişimcilerin kurduğu Y Combinator destekli Patientdesk.ai, kendi geliştirdiği iki yeni **Türkçe ses modeli** olan Alania ve Duyu'yu kullanıma sundu. Egirisim'in aktardığına göre şirket, ABD'de kliniklerin telefonlarını yanıtlayan sesli asistanını geliştirirken edindiği deneyimi Türkçeye taşıdı ve modellerini özellikle Türkçenin eklemeli yapısı ile telefon hattındaki düşük ses kalitesi gibi zorluklara karşı eğitti. İki model de tek bir hesap ve API anahtarıyla erişilebilirken, lansman kapsamında bir ay boyunca ücretsiz olarak test edilebiliyor.\n\n## Duyu ve Alania neler sunuyor?\n\nKonuşmayı yazıya döken Duyu, açık Türkçe okuma testi FLEURS'ta yüzde 4,71 kelime hata oranına ulaşarak OpenAI'ın Whisper large-v3 modelini geride bıraktı. Şirketin telefon kalitesindeki konuşmalardan oluşan kendi test setinde ise Duyu yüzde 9,87 hata oranı elde ederken, ElevenLabs'in Scribe v2 modeli aynı sette yüzde 10,4 oranında kaldı. Duyu, canlı konuşmaları gerçek zamanlı olarak yazıya dökebiliyor. Yazıyı sese dönüştüren Alania ise metni akış hâlinde üreterek telefon görüşmeleri ve sesli asistanlar gibi gecikmenin kritik olduğu alanlarda kullanılabiliyor. Modeller, yaygın kullanılan OpenAI API biçimiyle uyumlu çalışıyor.\n\n## Açık kaynak Antalia-1 ve erişim\n\nPatientdesk.ai, ürünlerinin yanı sıra araştırma topluluğu için Antalia-1 adlı açık kaynaklı deneysel bir Türkçe metinden sese modelini de yayımladı. Tek bir sesle eğitilen modelin ağırlıkları, kodu, teknik raporu ve 5 saatlik ses veri seti Hugging Face üzerinden erişime açıldı. Geliştiriciler, Alania ve Duyu modellerini şirketin internet sitesi üzerinden tarayıcıda deneyebiliyor ve API anahtarı alabiliyor. Türkiye fiyatlandırması ve abonelik ücretleri hakkında ise haberde henüz bir detay yer almıyor.\n\n**Neden önemli?** Yapay zekâ alanındaki ses teknolojileri genellikle İngilizce ağırlıklı verilerle eğitildiği için Türkçe özel isimler ve ekler gibi konularda zorlanıyordu. Patientdesk.ai'ın geliştirdiği yerel modeller, Türkçe odaklı yapısıyla bu alandaki önemli bir eksikliği gidermeyi hedefliyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Patientdesk.ai",
+    "Y Combinator",
+    "OpenAI",
+    "ElevenLabs",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Patientdesk.ai, Türkçe ses modellerini çıkardı",
+  "kicker": "Yapay zekâ",
+  "hero_stat": "3,8 milyon $",
+  "hero_stat_label": "toplam yatırım",
+  "visual_style": "studio",
+  "visual_scene": "a clean ceramic sound wave sculpture standing on a smooth grey surface, minimalist studio lighting casting soft shadows",
+  "focus_keyword": "Türkçe ses modelleri",
+  "seo_title": "Patientdesk.ai, Alania ve Duyu ses modellerini çıkardı",
+  "meta_description": "Y Combinator destekli Patientdesk.ai, yazıyı sese dönüştüren Alania ve konuşmayı yazıya döken Duyu Türkçe ses modellerini kullanıma açtı.",
+  "seo_slug": "patientdesk-ai-turkce-ses-modelleri-alania-duyu",
+  "image_alt": "Seramik dalga formunu temsil eden minimal stüdyo görseli",
+  "cover_text": "Alania ve Duyu",
+  "carousel_points": [
+    "Patientdesk.ai, Alania ve Duyu adlı iki Türkçe ses modelini kullanıma açtı.",
+    "Duyu modeli, testlerde Whisper ve ElevenLabs'i geride bırakmayı başardı.",
+    "Modeller OpenAI API formatıyla uyumlu olup bir ay boyunca ücretsiz denenebiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Patientdesk.ai Türkçe ses modellerini açtı",
+  "cover_highlight": "Türkçe ses modellerini",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": false,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Y Combinator destekli girişimden Türkçe yapay zeka ses modelleri.",
+  "entities": [
+    "Patientdesk.ai"
+  ],
+  "topic": "Patientdesk.ai releases Turkish voice models Alania and Duyu",
+  "sources": [
+    {
+      "name": "Egirisim",
+      "url": "https://egirisim.com/2026/12/02/y-combinator-destekli-patientdesk-ai-turkce-ses-modelleri-alania-ve-duyuyu-kullanima-acti/",
+      "title": "Y Combinator destekli Patientdesk.ai, Türkçe ses modelleri Alania ve Duyu’yu kullanıma açtı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-02T16:53:54Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "Egirisim"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 2930
+  },
+  "photos": [
+    {
+      "src": "https://swipeline.co/cdn/2026/10/p-22.webp",
+      "credit": "Swipeline",
+      "page": "https://swipeline.co/turk-kuruculara-sahip-patientdesk-ai-sifirdan-egittigi-ses-modelini-tanitti-alania-2/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1600,
+      "archive": true,
+      "file": "660c1b3f6a-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "660c1b3f6a-g0.webp",
+    "credit": "Swipeline",
+    "page": "https://swipeline.co/turk-kuruculara-sahip-patientdesk-ai-sifirdan-egittigi-ses-modelini-tanitti-alania-2/",
+    "src": "https://swipeline.co/cdn/2026/10/p-22.webp",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "patientdesk-ai-turkce-ses-modelleri-alania-duyu-2",
+  "published_at": "2026-12-02T17:38:01Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/patientdesk-ai-turkce-ses-modelleri-alania-duyu-2",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-02T17:38:03Z"
+  },
+  "photos_vetted": "2026-12-02T17:38:07Z",
+  "photos_vet_v": 2
+}
