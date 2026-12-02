@@ -883,20 +883,18 @@
       "updates": 3,
       "updated": 3,
       "instagram": 4,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-02T09:48:53Z",
+  "last_build": "2026-12-02T09:55:05Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/volvo-ex60-turkiye-fiyati-aciklandi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2560,29 +2558,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "3c7fa79101",
-      "queued_at": "2026-12-02T09:43:42Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Günlük post bütçesi dolduğu ve bugün zaten bir otomobil haberi paylaşıldığı için bu önemli Volvo modeli story olarak servis ediliyor.",
-      "mid": 2903,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tipografi ve güvenli alanlar marka standartlarına tamamen uygun, sorunsuz bir şekilde paylaşılabilir.",
-        "at": "2026-12-02T09:48:52Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-26": [
@@ -2810,7 +2786,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-02T08:51:11Z",
+  "ig_last_at": "2026-12-02T09:50:18Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3133,6 +3109,13 @@
       "permalink": "",
       "story": true,
       "format": "post"
+    },
+    {
+      "id": "3c7fa79101",
+      "at": "2026-12-02T09:50:18Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
