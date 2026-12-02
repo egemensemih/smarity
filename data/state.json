@@ -882,14 +882,14 @@
       "auto": 12,
       "updates": 3,
       "updated": 3,
-      "instagram": 3,
-      "instagram_story": 3,
+      "instagram": 4,
+      "instagram_story": 4,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-02T08:49:29Z",
+  "last_build": "2026-12-02T08:56:03Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [
@@ -937,9 +937,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/bilge-yapay-zeka-11-aralikta-aciliyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2603,29 +2601,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "6dfb678a94",
-      "queued_at": "2026-12-02T08:44:38Z",
-      "tries": 0,
-      "format": "post",
-      "note": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE'nin halka açılması ulusal öneme sahip ve geniş kitlelerin ilgisini çekecek güçlü bir post konusudur.",
-      "mid": 2899,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller markanın tasarım diline tamamen uygun, okunabilirliği yüksek ve güvenle paylaşılabilir.",
-        "at": "2026-12-02T08:49:29Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-26": [
@@ -2847,7 +2823,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-02T07:33:34Z",
+  "ig_last_at": "2026-12-02T08:51:11Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3160,6 +3136,13 @@
     {
       "id": "b14f757dbd",
       "at": "2026-12-02T07:33:39Z",
+      "permalink": "",
+      "story": true,
+      "format": "post"
+    },
+    {
+      "id": "6dfb678a94",
+      "at": "2026-12-02T08:51:16Z",
       "permalink": "",
       "story": true,
       "format": "post"
