@@ -85,9 +85,12 @@
     "message_id": 2963
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "7c2e765dc1-g0.webp",
+    "credit": "GSMArena",
+    "page": "https://www.gsmarena.com/samsung_sets_the_date_for_its_next_big_tv_reveal_the_first_looks_starts_two_days_before_ces-news-75754.php",
+    "src": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-the-first-look-2027-invitation/-952x498w6/gsmarena_000.jpg",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -122,7 +125,7 @@
     ],
     "at": "2026-12-03T09:48:44Z"
   },
-  "photos_filled": "2026-12-03T13:53:26Z",
+  "photos_filled": "2026-12-03T15:54:04Z",
   "photos_tried": "2026-12-03T09:49:16Z",
   "photos_vetted": "2026-12-03T11:00:55Z",
   "photos_vet_v": 2,
@@ -136,5 +139,22 @@
       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-the-first-look-2027-invitation/-184x111/gsmarena_000.jpg",
       "at": "2026-12-03T13:59:59Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-the-first-look-2027-invitation/-952x498w6/gsmarena_000.jpg",
+      "credit": "GSMArena",
+      "page": "https://www.gsmarena.com/samsung_sets_the_date_for_its_next_big_tv_reveal_the_first_looks_starts_two_days_before_ces-news-75754.php",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 39.2,
+      "src_w": 952,
+      "file": "7c2e765dc1-g0.webp",
+      "w": 952,
+      "h": 498
+    }
+  ],
+  "photos_v": 2
 }
