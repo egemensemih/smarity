@@ -884,13 +884,13 @@
       "auto": 21,
       "updates": 5,
       "updated": 5,
-      "instagram": 1,
+      "instagram": 2,
       "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T11:58:06Z",
+  "last_build": "2026-12-03T12:04:12Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [
@@ -1674,9 +1674,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/iphone-duo-satislari-galaxy-fold8i-gecti/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3340,29 +3338,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "9baf43671c",
-      "queued_at": "2026-12-03T11:52:44Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Apple ve Samsung katlanabilir telefon rekabetindeki bu önemli dönüm noktası geniş kitlelerin ilgisini çekecek nitelikte olduğu için post formatında paylaşıldı.",
-      "mid": 2971,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, tipografi okunaklı ve güven veren bir sunum yapılmış.",
-        "at": "2026-12-03T11:58:06Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -3596,7 +3572,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T09:25:22Z",
+  "ig_last_at": "2026-12-03T11:59:34Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3954,6 +3930,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "9baf43671c",
+      "at": "2026-12-03T11:59:34Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4068,32 +4051,32 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-03T11:51:35Z",
-    "at": "2026-12-03T11:51:36Z",
+    "tried": "2026-12-03T12:03:34Z",
+    "at": "2026-12-03T12:03:35Z",
     "data": {
       "USD": {
-        "v": 50.8923,
+        "v": 50.8894,
         "ch": 0.08
       },
       "EUR": {
-        "v": 55.2916,
-        "ch": 0.22
+        "v": 55.2712,
+        "ch": 0.19
       },
       "GBP": {
-        "v": 66.2692,
-        "ch": 0.04
+        "v": 66.2305,
+        "ch": -0.02
       },
       "GRA": {
-        "v": 6117.66,
-        "ch": 2.18
+        "v": 6112.0,
+        "ch": 2.09
       },
       "XU100": {
-        "v": 11038.44,
-        "ch": -0.62
+        "v": 11015.9,
+        "ch": -0.83
       },
       "BTC": {
-        "v": 52817.43,
-        "ch": -12.035
+        "v": 52527.8,
+        "ch": -12.446
       }
     }
   }
