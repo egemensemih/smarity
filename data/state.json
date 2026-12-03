@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-03T05:01:06Z",
+  "last_collect": "2026-12-03T05:18:17Z",
   "last_summary_date": "2026-12-02",
   "mode_override": null,
   "paused": false,
@@ -107,318 +107,316 @@
   "source_health": {
     "Apple": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:11Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:11Z"
     },
     "Samsung": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 50,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "Google": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "OpenAI": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
-      "count": 1437,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_ok": "2026-12-03T05:18:12Z",
+      "count": 1441,
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "Anthropic": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
-      "count": 22,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_ok": "2026-12-03T05:18:12Z",
+      "count": 23,
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "TechCrunch": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "The Verge": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 10,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "Engadget": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "WIRED": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 50,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "Ars Technica": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:54Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:54Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "GSMArena": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:55Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:55Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "MIT Technology Review": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:55Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 10,
-      "last_try": "2026-12-02T21:50:55Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "New Atlas": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:55Z",
+      "last_ok": "2026-12-03T05:18:12Z",
       "count": 60,
-      "last_try": "2026-12-02T21:50:55Z"
+      "last_try": "2026-12-03T05:18:12Z"
     },
     "Interesting Engineering": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 10,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Electrek": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 150,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Carscoops": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Autocar": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
-      "count": 38,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_ok": "2026-12-03T05:18:13Z",
+      "count": 37,
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "IGN": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Polygon": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 10,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "VGC": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 10,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "GamesIndustry.biz": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 100,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Webrazzi": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 20,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Egirisim": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 10,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Webtekno": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 50,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "ShiftDelete.Net": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 50,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "DonanımHaber": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 50,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "LOG": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:56Z",
+      "last_ok": "2026-12-03T05:18:13Z",
       "count": 10,
-      "last_try": "2026-12-02T21:50:56Z"
+      "last_try": "2026-12-03T05:18:13Z"
     },
     "Anadolu Ajansı": {
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 30,
-      "last_try": "2026-12-02T21:50:57Z"
+      "last_try": "2026-12-03T05:18:15Z"
     },
     "Crunchbase News": {
-      "last_try": "2026-12-02T21:35:41Z",
-      "fails": 6,
+      "last_try": "2026-12-03T05:18:13Z",
+      "fails": 7,
       "last_ok": "2026-12-02T18:43:24Z",
       "count": 10,
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://news.crunchbase.com/feed/"
     },
     "Microsoft": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "Meta": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "Google DeepMind": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 100
     },
     "PlayStation Blog": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "Xbox Wire": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "NASA": {
-      "last_try": "2026-12-02T21:50:57Z",
-      "fails": 1,
-      "last_ok": "2026-12-02T21:35:41Z",
-      "count": 10,
-      "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/feed/"
+      "last_try": "2026-12-03T05:18:15Z",
+      "fails": 0,
+      "last_ok": "2026-12-03T05:18:15Z",
+      "count": 10
     },
     "9to5Mac": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 100
     },
     "MacRumors": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 20
     },
     "AppleInsider": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 50
     },
     "9to5Google": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 100
     },
     "Android Authority": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 80
     },
     "Android Police": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "Android Central": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 50
     },
     "SamMobile": {
-      "last_try": "2026-12-02T21:02:54Z",
-      "fails": 10,
+      "last_try": "2026-12-03T05:18:15Z",
+      "fails": 11,
       "last_ok": "2026-12-01T16:52:24Z",
       "count": 10,
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sammobile.com/feed/"
     },
     "XDA": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "Tom's Guide": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 50
     },
     "TechRadar": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 50
     },
     "Digital Trends": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 30
     },
     "CNET": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 25
     },
     "ZDNET": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 25
     },
     "Gizmodo": {
-      "last_try": "2026-12-02T18:08:29Z",
-      "fails": 8,
-      "last_ok": "2026-12-02T04:19:21Z",
-      "count": 20,
-      "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://gizmodo.com/rss"
+      "last_try": "2026-12-03T05:18:15Z",
+      "fails": 0,
+      "last_ok": "2026-12-03T05:18:15Z",
+      "count": 20
     },
     "Tom's Hardware": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 50
     },
     "Wccftech": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 20
     },
     "VideoCardz": {
@@ -427,153 +425,153 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://videocardz.com/feed"
     },
     "The Next Web": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "Pocket-lint": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "Stuff": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 71
     },
     "T3": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 50
     },
     "BBC Teknoloji": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 21
     },
     "The Guardian Teknoloji": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 32
     },
     "New York Times Teknoloji": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 20
     },
     "Bloomberg Teknoloji": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 20
     },
     "CNBC Teknoloji": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 30
     },
     "Yanko Design": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 16
     },
     "Dezeen Teknoloji": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 50
     },
     "designboom Teknoloji": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:15Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:15Z",
       "count": 10
     },
     "DPReview": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 30
     },
     "PetaPixel": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 20
     },
     "Digital Camera World": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 50
     },
     "Fstoppers": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 30
     },
     "DIY Photography": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 10
     },
     "DroneDJ": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 25
     },
     "Photo Rumors": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 20
     },
     "Sony Alpha Rumors": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 7
     },
     "Canon Rumors": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 10
     },
     "Nikon Rumors": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 20
     },
     "Fuji Rumors": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 5
     },
     "What Hi-Fi": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 50
     },
     "SoundGuys": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 10
     },
     "Wareable": {
@@ -582,33 +580,33 @@
       "last_error": "HTTPError: 404 Client Error: Not Found for url: https://www.wareable.com/rss.xml"
     },
     "DC Rainmaker": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 8
     },
     "Motor1": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 20
     },
     "InsideEVs": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 20
     },
     "Car and Driver": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 50
     },
     "The Drive": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 11
     },
     "Autoblog": {
@@ -619,63 +617,63 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.autoblog.com/rss.xml"
     },
     "Teslarati": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 10
     },
     "CarNewsChina": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 10
     },
     "Eurogamer": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 100
     },
     "PC Gamer": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 50
     },
     "Kotaku": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 20
     },
     "GameSpot": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 30
     },
     "Rock Paper Shotgun": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 100
     },
     "Nintendo Life": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 25
     },
     "Game Developer": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 50
     },
     "The Decoder": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 10
     },
     "VentureBeat": {
@@ -690,10 +688,10 @@
       "count": 0
     },
     "SpaceNews": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
-      "count": 13
+      "last_ok": "2026-12-03T05:18:17Z",
+      "count": 14
     },
     "Teknoseyir": {
       "last_try": "2026-11-30T14:44:13Z",
@@ -701,29 +699,29 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://teknoseyir.com/feed"
     },
     "Technopat": {
-      "last_try": "2026-12-02T21:50:57Z",
-      "fails": 1,
+      "last_try": "2026-12-03T05:18:17Z",
+      "fails": 2,
       "last_ok": "2026-12-02T21:35:41Z",
       "count": 50,
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.technopat.net/feed/"
     },
     "Donanım Arşivi": {
-      "last_try": "2026-12-02T18:08:29Z",
-      "fails": 8,
+      "last_try": "2026-12-03T05:18:17Z",
+      "fails": 9,
       "last_ok": "2026-12-02T04:19:22Z",
       "count": 12,
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://donanimarsivi.com/feed/"
     },
     "Chip Online": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 50
     },
     "Swipeline": {
-      "last_try": "2026-12-02T21:50:57Z",
+      "last_try": "2026-12-03T05:18:17Z",
       "fails": 0,
-      "last_ok": "2026-12-02T21:50:57Z",
+      "last_ok": "2026-12-03T05:18:17Z",
       "count": 1485
     }
   },
@@ -878,12 +876,12 @@
       "dropped": 1
     },
     "2026-12-03": {
-      "tok_in": 184995,
-      "tok_out": 28697,
+      "tok_in": 234162,
+      "tok_out": 40940,
       "cost_usd": 0.0,
-      "drafts": 5,
-      "published": 5,
-      "auto": 5,
+      "drafts": 6,
+      "published": 6,
+      "auto": 6,
       "updates": 1,
       "updated": 1,
       "instagram": 1,
@@ -892,132 +890,312 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T05:12:38Z",
+  "last_build": "2026-12-03T05:23:59Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [
     {
       "story": {
         "item_ids": [
-          "i81"
+          "i3",
+          "i5",
+          "i9",
+          "i16",
+          "i24"
         ],
-        "topic": "Turkey Gaming Sector Investment Report 2026",
-        "on_topic": true,
-        "duplicate_of": "",
-        "importance": 8,
-        "category": "girisimcilik",
-        "entities": [],
-        "reason": "Türkiye oyun sektörünün 2026'nın ilk yarısında 111.4 milyon dolar yatırım alarak lider olması yerli ekosistem için büyük başarı.",
-        "must_read": 8,
-        "big_brand": false,
-        "preview": false,
-        "replaces": "",
-        "editor_reason": "Türkiye oyun sektörü yatırım raporu broad audience için önemli."
-      },
-      "items": [
-        {
-          "key": "ed1b77fcd583ba2f",
-          "source": "Technopat",
-          "kind": "media",
-          "credit": "Technopat",
-          "url": "https://www.technopat.net/2026/12/02/turkiyede-oyun-sektoru-1114-milyon-dolar-yatirim-aldi/",
-          "via": null,
-          "via_url": "https://www.technopat.net/2026/12/02/turkiyede-oyun-sektoru-1114-milyon-dolar-yatirim-aldi/#respond",
-          "title": "Türkiye’de oyun sektörü 111,4 milyon dolar yatırım aldı",
-          "summary": "Türkiye’de oyun sektörü, 2026 yılının ilk yarısında en fazla girişim yatırımı alan sektör oldu. Yılın ilk altı ayında 87 yatırım turunda toplam 172 milyon dolarlık yatırım gerçekleşirken, oyun girişimleri 111,4 milyon dolarla bu tutarın yüzde 64,8’ini oluşturdu.Küresel oyun sektöründe ise yapay zeka tabanlı teknolojiler, oyun geliştirme araçları ve yeni nesil medya çözümleri yatırımcıların ilgi gösterdiği […] Devamı: Türkiye’de oyun sektörü 111,4 milyon dolar yatırım aldı Kaynak Technopat",
-          "published": "2026-12-02T17:50:03Z",
-          "html_source": false,
-          "image": "https://www.technopat.net/www.technopat.net/wp-content/uploads/2026/12/image-43.webp",
-          "tid": "i81"
-        }
-      ],
-      "at": "2026-12-02T21:03:20Z",
-      "holds": 2,
-      "held_at": "2026-12-02T21:53:04Z"
-    },
-    {
-      "story": {
-        "item_ids": [
-          "i100"
-        ],
-        "topic": "AWS Plans to Deploy 2 Million NVIDIA GPUs by 2028",
+        "topic": "Tech giants back US post-quantum cryptography push",
         "on_topic": true,
         "duplicate_of": "",
         "importance": 8,
         "category": "super-zeka",
         "entities": [
-          "Amazon",
-          "NVIDIA",
-          "AWS"
+          "OpenAI",
+          "Anthropic",
+          "Apple"
         ],
-        "reason": "AWS'nin 2028 sonuna kadar veri merkezlerine 2 milyon ek NVIDIA GPU yerleştirmeyi planlaması.",
-        "must_read": 8,
+        "reason": "Apple, Google, OpenAI ve Anthropic gibi devler ABD'nin kuantum sonrası şifreleme çağrısına destek verdi.",
+        "must_read": 7,
         "big_brand": true,
         "preview": false,
         "replaces": "",
-        "editor_reason": "Amazon ve NVIDIA dev yapay zeka yatırımı."
+        "editor_reason": "ABD kuantum sonrası şifreleme çağrısına devlerden destek."
       },
       "items": [
         {
-          "key": "1f839b3758fbd1f2",
-          "source": "Technopat",
-          "kind": "media",
-          "credit": "Technopat",
-          "url": "https://www.technopat.net/2026/12/02/amazondan-dev-yapay-zeka-yatirimi-2-milyon-nvidia-gpu/",
+          "key": "5c2ffaef248a2a11",
+          "source": "Anthropic",
+          "kind": "official",
+          "credit": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
           "via": null,
-          "via_url": "https://www.technopat.net/2026/12/02/amazondan-dev-yapay-zeka-yatirimi-2-milyon-nvidia-gpu/#respond",
-          "title": "Amazon’dan dev yapay zekâ yatırımı: 2 milyon NVIDIA GPU!",
-          "summary": "Amazon Web Services (AWS), 2028 yılı sonuna kadar veri merkezlerine 2 milyon ek NVIDIA GPU yerleştirmeyi planlıyor. Şirket, yeni nesil Vera Rubin mimarisini temel alan sunucularını da kullanıma sundu.Technopat olarak Las Vegas’ta takip ettiğimiz AWS re:Invent 2026 etkinliğinde, yapay zekâ altyapılarına yönelik önemli açıklamalar yapıldı. Amazon Web Services CEO’su Matt Garman, 1 Aralık’ta gerçekleştirdiği açılış […] Devamı: Amazon’dan dev yapay zekâ yatırımı: 2 milyon NVIDIA GPU! Kaynak Technopat",
-          "published": "2026-12-02T01:08:22Z",
+          "via_url": null,
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "summary": "",
+          "published": null,
+          "html_source": true,
+          "image": null,
+          "tid": "i3"
+        },
+        {
+          "key": "97eeb16efc6f3bb5",
+          "source": "OpenAI",
+          "kind": "official",
+          "credit": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "via": null,
+          "via_url": null,
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+          "published": "2026-12-02T08:00:00Z",
           "html_source": false,
-          "image": "https://www.technopat.net/www.technopat.net/wp-content/uploads/2026/12/Ekran-goruntusu-2026-12-02-040417-1869x1080.webp",
-          "tid": "i100"
+          "image": null,
+          "tid": "i5"
+        },
+        {
+          "key": "194c289f5386ff9d",
+          "source": "Interesting Engineering",
+          "kind": "media",
+          "credit": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/tech-giants-back-quantum-resistant-encryption",
+          "via": null,
+          "via_url": null,
+          "title": "Anthropic, OpenAI, Google and other tech giants back US’ quantum-safe encryption push",
+          "summary": "Eight of the world’s largest technology firms joined forces on Wednesday to back an urgent...",
+          "published": "2026-12-03T05:10:28Z",
+          "html_source": false,
+          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/anthropic.jpg",
+          "tid": "i9"
+        },
+        {
+          "key": "25bed26bfb1a8874",
+          "source": "ShiftDelete.Net",
+          "kind": "media",
+          "credit": "ShiftDelete.Net",
+          "url": "https://shiftdelete.net/kuantum-sonrasi-sifreleme-abd-gecis-turkiye",
+          "via": null,
+          "via_url": null,
+          "title": "ABD'den acil kuantum sonrası şifreleme çağrısı",
+          "summary": "ABD hükümeti, kurumların kuantum sonrası şifrelemeye (PQC) geçişi hızlandırmasını istedi. Amazon, Anthropic, Apple, Google, Microsoft ve OpenAI gibi devler de çağrıya destek verdi. Peki Türkiye bu yarışın neresinde?",
+          "published": "2026-12-03T04:39:22Z",
+          "html_source": false,
+          "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/nsa-genel-merkez-kapak-0312.jpg",
+          "tid": "i16"
+        },
+        {
+          "key": "0df68636b3854703",
+          "source": "9to5Mac",
+          "kind": "media",
+          "credit": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
+          "via": null,
+          "via_url": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/#respond",
+          "title": "Apple and other tech giants back US government’s new encryption guidance",
+          "summary": "As highlighted in a joint statement published on Anthropic’s website, Apple is among eight major technology companies backing the US government’s call to accelerate the transition to post-quantum cryptography following recent advances in AI. Here are the details. more…",
+          "published": "2026-12-03T04:13:11Z",
+          "html_source": false,
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/02/how-to-get-imessage-quantum-security-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+          "tid": "i24"
         }
       ],
-      "at": "2026-12-02T21:03:20Z",
-      "holds": 4,
-      "held_at": "2026-12-02T21:53:04Z"
+      "at": "2026-12-03T05:18:37Z",
+      "holds": 1,
+      "held_at": "2026-12-03T05:18:42Z"
     },
     {
       "story": {
         "item_ids": [
-          "i15"
+          "i14",
+          "i26",
+          "i29",
+          "i30",
+          "i31",
+          "i32",
+          "i33",
+          "i34"
         ],
-        "topic": "Huawei global launch in Istanbul",
+        "topic": "Nikon announces Z70 APS-C mirrorless camera and 8-16mm lens",
         "on_topic": true,
-        "duplicate_of": "s:16c64f5e40",
+        "duplicate_of": "",
         "importance": 8,
         "category": "teknoloji",
         "entities": [
-          "Huawei"
+          "Nikon",
+          "Nikon Z70"
         ],
-        "reason": "Huawei'nin İstanbul lansmanı daha önce işlendi, mükerrer.",
+        "reason": "Nikon, 41 megapiksel sensörlü yeni profesyonel APS-C aynasız kamerası Z70'i ve geniş açılı lensini duyurdu.",
         "must_read": 7,
         "big_brand": true,
         "preview": false,
-        "replaces": "16c64f5e40",
-        "editor_reason": "asıl gelişme, ön izleme haberinin yerini alır: Daha önce işlenen Huawei İstanbul lansmanı haberiyle aynı."
+        "replaces": "",
+        "editor_reason": "Nikon Z70 APS-C aynasız kamera resmen duyuruldu."
       },
       "items": [
         {
-          "key": "e5284db176ee9e31",
-          "source": "Technopat",
+          "key": "8c9e60a6bd459214",
+          "source": "Digital Camera World",
           "kind": "media",
-          "credit": "Technopat",
-          "url": "https://www.technopat.net/2026/12/02/huawei-tarihinde-bir-ilk-yeni-urunler-dunyaya-istanbuldan-tanitilacak/",
+          "credit": "Digital Camera World",
+          "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/wait-did-nikon-just-accidentally-reveal-a-new-8-16mm-f-2-8-ultra-wide-lens",
           "via": null,
-          "via_url": "https://www.technopat.net/2026/12/02/huawei-tarihinde-bir-ilk-yeni-urunler-dunyaya-istanbuldan-tanitilacak/#respond",
-          "title": "Huawei tarihinde bir ilk: Yeni ürünler dünyaya İstanbul’dan tanıtılacak!",
-          "summary": "Huawei, yeni nesil ürünlerini tanıtacağı global lansman etkinliğini 10 Aralık 2026 tarihinde İstanbul’da gerçekleştirecek. Şirketin tarihinde ilk kez Türkiye’de düzenleyeceği global lansmanda akıllı telefonlardan tabletlere, giyilebilir teknolojilerden ağ ürünlerine kadar farklı kategorilerde yeni cihazlar tanıtılacak.Uluslararası basın mensuplarının ve sektör temsilcilerinin katılacağı etkinliğin öne çıkan ürünlerinden biri ise Huawei’nin bugüne kadar geliştirdiği en ince akıllı saat […] Devamı: Huawei tarihinde bir ilk: Yeni ürünler dünyaya İstanbul’dan tanıtılacak! Kaynak Technopat",
-          "published": "2026-12-01T22:59:12Z",
+          "via_url": null,
+          "title": "Wait! Did Nikon just sneakily reveal a new 8-16mm f/2.8 ultra-wide lens?",
+          "summary": "The press images released alongside the new Nikon Z70 show a lens I haven't ever seen before!",
+          "published": "2026-12-03T05:00:00Z",
           "html_source": false,
-          "image": "https://www.technopat.net/www.technopat.net/wp-content/uploads/2026/12/1796033133_Silver_KV-1563x1080.webp",
-          "tid": "i15"
+          "image": "https://cdn.mos.cms.futurecdn.net/3Sj3FcQYamCvtsMmN2YZRJ-1920-80.jpg",
+          "tid": "i14"
+        },
+        {
+          "key": "95b3b468a5d04174",
+          "source": "Fstoppers",
+          "kind": "media",
+          "credit": "Fstoppers",
+          "url": "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+          "via": null,
+          "via_url": null,
+          "title": "Nikon Announces the 41-Megapixel Z70, Coming in December",
+          "summary": "After a few months of online rumors, Nikon has announced the Nikon Z70, the latest addition to its mirrorless camera lineup. The Z70 has a 41-megapixel backside-illuminated APS-C (DX) sensor and can shoot continuously at up to 120 frames per second. It uses the same EXPEED 7 processor found in the Nikon Z 9 and Nikon ZR. The processor handles higher resolutions while maintaining fast sensor readout, which helps the Z70 deliver fast autofocus, a smoother electronic viewfinder (EVF) image, and 8K video recording. [ Read More ]",
+          "published": "2026-12-03T04:03:02Z",
+          "html_source": false,
+          "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/z70_z12-28_3.5-5.6_front34l_hr_web-copy.jpg.webp?itok=aAABzpmj",
+          "tid": "i26"
+        },
+        {
+          "key": "56f8560c08463ba4",
+          "source": "PetaPixel",
+          "kind": "media",
+          "credit": "PetaPixel",
+          "url": "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera/",
+          "via": null,
+          "via_url": null,
+          "title": "Nikon Z70 Review: The Much-Needed Return of a Pro APS-C Camera",
+          "summary": "I argue that Nikon needed to make the Z70 and give some love back to its APS-C line of cameras, especially for those who fondly remember the D500. For $2,200, you can get a huge step up in an APS-C camera that is capable of tackling sports, action, and wildlife photography. [ Read More ]",
+          "published": "2026-12-03T04:01:32Z",
+          "html_source": false,
+          "image": "https://petapixel.com/assets/uploads/2026/12/Nikon-Z70-Review-The-Much-Needed-Return-of-a-Pro-APS-C-Camera-1600x840.jpg",
+          "tid": "i29"
+        },
+        {
+          "key": "1775bac3ac0f177a",
+          "source": "DPReview",
+          "kind": "media",
+          "credit": "DPReview",
+          "url": "https://www.dpreview.com/news/nikon-8-16mm-f2p8-dx-development-announcement/",
+          "via": null,
+          "via_url": "https://www.dpreview.com/news/nikon-8-16mm-f2p8-dx-development-announcement/#respond",
+          "title": "Nikon is working on an ultrawide zoom for APS-C: the 8-16mm F2.8",
+          "summary": "The lens is currently in development. Nikon Alongside the enthusiast Z70 camera, Nikon has another APS-C announcement today: the company is working on an 8-16mm F2.8 lens, providing a 12-24mm equiv. option for people with crop-sensor Z-mount cameras. Nikon says the lens is “in development,” and has shared little else about it. It’ll be called the NIKKOR Z DX 8-16mm F2.8 VR, with the latter part of the name indicating that it’ll be stabilized, and the company says it “combines ultra-wide-angle coverage at 8mm with excellent portability.” Details about how small and light it is, its optical…",
+          "published": "2026-12-03T04:01:00Z",
+          "html_source": false,
+          "image": "https://www.dpreview.com/wp-content/uploads/2026/12/m_pi_nikon_dx_8-16mm_f2p8-16x9-Lead-1.jpg",
+          "tid": "i30"
+        },
+        {
+          "key": "42af6457859b5c99",
+          "source": "DPReview",
+          "kind": "media",
+          "credit": "DPReview",
+          "url": "https://www.dpreview.com/reviews/nikon-z70-review-the-aps-c-flagship-dx-fans-have-waited-for/",
+          "via": null,
+          "via_url": "https://www.dpreview.com/reviews/nikon-z70-review-the-aps-c-flagship-dx-fans-have-waited-for/#respond",
+          "title": "Nikon Z70 review: The APS-C flagship DX fans have waited for",
+          "summary": "41MP. Up to 17fps for full-res, 14-bit Raw. Excellent ergonomics and controls. It's been almost a decade since we've seen something like this from Nikon.",
+          "published": "2026-12-03T04:01:00Z",
+          "html_source": false,
+          "image": "https://www.dpreview.com/wp-content/uploads/2026/10/pi_nikon_z70_laying_flat_sensor.jpg",
+          "tid": "i31"
+        },
+        {
+          "key": "4070f2241be01e35",
+          "source": "PetaPixel",
+          "kind": "media",
+          "credit": "PetaPixel",
+          "url": "https://petapixel.com/2026/12/02/the-nikon-z70-brings-high-resolution-and-high-speed-to-aps-c-photographers/",
+          "via": null,
+          "via_url": null,
+          "title": "The Nikon Z70 Brings High-Resolution and High-Speed to APS-C Photographers",
+          "summary": "Nikon has announced the Z70, a new high-speed camera designed for sports, wildlife, and travel, which is built around a brand-new 41-megapixel backside-illuminated CMOS sensor powered by the company's EXPEED 7 processor. [ Read More ]",
+          "published": "2026-12-03T04:00:37Z",
+          "html_source": false,
+          "image": "https://petapixel.com/assets/uploads/2026/12/The-Nikon-Z70-Brings-High-Resolution-and-High-Speed-to-APS-C-Photographers.jpg",
+          "tid": "i32"
+        },
+        {
+          "key": "0c1ba8e1d2d9de00",
+          "source": "PetaPixel",
+          "kind": "media",
+          "credit": "PetaPixel",
+          "url": "https://petapixel.com/2026/12/02/nikon-is-developing-a-nikkor-z-dx-8-16mm-f-2-8-lens-its-widest-ever-aps-c-zoom/",
+          "via": null,
+          "via_url": null,
+          "title": "Nikon Is Developing a Nikkor Z DX 8-16mm f/2.8 Lens, Its Widest-Ever APS-C Zoom",
+          "summary": "Alongside the DX-format (APS-C) mirrorless camera Z70, Nikon announced that it is developing a new DX zoom lens: the Nikkor Z DX 8-16mm f/2.8 VR. [ Read More ]",
+          "published": "2026-12-03T04:00:06Z",
+          "html_source": false,
+          "image": "https://petapixel.com/assets/uploads/2026/12/nikkor-z-dx-8-16mm-featured.jpg",
+          "tid": "i33"
+        },
+        {
+          "key": "7805e0b2cf63e949",
+          "source": "Digital Camera World",
+          "kind": "media",
+          "credit": "Digital Camera World",
+          "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/nikon-z70-unleashed-a-fully-pro-hi-res-41mp-dx-sensor-camera-with-an-all-new-control-system",
+          "via": null,
+          "via_url": null,
+          "title": "Nikon Z70 unleashed! A fully pro hi-res 41MP DX-sensor camera with an all-new control system",
+          "summary": "Like a Nikon D500 for the mirrorless generation, this Z-mount APS-C camera offers speed, resolution, and pro-level features",
+          "published": "2026-12-03T04:00:00Z",
+          "html_source": false,
+          "image": "https://cdn.mos.cms.futurecdn.net/R5fN2VivP8zNubmaCy4nt4-1920-80.jpg",
+          "tid": "i34"
         }
       ],
-      "at": "2026-12-02T21:35:48Z",
-      "holds": 2,
-      "held_at": "2026-12-02T21:53:04Z"
+      "at": "2026-12-03T05:18:37Z",
+      "holds": 1,
+      "held_at": "2026-12-03T05:18:42Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i81"
+        ],
+        "topic": "Rockstar details GTA 6 complex open-world drug networks",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 8,
+        "category": "gaming",
+        "entities": [
+          "Rockstar Games",
+          "GTA 6"
+        ],
+        "reason": "Rockstar Games, GTA 6'nın oyuncular oynamasa bile arka planda çalışan karmaşık açık dünya sistemlerini ve uyuşturucu ağını detaylandırdı.",
+        "must_read": 7,
+        "big_brand": true,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": "Rockstar GTA 6 açık dünya uyuşturucu ağlarını detaylandırdı."
+      },
+      "items": [
+        {
+          "key": "df4837529983bf4e",
+          "source": "TechRadar",
+          "kind": "media",
+          "credit": "TechRadar",
+          "url": "https://www.techradar.com/gaming/gta-6-dev-says-its-complex-world-design-is-like-this-big-machine-is-always-running-even-when-players-arent-there-our-gang-compounds-have-a-complex-drug-network-weve-fully-mapped-out",
+          "via": null,
+          "via_url": null,
+          "title": "GTA 6 dev says its complex world design is ‘like this big machine is always running even when players aren’t there’ — ‘Our gang compounds have a complex drug network we’ve fully mapped out’",
+          "summary": "Rockstar Games has revealed just how intricate Grand Theft Auto 6's open-world systems are, including a \"complex drug network\" that it \"fully mapped out.\"",
+          "published": "2026-12-03T01:00:00Z",
+          "html_source": false,
+          "image": "https://cdn.mos.cms.futurecdn.net/3nZtj2JPmKKLbW8gfRVPwC-1920-80.jpg",
+          "tid": "i81"
+        }
+      ],
+      "at": "2026-12-03T05:18:37Z",
+      "holds": 1,
+      "held_at": "2026-12-03T05:18:42Z"
     },
     {
       "story": {
@@ -1039,7 +1217,7 @@
         "big_brand": true,
         "preview": false,
         "replaces": "",
-        "editor_reason": "Amazon ve OpenAI ortaklık genişlemesi."
+        "editor_reason": "Sam Altman ve AWS ortaklığı sahne duyurusu yapıldı."
       },
       "items": [
         {
@@ -1059,250 +1237,60 @@
         }
       ],
       "at": "2026-12-02T21:35:48Z",
-      "holds": 2,
-      "held_at": "2026-12-02T21:53:04Z"
+      "holds": 3,
+      "held_at": "2026-12-03T05:18:42Z"
     },
     {
       "story": {
         "item_ids": [
-          "i6"
+          "i78"
         ],
-        "topic": "Lenovo Watch Sport 2 launched with eSIM and AMOLED screen",
+        "topic": "Apple facing iPhone Duo screen repair parts shortage",
         "on_topic": true,
         "duplicate_of": "",
         "importance": 7,
         "category": "teknoloji",
         "entities": [
-          "Lenovo",
-          "Lenovo Watch Sport 2"
+          "Apple",
+          "iPhone Duo"
         ],
-        "reason": "Lenovo'nun eSIM destekli yeni dayanıklı akıllı saati teknoloji meraklılarının ilgisini çekecek.",
+        "reason": "Apple'ın iPhone Duo modellerinin ekran tamirlerinde parça sıkıntısı yaşadığı bildirildi.",
         "must_read": 7,
         "big_brand": true,
         "preview": false,
         "replaces": "",
-        "editor_reason": "Lenovo Watch Sport 2 eSIM ile duyuruldu."
+        "editor_reason": "iPhone Duo ekran tamir parçalarında tedarik krizi."
       },
       "items": [
         {
-          "key": "f2e17f8fe2407c1c",
-          "source": "DonanımHaber",
+          "key": "a7290948fe352a2a",
+          "source": "Gizmodo",
           "kind": "media",
-          "credit": "DonanımHaber",
-          "url": "https://www.donanimhaber.com/lenovo-watch-sport-2-tanitildi-iste-fiyati-ve-ozellikleri--213664",
+          "credit": "Gizmodo",
+          "url": "https://gizmodo.com/remember-those-cracking-iphone-duo-screens-apple-is-reportedly-having-a-hard-time-repairing-them-2000848415",
           "via": null,
-          "via_url": null,
-          "title": "Lenovo'dan eSIM özellikli sağlam akıllı saat: Watch Sport 2",
-          "summary": "Lenovo, outdoor aktiviteleri için uygun yeni akıllı saatini tanıttı. Lenovo Watch Sport 2, çift frekanslı GPS, AMOLED ekran, eSIM özelliğiyle dikkat çekiyor.",
-          "published": "2026-12-02T21:42:00Z",
+          "via_url": "https://gizmodo.com/remember-those-cracking-iphone-duo-screens-apple-is-reportedly-having-a-hard-time-repairing-them-2000848415#respond",
+          "title": "Remember Those Cracking iPhone Duo Screens? Apple Is Reportedly Having a Hard Time Repairing Them",
+          "summary": "An Apple memo reportedly says the company is short on the necessary parts.",
+          "published": "2026-12-03T01:03:34Z",
           "html_source": false,
-          "image": "https://www.donanimhaber.com/images/images/haber/213664/1200x675lenovo-watch-sport-2-tanitildi-iste-fiyati-ve-ozellikleri.jpg",
-          "tid": "i6"
+          "image": "https://gizmodo.com/app/uploads/2026/12/iPhone-Duo-half-folded-1280x854.jpg",
+          "tid": "i78"
         }
       ],
-      "at": "2026-12-02T21:51:00Z",
+      "at": "2026-12-03T05:18:37Z",
       "holds": 1,
-      "held_at": "2026-12-02T21:53:04Z"
+      "held_at": "2026-12-03T05:18:42Z"
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [],
+  "indexnow_queue": [
+    "https://smarity.com.tr/girisimcilik/2026/12/turkiyede-oyun-sektoru-111-milyon-dolar-yatirim-aldi/"
+  ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
   "edit_log": [
-    {
-      "t": "2026-12-02T14:47:12Z",
-      "topic": "Apple partners with BBC and CNN to power Siri AI with trusted news",
-      "action": "skip",
-      "score": 6,
-      "reason": "Benzer bir haber zaten covered listesinde var.",
-      "target": "90ba2fbf0c"
-    },
-    {
-      "t": "2026-12-02T14:47:12Z",
-      "topic": "China tests mysterious satellite-hunting space weapon in orbit",
-      "action": "skip",
-      "score": 6,
-      "reason": "Okuyucu kitlesine doğrudan hitap etmeyen uzay savunma haberi.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T14:47:12Z",
-      "topic": "Lucid Gravity Grand Touring sets Guinness range record with 1,002 km",
-      "action": "hold",
-      "score": 7,
-      "reason": "Lucid menzil rekoru önemli ancak bu turda slot yok.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T14:47:12Z",
-      "topic": "Selcuk Bayraktar announces annual production targets for KIZILELMA",
-      "action": "hold",
-      "score": 7,
-      "reason": "Baykar KIZILELMA üretim hedefi, sonraki turda değerlendirilebilir.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T14:47:12Z",
-      "topic": "Hyundai's Motional goes driverless on Uber in Las Vegas",
-      "action": "skip",
-      "score": 5,
-      "reason": "Yurt dışı odaklı otonom taksi gelişimi.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T14:47:12Z",
-      "topic": "Meta adds Facebook Messenger support to Apple CarPlay",
-      "action": "skip",
-      "score": 6,
-      "reason": "Messenger'ın CarPlay desteği rutin bir güncelleme.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "BYD begins L3 autonomous 120 km/h public tests in China",
-      "action": "hold",
-      "score": 7,
-      "reason": "BYD Çin'de L3 otonom sürüş testlerine başladı.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Lucid Gravity Grand Touring sets Guinness range record with 1,002 km",
-      "action": "skip",
-      "score": 6,
-      "reason": "Yurtdışı menzil rekoru, Türkiye pazarını ilgilendirmiyor.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Selcuk Bayraktar announces annual production targets for KIZILELMA",
-      "action": "hold",
-      "score": 7,
-      "reason": "Selçuk Bayraktar KIZILELMA üretim hedeflerini duyurdu.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "OpenAI expands ChatGPT Dots to Plus users and Europe",
-      "action": "update",
-      "score": 7,
-      "reason": "OpenAI Dots genişlemesi hakkında yeni detaylar.",
-      "target": "35d67b1516"
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Monster Hunter Wilds review on Switch 2",
-      "action": "skip",
-      "score": 5,
-      "reason": "Oyun incelemeleri ve testleri yayınlanmıyor.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "HP OmniBook 3 laptop review",
-      "action": "skip",
-      "score": 5,
-      "reason": "Ürün incelemeleri ve rehberler yayınlanmıyor.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Creepy Android malware streams victim screens",
-      "action": "skip",
-      "score": 6,
-      "reason": "Genel Android zararlı yazılım haberi, detay yok.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "OnePlus Turbo 7 design and cooling fan tease",
-      "action": "hold",
-      "score": 7,
-      "reason": "OnePlus Turbo 7 tasarımı ilk kez sızdı.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Spotify Wrapped 2026 new features explained",
-      "action": "update",
-      "score": 7,
-      "reason": "Spotify Wrapped 2026 yeni özellikleri detaylandırıldı.",
-      "target": "f30f0f0ef0"
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Galaxy S27 Ultra camera design detail revealed",
-      "action": "hold",
-      "score": 7,
-      "reason": "Galaxy S27 Ultra kamera tasarımı sızdırıldı.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Xbox Game Pass early December games announced",
-      "action": "skip",
-      "score": 7,
-      "reason": "Daha önce yayınlanan Xbox Game Pass listesinin tekrarı.",
-      "target": "d38f1322bc"
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "AnTuTu reveals most powerful Android phones for December 2026",
-      "action": "hold",
-      "score": 7,
-      "reason": "AnTuTu aralık 2026 en güçlü telefonları açıkladı.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Nvidia general counsel testifies before Congress over Huang investigation",
-      "action": "skip",
-      "score": 6,
-      "reason": "NVIDIA Kongre soruşturması okuyucu için uzak.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Take-Two forces 7,900 GitHub repositories offline in GTA 6 PC port purge",
-      "action": "publish",
-      "score": 8,
-      "reason": "Take-Two, GTA 6 PC sızıntıları nedeniyle 7900 depoyu kapattırdı.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:05:46Z",
-      "topic": "Dan Houser signs publishing deal for AAA open-world satirical action adventure",
-      "action": "hold",
-      "score": 7,
-      "reason": "Dan Houser yeni açık dünya oyunu için imza attı.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:36:06Z",
-      "topic": "BYD begins L3 autonomous 120 km/h public tests in China",
-      "action": "skip",
-      "score": 6,
-      "reason": "Çin pazarındaki L3 testleri Türkiye'deki kullanıcıları doğrudan ilgilendirmiyor",
-      "target": ""
-    },
-    {
-      "t": "2026-12-02T15:36:06Z",
-      "topic": "Amazon Ergo AI model",
-      "action": "update",
-      "score": 8,
-      "reason": "Amazon Ergo haberi için mevcut içerik güncelleniyor",
-      "target": "edc97e5cd3"
-    },
-    {
-      "t": "2026-12-02T15:36:06Z",
-      "topic": "OpenAI Dots agents for Plus users",
-      "action": "skip",
-      "score": 8,
-      "reason": "haber az önce güncellendi",
-      "target": "35d67b1516"
-    },
     {
       "t": "2026-12-02T15:36:06Z",
       "topic": "Selcuk Bayraktar announces annual production targets for KIZILELMA",
@@ -2710,6 +2698,198 @@
       "score": 6,
       "reason": "Waymo robotaksi hizmetini gençlere genişletiyor.",
       "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Nvidia CEO Jensen Huang US congressional hearing and chip controversy",
+      "action": "skip",
+      "score": 6,
+      "reason": "Daha önce işlenen Nvidia Çin soruşturmasının benzeri.",
+      "target": "90d9fad551"
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Turkey Gaming Sector Investment Report 2026",
+      "action": "publish",
+      "score": 8,
+      "reason": "Türkiye oyun sektörünün 2026 yatırım raporu açıklandı.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "AWS Plans to Deploy 2 Million NVIDIA GPUs by 2028",
+      "action": "skip",
+      "score": 6,
+      "reason": "AWS ve Nvidia altyapı yatırımı iddiaları daha önce verildi.",
+      "target": "a4d7e41388"
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Huawei global launch in Istanbul",
+      "action": "skip",
+      "score": 6,
+      "reason": "Huawei'nin İstanbul lansmanı haberi daha önce işlendi.",
+      "target": "16c64f5e40"
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Samsung The First Look 2027 invitation",
+      "action": "skip",
+      "score": 5,
+      "reason": "Samsung etkinlik davetiyeleri ve ön duyuruları önemsiz.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Tech giants back US post-quantum cryptography push",
+      "action": "hold",
+      "score": 7,
+      "reason": "ABD kuantum sonrası şifreleme çağrısına devlerden destek.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Nikon announces Z70 APS-C mirrorless camera and 8-16mm lens",
+      "action": "hold",
+      "score": 7,
+      "reason": "Nikon Z70 APS-C aynasız kamera resmen duyuruldu.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Rockstar details GTA 6 complex open-world drug networks",
+      "action": "hold",
+      "score": 7,
+      "reason": "Rockstar GTA 6 açık dünya uyuşturucu ağlarını detaylandırdı.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Tesla robotaxis surpass 10 million autonomous miles",
+      "action": "skip",
+      "score": 5,
+      "reason": "Tesla robotaksi mil sınırları günlük okuyucu için uzak.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Sam Altman at AWS stage partnership expansion",
+      "action": "hold",
+      "score": 7,
+      "reason": "Sam Altman ve AWS ortaklığı sahne duyurusu yapıldı.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Lenovo Watch Sport 2 launched with eSIM and AMOLED screen",
+      "action": "skip",
+      "score": 5,
+      "reason": "Lenovo Watch Sport 2 orta sınıf akıllı saat duyurusu.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Samsung Art TVs European Masterpieces collection",
+      "action": "skip",
+      "score": 4,
+      "reason": "Samsung Art TV için Avusturya müze koleksiyonu.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "LinkedIn and Instagram crack down on AI slop and unlabeled content",
+      "action": "skip",
+      "score": 6,
+      "reason": "Instagram yapay zeka içerik cezaları daha önce verildi.",
+      "target": "aee473f6a6"
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Futuristic headphones translate silent mouth movements to text",
+      "action": "skip",
+      "score": 5,
+      "reason": "Sessiz hareketleri metne çeviren konsept kulaklık.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Robot controller trained on one million designs works universally",
+      "action": "skip",
+      "score": 5,
+      "reason": "Robot kontrolcüsü araştırma haberi, niş teknoloji.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Monster Hunter Wilds Switch 2 port reviews",
+      "action": "skip",
+      "score": 5,
+      "reason": "Monster Hunter Switch 2 sürümü incelemeleri.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Zeekr 7 GT launched in Australia with aggressive pricing",
+      "action": "skip",
+      "score": 5,
+      "reason": "Zeekr 7 GT Avustralya fiyatlandırması.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "OpenAI reverses Cursor cutoff after new deal",
+      "action": "skip",
+      "score": 6,
+      "reason": "OpenAI ve Cursor ortaklık ilişkileri güncellemesi.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Tecno Future Lens reveals 3 camera concepts including rotating 200MP sensor",
+      "action": "skip",
+      "score": 5,
+      "reason": "Tecno'nun döner lensli konsept telefon tasarımları.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Meta 299 dollars Muse Charm keychain AI device",
+      "action": "skip",
+      "score": 6,
+      "reason": "Meta Muse Charm cihazının fiyat detayı daha önce çıktı.",
+      "target": "f9335c9a42"
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Trying ChatGPT new live events search in New York",
+      "action": "skip",
+      "score": 5,
+      "reason": "ChatGPT canlı etkinlik arama denemesi incelemesi.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "BYD Yangwang U9 Xtreme joins Gran Turismo 7",
+      "action": "skip",
+      "score": 5,
+      "reason": "BYD modelinin Gran Turismo 7 oyununa eklenmesi.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "Apple facing iPhone Duo screen repair parts shortage",
+      "action": "hold",
+      "score": 7,
+      "reason": "iPhone Duo ekran tamir parçalarında tedarik krizi.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-03T05:18:42Z",
+      "topic": "BOE starts producing OLED iPad Air panels",
+      "action": "skip",
+      "score": 6,
+      "reason": "BOE OLED iPad Air ekran üretimi sızıntı aşamasında.",
+      "target": ""
     }
   ],
   "reselect_try": 1,
@@ -3422,11 +3602,12 @@
     "541e418ac2",
     "dc35eedc04",
     "6c590a5997",
-    "2df93d1fdb"
+    "2df93d1fdb",
+    "cb870df668"
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-03T05:11:54Z",
+    "tried": "2026-12-03T05:23:21Z",
     "at": "2026-12-03T03:29:44Z",
     "data": {
       "USD": {
