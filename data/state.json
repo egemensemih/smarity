@@ -876,8 +876,8 @@
       "dropped": 1
     },
     "2026-12-03": {
-      "tok_in": 626630,
-      "tok_out": 84391,
+      "tok_in": 631781,
+      "tok_out": 84406,
       "cost_usd": 0.0,
       "drafts": 15,
       "published": 15,
@@ -885,12 +885,12 @@
       "updates": 3,
       "updated": 3,
       "instagram": 1,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T09:23:21Z",
+  "last_build": "2026-12-03T09:30:11Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [
@@ -1121,9 +1121,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/trugo-sarj-indirimi-araliktada-devam-ediyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2787,29 +2785,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "34f05bee3f",
-      "queued_at": "2026-12-03T09:18:11Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Togg kullanıcıları için faydalı olan bu şarj indirimi haberi geniş kitlelerin ilgisini çekeceği için hikaye formatında paylaşılmalıdır.",
-      "mid": 2962,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tipografi ve güvenli alanlar marka standartlarına tamamen uygundur, paylaşılabilir.",
-        "at": "2026-12-03T09:23:21Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -3037,7 +3013,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T08:31:35Z",
+  "ig_last_at": "2026-12-03T09:25:22Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3385,6 +3361,13 @@
     {
       "id": "48ccf3e8e7",
       "at": "2026-12-03T08:31:35Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "34f05bee3f",
+      "at": "2026-12-03T09:25:22Z",
       "permalink": "",
       "story": true,
       "format": "story"
