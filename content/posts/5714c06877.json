@@ -66,9 +66,12 @@
     "message_id": 2952
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "5714c06877-g0.webp",
+    "credit": "Android Police",
+    "page": "https://www.androidpolice.com/smartphones-and-other-devices-30-percent-more-expensive-in-2027-idc/",
+    "src": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/galaxy-s26-ultra-table.JPG",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -103,7 +106,7 @@
     ],
     "at": "2026-12-03T07:10:43Z"
   },
-  "photos_filled": "2026-12-03T09:18:22Z",
+  "photos_filled": "2026-12-03T11:23:49Z",
   "photos_tried": "2026-12-03T07:10:55Z",
   "editorial_art": true,
   "coverage": [
@@ -115,5 +118,65 @@
       "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/galaxy-s26-ultra-table.JPG",
       "at": "2026-12-03T10:59:42Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/galaxy-s26-ultra-table.JPG",
+      "credit": "Android Police",
+      "page": "https://www.androidpolice.com/smartphones-and-other-devices-30-percent-more-expensive-in-2027-idc/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 29.3,
+      "src_w": 6000,
+      "file": "5714c06877-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/11/motorola-signature-in-hand.jpg?q=49&fit=crop&w=500&dpr=2",
+      "credit": "Android Police",
+      "page": "https://www.androidpolice.com/smartphones-and-other-devices-30-percent-more-expensive-in-2027-idc/",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 34.3,
+      "src_w": 1000,
+      "file": "5714c06877-g1.webp",
+      "w": 1000,
+      "h": 563
+    },
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Flagship-Smartphones-2026.jpg",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430/",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 31.6,
+      "src_w": 1920,
+      "file": "5714c06877-g2.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/11/Affordable-vs-expensive-camera-phones-1-scaled.jpg.webp",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430/",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 20.1,
+      "src_w": 2560,
+      "file": "5714c06877-g3.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-03T07:10:39Z"
 }
