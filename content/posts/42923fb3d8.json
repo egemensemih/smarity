@@ -1,40 +1,41 @@
 {
   "id": "42923fb3d8",
   "created_at": "2026-12-02T21:19:28Z",
-  "title": "AWS ve Anthropic ortaklığı ile Claude kendi sunucularda çalışacak",
-  "summary": "Amazon Web Services ve Anthropic, Claude modellerinin kurumların kendi veri merkezlerinde çalıştırılabileceğini duyurdu.",
-  "body": "Amazon Web Services ve Anthropic, Las Vegas'ta gerçekleştirilen AWS re:Invent 2026 etkinliğinde yapay zeka alanındaki ortaklıklarını genişlettiklerini açıkladı. Yapılan duyuruya göre, Anthropic tarafından geliştirilen Claude modelleri artık AWS AI Factories aracılığıyla doğrudan şirketlerin kendi sunucularında ve veri merkezlerinde barındırılabilecek.\n\n## Veri güvenliği ve yerel düzenlemeler ön planda\n\nBu yeni hamle, özellikle verilerini bulut ortamına taşımakta zorlanan kuruluşları hedefliyor. Bilgi güvenliği, sıkı yerel düzenlemeler ve veri egemenliği gibi kurumsal engellerle karşılaşan kurumlar, Claude modellerini kendi altyapılarında çalıştırarak bu süreçleri daha güvenli bir şekilde yönetebilecek.\n\n## İş birliğinin kapsamı genişliyor\n\nAnthropic ile AWS arasındaki bu adım, daha önce duyurulan yönetilen ajan seçeneklerinin ardından yapay zeka araçlarının şirket altyapılarına entegre edilmesinde yeni bir aşamayı temsil ediyor. Sistem, kurumların kendi yerel sunucularında yapay zeka modellerini çalıştırmasına olanak tanıyarak şirket içi iş akışlarına uyum sağlıyor. Türkiye'deki kullanıcılar ve kurumlar için bu özelliğin doğrudan erişim tarihi henüz açıklanmadı.\n\n**Neden önemli?** Şirketlerin hassas verilerini dışarıya çıkarmadan yapay zeka teknolojilerini kendi sunucularında kullanabilmesi, bilgi güvenliği ve yasal uyumluluk açısından kurumsal yapay zeka kullanımını dönüştürüyor.",
+  "title": "Akbank, AWS ve Anthropic ortaklığı ile Claude altyapısını değerlendiriyor",
+  "summary": "Akbank, AWS ve Anthropic iş birliğiyle Claude modellerini kendi veri merkezinde değerlendiren Türkiye'deki ilk kurumlar arasında yer aldı.",
+  "body": "Akbank, AWS ve Anthropic ortaklığı kapsamında Claude modellerini kendi veri merkezlerinde değerlendiren Türkiye'deki ilk kurumlar arasında yer aldı. Amazon Web Services ve Anthropic iş birliklerini genişleterek Claude modellerini müşterilerin kendi veri merkezlerinde kullanıma sunmak üzere yeni adımlar attı.\n\n## Veri güvenliği ve yerel düzenlemeler ön planda\n\nAWS AI Factories çözümü, Anthropic'in Claude modellerini Amazon Bedrock aracılığıyla doğrudan kuruluşların kendi altyapılarında çalıştırmasına olanak tanıyor. Bu sistem, kurumların ilk kez Claude modellerinin çıkarım işlemlerini kendi şirket içi güvenlik ortamlarında gerçekleştirmesini sağlıyor. Finans, hukuk teknolojileri ve enerji gibi katı yerel düzenlemelere ve veri egemenliği gereksinimlerine sahip sektörler için bu altyapı büyük önem taşıyor.\n\n## Akbank'ın yaklaşımı ve AWS ortaklığı\n\nLog'un aktardığına göre, Türkiye'nin en büyük özel bankalarından biri olan Akbank, bu altyapıyı Türkiye'de ilk değerlendirenlerden biri oldu. Akbank Genel Müdür Yardımcısı Gökhan Gökçay, Claude'un ekiplerin müşteri taleplerini daha hızlı yanıtlamasına ve riskleri daha etkin yönetmesine yardımcı olacağını belirtti. Gökçay, bu hamlenin Türkiye'deki katı yerel düzenlemelere uyum sağlayarak bölgedeki yapay zeka destekli bankacılığın geleceğine yön vermede önemli bir fırsat sunduğunu ifade etti.\n\n**Neden önemli?** Şirketlerin hassas verilerini dış bulut ortamlarına taşımadan, kendi veri merkezlerinde gelişmiş yapay zeka modelleri çalıştırması bilgi güvenliği ve yasal uyumluluk açısından kurumsal yapay zeka kullanımını dönüştürüyor.",
   "category": "super-zeka",
   "tags": [
+    "Akbank",
     "AWS",
     "Anthropic",
     "Claude",
-    "Amazon Web Services"
+    "Türkiye"
   ],
   "confidence": "yuksek",
   "flags": [],
   "editor_note": "",
-  "short_title": "Claude artık şirketlerin kendi sunucularında çalışacak",
+  "short_title": "Akbank, Claude altyapısını değerlendiren ilklerden oldu",
   "kicker": "Yapay zeka",
   "hero_stat": "",
   "hero_stat_label": "",
   "visual_style": "studio",
   "visual_scene": "a minimalist metallic server rack illuminated by soft blue light, with a translucent glowing glass prism resting on top, representing secure local data processing",
-  "focus_keyword": "Claude kendi sunucularda",
-  "seo_title": "Claude artık şirketlerin kendi sunucularında çalışabilecek",
-  "meta_description": "AWS ve Anthropic iş birliğiyle Claude modelleri artık şirketlerin kendi veri merkezlerinde ve sunucularında çalıştırılabilecek.",
+  "focus_keyword": "Claude altyapısı",
+  "seo_title": "Akbank, AWS ve Anthropic ortaklığı ile Claude altyapısında",
+  "meta_description": "Akbank, AWS ve Anthropic ortaklığıyla Claude modellerini veri merkezinde değerlendiren Türkiye'deki ilk kurumlar arasında yer aldı.",
   "seo_slug": "aws-anthropic-claude-kendi-sunucularda",
-  "image_alt": "Sunucu rack üzerinde parlayan cam prizma görseli",
-  "cover_text": "Claude",
+  "image_alt": "Buzlu cam küplerden oluşan soyut bir veri merkezi ve yapay zeka görseli",
+  "cover_text": "Claude altyapısı",
   "carousel_points": [
-    "AWS ve Anthropic yapay zeka alanındaki iş birliğini genişletti.",
-    "Claude modelleri artık şirketlerin kendi sunucularında çalışabilecek.",
-    "Hamle, veri egemenliği ve güvenlik endüstrisi için önem taşıyor."
+    "AWS ve Anthropic, Claude modellerini kurumların kendi veri merkezlerine taşıyor.",
+    "Akbank, bu yeni altyapı girişimini Türkiye'de ilk değerlendirenlerden biri oldu.",
+    "Sistem, bankacılıkta veri güvenliği ve yerel düzenlemelere uyum sağlıyor."
   ],
-  "appeal": 7,
+  "appeal": 8,
   "update_note": "",
-  "cover_headline": "Claude artık kendi sunucularda çalışacak",
-  "cover_highlight": "kendi sunucularda",
+  "cover_headline": "Akbank Claude altyapısını değerlendiriyor",
+  "cover_highlight": "Claude altyapısını",
   "cover_line_v": 3,
   "importance": 8,
   "big_brand": true,
@@ -56,10 +57,21 @@
       "via_url": "https://www.technopat.net/2026/12/02/aws-ve-anthropic-is-birligini-genisletti-claude-artik-sirketlerin-kendi-sunucularinda-calisabilecek/#respond",
       "published": "2026-12-02T17:36:08Z",
       "image": "https://www.technopat.net/www.technopat.net/wp-content/uploads/2026/12/image-41.webp"
+    },
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/claude-modellerini-musteri-veri-merkezlerine-getiren-aws-altyapisini-turkiyede-ilk-degerlendirenlerden-biri-akbank-oldu/",
+      "title": "Claude modellerini müşteri veri merkezlerine getiren AWS altyapısını Türkiye’de ilk değerlendirenlerden biri Akbank oldu",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-03T06:10:48Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-03_09-05-58_bE6fO-660x371.jpg"
     }
   ],
   "source_keys": [
-    "Technopat"
+    "Technopat",
+    "LOG"
   ],
   "rewrites": 0,
   "telegram": {
@@ -125,5 +137,26 @@
     "at": "2026-12-02T21:19:44Z"
   },
   "photos_vetted": "2026-12-02T21:20:14Z",
-  "photos_vet_v": 2
+  "photos_vet_v": 2,
+  "coverage": [
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/claude-modellerini-musteri-veri-merkezlerine-getiren-aws-altyapisini-turkiyede-ilk-degerlendirenlerden-biri-akbank-oldu/",
+      "title": "Claude modellerini müşteri veri merkezlerine getiren AWS altyapısını Türkiye’de ilk değerlendirenlerden biri Akbank oldu",
+      "kind": "media",
+      "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-03_09-05-58_bE6fO-660x371.jpg",
+      "at": "2026-12-03T06:38:33Z"
+    }
+  ],
+  "updated_at": "2026-12-03T06:38:57Z",
+  "refreshed_at": "2026-12-03T06:38:57Z",
+  "updates": [
+    {
+      "at": "2026-12-03T06:38:57Z",
+      "note": "Akbank'ın AWS ve Anthropic iş birliği kapsamındaki yeni Claude altyapısını Türkiye'de değerlendirdiği duyuruldu.",
+      "sources": [
+        "LOG"
+      ]
+    }
+  ]
 }
