@@ -23,7 +23,7 @@ def _q(topic, imp, ents, dup="", cat="teknoloji"):
 def test_guard_rules():
     with _App() as (cfg, a):
         cfg.raw.setdefault("editorial", {})["min_outlets"] = 0   # tek kaynak kuralı ayrıca sınanır
-        a.store.save_post(_post(1, 3, tags=["Honor"], entities=["Honor", "Honor Magic9"]))
+        a.store.save_post(_post(1, 3, tags=["Honor"], entities=["Honor", "Honor Magic9"], title="Honor Magic9 tanıtıldı"))
         queue = [_q("Honor Watch 6 Pro launched", 8, ["Honor"]),           # aynı şirketten ikinci haber: sorun değil
                  _q("Starship reaches orbit", 9, ["SpaceX", "Starship"]),   # yayınla
                  _q("Falcon 9 retirement date", 8, ["SpaceX"]),             # yer yok → beklet
@@ -120,7 +120,7 @@ def test_launch_replaces_its_preview_story():
         prev = _post(1, 20, entities=["Tesla", "Tesla Roadster"], topic="Tesla Roadster unveiling event scheduled",
                      telegram={"message_id": 77}, title="Tesla Roadster'ın tanıtım tarihi açıklandı")
         a.store.save_post(prev)
-        a.store.save_post(_post(2, 20, entities=["Apple"], topic="Apple launches iPhone Duo", preview=False))
+        a.store.save_post(_post(2, 20, entities=["Apple", "iPhone Duo"], topic="Apple launches iPhone Duo", preview=False))
         launch = [_q("Tesla unveils Roadster with SpaceX thrusters", 9, ["Tesla", "Tesla Roadster"], dup="s:p01"),
                   _q("Tesla Roadster event moved to Friday", 8, ["Tesla"], dup="s:p01"),
                   _q("iPhone Duo Türkiye fiyatı", 8, ["Apple"], dup="s:p02")]
@@ -174,11 +174,11 @@ def test_edit_uses_llm_and_falls_back():
 def test_update_story_in_place():
     with _App() as (cfg, a):
         a.tg = a.tg or MockTelegram(cfg.root / "tg")
-        post = _post(1, 5, publish_mode="manual", telegram={"message_id": 5}, entities=["OpenAI"])
+        post = _post(1, 5, publish_mode="manual", telegram={"message_id": 5}, entities=["OpenAI", "Florida OpenAI"], title="Florida OpenAI modelini inceliyor")
         a.store.save_post(post)
         it = {"key": "k2", "url": "https://new.com/x", "credit": "The Verge", "title": "Florida asks OpenAI to halt model",
               "kind": "media", "source": "The Verge", "summary": "", "published": iso(now_utc())}
-        d = a.create_update(a.store.load_post("p01"), {"must_read": 8, "entities": ["OpenAI"], "topic": "t"}, [it])
+        d = a.create_update(a.store.load_post("p01"), {"must_read": 8, "entities": ["OpenAI", "Florida"], "topic": "Florida asks OpenAI to halt model"}, [it])
         assert d["update_of"] == "p01" and a.store.load_draft(d["id"])["status"] == "pending"
         kb = a._keyboard(d, "pending")
         assert kb[0][0]["text"].startswith("🔄") and "GÜNCELLEME" in a._caption(d, "pending")
@@ -283,3 +283,27 @@ def test_turkish_press_boost_and_credible_leaks():
         assert policy.hard_reason(cfg, {**leak, "flags": ["iddia", "hassas"]})
         cfg.raw["editorial"]["allow_leaks"] = False
         assert policy.hard_reason(cfg, leak)
+
+def test_unrelated_story_never_updates_published_article():
+    with _App() as (cfg, a):
+        car = _post(12, 3, cat="otomotiv", title="Ford Ranger Raptor Türkiye'de satışta",
+                    entities=["Ford", "Ford Ranger Raptor"], hero_stat="7.669.000 TL", hero_stat_label="Fiyat")
+        a.store.save_post(car)
+        wrong = _q("Gemini 4 Live Translate launched", 9, ["Google", "Gemini"], dup="s:p12", cat="super-zeka")
+        cfg.raw["editorial"]["min_outlets"] = 0
+        for action in ("publish", "update"):
+            dec = {0: {"action": action, "target": "p12" if action == "update" else "", "must_read": 9, "reason": ""}}
+            assert a._guard([wrong], dec, slots=2, min_score=7, covered=a._covered())[0]["action"] == "publish"
+        assert a.create_update(car, wrong["story"], wrong["items"]) is None
+        assert a.apply_update({"id": "x", "update_of": "p12", "title": "Google Gemini çıktı",
+                               "category": "otomotiv", "entities": ["Ford"]}) is None
+        assert a.store.load_post("p12")["hero_stat"] == "7.669.000 TL"
+
+def test_same_brand_different_product_is_not_the_same_story():
+    old = {"title": "Apple AirPods Pro 4 tanıtıldı", "entities": ["Apple"], "category": "teknoloji"}
+    assert not _AppSubject(old, {"topic": "Apple iPhone Duo launch", "entities": ["Apple"], "category": "teknoloji"})
+    assert _AppSubject(old, {"topic": "Apple AirPods Pro 4 price update", "entities": ["Apple"], "category": "teknoloji"})
+
+def _AppSubject(old, new):
+    from haberbot.app import App
+    return App._same_update_subject(old, new)

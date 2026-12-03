@@ -44,7 +44,7 @@ SLOW_ACTIONS = {
     "w": ("⏳ Yeniden yazılıyor…", "🔁 Yeniden yazıldı"),
 }
 IG_WINDOW_DEFAULT = [8, 24]
-IG_FORMATS = {"post": "Gönderi + hikâye", "story": "Hikâye"}   # Instagram paylaşım biçimleri (sıradaki haber)
+IG_FORMATS = {"post": "Gönderi", "story": "Hikâye"}   # Instagram paylaşım biçimleri (sıradaki haber)
 # görsel yönetmenin onayladığı kart hâli (Telegram'da gösterilir)
 IG_VARIANTS = {"auto": "fotoğraf tam ekran", "contain": "fotoğraf kırpılmadan", "nophoto": "fotoğrafsız, kategori renginde zemin"}
 CONF_LABEL = {"yuksek": "yüksek", "orta": "orta", "dusuk": "düşük"}
@@ -447,7 +447,7 @@ class App:
             if h <= hours:
                 out.append({"id": d["id"], "status": status, "age": f"{h:.0f} sa", "hours": h,
                             "category": d.get("category", ""), "entities": list(d.get("entities") or (d.get("tags") or [])[:2]),
-                            "title": d.get("title", ""), "keys": entity_keys(d), "updated": bool(d.get("refreshed_at"))})
+                            "title": d.get("title", ""), "topic": d.get("topic", ""), "keys": entity_keys(d), "updated": bool(d.get("refreshed_at"))})
         for p in self.store.posts():
             if hours_since(p.get("published_at")) > hours:
                 break
@@ -540,6 +540,32 @@ class App:
                 break
         return out
 
+    @staticmethod
+    def _same_update_subject(old: dict, new: dict) -> bool:
+        """A model's duplicate vote is not evidence by itself."""
+        if old.get("category") and new.get("category") and old["category"] != new["category"]:
+            return False
+        shared = entity_keys(old) & entity_keys(new)
+        if not shared:
+            return False
+
+        def terms(value: str) -> set[str]:
+            return set(re.findall(r"[a-z0-9]+", slugify(value, max_len=500)))
+
+        focus = " ".join(str(new.get(k) or "") for k in ("title", "topic"))
+        # Prefer the actual product/event named in the old story over a shared company.
+        specific = [terms(e) for e in (old.get("entities") or []) if isinstance(e, str) and len(terms(e)) > 1]
+        if specific:
+            candidate = terms(focus)
+            return any(t <= candidate for t in specific)
+        # Legacy entries with only a company need a second shared proper name/model token.
+        old_text = " ".join(str(old.get(k) or "") for k in ("title", "topic"))
+        generic = {"ai", "yapay", "zeka", "haber", "turkiye", "avrupa", "abd", "google", "yeni", "launch", "duyuru", "ces"}
+        def distinctive(txt: str) -> set[str]:
+            ws = {part for w in title_words(txt) for part in terms(w)}
+            return ws - generic - {part for k in shared for part in terms(k)}
+        return bool(distinctive(old_text) & distinctive(focus))
+
     def _guard(self, queue: list[dict], decisions: dict[int, dict], slots: int, min_score: int,
                covered: list[dict]) -> dict[int, dict]:
         """Yönetmen kararlarına kurallı emniyet: eşik, tur başına yer, aynı habere tek güncelleme, (isteğe bağlı) şirket
@@ -555,6 +581,11 @@ class App:
         published = {c["id"] for c in covered if c["status"] == "published"}
         published |= {p["id"] for p in self.store.posts()[:300] if hours_since(p.get("published_at")) <= 24 * 7}
         pending = {c["id"] for c in covered if c["status"] == "pending"}
+        references = {c["id"]: c for c in covered if c["status"] in ("published", "pending")}
+
+        def matches(target: str, story: dict) -> bool:
+            old = references.get(target) or self.store.load_post(target)
+            return bool(old and self._same_update_subject(old, story))
         refreshed = {c["id"] for c in covered if c["status"] == "published" and c.get("updated") and c["hours"] < 6}
         used, round_targets, retiring = 0, set(), set()
         for i in sorted(decisions, key=lambda i: -decisions[i]["must_read"]):
@@ -566,7 +597,7 @@ class App:
             if not x.get("preview") and mr >= min_score and x["action"] in ("update", "skip", "publish"):
                 dup = (s.get("duplicate_of") or "").removeprefix("s:")
                 tgt = x["target"] if x["action"] in ("update", "skip") and x.get("target") else dup
-                if tgt and tgt in published and tgt not in retiring and self._is_preview(tgt):
+                if tgt and tgt in published and tgt not in retiring and matches(tgt, s) and self._is_preview(tgt):
                     x["action"], x["target"], x["replaces"] = "publish", "", tgt
                     x["reason"] = clip("asıl gelişme, ön izleme haberinin yerini alır" +
                                        (f": {x['reason']}" if x.get("reason") else ""), 120)
@@ -581,12 +612,12 @@ class App:
                 x["action"], x["reason"] = "publish", clip("Türk teknoloji basınında geniş yer aldı" +
                                                            (f"; {x['reason']}" if x.get("reason") else ""), 120)
             if x["action"] == "update":
-                if x["target"] in pending:
+                if x["target"] in pending and matches(x["target"], s):
                     x["action"] = "merge"
                     continue
-                if x["target"] not in published:
+                if x["target"] not in published or not matches(x["target"], s):
                     dup = (s.get("duplicate_of") or "").removeprefix("s:")
-                    x["action"], x["target"] = ("update", dup) if dup in published else ("publish", "")
+                    x["action"], x["target"] = ("update", dup) if dup in published and matches(dup, s) else ("publish", "")
                 if x["action"] == "update":
                     if mr < max(7, min_score - 1):
                         x["action"], x["reason"] = "skip", x["reason"] or "yeni gelişme yeterince önemli değil"
@@ -600,7 +631,7 @@ class App:
             dup = (s.get("duplicate_of") or "").removeprefix("s:")
             # masa "aynı haber" dedi: yeni haber değil, olsa olsa güncelleme. Yönetmen 9+ ile "yeni haber" dediyse
             # (ör. ön izlemesi yayınlanmış bir etkinlikte ürünlerin resmen tanıtılması) yönetmenin kararı geçerli
-            if dup in published and mr < 9 and not x.get("replaces"):
+            if dup in published and mr < 9 and not x.get("replaces") and matches(dup, s):
                 ok = mr >= min_score and dup not in round_targets and (dup not in refreshed or mr >= 9)
                 x["action"], x["target"] = ("update", dup) if ok else ("skip", dup)
                 if ok:
@@ -1028,6 +1059,9 @@ class App:
     def create_update(self, post: dict, story: dict, its: list[dict]) -> dict | None:
         """Yayındaki habere yeni gelişme geldi: yeni haber yerine güncelleme taslağı (onaylanınca haber yerinde güncellenir)."""
         cfg, st = self.cfg, self.store
+        if not self._same_update_subject(post, story):
+            log.warning("Konu eşleşmedi, güncelleme atlandı (%s)", post["id"])
+            return None
         known = {x["url"] for x in post.get("sources") or []}
         its = [it for it in sorted(its, key=lambda x: KIND_ORDER.get(x["kind"], 3)) if it["url"] not in known][:3]
         if not its:
@@ -1083,9 +1117,16 @@ class App:
         post = st.load_post(d.get("update_of") or "")
         if not post:
             return None
+        # Recheck the written headline rather than trusting the candidate's original topic.
+        if not self._same_update_subject(post, {**d, "topic": ""}):
+            log.warning("Yazılan güncellemenin konusu eşleşmedi (%s)", post["id"])
+            return None
         for k in self.UPDATE_FIELDS:
             if d.get(k) not in (None, "", []):
                 post[k] = d[k]
+        if "hero_stat" in d and not (d.get("hero_stat") and d.get("hero_stat_label")):
+            post.pop("hero_stat", None)
+            post.pop("hero_stat_label", None)
         known = {x["url"] for x in post.get("sources") or []}
         post["sources"] = (post.get("sources") or []) + [x for x in d.get("sources") or [] if x["url"] not in known]
         post["source_keys"] = list(dict.fromkeys((post.get("source_keys") or []) + (d.get("source_keys") or [])))
@@ -2465,8 +2506,9 @@ class App:
         """Bugün kalan (gönderi, hikâye) hakkı. Her gönderinin hikâyesi de atıldığı için hikâye sayısına dahildir."""
         day = self._ig_day()
         posts = sum(1 for x in day if x.get("format") == "post")
+        stories = len(day) if self._ig_cfg("instagram_story", True) else sum(x.get("format") == "story" for x in day)
         return (max(0, int(self._ig_cfg("instagram_daily_posts", 4) or 0) - posts),
-                max(0, int(self._ig_cfg("instagram_daily_stories", 7) or 0) - len(day)))
+                max(0, int(self._ig_cfg("instagram_daily_stories", 7) or 0) - stories))
 
     def _social_fallback(self, post: dict, has_photo: bool) -> dict:
         """Yapay zeka yanıt vermezse kaba kural: çok büyük haber gönderi, büyük haber hikâye, gerisi paylaşılmaz."""
@@ -2482,7 +2524,7 @@ class App:
         uygulanır; seçilen haber Instagram sırasına girer."""
         posts_left, stories_left = self.ig_budget()
         ph = self.vis.best_photo(post)
-        if not stories_left:
+        if not (stories_left or posts_left):
             out = {"format": "none", "score": 0, "reason": "Bugünkü Instagram sınırı doldu.", "votes": []}
         else:
             photo = (f"real photo from {ph.get('credit') or 'the source'} ({ph.get('w')}x{ph.get('h')})"
@@ -3233,7 +3275,8 @@ class App:
         todo = [p for p in self.store.posts()
                 if not p.get("photos_removed") and (p.get("image") or {}).get("source") != "ai"
                 and not self._has_display_photo(p, folder) and due(p)]
-        todo = sorted(todo, key=lambda p: -int(p.get("importance") or 0))[:per_run]   # önce büyük haberler
+        todo = sorted(todo, key=lambda p: (
+            hours_since(p.get("published_at")) > 48, -int(p.get("importance") or 0)))[:per_run]
         for p in todo:
             p["photos_filled"] = iso(now_utc())
             before = len(p.get("photos") or [])

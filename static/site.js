@@ -376,12 +376,16 @@
   function load(url) {
     if (data) return Promise.resolve(data);
     if (!loading) {
-      loading = fetch(url).then(function (r) { return r.json(); }).then(function (list) {
+      loading = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error("search index unavailable");
+        return r.json();
+      }).then(function (list) {
+        if (!Array.isArray(list)) throw new Error("invalid search index");
         data = list.map(function (p) {
           return { p: p, t: " " + fold(p.t) + " ", g: " " + fold(p.g) + " ", s: " " + fold(p.s) + " " };
         });
         return data;
-      }).catch(function () { loading = null; return []; });
+      }).catch(function (err) { loading = null; throw err; });
     }
     return loading;
   }
@@ -427,10 +431,26 @@
     var count = root.querySelector("[data-search-count]");
     var all = root.querySelector("[data-search-all]");
     var url = root.getAttribute("data-url");
-    var max = page ? 100 : 12, timer = null, opener = null;
+    var max = page ? 50 : 12, timer = null, opener = null;
+    var limit = max, last = "";
+    var next = root.querySelector("[data-search-more]");
+    var retry = root.querySelector("[data-search-retry]");
 
-    function render() {
+    if (next) next.addEventListener("click", function () {
+      var firstNew = limit;
+      limit += max;
+      render(firstNew);
+    });
+    if (retry) retry.addEventListener("click", function () {
+      input.focus();
+      render();
+    });
+
+    function render(firstNew) {
       var q = input.value.trim();
+      if (q !== last) { last = q; limit = max; }
+      if (retry) retry.hidden = true;
+      if (next && firstNew === undefined) next.hidden = true;
       if (!q) {
         res.innerHTML = ""; hint.hidden = false; count.hidden = true; if (all) all.hidden = true;
         if (page) history.replaceState(null, "", url);
@@ -443,18 +463,41 @@
         count.hidden = false;
         count.textContent = r.list.length ? "“" + q + "” için " + r.list.length + " haber"
           : "“" + q + "” ile ilgili haber bulunamadı. Başka bir sözcükle dene.";
-        res.innerHTML = r.list.slice(0, max).map(function (p) { return row(p, r.toks); }).join("");
+        res.innerHTML = r.list.slice(0, limit).map(function (p) { return row(p, r.toks); }).join("");
+        if (next) next.hidden = r.list.length <= limit;
+        if (firstNew !== undefined) {
+          var first = res.querySelectorAll("a")[firstNew];
+          if (first) first.focus();
+        }
         if (all) {
           all.hidden = r.list.length <= max;
           all.querySelector("a").href = url + "?q=" + encodeURIComponent(q);
         }
         if (page) history.replaceState(null, "", url + "?q=" + encodeURIComponent(q));
+      }).catch(function () {
+        if (input.value.trim() !== q) return;
+        res.innerHTML = "";
+        hint.hidden = true;
+        count.hidden = false;
+        count.textContent = "Arama şu anda yüklenemedi.";
+        if (retry) retry.hidden = false;
+        if (next) next.hidden = true;
+        if (all) all.hidden = true;
       });
     }
     input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(render, 90); });
-    input.addEventListener("focus", function () { load(root.getAttribute("data-index")); });
+    input.addEventListener("focus", function () { load(root.getAttribute("data-index")).catch(function () {}); });
     // klavye: ↓/↑ sonuçlar arasında gezinir
     root.addEventListener("keydown", function (ev) {
+      if (!page && ev.key === "Tab") {
+        var nodes = Array.from(root.querySelectorAll("a[href], button:not([disabled]), input:not([disabled])"))
+          .filter(function (node) { return node.getClientRects().length; });
+        var first = nodes[0], lastNode = nodes[nodes.length - 1];
+        if (first && ((ev.shiftKey && document.activeElement === first) ||
+            (!ev.shiftKey && document.activeElement === lastNode))) {
+          ev.preventDefault(); (ev.shiftKey ? lastNode : first).focus();
+        }
+      }
       if (ev.key !== "ArrowDown" && ev.key !== "ArrowUp") return;
       var links = [input].concat([].slice.call(res.querySelectorAll("a")));
       var i = links.indexOf(document.activeElement);
@@ -481,7 +524,7 @@
       document.body.classList.add("srch-on");
       input.focus();
       input.select();
-      load(root.getAttribute("data-index"));
+      load(root.getAttribute("data-index")).catch(function () {});
     }
     function close() {
       root.hidden = true;
