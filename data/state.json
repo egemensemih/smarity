@@ -876,8 +876,8 @@
       "dropped": 1
     },
     "2026-12-03": {
-      "tok_in": 476793,
-      "tok_out": 71563,
+      "tok_in": 487755,
+      "tok_out": 71608,
       "cost_usd": 0.0,
       "drafts": 12,
       "published": 12,
@@ -885,19 +885,19 @@
       "updates": 3,
       "updated": 3,
       "instagram": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T08:09:44Z",
+  "last_build": "2026-12-03T08:16:27Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
   "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/dan-houser-acik-dunya-oyunu-projesini-duyurdu/",
-    "https://smarity.com.tr/rehber/togg-fiyat-listesi/"
+    "https://smarity.com.tr/super-zeka/2026/10/openai-yatirim-turunda-hedefinin-gerisinde-kaldi/",
+    "https://smarity.com.tr/super-zeka/2026/10/openai-30-milyar-dolarlik-yatirim-turunda/"
   ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
@@ -2562,29 +2562,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "10cbe9c5ea",
-      "queued_at": "2026-12-03T08:04:13Z",
-      "tries": 0,
-      "format": "story",
-      "note": "GTA serisinin yaratcisinin yeni oyunu buyuk ilgi gorur ancak bugun zaten baska bir GTA icerigi paylastigimiz icin bu haberi akis kirliligi yaratmamak adina story formatinda paylasiyoruz.",
-      "mid": 2956,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi kusursuz, güvenle paylaşılabilir.",
-        "at": "2026-12-03T08:09:43Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -2800,7 +2778,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T05:01:45Z",
+  "ig_last_at": "2026-12-03T08:11:28Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3137,6 +3115,13 @@
       "permalink": "",
       "story": true,
       "format": "post"
+    },
+    {
+      "id": "10cbe9c5ea",
+      "at": "2026-12-03T08:11:28Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
