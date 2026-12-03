@@ -639,15 +639,11 @@ noise and nobody follows it. Sharing nothing is a perfectly good outcome.
 
 FORMATS
 - "post": a permanent carousel on the profile grid. Only the day's most significant stories with the broadest appeal:
-  big launches and reveals from famous brands (Apple, Samsung, Google, OpenAI, Tesla, Togg, PlayStation, GTA…), news that
-  a broad Turkish audience will talk about, save or send to friends, major Türkiye tech news. Target about
-  {max(1, posts_per_day - 1)}–{posts_per_day} posts on a busy day of ~15 stories; most days fewer is better than weak posts.
-  Every post is also shared as a story.
-- "story": a 24-hour story. Stories that a large share of the audience cares about today but that are not worth a
-  permanent spot: a popular app's (WhatsApp, Instagram, YouTube, Google, ChatGPT) new feature that many people will use,
-  a new phone/console/car people want and its Türkiye price, a big game's news, a Türkiye rule or fee that affects many
-  users. Target at most {stories_per_day} stories per day in total (stories of posts included); 2–3 strong ones beat 5
-  average ones.
+  verified developments with a concrete impact for a broad Turkish audience. A well-known company is not enough.
+  There is no target number. Zero posts is a successful outcome when no story qualifies.
+- "story": a verified, timely story that matters to people following the subject but not to the broader audience.
+  Routine noise and features with no practical relevance should stay on the website, if worth publishing at all.
+  The configured limits ({posts_per_day} posts / {stories_per_day} stories) are ceilings, never targets.
 - "none": do not share. This is the right answer for most stories. Niche, specialist, B2B or industry-only news; security
   flaws in little-known software, drivers or enterprise tools (e.g. a file manager or a Windows driver issue) unless
   millions of ordinary users must act now; warnings that affect only users of old OS versions; minor app tweaks; routine

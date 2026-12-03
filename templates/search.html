@@ -14,7 +14,9 @@
     {% if site.top_tags %}<p class="srch-h">Popüler konular</p>
     <div class="srch-tags">{% for t in site.top_tags[:14] %}<a href="{{ t.url }}">{{ t.label }}</a>{% endfor %}</div>{% endif %}
   </div>
-  <p class="srch-count" data-search-count aria-live="polite" hidden></p>
+  <p class="srch-count" data-search-count role="status" hidden></p>
+  <button type="button" class="chip" data-search-retry hidden>Tekrar dene</button>
   <ol class="rows srch-res" data-search-results></ol>
+  <button type="button" class="chip" data-search-more hidden>Daha fazla sonuç</button>
 </section>
 {% endblock %}

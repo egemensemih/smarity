@@ -155,7 +155,7 @@ social:
   instagram_story_min: 7           # hikâye için en düşük puan (ayrıca önem ya da masa puanı 8+ ve gerçek fotoğraf)
   instagram_visual_check: true     # görsel yönetmen her kartı paylaşımdan önce inceler (uygun değilse başka hâli dener ya da paylaşmaz)
   instagram_visual_min: 7          # görsel kontrolünde geçmek için en düşük puan (1–10)
-  instagram_story: true            # carousel'e ek olarak hikâye de paylaşılsın
+  instagram_story: false           # gönderiyi otomatik hikâyeye kopyalama; hikâye ayrı bir editoryal karar
   instagram_hours: [8, 24]         # paylaşım saatleri; gece yayınlanan haberler sabah 8'de sırayla paylaşılır
   instagram_min_gap_minutes: 15    # iki paylaşım arasında en az bu kadar dakika olsun (akış boğulmasın)
   instagram_max_per_day: 0         # günlük üst sınır (0 = sınır yok; Instagram'ın kendi sınırı 100)

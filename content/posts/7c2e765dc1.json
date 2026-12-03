@@ -27,7 +27,7 @@
   "seo_title": "Samsung, CES 2027 öncesi The First Look etkinliğini duyurdu",
   "meta_description": "Samsung, 4 Ocak 2027'de düzenleyeceği The First Look etkinliğinde yeni AI destekli TV'lerini ve teknoloji vizyonunu tanıtmaya hazırlanıyor.",
   "seo_slug": "samsung-ces-2027-the-first-look-etkinligi",
-  "image_alt": "Samsung The First Look etkinliği için hazırlanan sembolik cam 'i' harfi görseli.",
+  "image_alt": "Samsung The First Look 2027 davet görseli",
   "cover_text": "Samsung CES 2027",
   "carousel_points": [
     "Samsung, 4 Ocak'ta The First Look etkinliğini düzenleyeceğini duyurdu.",
@@ -49,6 +49,12 @@
   ],
   "topic": "Samsung 'The First Look' event details",
   "sources": [
+    {
+      "name": "Samsung Newsroom",
+      "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+      "title": "Samsung The First Look 2027 davet görseli",
+      "kind": "official"
+    },
     {
       "name": "Digital Trends",
       "url": "https://www.digitaltrends.com/phones/new-galaxy-phones-could-be-closer-than-you-think-if-samsungs-january-event-is-any-clue/",
@@ -79,9 +85,12 @@
     "message_id": 2963
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "7c2e765dc1-g0.webp",
+    "credit": "Samsung Newsroom",
+    "page": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+    "src": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/02183850/Samsung-Corporate-CES-2027-The-First-Look_main1.jpg",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -117,5 +126,19 @@
     "at": "2026-12-03T09:48:44Z"
   },
   "photos_filled": "2026-12-03T09:49:10Z",
-  "photos_tried": "2026-12-03T09:49:16Z"
+  "photos_tried": "2026-12-03T09:49:16Z",
+  "photos": [
+    {
+      "file": "7c2e765dc1-g0.webp",
+      "src": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/02183850/Samsung-Corporate-CES-2027-The-First-Look_main1.jpg",
+      "page": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+      "credit": "Samsung Newsroom",
+      "w": 1000,
+      "h": 563,
+      "alt": "Samsung The First Look 2027 davet görseli",
+      "graphic": true,
+      "cover_ok": true,
+      "archive": false
+    }
+  ]
 }

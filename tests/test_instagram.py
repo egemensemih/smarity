@@ -97,7 +97,7 @@ def test_queue_and_publish_flow():
         assert a.store.count(a.today(), "instagram") == 1
         assert a.store.ig["target"] == "178"          # "me" desteklenmeyince hesap numarasına geçti
         kinds = [c[0] for c in FakeIG.calls]
-        assert kinds == ["carousel", "carousel", "story"]
+        assert kinds == ["carousel", "carousel"]
         assert FakeIG.calls[1][2][0] == "https://example.github.io/smarity/ig/p1-post.jpg"
         assert "profildeki bağlantıda" in FakeIG.calls[1][3]
         # aynı turda ikinci haber boşluk süresi dolmadan paylaşılmaz
@@ -187,13 +187,13 @@ def test_social_desk_selects_and_limits():
             a.store.save_post(p)
             a._send_social(p)
         q = {x["id"]: x["format"] for x in a.state["ig_queue"]}
-        assert q == {"s1": "post", "s2": "story", "s4": "story"}            # 1 gönderi hakkı; ilgisiz haber elendi
+        assert q == {"s1": "post", "s2": "story", "s4": "story", "s5": "story"}            # 1 gönderi hakkı; ilgisiz haber elendi
         assert a.store.load_post("s5")["social"]["reason"]                   # hikâye hakkı doldu: gerekçe yazıldı
         assert a.store.load_post("s3")["social"]["format"] == "none"
         assert a.ig_budget() == (0, 0)
         # düğmeler: gönderiyi hikâyeye indir, hikâyeyi paylaşma (hak geri döner)
         assert "Hikâye" in a._on_button("y", "s1")
-        assert a._on_button("x", "s4").startswith("🚫") and a.ig_budget() == (1, 1)
+        assert a._on_button("x", "s4").startswith("🚫") and a.ig_budget() == (1, 0)
         # sıradaki hikâye yalnızca hikâye olarak paylaşılır; profil sayfası için haberde işaret kalır
         a.ig_tick()
         assert [c[0] for c in FakeIG.calls] == ["story", "story"][:len(FakeIG.calls)] and FakeIG.calls[0][0] == "story"
@@ -456,6 +456,7 @@ def test_zernio_provider_in_app():
     appmod.Instagram, appmod.Zernio, appmod.head_ok = FakeIG, FakeZernio, (lambda url: 200)
     with tempfile.TemporaryDirectory() as t:
         a = _app(Path(t))
+        a.cfg.raw["social"]["instagram_story"] = True
         a.cfg.raw["social"]["instagram_provider"] = "auto"
         a.cfg.instagram_token = "EAA-meta"
         assert a.ig_provider == "meta"

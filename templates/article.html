@@ -75,7 +75,7 @@
     <div class="ph">{{ img(post, eager=true, sizes='(min-width: 880px) 840px, 100vw', priority=true) }}
       {% if cp and cp.credit %}<a class="gal-credit" href="{{ (cp.page or post.sources[0].url)|weburl }}" rel="noopener nofollow" target="_blank">Görsel: {{ cp.credit }}</a>{% endif %}
     </div>
-    {% if post.ai_image %}<figcaption>Temsili görsel, yapay zeka ile üretilmiştir.</figcaption>{% endif %}
+    {% if post.ai_image %}<figcaption>Temsili görsel, yapay zeka ile üretilmiştir.</figcaption>{% elif post.disp.kind == "editorial" %}<figcaption>Smarity editoryal illüstrasyonu.</figcaption>{% elif cp and cp.archive %}<figcaption>Arşiv görseli.</figcaption>{% endif %}
   </figure>
   {% endif %}
 

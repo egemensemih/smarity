@@ -445,6 +445,10 @@ class SiteBuilder:
         if img.get("source") in ("ai", "fallback") and (cfg.images_dir / f"{p['id']}.webp").exists():
             return {"kind": "image", "file": f"{p['id']}.webp", "url": f"{b}/img/{p['id']}.webp", "w": 1280, "h": 960,
                     "credit": "", "page": "", "focus": "50% 50%"}
+        art = f"{p['id']}-editorial.webp"
+        if p.get("editorial_art") and (cfg.images_dir / art).exists():
+            return {"kind": "editorial", "file": art, "url": f"{b}/img/{art}", "w": 960, "h": 620,
+                    "credit": "", "page": "", "focus": "50% 50%"}
         style, base = art_style(p)
         return {"kind": "art", "style": style, "base": base, "url": ""}
 

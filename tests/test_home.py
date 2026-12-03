@@ -391,7 +391,7 @@ def test_big_stories_rank_higher_and_get_photos_from_later_sources():
     many = {**_post(2, 3, appeal=9), "sources": [src("Electrek")], "coverage": [src(n) for n in ("Verge", "NYT", "Engadget", "InsideEVs")]}
     assert hot(many) > hot(one) * 1.15                                 # 5 ayrı site haberi verdi: büyük haber
     with _App() as (cfg, a):
-        post = {**_post(3, 30), "sources": [src("Electrek")], "importance": 9, "telegram": {"message_id": 9}}
+        post = {**_post(3, 30, title="Tesla Roadster tanıtımına hazırlık", entities=["Tesla", "Tesla Roadster"]), "sources": [src("Electrek")], "importance": 9, "telegram": {"message_id": 9}}
         a.store.save_post(post)
         a.store.site_dirty = False
         it = lambda n: {"credit": n, "url": f"https://{n.lower()}.com/y", "title": "Roadster", "kind": "media",  # noqa: E731
@@ -405,7 +405,7 @@ def test_big_stories_rank_higher_and_get_photos_from_later_sources():
         tried = []
         a._attach_photos = lambda d, draft, got=None: tried.append(d["id"]) or False
         upd = {"id": "u1", "update_of": "p03", "title": "Tesla Roadster tanıtıldı", "summary": "s", "body": "b",
-               "sources": [src("Engadget")], "source_keys": ["Engadget"], "importance": 9}
+               "sources": [src("Engadget")], "source_keys": ["Engadget"], "importance": 9, "entities": ["Tesla", "Tesla Roadster"]}
         assert a.apply_update(upd) and tried == ["p03"]
         assert a.store.load_post("p03")["photos_filled"]
 
