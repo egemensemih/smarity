@@ -885,12 +885,12 @@
       "updates": 5,
       "updated": 5,
       "instagram": 2,
-      "instagram_story": 5
+      "instagram_story": 6
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T12:46:12Z",
+  "last_build": "2026-12-03T12:56:36Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [],
@@ -2559,29 +2559,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "907c7dbb82",
-      "queued_at": "2026-12-03T12:41:34Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yerli üretim olması nedeniyle takipçilerimiz için değerli bir gelişme, ancak otomobil kategorisindeki yoğunluk nedeniyle post yerine hikaye formatında paylaşılmasının daha dengeli olacağına karar verdik.",
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, logo ve güvenli alan yerleşimi Smarity marka kimliğine ve Instagram hikaye standartlarına tamamen uygundur.",
-        "at": "2026-12-03T12:46:12Z"
-      },
-      "variant": "auto",
-      "vok": true,
-      "mid": 2975
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -2827,7 +2805,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T12:33:32Z",
+  "ig_last_at": "2026-12-03T12:51:54Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3196,6 +3174,13 @@
     {
       "id": "170197ba76",
       "at": "2026-12-03T12:33:32Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "907c7dbb82",
+      "at": "2026-12-03T12:51:54Z",
       "permalink": "",
       "story": true,
       "format": "story"
