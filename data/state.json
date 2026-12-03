@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-03T08:17:33Z",
+  "last_collect": "2026-12-03T08:31:25Z",
   "last_summary_date": "2026-12-02",
   "mode_override": null,
   "paused": false,
@@ -885,12 +885,12 @@
       "updates": 3,
       "updated": 3,
       "instagram": 1,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T08:26:02Z",
+  "last_build": "2026-12-03T08:36:10Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [
@@ -2601,30 +2601,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "48ccf3e8e7",
-      "queued_at": "2026-12-03T08:21:01Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yeni elektrikli SUV modeli geniş bir kitleyi ilgilendirse de, 2027'de çıkacak olması nedeniyle kalıcı bir post yerine story formatında paylaşılması daha uygundur.",
-      "mid": 2959,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tipografi, güvenli alanlar ve marka kimliği kurallarına tamamen uygundur, paylaşılmaya hazırdır.",
-        "at": "2026-12-03T08:26:01Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -2846,7 +2823,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T08:11:28Z",
+  "ig_last_at": "2026-12-03T08:31:35Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3190,6 +3167,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "48ccf3e8e7",
+      "at": "2026-12-03T08:31:35Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3302,32 +3286,32 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-03T08:25:14Z",
-    "at": "2026-12-03T08:08:46Z",
+    "tried": "2026-12-03T08:35:35Z",
+    "at": "2026-12-03T08:35:36Z",
     "data": {
       "USD": {
-        "v": 50.8897,
+        "v": 50.8926,
         "ch": 0.08
       },
       "EUR": {
-        "v": 55.1799,
-        "ch": 0.02
+        "v": 55.1831,
+        "ch": 0.03
       },
       "GBP": {
-        "v": 66.1785,
-        "ch": -0.1
+        "v": 66.1713,
+        "ch": -0.11
       },
       "GRA": {
-        "v": 5991.17,
-        "ch": 0.07
+        "v": 5976.28,
+        "ch": -0.18
       },
       "XU100": {
-        "v": 11137.64,
-        "ch": 0.27
+        "v": 11180.64,
+        "ch": 0.66
       },
       "BTC": {
-        "v": 56210.84,
-        "ch": -7.096
+        "v": 55973.82,
+        "ch": -7.216
       }
     }
   }
