@@ -884,21 +884,18 @@
       "auto": 30,
       "updates": 5,
       "updated": 5,
-      "instagram": 2,
+      "instagram": 3,
       "instagram_story": 6
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T15:43:12Z",
+  "last_build": "2026-12-03T15:50:04Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/the-witcher-4-the-game-awards-tanitimi/",
-    "https://smarity.com.tr/otomotiv/2026/12/lucid-gravity-menzil-rekoru-kirdi-1002-km/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2562,29 +2559,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "170d2331fa",
-      "queued_at": "2026-12-03T15:35:07Z",
-      "tries": 0,
-      "format": "post",
-      "note": "The Witcher 4'ün The Game Awards tanıtımı yüksek kitlesel ilgi çekeceği ve kalan post bütçemiz uygun olduğu için ana akışa post olarak eklendi.",
-      "mid": 2982,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller, marka kimliğine tam uygun, yüksek kaliteli ve okunabilir.",
-        "at": "2026-12-03T15:43:12Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -2836,7 +2811,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T12:51:54Z",
+  "ig_last_at": "2026-12-03T15:45:13Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3215,6 +3190,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "170d2331fa",
+      "at": "2026-12-03T15:45:13Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
