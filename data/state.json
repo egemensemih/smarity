@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-03T04:45:50Z",
+  "last_collect": "2026-12-03T05:01:06Z",
   "last_summary_date": "2026-12-02",
   "mode_override": null,
   "paused": false,
@@ -885,12 +885,14 @@
       "published": 5,
       "auto": 5,
       "updates": 1,
-      "updated": 1
+      "updated": 1,
+      "instagram": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T04:11:00Z",
+  "last_build": "2026-12-03T05:06:39Z",
   "build_sig": "e59a19de56572f12",
   "commands_version": 6,
   "queue": [
@@ -2768,29 +2770,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "2224a855bd",
-      "queued_at": "2026-12-02T21:03:39Z",
-      "tries": 0,
-      "format": "post",
-      "note": "GTA 6'nın rekor kıran satış başarısı geniş kitlelerin ilgisini çekeceği için kalıcı post formatında paylaşılmalıdır.",
-      "mid": 2940,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller markanın tasarım diline tamamen uygun, okunabilir ve kusursuz görünüyor.",
-        "at": "2026-12-02T21:08:44Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -3000,7 +2980,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-02T09:50:18Z",
+  "ig_last_at": "2026-12-03T05:01:45Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3330,6 +3310,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "2224a855bd",
+      "at": "2026-12-03T05:01:50Z",
+      "permalink": "",
+      "story": true,
+      "format": "post"
     }
   ],
   "guide_tried": {
