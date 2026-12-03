@@ -885,12 +885,12 @@
       "updates": 5,
       "updated": 5,
       "instagram": 2,
-      "instagram_story": 4
+      "instagram_story": 5
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-03T12:29:19Z",
+  "last_build": "2026-12-03T12:38:11Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [
@@ -937,9 +937,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/ab-meta-yapay-zeka-reklamlari-sorusturmasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2603,29 +2601,7 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386"
   ],
-  "ig_queue": [
-    {
-      "id": "170197ba76",
-      "queued_at": "2026-12-03T12:24:05Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Meta'ya yönelik AB dolandırıcılık reklamı soruşturması geniş kitleyi ilgilendirse de henüz ön rapor aşamasında olduğu için story olarak paylaşıldı.",
-      "mid": 2973,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-03T12:29:19Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-27": [
@@ -2865,7 +2841,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T11:59:34Z",
+  "ig_last_at": "2026-12-03T12:33:32Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3230,6 +3206,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "170197ba76",
+      "at": "2026-12-03T12:33:32Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3344,7 +3327,7 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-03T12:28:13Z",
+    "tried": "2026-12-03T12:37:32Z",
     "at": "2026-12-03T12:03:35Z",
     "data": {
       "USD": {
