@@ -879,8 +879,8 @@
       "dropped": 1
     },
     "2026-12-04": {
-      "tok_in": 1653009,
-      "tok_out": 237303,
+      "tok_in": 1654774,
+      "tok_out": 237324,
       "cost_usd": 0.0,
       "drafts": 37,
       "published": 36,
@@ -894,14 +894,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T18:34:44Z",
+  "last_build": "2026-12-04T18:40:45Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/leica-q3-43-monochrom-tanitildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3414,32 +3412,32 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-04T18:27:41Z",
-    "at": "2026-12-04T18:27:42Z",
+    "tried": "2026-12-04T18:40:05Z",
+    "at": "2026-12-04T18:40:06Z",
     "data": {
       "USD": {
-        "v": 50.9998,
+        "v": 51.0026,
         "ch": 0.23
       },
       "EUR": {
-        "v": 55.2667,
-        "ch": 0.17
+        "v": 55.2759,
+        "ch": 0.18
       },
       "GBP": {
-        "v": 66.3163,
-        "ch": 0.25
+        "v": 66.3222,
+        "ch": 0.26
       },
       "GRA": {
-        "v": 6162.7,
-        "ch": 0.65
+        "v": 6163.75,
+        "ch": 0.67
       },
       "XU100": {
         "v": 10922.46,
         "ch": 0.31
       },
       "BTC": {
-        "v": 49837.18,
-        "ch": -4.316
+        "v": 49694.86,
+        "ch": -4.573
       }
     }
   }
