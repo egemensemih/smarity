@@ -878,8 +878,8 @@
       "dropped": 1
     },
     "2026-12-04": {
-      "tok_in": 1171685,
-      "tok_out": 164248,
+      "tok_in": 1178572,
+      "tok_out": 164290,
       "cost_usd": 0.0,
       "drafts": 25,
       "published": 24,
@@ -887,13 +887,13 @@
       "updates": 4,
       "updated": 3,
       "instagram_story": 5,
-      "instagram": 2,
+      "instagram": 3,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T13:41:53Z",
+  "last_build": "2026-12-04T13:49:43Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1064,9 +1064,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/50-cc-zorunlu-trafik-sigortasi-geliyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2732,30 +2730,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "e93750a1b3",
-      "queued_at": "2026-12-04T13:36:53Z",
-      "tries": 0,
-      "format": "post",
-      "note": "50 cc motorlar için zorunlu trafik sigortası getirilmesi kararı geniş bir kitleyi ilgilendirdiği, yüksek haber değerine sahip olduğu ve elimizde uygun görsel ile post bütçesi bulunduğu için kalıcı post formatında paylaşıldı.",
-      "mid": 3030,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, tüm görseller sorunsuz ve yayına hazırdır.",
-        "at": "2026-12-04T13:41:53Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-28": [
@@ -3031,7 +3006,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-04T12:51:15Z",
+  "ig_last_at": "2026-12-04T13:44:47Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3466,6 +3441,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "e93750a1b3",
+      "at": "2026-12-04T13:44:47Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -3584,7 +3566,7 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-04T13:33:16Z",
+    "tried": "2026-12-04T13:48:48Z",
     "at": "2026-12-04T13:33:17Z",
     "data": {
       "USD": {
