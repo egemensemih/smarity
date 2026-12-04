@@ -886,12 +886,12 @@
       "auto": 6,
       "updates": 2,
       "updated": 2,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T05:34:17Z",
+  "last_build": "2026-12-04T05:40:22Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [
@@ -2703,27 +2703,6 @@
   ],
   "ig_queue": [
     {
-      "id": "1e4c661e54",
-      "queued_at": "2026-12-03T23:26:20Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Tesla FSD'nin olası Avrupa ve Çin onayı teknoloji meraklıları için önemli bir gelişme olduğundan story formatında paylaşılmalıdır.",
-      "mid": 3001,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarımıza uygun, okunabilirlik yüksek ve tüm kurallara tam uyum sağlıyor.",
-        "at": "2026-12-03T23:31:34Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "f24c6f3030",
       "queued_at": "2026-12-04T03:07:07Z",
       "tries": 0,
@@ -2996,7 +2975,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-04T05:16:39Z",
+  "ig_last_at": "2026-12-04T05:35:40Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3393,6 +3372,13 @@
     {
       "id": "c5b8064ff0",
       "at": "2026-12-04T05:16:39Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "1e4c661e54",
+      "at": "2026-12-04T05:35:40Z",
       "permalink": "",
       "story": true,
       "format": "story"
