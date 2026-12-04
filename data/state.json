@@ -887,13 +887,13 @@
       "updates": 5,
       "updated": 4,
       "instagram_story": 5,
-      "instagram": 3,
+      "instagram": 4,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T15:15:05Z",
+  "last_build": "2026-12-04T15:21:38Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1015,9 +1015,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/angry-birds-smash-cypher-games-istanbul/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2683,29 +2681,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "5f05cb0654",
-      "queued_at": "2026-12-04T15:09:59Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Yerli bir stüdyonun dünya çapındaki Angry Birds markasını geliştirecek olması geniş kitlelerin ilgisini çekecek güçlü bir post konusudur ve günlük post bütçesini kapatır.",
-      "mid": 3036,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, okunabilirlik yüksek ve tüm güvenli alan kurallarına uyulmuş.",
-        "at": "2026-12-04T15:15:05Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-28": [
@@ -2987,7 +2963,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-04T13:44:47Z",
+  "ig_last_at": "2026-12-04T15:16:40Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3429,6 +3405,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "5f05cb0654",
+      "at": "2026-12-04T15:16:40Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -3548,32 +3531,32 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-04T15:07:31Z",
-    "at": "2026-12-04T15:07:32Z",
+    "tried": "2026-12-04T15:20:41Z",
+    "at": "2026-12-04T15:20:42Z",
     "data": {
       "USD": {
-        "v": 51.0008,
+        "v": 51.0004,
         "ch": 0.23
       },
       "EUR": {
-        "v": 55.3039,
-        "ch": 0.25
+        "v": 55.2831,
+        "ch": 0.21
       },
       "GBP": {
-        "v": 66.3393,
-        "ch": 0.28
+        "v": 66.3287,
+        "ch": 0.26
       },
       "GRA": {
-        "v": 6095.54,
-        "ch": -0.44
+        "v": 6108.14,
+        "ch": -0.24
       },
       "XU100": {
-        "v": 10904.17,
-        "ch": 0.15
+        "v": 10913.74,
+        "ch": 0.23
       },
       "BTC": {
-        "v": 51351.58,
-        "ch": -2.75
+        "v": 51170.39,
+        "ch": -4.714
       }
     }
   }
