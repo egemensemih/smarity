@@ -57,7 +57,20 @@
   {% endif %}
 
   <section class="sources" aria-labelledby="dayanak">
+    {% if guide.checked and guide.checked.sources %}
+    <h2 id="dayanak">Fiyat kaynakları</h2>
+    <ol>
+      {% for s in guide.checked.sources %}
+      <li><a href="{{ s.url }}" rel="noopener" target="_blank">
+        <span><span class="s-name">{{ s.name }}</span><span class="s-title">{{ s.note }}</span></span>
+        <span class="s-go" aria-hidden="true">↗</span>
+      </a></li>
+      {% endfor %}
+    </ol>
+    {% if guide.based %}<h2>İlgili haberlerimiz</h2>{% endif %}
+    {% else %}
     <h2 id="dayanak">Bu rehberin dayandığı haberler</h2>
+    {% endif %}
     <ol>
       {% for p in guide.based %}
       <li><a href="{{ p.url }}">
@@ -67,9 +80,15 @@
       {% endfor %}
     </ol>
     <p class="disclosure">
+      {% if guide.checked and guide.checked.sources %}
+      Bu sürümdeki fiyatlar {{ guide.checked.date }} tarihinde yukarıdaki kaynaklar karşılaştırılarak güncellendi;
+      birden fazla kaynakta aynı görünen fiyatlar kullanıldı. Fiyatlar kampanyaya, ödeme yöntemine (web, uygulama
+      mağazası) ve tarihe göre değişebilir; abone olmadan önce servisin kendi sayfasından doğrulamanı öneririz.
+      {% else %}
       Bu rehber, {{ site.name }}'de kaynaklarıyla yayımlanan haberlerden yapay zeka yardımıyla derlenir ve ilgili yeni
       bir haber yayımlandığında güncellenir. Rakamlar dayandığı haberlerdekiyle birebir aynıdır; fiyatlar kampanyaya,
       bayiye ve tarihe göre değişebilir, satın almadan önce resmi kaynaktan doğrulamanı öneririz.
+      {% endif %}
       {% if legal.owner %}Sorumlu editör: {{ legal.owner }}. {% endif %}<a href="{{ site.base }}/hakkinda/#ilkeler">Yayın ilkelerimiz</a> ·
       Bir hata görürsen <a href="{{ site.base }}/iletisim/">bize bildir</a>.
     </p>
