@@ -886,12 +886,12 @@
       "auto": 5,
       "updates": 2,
       "updated": 2,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T05:06:05Z",
+  "last_build": "2026-12-04T05:21:23Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [
@@ -2606,27 +2606,6 @@
   ],
   "ig_queue": [
     {
-      "id": "c5b8064ff0",
-      "queued_at": "2026-12-03T21:07:37Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Kripto para piyasasındaki sert düşüş geniş kitlelerin ilgisini çekse de, görsel yöneticinin kararı ve dengeli içerik politikası gereği post yerine hikaye olarak paylaşılması uygun görülmüştür.",
-      "mid": 2997,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve güvenli alanlar marka kimliğine ve Instagram standartlarına tamamen uygundur.",
-        "at": "2026-12-03T21:12:43Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "1e4c661e54",
       "queued_at": "2026-12-03T23:26:20Z",
       "tries": 0,
@@ -2920,7 +2899,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-04T05:01:18Z",
+  "ig_last_at": "2026-12-04T05:16:39Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3313,6 +3292,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "c5b8064ff0",
+      "at": "2026-12-04T05:16:39Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3430,15 +3416,15 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-04T05:11:31Z",
-    "at": "2026-12-04T05:11:32Z",
+    "tried": "2026-12-04T05:20:40Z",
+    "at": "2026-12-04T05:20:41Z",
     "data": {
       "USD": {
-        "v": 51.0002,
+        "v": 51.0063,
         "ch": 0.23
       },
       "EUR": {
-        "v": 55.2135,
+        "v": 55.2069,
         "ch": 0.05
       },
       "GBP": {
@@ -3446,16 +3432,16 @@
         "ch": -0.02
       },
       "GRA": {
-        "v": 6019.84,
-        "ch": -1.68
+        "v": 6012.83,
+        "ch": -1.79
       },
       "XU100": {
         "v": 10888.2,
         "ch": -1.98
       },
       "BTC": {
-        "v": 51598.94,
-        "ch": -12.042
+        "v": 51730.4,
+        "ch": -11.404
       }
     }
   }
