@@ -878,8 +878,8 @@
       "dropped": 1
     },
     "2026-12-04": {
-      "tok_in": 450408,
-      "tok_out": 64961,
+      "tok_in": 457295,
+      "tok_out": 64995,
       "cost_usd": 0.0,
       "drafts": 6,
       "published": 6,
@@ -891,7 +891,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T05:28:10Z",
+  "last_build": "2026-12-04T05:34:17Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [
@@ -1037,9 +1037,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/jensen-huang-guvenlik-izni-ve-cip-iddikalari/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3515,32 +3513,32 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-04T05:20:40Z",
-    "at": "2026-12-04T05:20:41Z",
+    "tried": "2026-12-04T05:33:35Z",
+    "at": "2026-12-04T05:33:36Z",
     "data": {
       "USD": {
-        "v": 51.0063,
+        "v": 50.9996,
         "ch": 0.23
       },
       "EUR": {
-        "v": 55.2069,
+        "v": 55.2144,
         "ch": 0.05
       },
       "GBP": {
-        "v": 66.1375,
-        "ch": -0.02
+        "v": 66.1328,
+        "ch": -0.03
       },
       "GRA": {
-        "v": 6012.83,
-        "ch": -1.79
+        "v": 6000.3,
+        "ch": -2.0
       },
       "XU100": {
         "v": 10888.2,
         "ch": -1.98
       },
       "BTC": {
-        "v": 51730.4,
-        "ch": -11.404
+        "v": 51757.51,
+        "ch": -10.227
       }
     }
   }
