@@ -886,13 +886,13 @@
       "auto": 9,
       "updates": 4,
       "updated": 3,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T06:49:22Z",
+  "last_build": "2026-12-04T06:55:23Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1024,10 +1024,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/byd-macaristan-fabrikasi-uretim-2027/",
-    "https://smarity.com.tr/teknoloji/2026/12/samsung-galaxy-s27-ozellikleri-fiyat-iddiasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2693,30 +2690,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "feb283ed89",
-      "queued_at": "2026-12-04T06:43:46Z",
-      "tries": 0,
-      "format": "story",
-      "note": "BYD'nin Avrupa'daki üretim takvimi otomobil meraklıları için önemli bir gelişme olduğundan story olarak paylaşılıyor.",
-      "mid": 3009,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi markamızın kimliğiyle tam uyumlu, profesyonel ve okunabilir durumda.",
-        "at": "2026-12-04T06:49:22Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-28": [
@@ -2974,7 +2948,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-04T05:51:07Z",
+  "ig_last_at": "2026-12-04T06:50:42Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3388,6 +3362,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "feb283ed89",
+      "at": "2026-12-04T06:50:42Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
