@@ -67,9 +67,12 @@
     "message_id": 2733
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "2d5b201531-g0.webp",
+    "credit": "PC Gamer",
+    "page": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+    "src": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
     "layout": "manset",
-    "palette": "teknoloji-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -105,10 +108,29 @@
     "at": "2026-11-28T12:57:08Z"
   },
   "photos_filled": "2026-12-03T11:53:17Z",
-  "photos_tried": "2026-12-01T13:00:30Z",
+  "photos_tried": "2026-12-04T13:02:55Z",
   "ig": {
     "format": "story",
     "at": "2026-11-28T13:03:10Z",
     "permalink": ""
-  }
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
+      "credit": "PC Gamer",
+      "page": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 33.7,
+      "src_w": 1600,
+      "archive": true,
+      "file": "2d5b201531-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-11-28T12:57:04Z"
 }

@@ -1,0 +1,156 @@
+{
+  "id": "89e29084f7",
+  "created_at": "2026-12-04T13:02:17Z",
+  "title": "Windows güncellemesi sonrası bazı bilgisayarlar açılmıyor",
+  "summary": "Microsoft, Ekim sonunda yayınlanan bir Windows güncellemesinin ardından bazı bilgisayarların açılmama sorunuyla karşılaştığını doğruladı.",
+  "body": "Microsoft, Ekim ayında yayınlanan KB5127936 kodlu Windows güncellemesinin ardından bazı kullanıcıların cihazlarında ciddi bir önyükleme sorunu yaşandığını duyurdu. PC Gamer'ın aktardığı bilgilere göre sorun, bilgisayarlarda yüklü bulunan belirli eski yazılımlardan kaynaklanıyor. Özellikle Adobe Photoshop Elements 9 veya eski sürümlere sahip Roxio, Corel veya Sonic disk yazma araçlarını kullanan cihazlarda hata meydana geliyor.\n\n## Sorunun kaynağı ne?\n\nMicrosoft'un tespitlerine göre sorun, söz konusu programlarla birlikte yüklenen 3.1.16 sürüm numaralı PxHlpa64.sys sürücüsünden kaynaklanıyor. Bu durum, bilgisayarların sürekli yeniden başlamasına, Windows logosunda takılı kalmasına veya otomatik onarım ekranına dönmesine neden oluyor. Kullanıcıların, bu güncellemeyi henüz yüklemedilerse ilgili yazılımlarını güncelleyerek sürücülerini de yenilemeleri öneriliyor.\n\n## Bilgisayar açılmıyorsa ne yapılmalı?\n\nBilgisayarı halihazırda açılmayan kullanıcılar için Microsoft, \"Windows Kurtarma Ortamı\" üzerinden bir geçici çözüm paylaştı. Kullanıcıların, otomatik onarım ekranına ulaşarak komut satırı (Command Prompt) üzerinden sistemdeki hatalı sürücünün ismini değiştirmeleri gerekiyor. Bu işlem, sürücünün önyükleme sırasında yüklenmesini engelleyerek sistemin normal şekilde açılmasına olanak tanıyor. Açılış gerçekleştikten sonra ise ilgili yazılımların güncellenmesi ile sorunun kalıcı olarak çözülmesi bekleniyor.\n\nMicrosoft, söz konusu teknik sorunu giderecek bir kalıcı çözüm üzerinde çalıştığını ve bu düzeltmenin önümüzdeki günlerde yayınlanacağını açıkladı.\n\n**Neden önemli?** Yaygın olarak kullanılan eski yazılımlarla çakışan kritik sistem güncellemeleri, işletim sisteminin temel işlevlerini etkileyerek kullanıcılar için ciddi erişim sorunları oluşturabiliyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Microsoft",
+    "Windows",
+    "Windows Update",
+    "yazılım",
+    "bilgisayar"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Windows güncellemesinde açılış hatası",
+  "kicker": "Sistem güncellemesi",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A vintage desktop computer monitor showing a generic blue system recovery screen in a dimly lit, modern office space with clean lines and minimalist desk accessories.",
+  "focus_keyword": "Windows güncellemesi",
+  "seo_title": "Windows güncellemesi sonrası bilgisayar açılmıyor",
+  "meta_description": "Microsoft, bazı eski yazılımlarla çakışan Windows güncellemesi sonrası bilgisayarların açılmaması sorununu doğruladı ve geçici çözüm paylaştı.",
+  "seo_slug": "windows-guncellemesi-sonrasi-bilgisayar-acilmiyor",
+  "image_alt": "Bilgisayar ekranında beliren sistem onarım uyarısını temsil eden minimalist bir çalışma.",
+  "cover_text": "Windows güncellemesi",
+  "carousel_points": [
+    "KB5127936 güncellemesi bazı bilgisayarların açılmamasına neden oluyor.",
+    "Sorun Adobe ve disk yazma yazılımlarının eski sürümlerindeki bir sürücüden kaynaklanıyor.",
+    "Microsoft komut satırı üzerinden geçici bir düzeltme yöntemi paylaştı."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Windows güncellemesi bilgisayarları kilitliyor",
+  "cover_highlight": "Windows güncellemesi",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Windows güncellemesi bilgisayarların açılmasını engelliyor; kullanıcıları doğrudan etkiliyor.",
+  "entities": [
+    "Microsoft",
+    "Windows"
+  ],
+  "topic": "Windows update boot issues",
+  "sources": [
+    {
+      "name": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-04T12:53:18Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "PC Gamer"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3028
+  },
+  "image": {
+    "source": "photo",
+    "photo": "89e29084f7-g0.webp",
+    "credit": "PC Gamer",
+    "page": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+    "src": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "windows-guncellemesi-sonrasi-bilgisayar-acilmiyor",
+  "published_at": "2026-12-04T13:02:30Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/windows-guncellemesi-sonrasi-bilgisayar-acilmiyor",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Gercek bir gorselinin olmamasi ve teknik bir yazilim hatasi icermesi nedeniyle sosyal medya hesaplarimizda paylasima uygun bulunmamistir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Yazilim guncelleme sorunlari teknik bir detay olup milyonlarca kullanicinin genelini etkilemediginden ve gecici cozum oldugundan haber degeri sinirlidir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Windows acilmama sorunu korkutucu gorunse de, nis bir surucu cakismasindan kaynaklandigi icin genis kitlelerin takdir edecegi veya paylasacagi bir icerik degildir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 3,
+        "reason": "Haber icin kullanilabilecek gercek bir gorsel veya urun fotografi bulunmamaktadir, sadece renkli arka plan gorsel kalitesini dusurur."
+      }
+    ],
+    "at": "2026-12-04T13:02:46Z"
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
+      "credit": "PC Gamer",
+      "page": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 33.7,
+      "src_w": 1920,
+      "file": "89e29084f7-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zyVbUadgdCMF66LuN3cMge.jpg",
+      "credit": "PC Gamer",
+      "page": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 29.3,
+      "src_w": 1440,
+      "file": "89e29084f7-g1.webp",
+      "w": 1440,
+      "h": 1080
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/zyVbUadgdCMF66LuN3cMge.jpg",
+      "credit": "PC Gamer",
+      "page": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 25.4,
+      "src_w": 1080,
+      "file": "89e29084f7-g2.webp",
+      "w": 1080,
+      "h": 1080
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-04T13:02:30Z"
+}
