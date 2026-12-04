@@ -887,13 +887,13 @@
       "updates": 4,
       "updated": 3,
       "instagram_story": 5,
-      "instagram": 1,
+      "instagram": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T12:49:26Z",
+  "last_build": "2026-12-04T12:55:52Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1202,9 +1202,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/yerli-uretim-citroen-berlingo-satisa-sunuldu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2870,30 +2868,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "207b365b98",
-      "queued_at": "2026-12-04T12:43:48Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Yerli üretim bir otomobilin Türkiye'de satışa çıkması geniş bir kitle için somut ve önemli bir gelişme olduğundan post formatında paylaşıldı.",
-      "mid": 3027,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi tüm sayfalarda ve hikayede rehber kurallarına tam uygun, kusursuz bir yayın seti.",
-        "at": "2026-12-04T12:49:25Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-28": [
@@ -3163,7 +3138,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-04T08:35:22Z",
+  "ig_last_at": "2026-12-04T12:51:15Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3591,6 +3566,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "207b365b98",
+      "at": "2026-12-04T12:51:15Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
