@@ -885,12 +885,13 @@
       "published": 5,
       "auto": 5,
       "updates": 2,
-      "updated": 2
+      "updated": 2,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-04T04:36:01Z",
+  "last_build": "2026-12-04T05:06:05Z",
   "build_sig": "c94e613c0e9a16a3",
   "commands_version": 6,
   "queue": [
@@ -2605,27 +2606,6 @@
   ],
   "ig_queue": [
     {
-      "id": "f1327a0254",
-      "queued_at": "2026-12-03T21:07:11Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Jensen Huang'ın Senato'daki sorgusu teknik ve jeopolitik detaylar içerdiğinden genel kitle yerine nispeten ilgili kitleye hitap ediyor, bu yüzden story formatında paylaşıldı.",
-      "mid": 2995,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, renk çipi ve güvenli alanlar marka kimliğimize tamamen uygun ve sorunsuz.",
-        "at": "2026-12-03T21:12:34Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "c5b8064ff0",
       "queued_at": "2026-12-03T21:07:37Z",
       "tries": 0,
@@ -2940,7 +2920,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-03T15:45:13Z",
+  "ig_last_at": "2026-12-04T05:01:18Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3326,6 +3306,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "f1327a0254",
+      "at": "2026-12-04T05:01:18Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
