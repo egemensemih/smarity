@@ -886,7 +886,7 @@
       "published": 24,
       "auto": 24,
       "instagram": 4,
-      "instagram_story": 1,
+      "instagram_story": 2,
       "updates": 1,
       "updated": 1,
       "dropped": 1
@@ -894,15 +894,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-05T13:42:34Z",
+  "last_build": "2026-12-05T13:48:54Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/anthropic-halka-arz-icin-sec-basvurusu-yapti/",
-    "https://smarity.com.tr/teknoloji/2026/12/whatsapp-kullanici-adi-icin-alti-karakterli-anahtar-testi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2568,29 +2565,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "2faa5b1b25",
-      "queued_at": "2026-12-05T13:35:27Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Post kotası dolduğu için Claude'un üreticisi Anthropic'in resmi halka arz başvurusu hikaye formatında aktarılacak.",
-      "mid": 3081,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, marka kimliğine ve hikaye güvenli alanlarına tamamen uygun, temiz ve okunabilir.",
-        "at": "2026-12-05T13:42:34Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-29": [
@@ -2866,7 +2841,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-05T06:26:58Z",
+  "ig_last_at": "2026-12-05T13:43:57Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3350,6 +3325,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "2faa5b1b25",
+      "at": "2026-12-05T13:43:57Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {},
