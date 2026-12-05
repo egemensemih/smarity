@@ -1,0 +1,129 @@
+{
+  "id": "ca913a6bcf",
+  "created_at": "2026-12-05T18:10:40Z",
+  "title": "Microsoft Copilot Code ile metin tarifinden uygulama geliştirme dönemi başladı",
+  "summary": "Microsoft, Windows Insider kullanıcıları için Copilot Code ön izleme sürümünü sundu. Yeni araç, doğal dille yazılan tariflerden otomatik olarak çalışan uygulamalar kodluyor.",
+  "body": "Microsoft, Windows PC kullanıcılarının yazılım bilgisi olmadan basit uygulamalar oluşturmasını sağlayan **Microsoft Copilot Code** aracının ön izleme sürümünü kullanıma sundu. ABD ve Kanada'daki Windows Insider test kullanıcılarına açılan özellik, kullanıcıların düz metinle tarif ettiği fikirleri çalışan yazılımlara dönüştürmeyi amaçlıyor.\n\n## Microsoft Copilot Code nasıl çalışıyor?\n\nCopilot Code sekmesi üzerinden çalışan sistem; okuma takip araçları, harcama gösterge panelleri veya İndirilenler klasörünü düzenleyen betikler gibi küçük yazılımları sıfırdan oluşturabiliyor. Kullanıcılar kodlama sürecini canlı ön izleme ekranından anlık olarak takip edebildiği gibi tek bir tıklamayla yazılan koda da erişebiliyor.\n\nAracı kullanabilmek için gereken temel şartlar ve teknik detaylar şu şekilde sıralanıyor:\n\n* **Sistem gereksinimi:** Copilot uygulamasının en az 157.0.4341.60 sürümüne güncellenmiş olması ve ilk kurulumda yaklaşık 300 MB boyutundaki dosyaların indirilmesi gerekiyor.\n* **Model seçenekleri:** Kullanıcılar kod üretimi sırasında Anthropic veya OpenAI yapay zeka modelleri arasında seçim yapabiliyor.\n* **Hesap türü:** Şu an için sadece ABD ve Kanada'daki kişisel Microsoft 365 Premium veya Pro aboneliğine sahip Insider kullanıcıları erişebiliyor.\n\n## Güvenlik önlemleri ve erişim kısıtlamaları\n\nSistem, komut çalıştırmadan, dosyaları silmeden veya internete bağlanmadan önce varsayılan olarak kullanıcıdan onay istiyor. Yerel projeler için bir **sandbox** (korumalı sanal alan) mekanizması açık olarak geliyor, ancak kullanıcılar dilerse bu güvenlik alanını kapatabiliyor. Microsoft, aracın henüz hata yapabileceğini belirterek üretilen kodların paylaşılmadan önce denetlenmesi gerektiğini vurguluyor.\n\nÖzelliğin Türkiye fiyatı ve Türkiye'deki kullanıcılar için erişim tarihi konusunda henüz resmi bir açıklama yapılmadı. Ürün ABD'de aylık 19,99 dolarlık Microsoft 365 Premium aboneliği kapsamında test ediliyor.\n\n**Neden önemli?** Kodlama engelini ortadan kaldırarak kişisel yazılım geliştirmeyi herkese açık hale getiren bu adım, yapay zeka destekli asistanların günlük bilgisayar kullanımındaki rolünü genişletiyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Microsoft",
+    "Copilot Code",
+    "Windows Insider",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Microsoft Copilot Code ön izlemeye açıldı",
+  "kicker": "Yeni özellik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "A minimalist studio composition featuring translucent glass tiles floating slightly above a dark frosted surface. Some tiles have neatly geometric cutouts resembling app layouts, illuminated by subtle soft white lighting from beneath.",
+  "focus_keyword": "Microsoft Copilot Code",
+  "seo_title": "Microsoft Copilot Code ile uygulama geliştirme dönemi",
+  "meta_description": "Microsoft Copilot Code ön izleme sürümü yayınlandı. Yapay zeka aracı, düz metin tarifleriyle Windows PC üzerinde uygulama geliştirilmesini sağlıyor.",
+  "seo_slug": "microsoft-copilot-code-on-izleme-surumu-yayinlandi",
+  "image_alt": "Buzlu cam yüzey üzerinde süzülen saydam uygulama katmanlarını gösteren soyut görsel",
+  "cover_text": "Copilot Code",
+  "carousel_points": [
+    "Microsoft, Copilot Code ön izleme sürümünü ABD ve Kanada'daki Windows Insider üyelerine açtı.",
+    "Yeni araç, kullanıcıların doğal dille tarif ettiği fikirleri çalışan yazılımlara dönüştürüyor.",
+    "Kullanıcılar kodlama esnasında Anthropic ve OpenAI yapay zeka modelleri arasından seçim yapabiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Copilot düz metinden uygulama kodluyor",
+  "cover_highlight": "uygulama kodluyor",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Copilot'un uygulama geliştirme özelliği Windows Insider kullanıcılarına açıldı.",
+  "entities": [
+    "Microsoft",
+    "Copilot"
+  ],
+  "topic": "Copilot Code preview for Windows Insiders",
+  "sources": [
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch/",
+      "title": "Copilot can now build that app idea you’ve been sitting on, but there’s a catch",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-05T18:05:57Z",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/windows-AigsWJmvoEo-unsplash.jpg?resize=440%2C292&ssl=1"
+    }
+  ],
+  "source_keys": [
+    "Digital Trends"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3091
+  },
+  "photos": [
+    {
+      "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Copilot-Code.jpg?resize=2000%2C1200&ssl=1",
+      "credit": "Digital Trends",
+      "page": "https://www.digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch/",
+      "alt": "Copilot Code",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 39.1,
+      "src_w": 2000,
+      "file": "ca913a6bcf-g0.webp",
+      "w": 1600,
+      "h": 960
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "ca913a6bcf-g0.webp",
+    "credit": "Digital Trends",
+    "page": "https://www.digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch/",
+    "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Copilot-Code.jpg?resize=2000%2C1200&ssl=1",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "microsoft-copilot-code-on-izleme-surumu-yayinlandi",
+  "published_at": "2026-12-05T18:10:47Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/microsoft-copilot-code-on-izleme-surumu-yayinlandi",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Gelişme yapay zeka ve yazılım dünyası için heyecan verici olsa da şu an sınırlı bir bölgede test aşamasında olduğu için post yerine story olarak değerlendirildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Microsoft'un yapay zeka ile kod yazma aracı önemli bir gelişme ancak şu an sadece ABD ve Kanada'daki Insider kullanıcılarıyla sınırlı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zeka ile metin üzerinden uygulama geliştirmek teknoloji meraklılarının ilgisini çeker ancak henüz genel kullanıma açık değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Digital Trends kaynaklı gerçek bir arayüz görseli mevcut, bu nedenle story formatında paylaşım için uygun."
+      }
+    ],
+    "at": "2026-12-05T18:10:51Z"
+  },
+  "photos_vetted": "2026-12-05T18:11:21Z",
+  "photos_vet_v": 2
+}
