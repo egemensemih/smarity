@@ -1,0 +1,141 @@
+{
+  "id": "70974b117a",
+  "created_at": "2026-12-05T17:53:17Z",
+  "title": "OpenAI ve Anthropic şifreleme zayıflıkları nedeniyle harekete geçti",
+  "summary": "OpenAI ve Anthropic, yayımlanmamış yapay zeka modellerini test ederken internet güvenliğini koruyan şifreleme sistemlerinde zayıflıklar keşfetti.",
+  "body": "OpenAI ve Anthropic ortak bir açıklama yayımlarak, yapay zeka modellerini test ettikleri sırada internetin güvenliğini sağlayan şifreleme sistemlerinde uzun süredir var olan matematiksel zayıflıklar bulduklarını duyurdu. OpenAI'ın duyurusuna göre, söz konusu zayıflıklar halk için hemen bir tehdit oluşturmuyor ve Ulusal Standartlar ve Teknoloji Enstitüsünün post-kuantum standartlarını etkilemiyor.\n\n## Kriptografi göçü öne çekiliyor\n\nKeşfedilen bu açıkların ardından iki şirket de sistemlerini post-kuantum şifreleme standartlarına taşıma sürecini hızlandırma kararı aldı. Normalde birkaç yıl sürmesi planlanan bu geçiş sürecinin, kritik sistemlerde daha erken olmak üzere 2027 yılının ilk yarısına kadar tamamlanması hedefleniyor. Bloomberg'in aktardığına göre şirketler, internette kullanılan mevcut şifreleme standartlarındaki güvenlik açıklarına yanıt olarak bu takvimi öne çektiğini belirtti.\n\n## Güvenlik önlemleri artırılıyor\n\nAraştırma bulgularının ABD hükümetiyle paylaşıldığını belirten şirketler, yöntemin ve keşif takvimlerinin detaylarını yayımlamayacaklarını bildirdi. Kötü amaçlı saldırılara karşı ticari ve iç modellerin etrafındaki korumalar artırılırken, en yetenekli modellerin güvenliği de sıkılaştırıldı.\n\n**Neden önemli?** Yapay zeka laboratuvarlarının yayımlanmamış modelleri test ederken keşfettiği bu matematiksel zayıflıklar, internet güvenliği standartlarının güncellenme sürecini hızlandırması açısından kritik bir dönüm noktası oluşturuyor.",
+  "category": "super-zeka",
+  "tags": [
+    "OpenAI",
+    "Anthropic",
+    "yapay zeka",
+    "şifreleme",
+    "ABD"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "OpenAI ve Anthropic şifreleme zayıflıklarını açıkladı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "2027",
+  "hero_stat_label": "geçiş hedefi",
+  "visual_style": "studio",
+  "visual_scene": "a tall stack of translucent frosted-glass cubes rising like a bar chart, the top cube glowing warm amber, tiny ceramic spheres rolling off the edge onto a soft surface",
+  "focus_keyword": "OpenAI ve Anthropic",
+  "seo_title": "OpenAI ve Anthropic şifreleme zayıflıkları için harekete geçti",
+  "meta_description": "OpenAI ve Anthropic, modelleri test ederken internet şifrelemesinde zayıflıklar buldu. Şirketler post-kuantum şifrelemeye geçişi hızlandırıyor.",
+  "seo_slug": "openai-ve-anthropic-sifreleme-zayifliklari",
+  "image_alt": "Buzlu cam küplerden oluşan soyut bir yapay zeka ve güvenlik teması",
+  "cover_text": "OpenAI Anthropic",
+  "carousel_points": [
+    "OpenAI ve Anthropic, yeni modellerini test ederken internet şifrelemesinde matematiksel zayıflıklar buldu.",
+    "Keşfedilen açıkların ardından post-kuantum şifreleme standartlarına geçiş takvimi 2027 yılının ilk yarısına çekildi.",
+    "Şirketler bulguları ABD hükümetiyle paylaşarak en yetenekli modellerin güvenlik önlemlerini artırdı."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "OpenAI ve Anthropic şifreleme açıkları buldu",
+  "cover_highlight": "şifreleme açıkları",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "İki dev rakip kuantuma karşı ortak şifreleme takvimi açıkladı.",
+  "entities": [
+    "OpenAI",
+    "Anthropic"
+  ],
+  "topic": "OpenAI and Anthropic post-quantum cryptography migration",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "kind": "official",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-05T09:00:00Z",
+      "image": null
+    },
+    {
+      "name": "Bloomberg Teknoloji",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+      "title": "Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-05T17:38:22Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "OpenAI",
+    "Bloomberg Teknoloji"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3089
+  },
+  "photos": [
+    {
+      "src": "https://media.thenextweb.com/2026/11/sam-altman-keynote-openai-devday-2026.avif",
+      "credit": "The Next Web",
+      "page": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 27.8,
+      "src_w": 1600,
+      "archive": true,
+      "file": "70974b117a-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "70974b117a-g0.webp",
+    "credit": "The Next Web",
+    "page": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+    "src": "https://media.thenextweb.com/2026/11/sam-altman-keynote-openai-devday-2026.avif",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "openai-ve-anthropic-sifreleme-zayifliklari",
+  "published_at": "2026-12-05T17:53:37Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/openai-ve-anthropic-sifreleme-zayifliklari",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Kalan post bütçesinin sıfır olması ve konunun genel kitleden ziyade teknoloji meraklılarına hitap etmesi nedeniyle içerik yalnızca story formatında değerlendirilmiştir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zeka devlerinin siber güvenlik ve şifreleme alanında kritik bulgular elde etmesi önemli bir haber değeri taşıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Genel kitleyi doğrudan etkileyen somut bir son kullanıcı ürünü olmasa da teknoloji meraklılarının ilgisini çeker, ancak bugün OpenAI hakkında zaten içerik paylaşıldı."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Gerçek bir fotoğraf bulunuyor fakat soyut bir siber güvenlik konusunu görsel olarak taşımak zor olduğu için sadece story formatına uygundur."
+      }
+    ],
+    "at": "2026-12-05T17:53:41Z"
+  },
+  "photos_vetted": "2026-12-05T17:53:45Z",
+  "photos_vet_v": 2
+}
