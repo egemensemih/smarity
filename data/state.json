@@ -885,20 +885,18 @@
       "drafts": 8,
       "published": 8,
       "auto": 8,
-      "instagram": 3,
+      "instagram": 4,
       "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-05T06:25:11Z",
+  "last_build": "2026-12-05T06:31:48Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/tesla-model-y-standart-fiyat-artisi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2564,30 +2562,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "02bc445047",
-      "queued_at": "2026-12-05T06:19:58Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Otomobil piyasasındaki yüksek fiyat artışı, geniş kitleleri yakından ilgilendirdiği için post olarak paylaşılmaya uygundur.",
-      "mid": 3063,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller hem post hem de story formatında marka kimliğimize uygun, okunaklı ve profesyonel bir tasarıma sahip.",
-        "at": "2026-12-05T06:25:10Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-29": [
@@ -2857,7 +2832,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-05T05:51:29Z",
+  "ig_last_at": "2026-12-05T06:26:58Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3334,6 +3309,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "02bc445047",
+      "at": "2026-12-05T06:26:58Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {},
@@ -3453,8 +3435,8 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-05T06:18:38Z",
-    "at": "2026-12-05T06:18:40Z",
+    "tried": "2026-12-05T06:30:59Z",
+    "at": "2026-12-05T06:31:00Z",
     "data": {
       "USD": {
         "v": 50.9868,
@@ -3477,8 +3459,8 @@
         "ch": 0.31
       },
       "BTC": {
-        "v": 44821.17,
-        "ch": -13.713
+        "v": 44822.1,
+        "ch": -13.735
       }
     }
   }
