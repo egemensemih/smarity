@@ -1,0 +1,123 @@
+{
+  "id": "961ac5fa26",
+  "created_at": "2026-12-05T13:35:51Z",
+  "title": "WhatsApp kullanıcı adı güvenliği için altı karakterli yeni anahtar sistemini test ediyor",
+  "summary": "WhatsApp, kullanıcı adları için 4 haneli PIN yerine harf ve rakam içeren 6 karakterli özel güvenlik anahtarı özelliğini beta sürümünde test etmeye başladı.",
+  "body": "WhatsApp, platformundaki hesap güvenliğini artırmaya yönelik yeni bir adımla kullanıcıların karşısına çıkmaya hazırlanıyor. DonanımHaber'in 5 Aralık'ta aktardığı bilgilere göre popüler mesajlaşma uygulaması, **WhatsApp kullanıcı adı** sisteminde güvenliği güçlendirmek amacıyla altı karakterli yeni bir anahtar seçeneğini beta sürümünde test etmeye başladı.\n\n## Altı karakterli güvenlik anahtarı nasıl çalışacak?\n\nTest edilen yeni sistem, kullanıcıların hesaplarını korumak için sadece dört haneli klasik PIN kodları yerine daha karmaşık parolalar belirlemesine imkan tanıyor. Kullanıcılar isteğe bağlı olarak sadece rakamlardan oluşan bir kod veya harf ve rakamların bir arada kullanıldığı karma anahtarlar tercih edebilecek.\n\nOkuma kolaylığı sağlamak ve karakter karmaşasının önüne geçmek adına özel bir önlem de alınıyor. Harfli seçenek tercih edildiğinde, ekrandaki diğer karakterlerle karıştırılma ihtimali yüksek olan bazı harfler sistem tarafından devre dışı bırakılıyor.\n\n* **Karakter uzunluğu:** Altı haneli özel anahtar seçeneği.\n* **Format seçenekleri:** Yalnızca rakam veya harf-rakam karışımı.\n* **Hariç tutulan harfler:** Okuma kolaylığı için I, O ve U harfleri kullanılamıyor.\n* **Erişim koruması:** Ardışık hatalı deneme sayılarına getirilen sınır devam ediyor.\n\n## Güvenlik önlemleri ve Türkiye'deki durum\n\nYeni anahtar yapısı, yabancı kişilerin veya üçüncü tarafların kullanıcı adı anahtarını tahmin ederek hesaba erişmesini zorlaştırmayı hedefliyor. WhatsApp, halihazırda ardışık yanlış deneme sayısını kısıtlayarak **kaba kuvvet saldırılarına** karşı koruma sunuyordu; altı karakterli karmaşık yapı ise bu savunmayı daha da güçlendiriyor.\n\nSöz konusu özellik şu an için WhatsApp'ın beta sürümünü kullanan kısıtlı bir kitleye sunulmuş durumda. Türkiye'deki kullanıcılar da dahil olmak üzere özelliğin genel kullanıma sunulacağı kesin tarih hakkında henüz resmi bir duyuru yapılmadı; ancak test sürecinin ardından tüm kullanıcılara dağıtılması bekleniyor.\n\n**Neden önemli?** Kullanıcı adı sistemlerinin yaygınlaşmasıyla birlikte hesap erişim güvenliği kritik bir hal alırken, daha uzun ve harf destekli anahtar kombinasyonları hesapların ele geçirilme riskini belirgin şekilde azaltıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "WhatsApp",
+    "Meta",
+    "siber güvenlik"
+  ],
+  "confidence": "orta",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "WhatsApp 6 karakterli güvenlik anahtarını test ediyor",
+  "kicker": "Yeni güvenlik testi",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "A polished dark slate surface with a minimalist glass padlock shape in the center, surrounded by six floating translucent geometric cubes made of frosted acrylic.",
+  "focus_keyword": "WhatsApp kullanıcı adı",
+  "seo_title": "WhatsApp kullanıcı adı için 6 haneli güvenlik anahtarı",
+  "meta_description": "WhatsApp kullanıcı adı güvenliğini artırmak için harf ve rakam içeren altı karakterli yeni anahtar sistemini beta sürümünde test etmeye başladı.",
+  "seo_slug": "whatsapp-kullanici-adi-icin-alti-karakterli-anahtar-testi",
+  "image_alt": "Koyu renkli dijital kilit sembolü etrafında süzülen saydam harf ve rakam küplerini gösteren görsel",
+  "cover_text": "WhatsApp",
+  "carousel_points": [
+    "WhatsApp kullanıcı adları için 6 karakterli yeni bir güvenlik anahtarı özelliğini test ediyor.",
+    "Yeni anahtarda harf ve rakam bir arada kullanılabilecek, okuma kolaylığı için I, O ve U hariç tutulacak.",
+    "Şu an beta kullanıcılarına açık olan özelliğin tüm dünyada yakında yayınlanması bekleniyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "WhatsApp kullanıcı adına 6 karakterli kilit",
+  "cover_highlight": "6 karakterli kilit",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "WhatsApp kullanıcı adları için yeni güvenlik önlemleri test ediliyor.",
+  "entities": [
+    "WhatsApp"
+  ],
+  "topic": "WhatsApp security update with alphanumeric usernames",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/whatsapp-kullanici-adlari-icin-guvenligi-artiriyor--213783",
+      "title": "WhatsApp kullanıcı adları için güvenliği artırıyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-05T13:30:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/213783/1200x675whatsapp-kullanici-adlari-icin-guvenligi-artiriyor.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3082
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261204191250&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213783/whatsapp-kullanici-adlari-icin-guvenligi-artiriyor213783_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/whatsapp-kullanici-adlari-icin-guvenligi-artiriyor--213783",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 41.3,
+      "src_w": 720,
+      "file": "961ac5fa26-g0.webp",
+      "w": 720,
+      "h": 404
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-3",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "whatsapp-kullanici-adi-icin-alti-karakterli-anahtar-testi",
+  "published_at": "2026-12-05T13:35:55Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/whatsapp-kullanici-adi-icin-alti-karakterli-anahtar-testi",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "WhatsApp'ın beta aşamasındaki küçük güvenlik anahtarı testi henüz genel kullanıma açılmadığı ve acil aksiyon gerektirmediği için paylaşıma uygun görülmedi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "WhatsApp'ın beta sürümünde test edilen bu küçük güvenlik güncellemesi henüz genel kullanıma sunulmadığı için haber değeri sınırlı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Henüz beta aşamasındaki ve doğrudan eylem gerektirmeyen bir uygulama güncellemesi kitlenin ilgisini çekmeyecektir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Standart WhatsApp ekran görseli hikaye formatı için uygun olsa da öne çıkan güçlü bir stok görsel değil."
+      }
+    ],
+    "at": "2026-12-05T13:36:05Z"
+  },
+  "photos_vetted": "2026-12-05T13:36:32Z",
+  "photos_vet_v": 2
+}
