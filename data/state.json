@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-05T04:45:46Z",
+  "last_collect": "2026-12-05T05:01:25Z",
   "last_summary_date": "2026-12-04",
   "mode_override": null,
   "paused": false,
@@ -885,12 +885,13 @@
       "cost_usd": 0.0,
       "drafts": 5,
       "published": 5,
-      "auto": 5
+      "auto": 5,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-05T04:10:52Z",
+  "last_build": "2026-12-05T05:06:37Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2606,28 +2607,6 @@
   ],
   "ig_queue": [
     {
-      "id": "7bd1802475",
-      "queued_at": "2026-12-04T21:14:19Z",
-      "tries": 0,
-      "format": "post",
-      "note": "OpenAI'ın strateji değişikliği sektörel bir kırılma noktası olduğu için geniş kitleleri ilgilendiriyor ve kaliteli görsel desteği ile öne çıkıyor.",
-      "mid": 3051,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel düzenleme, marka kimliğimize uygun, profesyonel ve okunabilirlik standartlarımızı tam karşılıyor.",
-        "at": "2026-12-04T21:20:43Z"
-      },
-      "variant": "contain",
-      "vok": true
-    },
-    {
       "id": "3c88db3e0a",
       "queued_at": "2026-12-04T21:31:49Z",
       "tries": 0,
@@ -2955,7 +2934,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-04T15:16:40Z",
+  "ig_last_at": "2026-12-05T05:01:49Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3401,6 +3380,13 @@
     {
       "id": "5f05cb0654",
       "at": "2026-12-04T15:16:40Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "7bd1802475",
+      "at": "2026-12-05T05:01:49Z",
       "permalink": "",
       "story": false,
       "format": "post"
