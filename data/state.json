@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-05T05:01:25Z",
+  "last_collect": "2026-12-05T05:16:58Z",
   "last_summary_date": "2026-12-04",
   "mode_override": null,
   "paused": false,
@@ -886,12 +886,12 @@
       "drafts": 5,
       "published": 5,
       "auto": 5,
-      "instagram": 1
+      "instagram": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-05T05:06:37Z",
+  "last_build": "2026-12-05T05:22:19Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2607,27 +2607,6 @@
   ],
   "ig_queue": [
     {
-      "id": "3c88db3e0a",
-      "queued_at": "2026-12-04T21:31:49Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Mercedes ve Meta gibi iki büyük markanın teknolojik entegrasyonu, geniş kitlelerin ilgisini çekecek vizyoner bir haber olduğu için post olarak paylaşıyoruz.",
-      "mid": 3055,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğimizle uyumlu, içerik profesyonelce hazırlanmış ve tüm okuma/yerleşim kurallarına uygun.",
-        "at": "2026-12-04T21:37:03Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "7b263bae31",
       "queued_at": "2026-12-04T22:04:16Z",
       "tries": 0,
@@ -2934,7 +2913,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-05T05:01:49Z",
+  "ig_last_at": "2026-12-05T05:17:27Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3390,6 +3369,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "3c88db3e0a",
+      "at": "2026-12-05T05:17:27Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {},
@@ -3507,8 +3493,8 @@
   ],
   "last_weekly": "2026-11-30",
   "markets": {
-    "tried": "2026-12-05T05:11:58Z",
-    "at": "2026-12-05T05:11:59Z",
+    "tried": "2026-12-05T05:21:27Z",
+    "at": "2026-12-05T05:21:28Z",
     "data": {
       "USD": {
         "v": 50.9868,
@@ -3531,8 +3517,8 @@
         "ch": 0.31
       },
       "BTC": {
-        "v": 44723.0,
-        "ch": -13.232
+        "v": 44958.51,
+        "ch": -13.159
       }
     }
   }
