@@ -891,19 +891,18 @@
       "published": 11,
       "auto": 11,
       "dropped": 3,
-      "instagram": 1
+      "instagram": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-06T10:19:48Z",
+  "last_build": "2026-12-06T10:26:24Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/openai-modeli-asirlik-matematik-problemini-cozdu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2569,29 +2568,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "99f7e95576",
-      "queued_at": "2026-12-06T10:14:31Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yapay zekanın büyük bir matematiksel iddiada bulunması önemli bir gelişme olsa da, teknik detayları kitleler için hikaye formatını daha uygun kılıyor.",
-      "mid": 3110,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, kategori çipi ve güvenli alanlar tamamen kurallara uygun ve sorunsuz.",
-        "at": "2026-12-06T10:19:48Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-11-30": [
@@ -2849,7 +2826,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-06T05:05:21Z",
+  "ig_last_at": "2026-12-06T10:21:17Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3347,6 +3324,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "99f7e95576",
+      "at": "2026-12-06T10:21:17Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {},
