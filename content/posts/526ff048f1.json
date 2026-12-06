@@ -1,0 +1,125 @@
+{
+  "id": "526ff048f1",
+  "created_at": "2026-12-06T09:28:33Z",
+  "title": "G.SKILL zararlı yazılım krizi ile karşı karşıya: Resmi siteden virüs yayıldı",
+  "summary": "G.SKILL'in resmi web sitesi hacklendi. Trident Z Lighting Control yazılımının indirme bağlantısı üzerinden kullanıcıların bilgisayarlarına zararlı yazılım bulaştırıldı.",
+  "body": "Yüksek performanslı RAM modelleriyle tanınan G.SKILL'in resmi internet sitesi siber korsanların hedefi oldu. LOG'un aktardığı bilgilere göre resmi sitedeki yazılım indirme adresini değiştiren siber korsanlar, kullanıcıların cihazlarına **G.SKILL zararlı yazılım** indirilmesine yol açtı.\n\n## Siber korsanlar indirme bağlantısını değiştirdi\nLOG'un aktardığı ayrıntılara göre siber korsanlar, G.SKILL'in resmi web sitesine yetkisiz erişim sağladı. Sitede yer alan orijinal indirme bağlantısını kendi hazırladıkları sahte adrese yönlendiren korsanlar, kullanıcıların resmi kaynak üzerinden kötü amaçlı bir zararlı yazılım (malware) indirmesini sağladı.\n\nBu yöntemle dağıtılan yazılım, bulaştığı bilgisayarlarda korsanların sistemlre yetkisiz giriş yapmasına olanak tanıyor. Kötü amaçlı yazılımlar vasıtasıyla etkilenen bilgisayarlarda uzaktan kod çalıştırabilen siber saldırganlar, kullanıcıların sistemlerindeki önemli bilgileri ve kişisel verileri ele geçirebiliyor.\n\n## G.SKILL zararlı yazılım skandalında hangi modeller etkilendi?\nGüvenlik ihlalinin merkezinde, bellek modüllerinin renklerini, aydınlatma modlarını ve görsel efektlerini özelleştirmeye yarayan **Trident Z Lighting Control** yazılımı yer alıyor. Korsanların müdahale ettiği indirme bağlantısı, markanın popüler RGB bellek serilerini doğrudan kapsıyor. Etkilenen donanım serileri şunlar:\n\n* **Trident Z** RGB bellek serisi\n* **Trident Z5** serisi bellekler\n* **Ripjaws M5 RGB** serisi RAM modelleri\n\n## İndirme bağlantıları siteden kaldırıldı\nGüvenlik açığının ortaya çıkması üzerine şirket, resmi internet sayfasında yer alan indirme bağlantılarını yayından kaldırdı. G.SKILL cephesinden konuya dair henüz resmi bir açıklama veya bilgilendirme yapılmadığı belirtiliyor. Söz konusu güvenlik ihlalinden Türkiye'deki kullanıcıların ne ölçüde etkilendiği ya da kaç bilgisayara bu yazılımın indirildiği henüz netleşmedi.\n\n**Neden önemli?** Resmi dağıtım kanallarının hacklenerek kötü amaçlı yazılım yayılması, kullanıcıların üreticinin kendi sitesine bile şüpheyle yaklaşmasına neden oluyor. Bu tür olaylar, donanım sürücülerinin ve kontrol yazılımlarının dağıtım süreçlerinde sunucu güvenliğinin ne kadar kritik olduğunu kanıtlıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "G.SKILL",
+    "RAM",
+    "siber güvenlik",
+    "Trident Z",
+    "zararlı yazılım"
+  ],
+  "confidence": "orta",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "G.SKILL'in resmi sitesinden zararlı yazılım yayıldı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A dark obsidian desk with a broken glowing glass USB stick split in half, subtle amber LED reflections on dark metallic RAM heat spreaders, soft shadows, clean product photograph.",
+  "focus_keyword": "G.SKILL zararlı yazılım",
+  "seo_title": "G.SKILL zararlı yazılım krizi: Resmi siteden virüs yayıldı",
+  "meta_description": "G.SKILL resmi web sitesinin siber korsanlarca hacklenmesi sonucu RGB kontrol yazılımı üzerinden G.SKILL zararlı yazılım dağıtıldığı ortaya çıktı.",
+  "seo_slug": "gskill-resmi-sitesinden-zararli-yazilim-dagitildi",
+  "image_alt": "Resmi web sitesi üzerinden yayılan siber tehdidi simgeleyen karanlık ortamda kırık cam USB bellek görseli",
+  "cover_text": "G.SKILL",
+  "carousel_points": [
+    "G.SKILL'in resmi internet sitesi siber korsanlar tarafından hacklendi.",
+    "Trident Z Lighting Control indirme bağlantısı üzerinden kötü amaçlı yazılım dağıtıldı.",
+    "Şirket resmi indirme bağlantılarını siteden kaldırdı ancak henüz açıklama yapmadı."
+  ],
+  "appeal": 6,
+  "update_note": "",
+  "cover_headline": "G.SKILL resmi sitesinden virüs yayıldı",
+  "cover_highlight": "virüs yayıldı",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": false,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Resmi siteden zararlı yazılım dağıtılması bilgisayar kullanıcıları için önemli bir güvenlik olayı.",
+  "entities": [
+    "G.SKILL"
+  ],
+  "topic": "G.SKILL official website malware distribution",
+  "sources": [
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/g-skillin-resmi-internet-sitesi-uzerinden-kotu-amacli-yazilim-dagitildi/",
+      "title": "G.SKILL’in resmi internet sitesi üzerinden kötü amaçlı yazılım dağıtıldı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-06T09:19:40Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-06_12-08-59_ps2gm-660x371.jpg"
+    }
+  ],
+  "source_keys": [
+    "LOG"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3108
+  },
+  "photos": [
+    {
+      "src": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-06_12-08-59_ps2gm-660x371.jpg",
+      "credit": "LOG",
+      "page": "https://www.log.com.tr/g-skillin-resmi-internet-sitesi-uzerinden-kotu-amacli-yazilim-dagitildi/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 51.8,
+      "src_w": 660,
+      "file": "526ff048f1-g0.webp",
+      "w": 660,
+      "h": 371
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "gskill-resmi-sitesinden-zararli-yazilim-dagitildi",
+  "published_at": "2026-12-06T09:28:40Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/gskill-resmi-sitesinden-zararli-yazilim-dagitildi",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "G.SKILL RGB yazılımındaki güvenlik ihlali geniş kitleleri ilgilendirmediği için sosyal medyada paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "G.SKILL sitesinden zararlı yazılım yayılması önemli bir güvenlik ihlali ancak etkilenen kitle kısıtlı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Sadece G.SKILL RGB yazılımı kullanan belirli PC kullanıcılarını ilgilendiren niş bir haber."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Donanım parçası görseli Instagram akışında dikkat çekecek bir görsel güce sahip değil."
+      }
+    ],
+    "at": "2026-12-06T09:28:47Z"
+  },
+  "photos_vetted": "2026-12-06T09:28:50Z",
+  "photos_vet_v": 2
+}
