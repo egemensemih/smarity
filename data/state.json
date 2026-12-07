@@ -889,13 +889,13 @@
       "drafts": 13,
       "published": 12,
       "auto": 12,
-      "instagram": 1,
+      "instagram": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T08:33:23Z",
+  "last_build": "2026-12-07T08:40:17Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1110,10 +1110,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/openai-dort-boyutlu-poincare-varsayimini-curuttu/",
-    "https://smarity.com.tr/teknoloji/2026/12/lg-energy-solution-siber-saldiri-uretimi-durdurdu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2781,27 +2778,6 @@
   ],
   "ig_queue": [
     {
-      "id": "3aa13017f8",
-      "queued_at": "2026-12-07T08:27:53Z",
-      "tries": 0,
-      "format": "post",
-      "note": "OpenAI'ın matematiksel bir varsayımı çürüttüğü iddiası hem haber değeri hem de kitlesel çekicilik açısından yüksek puan alarak ana akışta yer almayı hak ediyor.",
-      "mid": 3153,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller ve hikaye tasarım kurallarına tam uygun, son derece profesyonel görünüyor.",
-        "at": "2026-12-07T08:33:17Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "7b78a5fd6a",
       "queued_at": "2026-12-07T08:28:09Z",
       "tries": 0,
@@ -3086,7 +3062,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-07T06:12:06Z",
+  "ig_last_at": "2026-12-07T08:35:10Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3616,6 +3592,13 @@
     {
       "id": "eaee8c2cfd",
       "at": "2026-12-07T06:12:06Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "3aa13017f8",
+      "at": "2026-12-07T08:35:10Z",
       "permalink": "",
       "story": false,
       "format": "post"
