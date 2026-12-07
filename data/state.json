@@ -883,19 +883,20 @@
       "instagram_story": 3
     },
     "2026-12-07": {
-      "tok_in": 715979,
-      "tok_out": 53914,
+      "tok_in": 718849,
+      "tok_out": 53949,
       "cost_usd": 0.0,
       "drafts": 14,
       "published": 13,
       "auto": 13,
       "instagram": 2,
-      "dropped": 1
+      "dropped": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T08:50:34Z",
+  "last_build": "2026-12-07T08:57:06Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -942,9 +943,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/xiaomi-watch-6-ozellikleri-ve-tanitim-tarihi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2610,29 +2609,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "7b78a5fd6a",
-      "queued_at": "2026-12-07T08:28:09Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Küresel ölçekte büyük bir tedarikçinin siber saldırıya uğraması önemli bir haber olsa da, yeterince güçlü ve çarpıcı bir ana görsel barındırmadığı için risk almamak adına story formatında paylaşıyoruz.",
-      "mid": 3155,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve yerleşim Smarity marka kimliğine tamamen uygun, okunabilirlik ve güvenli alan kurallarına eksiksiz uyuyor.",
-        "at": "2026-12-07T08:33:23Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-01": [
@@ -2896,7 +2873,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-07T08:35:10Z",
+  "ig_last_at": "2026-12-07T08:51:59Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3436,6 +3413,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "7b78a5fd6a",
+      "at": "2026-12-07T08:51:59Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {},
