@@ -65,9 +65,12 @@
     "message_id": 3142
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "eac436c3c5-g0.webp",
+    "credit": "Android Authority",
+    "page": "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/",
+    "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Sleep-data-on-the-Google-Health-app-on-a-smartphone-scaled.jpg.webp",
     "layout": "manset",
-    "palette": "teknoloji-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -102,6 +105,38 @@
     ],
     "at": "2026-12-07T05:03:10Z"
   },
-  "photos_filled": "2026-12-07T05:03:18Z",
-  "photos_tried": "2026-12-07T05:03:24Z"
+  "photos_filled": "2026-12-07T07:08:03Z",
+  "photos_tried": "2026-12-07T05:03:24Z",
+  "photos": [
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Sleep-data-on-the-Google-Health-app-on-a-smartphone-scaled.jpg.webp",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 68.8,
+      "src_w": 2560,
+      "file": "eac436c3c5-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/08/google-health-dashboard-customize-2.jpg",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 41.4,
+      "src_w": 2560,
+      "file": "eac436c3c5-g1.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-07T05:03:02Z"
 }
