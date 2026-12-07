@@ -891,14 +891,14 @@
       "auto": 19,
       "instagram": 2,
       "dropped": 2,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "updates": 1,
       "updated": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T12:02:32Z",
+  "last_build": "2026-12-07T12:08:50Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1193,9 +1193,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/arac-kiralama-yonetmeligi-1-ocak-2027de-yururluge-giriyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2861,29 +2859,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "060ee34046",
-      "queued_at": "2026-12-07T11:57:33Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Genis bir kesimi ilgilendiren tuketici haklari ve arac kiralama kurallari icerdigi icin hikaye formatinda paylasilabilir.",
-      "mid": 3168,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, yerleşim ve güvenli alan kurallarına tamamen uygun, kaliteli ve sorunsuz bir Instagram hikayesi.",
-        "at": "2026-12-07T12:02:31Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-01": [
@@ -3171,7 +3147,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-07T10:43:23Z",
+  "ig_last_at": "2026-12-07T12:03:59Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3736,6 +3712,13 @@
     {
       "id": "7680f0df08",
       "at": "2026-12-07T10:43:23Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "060ee34046",
+      "at": "2026-12-07T12:03:59Z",
       "permalink": "",
       "story": true,
       "format": "story"
