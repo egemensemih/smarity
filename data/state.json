@@ -889,7 +889,7 @@
       "drafts": 24,
       "published": 22,
       "auto": 22,
-      "instagram": 2,
+      "instagram": 3,
       "dropped": 2,
       "instagram_story": 5,
       "updates": 1,
@@ -898,7 +898,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T13:04:40Z",
+  "last_build": "2026-12-07T13:11:33Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1834,10 +1834,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/grand-theft-auto-vi-detaylari/",
-    "https://smarity.com.tr/otomotiv/2026/12/tesla-ve-spacex-birlesme-gorusmelerini-sonlandirdi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3503,29 +3500,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "dcff7ea4ac",
-      "queued_at": "2026-12-07T12:58:55Z",
-      "tries": 0,
-      "format": "post",
-      "note": "GTA VI detayları hem haber değeri hem de kitlesel çekicilik açısından günün en güçlü post adaylarından biridir.",
-      "mid": 3171,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller kurallara tamamen uygun, okunabilirlik yüksek ve marka kimliğini eksiksiz yansıtıyor.",
-        "at": "2026-12-07T13:04:39Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-01": [
@@ -3819,7 +3794,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-07T12:03:59Z",
+  "ig_last_at": "2026-12-07T13:06:48Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4394,6 +4369,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "dcff7ea4ac",
+      "at": "2026-12-07T13:06:48Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {},
