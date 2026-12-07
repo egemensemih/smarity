@@ -883,13 +883,13 @@
       "instagram_story": 3
     },
     "2026-12-07": {
-      "tok_in": 1192747,
-      "tok_out": 145218,
+      "tok_in": 1201433,
+      "tok_out": 145275,
       "cost_usd": 0.0,
       "drafts": 27,
       "published": 25,
       "auto": 25,
-      "instagram": 3,
+      "instagram": 4,
       "dropped": 2,
       "instagram_story": 5,
       "updates": 1,
@@ -898,7 +898,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T14:40:17Z",
+  "last_build": "2026-12-07T14:48:08Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1097,9 +1097,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/tesla-spacex-birlesme-gorusmeleri-sonlandirildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2765,30 +2763,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "6b4821c29c",
-      "queued_at": "2026-12-07T14:34:36Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Tesla ve SpaceX birleşme görüşmelerinin iptali küresel ölçekteki büyük etkisi ve geniş kitle ilgisi nedeniyle günün son post hakkını tam olarak hak etmektedir.",
-      "mid": 3176,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-07T14:40:16Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-01": [
@@ -3088,7 +3063,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-07T13:06:48Z",
+  "ig_last_at": "2026-12-07T14:43:12Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3670,6 +3645,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "6b4821c29c",
+      "at": "2026-12-07T14:43:12Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {},
@@ -3801,32 +3783,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-07T14:32:31Z",
-    "at": "2026-12-07T14:32:32Z",
+    "tried": "2026-12-07T14:47:13Z",
+    "at": "2026-12-07T14:47:14Z",
     "data": {
       "USD": {
-        "v": 51.0218,
+        "v": 51.0222,
         "ch": 0.07
       },
       "EUR": {
-        "v": 55.4676,
+        "v": 55.4675,
         "ch": 0.36
       },
       "GBP": {
-        "v": 66.3072,
-        "ch": 0.02
+        "v": 66.3313,
+        "ch": 0.06
       },
       "GRA": {
-        "v": 6180.37,
-        "ch": -0.45
+        "v": 6186.13,
+        "ch": -0.36
       },
       "XU100": {
-        "v": 10737.37,
-        "ch": -1.69
+        "v": 10704.75,
+        "ch": -1.99
       },
       "BTC": {
-        "v": 46173.57,
-        "ch": -0.667
+        "v": 46585.18,
+        "ch": 1.061
       }
     }
   }
