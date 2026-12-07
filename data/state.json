@@ -888,19 +888,18 @@
       "cost_usd": 0.0,
       "drafts": 4,
       "published": 4,
-      "auto": 4
+      "auto": 4,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T06:10:40Z",
+  "last_build": "2026-12-07T06:17:15Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/xiaomi-18-tanitim-tarihi-aciklandi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2566,29 +2565,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "eaee8c2cfd",
-      "queued_at": "2026-12-07T06:05:34Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Xiaomi'nin yeni modelinin çıkış tarihi ve dikkat çeken teknik özellikleri geniş bir kitleyi ilgilendirdiği için post olarak paylaşıyoruz.",
-      "mid": 3144,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel kalite, tasarım dili ve okunabilirlik markamızın premium standartlarını tam olarak karşılıyor.",
-        "at": "2026-12-07T06:10:39Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-01": [
@@ -2840,7 +2817,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-06T19:47:51Z",
+  "ig_last_at": "2026-12-07T06:12:06Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3366,6 +3343,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "eaee8c2cfd",
+      "at": "2026-12-07T06:12:06Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {},
@@ -3496,7 +3480,7 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-07T06:02:12Z",
+    "tried": "2026-12-07T06:16:06Z",
     "at": "2026-12-07T06:02:14Z",
     "data": {
       "USD": {
