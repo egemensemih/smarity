@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-07T11:05:32Z",
+  "last_collect": "2026-12-07T11:19:36Z",
   "last_summary_date": "2026-12-06",
   "mode_override": null,
   "paused": false,
@@ -883,8 +883,8 @@
       "instagram_story": 3
     },
     "2026-12-07": {
-      "tok_in": 929025,
-      "tok_out": 76677,
+      "tok_in": 933689,
+      "tok_out": 76727,
       "cost_usd": 0.0,
       "drafts": 20,
       "published": 18,
@@ -898,7 +898,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T10:59:52Z",
+  "last_build": "2026-12-07T11:24:45Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -3592,32 +3592,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-07T11:14:21Z",
-    "at": "2026-12-07T11:05:01Z",
+    "tried": "2026-12-07T11:23:53Z",
+    "at": "2026-12-07T11:23:55Z",
     "data": {
       "USD": {
-        "v": 51.0235,
+        "v": 51.0252,
         "ch": 0.08
       },
       "EUR": {
-        "v": 55.4967,
-        "ch": 0.41
+        "v": 55.5311,
+        "ch": 0.48
       },
       "GBP": {
-        "v": 66.3809,
-        "ch": 0.13
+        "v": 66.4248,
+        "ch": 0.2
       },
       "GRA": {
-        "v": 6187.7,
-        "ch": -0.33
+        "v": 6183.9,
+        "ch": -0.4
       },
       "XU100": {
-        "v": 10760.17,
-        "ch": -1.49
+        "v": 10758.16,
+        "ch": -1.5
       },
       "BTC": {
-        "v": 47618.72,
-        "ch": 5.231
+        "v": 47627.01,
+        "ch": 5.724
       }
     }
   }
