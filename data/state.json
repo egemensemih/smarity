@@ -891,14 +891,14 @@
       "auto": 18,
       "instagram": 2,
       "dropped": 2,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "updates": 1,
       "updated": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-07T10:23:59Z",
+  "last_build": "2026-12-07T10:30:40Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -945,11 +945,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/sam-altman-teknolojik-tekillik-donemi/",
-    "https://smarity.com.tr/otomotiv/2026/12/kia-aralik-2026-fiyat-listesi/",
-    "https://smarity.com.tr/inovasyon/2026/12/bes-turk-savunma-sirketi-dunyanin-en-buyuk-100-listesinde/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2617,27 +2613,6 @@
   ],
   "ig_queue": [
     {
-      "id": "803fd8282b",
-      "queued_at": "2026-12-07T10:15:03Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Aynı gün içerisinde OpenAI ile ilgili bir postumuz olduğu için konuyu hikayeler (story) üzerinden aktarmaya karar verdik.",
-      "mid": 3162,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tipografi ve güvenli alanlar Smarity marka standartlarına tamamen uygun ve sorunsuz.",
-        "at": "2026-12-07T10:21:13Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "7680f0df08",
       "queued_at": "2026-12-07T10:15:56Z",
       "tries": 0,
@@ -2940,7 +2915,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-07T09:22:03Z",
+  "ig_last_at": "2026-12-07T10:25:31Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3494,6 +3469,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "803fd8282b",
+      "at": "2026-12-07T10:25:31Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {},
@@ -3625,32 +3607,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-07T10:20:23Z",
-    "at": "2026-12-07T10:20:24Z",
+    "tried": "2026-12-07T10:29:31Z",
+    "at": "2026-12-07T10:29:33Z",
     "data": {
       "USD": {
-        "v": 51.0285,
+        "v": 51.0257,
         "ch": 0.08
       },
       "EUR": {
-        "v": 55.4306,
-        "ch": 0.3
+        "v": 55.4457,
+        "ch": 0.32
       },
       "GBP": {
-        "v": 66.3776,
+        "v": 66.3785,
         "ch": 0.13
       },
       "GRA": {
-        "v": 6207.39,
-        "ch": -0.02
+        "v": 6201.94,
+        "ch": -0.1
       },
       "XU100": {
-        "v": 10801.53,
-        "ch": -1.11
+        "v": 10786.61,
+        "ch": -1.24
       },
       "BTC": {
-        "v": 47938.29,
-        "ch": 6.737
+        "v": 47905.92,
+        "ch": 6.805
       }
     }
   }
