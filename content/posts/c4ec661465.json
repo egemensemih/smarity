@@ -1,0 +1,151 @@
+{
+  "id": "c4ec661465",
+  "created_at": "2026-12-08T21:49:06Z",
+  "title": "Anthropic Claude için şifreleme araştırmalarına kısıtlama getirdi",
+  "summary": "Anthropic, yapay zeka modeli Claude'un internet güvenliğinin temelini oluşturan şifreleme sistemlerini kırmaya yönelik araştırmalarda kullanılmasını engelledi.",
+  "body": "Anthropic, Claude yapay zeka modellerinin şifreleme yöntemlerini kırmaya veya bu sistemlerde yeni açıklar bulmaya yönelik geliştirme yapmasını engelleyen yeni güvenlik önlemleri getirdi. The Verge'in aktardığına göre şirket, Claude Opus 5.5, Fable 5.2 ve Mythos 5.2 sürümleri üzerinde geçerli olan bu güncellemeyi, modellerinin mevcut kriptografi standartlarında açıklar tespit etmesi üzerine devreye aldı. \n\n## Kısıtlama neleri kapsıyor?\n\nAnthropic tarafından yapılan duyuruya göre, yeni güvenlik politikaları kullanıcıların yaygın kullanılan şifreleme algoritmalarına, kuantum sonrası şifreleme standartlarına veya güvenli iletişim protokollerinin tasarımına yönelik saldırı araştırmaları yapmasını yasaklıyor. Şirket, bu adımı internet üzerindeki mesajlaşma ve kripto para sistemlerinin temelini oluşturan güvenliği korumak amacıyla attığını belirtiyor. \n\n## Araştırmalar sürecek mi?\n\nSöz konusu kısıtlamalar; şifreleme kodlarındaki hataları bulmayı, uygulamalara şifreleme eklemeyi veya şifreleme ile ilişkisi olmayan kuantum algoritmaları geliştirmeyi yasaklamıyor. Ancak Anthropic, bazı matematiksel araştırmaların veya yeni kriptografi tasarımı çalışmalarının da bu engelleme kapsamına girebileceğini kabul ediyor. Şirket, geri bildirimler doğrultusunda bu güvenlik filtrelerini geliştirmeye devam edeceğini ifade etti. \n\n**Neden önemli?** Yapay zeka modellerinin şifreleme sistemlerinde teorik açıklar tespit etmesi, teknolojinin hem savunma hem de saldırı amaçlı kullanım potansiyelini bir kez daha gündeme getirdi. Bu adım, şirketlerin gelişmiş yapay zeka sistemlerini kontrol altında tutma çabalarının bir yansıması olarak öne çıkıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "yapay zeka",
+    "siber güvenlik",
+    "şifreleme"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Anthropic'ten şifreleme kısıtlaması",
+  "kicker": "Güvenlik güncellemesi",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A clean, modern workspace with a translucent digital grid hovering above a physical keyboard, where the lines of the grid are suddenly dissolving into soft, ethereal mist at the edges, representing the containment of sensitive data.",
+  "focus_keyword": "Anthropic Claude",
+  "seo_title": "Anthropic Claude için şifreleme araştırmalarını kısıtladı",
+  "meta_description": "Anthropic, yapay zeka modelleri Claude'un şifreleme sistemlerini kırmaya yönelik araştırmalarda kullanılmasını engelleyen yeni güvenlik politikaları başlattı.",
+  "seo_slug": "anthropic-claude-sifreleme-kisitlamasi",
+  "image_alt": "Dijital bir ağın uçlarının yumuşak bir sise dönüştüğü, verilerin korunmasını simgeleyen modern bir çalışma alanı görseli.",
+  "cover_text": "Claude",
+  "carousel_points": [
+    "Anthropic, Claude modellerine şifreleme kırmaya yönelik yeni bir kısıtlama getirdi.",
+    "Güncelleme ile yaygın güvenlik protokollerine yönelik saldırı araştırmaları engelleniyor.",
+    "Şirket, bu adımın internet güvenliğini korumak için gerekli olduğunu belirtiyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Anthropic Claude güvenlik önlemlerini artırdı",
+  "cover_highlight": "güvenlik önlemlerini",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Anthropic'in yapay zeka güvenliği ve veri gizliliği politikaları güncellendi.",
+  "entities": [
+    "Anthropic",
+    "Claude"
+  ],
+  "topic": "Anthropic security and data usage policy",
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-08T21:31:00Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "name": "Bloomberg Teknoloji",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-claude-aided-alleged-heist-of-startup-s-codebase-big-take-podcast",
+      "title": "Anthropic's Claude Aided Alleged Heist of Startup’s Codebase: Big Take Podcast",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-08T21:26:56Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "The Verge",
+    "Bloomberg Teknoloji"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3249
+  },
+  "photos": [
+    {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/11/Claude-Whiteboards-1.png",
+      "credit": "TechCrunch",
+      "page": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1600,
+      "archive": true,
+      "file": "c4ec661465-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "c4ec661465-g0.webp",
+    "credit": "TechCrunch",
+    "page": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
+    "src": "https://techcrunch.com/wp-content/uploads/2026/11/Claude-Whiteboards-1.png",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "anthropic-claude-sifreleme-kisitlamasi",
+  "published_at": "2026-12-08T21:51:05Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/anthropic-claude-sifreleme-kisitlamasi",
+  "social": {
+    "format": "story",
+    "score": 7,
+    "reason": "Yapay zeka güvenliğine yönelik bu önemli gelişme, meraklı kitle için 'story' formatında paylaşılmaya değer.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Yapay zeka güvenliği konusunda kritik bir adım ancak genel kitle için fazla teknik kalıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zeka meraklıları için ilgi çekici fakat geniş kitle için biraz niş bir haber."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "TechCrunch'tan gelen gerçek görsel hikaye formatında dikkat çekici görünecektir."
+      }
+    ],
+    "at": "2026-12-08T21:51:08Z",
+    "vfail": {
+      "format": "story",
+      "variant": "contain",
+      "score": 4,
+      "issues": [
+        "Görsel içeriği konuyla ilgisiz; haber şifreleme kısıtlaması hakkındayken kullanılan görsel bir whiteboard/yazılım arayüzü.",
+        "Görselin üzerinde yer alan 'Görsel: TechCrunch' yazısı görseli kirletiyor."
+      ],
+      "at": "2026-12-08T21:56:29Z"
+    }
+  },
+  "photos_vetted": "2026-12-08T21:51:16Z",
+  "photos_vet_v": 2
+}
