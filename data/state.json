@@ -893,12 +893,12 @@
       "instagram": 4,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 4
+      "instagram_story": 5
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-08T09:21:32Z",
+  "last_build": "2026-12-08T09:28:14Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -989,9 +989,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/yeni-nesil-toyota-corolla-benzinli-motor-secenegi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2657,29 +2655,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "aa4e760edf",
-      "queued_at": "2026-12-08T09:16:07Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Türkiye pazarında oldukça popüler olan Toyota Corolla'nın benzinli motorla devam edeceği bilgisi hikaye paylaşımı için uygundur.",
-      "mid": 3217,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve tasarım düzeni markanın standartlarına tam uyum sağlıyor, paylaşıma hazır.",
-        "at": "2026-12-08T09:21:32Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-02": [
@@ -3003,7 +2979,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-08T08:45:43Z",
+  "ig_last_at": "2026-12-08T09:22:57Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3645,6 +3621,13 @@
     {
       "id": "d4380bfddd",
       "at": "2026-12-08T08:45:43Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "aa4e760edf",
+      "at": "2026-12-08T09:22:57Z",
       "permalink": "",
       "story": true,
       "format": "story"
