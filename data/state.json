@@ -889,12 +889,12 @@
       "drafts": 6,
       "published": 6,
       "auto": 6,
-      "instagram": 3
+      "instagram": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-08T05:41:47Z",
+  "last_build": "2026-12-08T05:57:33Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2565,30 +2565,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "e6c2d25e1a",
-      "queued_at": "2026-12-07T22:55:26Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Gençleri ve aileleri doğrudan ilgilendiren küresel bir yasak kararı olduğu için ana feed post formatında paylaşılmaya uygundur.",
-      "mid": 3199,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel kullanımı, tipografi ve genel yerleşim markamızın premium standartlarına tamamen uygun, içeriğin okunabilirliği ve güvenli alan kullanımı hatasız.",
-        "at": "2026-12-07T23:00:52Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-02": [
@@ -2882,7 +2859,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-08T05:36:23Z",
+  "ig_last_at": "2026-12-08T05:52:42Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3489,6 +3466,13 @@
     {
       "id": "1dbd5232c5",
       "at": "2026-12-08T05:36:23Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "e6c2d25e1a",
+      "at": "2026-12-08T05:52:42Z",
       "permalink": "",
       "story": false,
       "format": "post"
