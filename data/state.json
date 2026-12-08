@@ -889,19 +889,17 @@
       "drafts": 6,
       "published": 6,
       "auto": 6,
-      "instagram": 2
+      "instagram": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-08T05:34:35Z",
+  "last_build": "2026-12-08T05:41:47Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/whatsapp-scam-alert-ozelligi-duyuruldu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2569,28 +2567,6 @@
   ],
   "ig_queue": [
     {
-      "id": "1dbd5232c5",
-      "queued_at": "2026-12-07T21:36:33Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Otomobil dünyasının en popüler modellerinden birinin tasarım stratejisini değiştirmesi geniş bir kitle için ilgi çekici ve etkileşimi yüksek bir içeriktir.",
-      "mid": 3197,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Tasarımlar marka kimliğiyle uyumlu, görsel kullanım doğru, okunabilirlik yüksek ve güvenlik sınırlarına tamamen riayet edilmiş.",
-        "at": "2026-12-07T21:42:21Z"
-      },
-      "variant": "contain",
-      "vok": true
-    },
-    {
       "id": "e6c2d25e1a",
       "queued_at": "2026-12-07T22:55:26Z",
       "tries": 0,
@@ -2906,7 +2882,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-08T05:18:10Z",
+  "ig_last_at": "2026-12-08T05:36:23Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3509,6 +3485,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "1dbd5232c5",
+      "at": "2026-12-08T05:36:23Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {},
@@ -3641,32 +3624,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-08T05:28:17Z",
-    "at": "2026-12-08T05:28:19Z",
+    "tried": "2026-12-08T05:40:23Z",
+    "at": "2026-12-08T05:40:25Z",
     "data": {
       "USD": {
-        "v": 51.0621,
+        "v": 51.0604,
         "ch": 0.08
       },
       "EUR": {
-        "v": 55.5049,
-        "ch": 0.0
+        "v": 55.5471,
+        "ch": 0.06
       },
       "GBP": {
-        "v": 66.3279,
-        "ch": -0.04
+        "v": 66.3633,
+        "ch": 0.01
       },
       "GRA": {
-        "v": 6191.34,
-        "ch": -0.15
+        "v": 6199.73,
+        "ch": -0.02
       },
       "XU100": {
         "v": 10692.37,
         "ch": -2.11
       },
       "BTC": {
-        "v": 47346.89,
-        "ch": -1.02
+        "v": 47245.24,
+        "ch": -0.892
       }
     }
   }
