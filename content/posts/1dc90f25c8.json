@@ -89,9 +89,12 @@
     "message_id": 3225
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "1dc90f25c8-g0.webp",
+    "credit": "Meta",
+    "page": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+    "src": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Header.jpg?fit=1920%2C1080",
     "layout": "manset",
-    "palette": "super-zeka-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -107,7 +110,7 @@
     "votes": [],
     "at": "2026-12-08T12:17:01Z"
   },
-  "photos_filled": "2026-12-08T12:17:25Z",
+  "photos_filled": "2026-12-08T14:19:13Z",
   "photos_tried": "2026-12-08T12:17:58Z",
   "coverage": [
     {
@@ -118,5 +121,79 @@
       "image": "https://imgrosetta.webtekno.com/file/700495/700495-640xauto.jpg",
       "at": "2026-12-08T13:41:12Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Header.jpg?fit=1920%2C1080",
+      "credit": "Meta",
+      "page": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.0,
+      "src_w": 1920,
+      "file": "1dc90f25c8-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://about.fb.com/wp-content/uploads/2026/12/01_-Guardian-Alerts-and-Education_Carousel-02.jpg?w=1918",
+      "credit": "Meta",
+      "page": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+      "alt": "Sextortion scam alert UI",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 64.7,
+      "src_w": 1918,
+      "file": "1dc90f25c8-g1.webp",
+      "w": 1600,
+      "h": 1395
+    },
+    {
+      "src": "https://www.engadget.com/img/gallery/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/l-intro-1796685892.jpg",
+      "credit": "Engadget",
+      "page": "https://www.engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 63.5,
+      "src_w": 1600,
+      "file": "1dc90f25c8-g2.webp",
+      "w": 1600,
+      "h": 899
+    },
+    {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/instagram-chat-warning-2-parent-explainer.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "credit": "The Verge",
+      "page": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 56.0,
+      "src_w": 1578,
+      "file": "1dc90f25c8-g3.webp",
+      "w": 1578,
+      "h": 1052
+    },
+    {
+      "src": "https://about.fb.com/wp-content/uploads/2026/12/01_-Guardian-Alerts-and-Education_Carousel-01.jpg?w=1918",
+      "credit": "Meta",
+      "page": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+      "alt": "Sextortion scam alert UI",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 50.2,
+      "src_w": 1918,
+      "remote": true,
+      "w": 1918,
+      "h": 1672
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-08T12:16:59Z"
 }
