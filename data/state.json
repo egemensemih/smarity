@@ -893,12 +893,12 @@
       "instagram": 4,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-08T07:50:19Z",
+  "last_build": "2026-12-08T07:56:34Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -946,9 +946,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/yenilenen-foton-tunland-g7-turkiyede-satisa-sunuldu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2614,29 +2612,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "73eee0f19b",
-      "queued_at": "2026-12-08T07:44:50Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Günün post kotası dolu olduğu ve haber nispeten sınırlı bir kitleyi ilgilendirdiği için içerik story olarak paylaşılmalıdır.",
-      "mid": 3210,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, marka kimliğine tam uygun, güven veren ve kurallara tamamen uyan profesyonel bir tasarıma sahip.",
-        "at": "2026-12-08T07:50:19Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-02": [
@@ -2942,7 +2918,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-08T06:53:26Z",
+  "ig_last_at": "2026-12-08T07:51:43Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3563,6 +3539,13 @@
     {
       "id": "4143b45af2",
       "at": "2026-12-08T06:53:26Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "73eee0f19b",
+      "at": "2026-12-08T07:51:43Z",
       "permalink": "",
       "story": true,
       "format": "story"
