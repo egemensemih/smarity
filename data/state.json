@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-08T14:33:42Z",
+  "last_collect": "2026-12-08T14:48:42Z",
   "last_summary_date": "2026-12-07",
   "mode_override": null,
   "paused": false,
@@ -107,256 +107,254 @@
   "source_health": {
     "Apple": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "Samsung": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 50,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "Google": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "OpenAI": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 1448,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "Anthropic": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 24,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "TechCrunch": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "The Verge": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 10,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "Engadget": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "WIRED": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 50,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "Ars Technica": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:39Z",
+      "last_ok": "2026-12-08T14:48:25Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:39Z"
+      "last_try": "2026-12-08T14:48:25Z"
     },
     "GSMArena": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:40Z",
+      "last_ok": "2026-12-08T14:48:26Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:40Z"
+      "last_try": "2026-12-08T14:48:26Z"
     },
     "MIT Technology Review": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:40Z",
+      "last_ok": "2026-12-08T14:48:26Z",
       "count": 10,
-      "last_try": "2026-12-08T14:33:40Z"
+      "last_try": "2026-12-08T14:48:26Z"
     },
     "New Atlas": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:40Z",
+      "last_ok": "2026-12-08T14:48:26Z",
       "count": 60,
-      "last_try": "2026-12-08T14:33:40Z"
+      "last_try": "2026-12-08T14:48:26Z"
     },
     "Interesting Engineering": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:26Z",
       "count": 10,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:26Z"
     },
     "Electrek": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 150,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Carscoops": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Autocar": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 33,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "IGN": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Polygon": {
-      "fails": 1,
-      "last_ok": "2026-12-08T14:13:20Z",
+      "fails": 0,
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10,
-      "last_try": "2026-12-08T14:33:41Z",
-      "last_error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "VGC": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "GamesIndustry.biz": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 100,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Webrazzi": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Egirisim": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Webtekno": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "ShiftDelete.Net": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "DonanımHaber": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "LOG": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10,
-      "last_try": "2026-12-08T14:33:41Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Anadolu Ajansı": {
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 30,
-      "last_try": "2026-12-08T14:33:42Z"
+      "last_try": "2026-12-08T14:48:28Z"
     },
     "Crunchbase News": {
-      "last_try": "2026-12-08T14:33:41Z",
+      "last_try": "2026-12-08T14:48:26Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:41Z",
+      "last_ok": "2026-12-08T14:48:26Z",
       "count": 10
     },
     "Microsoft": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "Meta": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "Google DeepMind": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 100
     },
     "PlayStation Blog": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "Xbox Wire": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "NASA": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "9to5Mac": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 100
     },
     "MacRumors": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "AppleInsider": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "9to5Google": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 100
     },
     "Android Authority": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 80
     },
     "Android Police": {
-      "last_try": "2026-12-08T14:33:42Z",
-      "fails": 1,
-      "last_ok": "2026-12-08T14:13:20Z",
-      "count": 10,
-      "last_error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "last_try": "2026-12-08T14:48:28Z",
+      "fails": 0,
+      "last_ok": "2026-12-08T14:48:28Z",
+      "count": 10
     },
     "Android Central": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "SamMobile": {
@@ -367,58 +365,57 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sammobile.com/feed/"
     },
     "XDA": {
-      "last_try": "2026-12-08T14:33:42Z",
-      "fails": 1,
-      "last_ok": "2026-12-08T14:13:20Z",
-      "count": 10,
-      "last_error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "last_try": "2026-12-08T14:48:28Z",
+      "fails": 0,
+      "last_ok": "2026-12-08T14:48:28Z",
+      "count": 10
     },
     "Tom's Guide": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "TechRadar": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "Digital Trends": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 30
     },
     "CNET": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 25
     },
     "ZDNET": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 25
     },
     "Gizmodo": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "Tom's Hardware": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "Wccftech": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "VideoCardz": {
@@ -427,154 +424,153 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://videocardz.com/feed"
     },
     "The Next Web": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "Pocket-lint": {
-      "last_try": "2026-12-08T14:33:42Z",
-      "fails": 1,
-      "last_ok": "2026-12-08T14:13:20Z",
-      "count": 10,
-      "last_error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "last_try": "2026-12-08T14:48:28Z",
+      "fails": 0,
+      "last_ok": "2026-12-08T14:48:28Z",
+      "count": 10
     },
     "Stuff": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 71
     },
     "T3": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "BBC Teknoloji": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 21
     },
     "The Guardian Teknoloji": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 31
     },
     "New York Times Teknoloji": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 42
     },
     "Bloomberg Teknoloji": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "CNBC Teknoloji": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 30
     },
     "Yanko Design": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 16
     },
     "Dezeen Teknoloji": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "designboom Teknoloji": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "DPReview": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 30
     },
     "PetaPixel": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "Digital Camera World": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "Fstoppers": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 30
     },
     "DIY Photography": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "DroneDJ": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 25
     },
     "Photo Rumors": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "Sony Alpha Rumors": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 7
     },
     "Canon Rumors": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "Nikon Rumors": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "Fuji Rumors": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 5
     },
     "What Hi-Fi": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "SoundGuys": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 10
     },
     "Wareable": {
@@ -583,33 +579,33 @@
       "last_error": "HTTPError: 404 Client Error: Not Found for url: https://www.wareable.com/rss.xml"
     },
     "DC Rainmaker": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 8
     },
     "Motor1": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "InsideEVs": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 20
     },
     "Car and Driver": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 50
     },
     "The Drive": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:28Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:28Z",
       "count": 9
     },
     "Autoblog": {
@@ -620,64 +616,64 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.autoblog.com/rss.xml"
     },
     "Teslarati": {
-      "last_try": "2026-12-08T14:33:42Z",
-      "fails": 2,
+      "last_try": "2026-12-08T14:48:42Z",
+      "fails": 3,
       "last_ok": "2026-12-08T13:59:11Z",
       "count": 10,
-      "last_error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.teslarati.com/feed/"
+      "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.teslarati.com', port=443): Read timed out. (read timeout=15)"
     },
     "CarNewsChina": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 10
     },
     "Eurogamer": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 100
     },
     "PC Gamer": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 50
     },
     "Kotaku": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 20
     },
     "GameSpot": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 30
     },
     "Rock Paper Shotgun": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 100
     },
     "Nintendo Life": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 25
     },
     "Game Developer": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 50
     },
     "The Decoder": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 10
     },
     "VentureBeat": {
@@ -692,9 +688,9 @@
       "count": 0
     },
     "SpaceNews": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 11
     },
     "Teknoseyir": {
@@ -717,15 +713,15 @@
       "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://donanimarsivi.com/feed/"
     },
     "Chip Online": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 50
     },
     "Swipeline": {
-      "last_try": "2026-12-08T14:33:42Z",
+      "last_try": "2026-12-08T14:48:42Z",
       "fails": 0,
-      "last_ok": "2026-12-08T14:33:42Z",
+      "last_ok": "2026-12-08T14:48:42Z",
       "count": 1481
     }
   },
@@ -888,21 +884,22 @@
       "updated": 2
     },
     "2026-12-08": {
-      "tok_in": 1353295,
-      "tok_out": 157784,
+      "tok_in": 1402448,
+      "tok_out": 165640,
       "cost_usd": 0.0,
-      "drafts": 26,
-      "published": 26,
-      "auto": 26,
+      "drafts": 28,
+      "published": 27,
+      "auto": 27,
       "instagram": 4,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 5
+      "instagram_story": 5,
+      "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-08T14:32:24Z",
+  "last_build": "2026-12-08T14:55:36Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -921,11 +918,11 @@
           "Lucid Motors"
         ],
         "reason": "Lucid'in yeni elektrikli modelleri Cosmos ve Earth'ü duyurması ve batarya teknolojileri.",
-        "must_read": 7,
-        "big_brand": true,
+        "must_read": 0,
+        "big_brand": false,
         "preview": false,
         "replaces": "",
-        "editor_reason": "Lucid'in yeni elektrikli modelleri ve hızlı şarj bataryası."
+        "editor_reason": ""
       },
       "items": [
         {
@@ -960,8 +957,65 @@
         }
       ],
       "at": "2026-12-08T14:13:40Z",
+      "holds": 2,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i17",
+          "i30"
+        ],
+        "topic": "Microsoft calls for urgent government regulation on AI development",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 8,
+        "category": "super-zeka",
+        "entities": [
+          "Microsoft"
+        ],
+        "reason": "Microsoft'un gelişmiş yapay zeka modellerinin kontrolü için hükümetlere acil düzenleme çağrısı.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "a56db5f815618a72",
+          "source": "Bloomberg Teknoloji",
+          "kind": "media",
+          "credit": "Bloomberg Teknoloji",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video",
+          "via": null,
+          "via_url": null,
+          "title": "Microsoft Seeks Government Limits on AI Model Development",
+          "summary": "Microsoft Corp. President Brad Smith called on governments to control the development of cutting-edge artificial intelligence models in a sweeping, 5,000-word blog post published Tuesday. Mike Shepard reports on Bloomberg Television. (Source: Bloomberg)",
+          "published": "2026-12-08T14:33:34Z",
+          "html_source": false,
+          "image": null,
+          "tid": "i17"
+        },
+        {
+          "key": "8a79f6eed53a4c64",
+          "source": "The Guardian Teknoloji",
+          "kind": "media",
+          "credit": "The Guardian Teknoloji",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+          "via": null,
+          "via_url": null,
+          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+          "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast datacentres underpinning global AI infrastructure, on Tuesday called for “bold action now to protect the public”, including new checks on who is accessing AI models to prevent misuse. Continue reading...",
+          "published": "2026-12-08T14:22:39Z",
+          "html_source": false,
+          "image": "https://i.guim.co.uk/img/media/c94fa44966e7db829dc41551410401e1b974ce76/758_0_5713_4570/master/5713.jpg?width=700&quality=85&auto=format&fit=max&s=0b98bbf40c748323b71c5e10a1868f83",
+          "tid": "i30"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
       "holds": 1,
-      "held_at": "2026-12-08T14:14:23Z"
+      "held_at": "2026-12-08T14:49:39Z"
     },
     {
       "story": {
@@ -978,11 +1032,11 @@
           "Apple"
         ],
         "reason": "Reddit genç korumalarını artırırken Apple'ın yaş doğrulama özelliğini tavsiye ediyor.",
-        "must_read": 7,
-        "big_brand": true,
+        "must_read": 0,
+        "big_brand": false,
         "preview": false,
         "replaces": "",
-        "editor_reason": "Reddit genç korumaları ve Apple yaş doğrulama entegrasyonu."
+        "editor_reason": ""
       },
       "items": [
         {
@@ -1002,8 +1056,8 @@
         }
       ],
       "at": "2026-12-08T14:13:40Z",
-      "holds": 1,
-      "held_at": "2026-12-08T14:14:23Z"
+      "holds": 2,
+      "held_at": "2026-12-08T14:49:39Z"
     },
     {
       "story": {
@@ -1019,11 +1073,11 @@
           "Roblox"
         ],
         "reason": "Roblox'un mobil cihazlar için yapay zeka tabanlı oyun yapım aracını ABD'de kullanıma sunması.",
-        "must_read": 7,
-        "big_brand": true,
+        "must_read": 0,
+        "big_brand": false,
         "preview": false,
         "replaces": "",
-        "editor_reason": "Roblox yeni yapay zeka oyun yapma aracını ABD'de yayınladı."
+        "editor_reason": ""
       },
       "items": [
         {
@@ -1043,136 +1097,402 @@
         }
       ],
       "at": "2026-12-08T14:13:40Z",
+      "holds": 2,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i1"
+        ],
+        "topic": "Ferrari CEO admits launch color mistake for Luce electric car",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "otomotiv",
+        "entities": [
+          "Ferrari"
+        ],
+        "reason": "Ferrari CEO'sunun ilk elektrikli modeli Luce'un lansman rengi tercihindeki hatayı kabul etmesi.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "2b23a62977cc2b5c",
+          "source": "Electrek",
+          "kind": "media",
+          "credit": "Electrek",
+          "url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
+          "via": null,
+          "via_url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/#respond",
+          "title": "Ferrari CEO says Luce’s launch colors led to the design backlash",
+          "summary": "Ferrari CEO Benedetto Vigna now says the company got the launch color of the Luce, its first electric car, wrong. “We got that wrong. Full stop,” he told Italian daily Il Sole 24 Ore, referring to the light blue paint Ferrari picked for the car’s big debut in Rome in May. Darker paint does make the Luce look better. But the backlash was never only about paint, and the color debate buried the best part of the car: its interior. more…",
+          "published": "2026-12-08T14:48:00Z",
+          "html_source": false,
+          "image": "https://electrek.co/wp-content/uploads/sites/3/2026/05/Ferrari-Luce-electric-car-hero.jpeg?quality=82&#038;strip=all&#038;w=1600",
+          "tid": "i1"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
       "holds": 1,
-      "held_at": "2026-12-08T14:14:23Z"
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i2",
+          "i31"
+        ],
+        "topic": "DoorDash data breach impacts hundreds of millions of emails",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "teknoloji",
+        "entities": [
+          "DoorDash"
+        ],
+        "reason": "DoorDash veri ihlalinde etkilenen e-posta adreslerinin sayısının büyüklüğü.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "c265a54a7cb3ef0a",
+          "source": "The Next Web",
+          "kind": "media",
+          "credit": "The Next Web",
+          "url": "https://thenextweb.com/news/doordash-breach-273-9m-emails-wing-drones-instinct",
+          "via": null,
+          "via_url": null,
+          "title": "DoorDash breach count hits 273.9M emails as drones head to seven new cities",
+          "summary": "DoorDash will not confirm the count of 273.9 million email addresses tied to its November breach. A spokesperson told Business Insider the company won’t validate the figure. It wants to avoid giving the hackers more attention and to discourage further attacks. Breach notification service Have I Been Pwned (HIBP) published the count after adding the […] This story continues at The Next Web",
+          "published": "2026-12-08T14:45:14Z",
+          "html_source": false,
+          "image": "https://media.thenextweb.com/2026/10/doordash-courier-ebike-new-york-street-cropped.avif",
+          "tid": "i2"
+        },
+        {
+          "key": "58d0d2ed4f17818c",
+          "source": "9to5Google",
+          "kind": "media",
+          "credit": "9to5Google",
+          "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
+          "via": null,
+          "via_url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/#respond",
+          "title": "If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
+          "summary": "The DoorDash breach included 274M unique email addresses, plus plenty of personal information attached to each. more…",
+          "published": "2026-12-08T14:22:00Z",
+          "html_source": false,
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/doordash-icon.jpg?quality=82&#038;strip=all&#038;w=1600",
+          "tid": "i31"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i7"
+        ],
+        "topic": "Life360 launches dedicated Apple Watch app for kids",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "teknoloji",
+        "entities": [
+          "Apple",
+          "Life360",
+          "Apple Watch"
+        ],
+        "reason": "Life360 uygulamasının iPhone'u olmayan çocuklar için Apple Watch sürümünü çıkarması.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "1423c260e7545ecb",
+          "source": "9to5Mac",
+          "kind": "media",
+          "credit": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/",
+          "via": null,
+          "via_url": "https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/#respond",
+          "title": "Apple Watch’s latest app is designed for kids who don’t have an iPhone",
+          "summary": "Life360 is now available on Apple Watch ( currently on sale from $249 , reg. $299) with a new app for families with kids who aren’t ready for their first smartphone. It brings location sharing and messaging to the device. more…",
+          "published": "2026-12-08T14:39:33Z",
+          "html_source": false,
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Lifd360.webp?w=1600",
+          "tid": "i7"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i10"
+        ],
+        "topic": "Sony patents Adaptive Super Resolution for potential PS6 tech",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "gaming",
+        "entities": [
+          "Sony",
+          "PlayStation"
+        ],
+        "reason": "Sony'nin PS6 için yapay zeka tabanlı ölçekleme ve çözünürlük patentini alması.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "2266772631646fe3",
+          "source": "DonanımHaber",
+          "kind": "media",
+          "credit": "DonanımHaber",
+          "url": "https://www.donanimhaber.com/sony-ps6-teknolojisini-patentledi-4k-120-fps-mumkun-olabilir--213903",
+          "via": null,
+          "via_url": null,
+          "title": "Sony, PS6 teknolojisini patentledi: 4K 120 FPS mümkün olabilir",
+          "summary": "Sony'nin Adaptive Super Resolution adlı yapay zekâ ölçekleme patenti, yalnızca oyuncunun gördüğü alanları iyileştirerek gelecekteki PlayStation 6'nın grafik performansına katkı sağlayabilir.",
+          "published": "2026-12-08T14:36:00Z",
+          "html_source": false,
+          "image": "https://www.donanimhaber.com/images/images/haber/213903/1200x675sony-ps6-teknolojisini-patentledi-4k-120-fps-mumkun-olabilir.jpg",
+          "tid": "i10"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i20"
+        ],
+        "topic": "Amazon tests four-legged delivery robots for front-step packages",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "teknoloji",
+        "entities": [
+          "Amazon"
+        ],
+        "reason": "Amazon'un paket teslimatı için dört ayaklı robotları test etmeye başlaması.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "caae75f392ab3b9c",
+          "source": "The Verge",
+          "kind": "media",
+          "credit": "The Verge",
+          "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+          "via": null,
+          "via_url": null,
+          "title": "Amazon’s testing delivery robots that will carry packages to your door",
+          "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are designed to work alongside Amazon delivery drivers with the goal of giving them more time to focus […]",
+          "published": "2026-12-08T14:30:34Z",
+          "html_source": false,
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "tid": "i20"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i28"
+        ],
+        "topic": "Tesla battery production chief Bonne Eggleston departs company",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "otomotiv",
+        "entities": [
+          "Tesla"
+        ],
+        "reason": "Tesla'nın batarya üretim yöneticisinin şirketten ayrılması.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "b6b5be20d0c32fa0",
+          "source": "InsideEVs",
+          "kind": "media",
+          "credit": "InsideEVs",
+          "url": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits/",
+          "via": null,
+          "via_url": null,
+          "title": "Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report",
+          "summary": "Bonne Eggleston oversaw the development and production of Tesla's homegrown cells, which are now used in several of its EVs.",
+          "published": "2026-12-08T14:25:15Z",
+          "html_source": false,
+          "image": "https://cdn.motor1.com/images/mgl/40eB9M/s3/tesla-4680-type-battery-cells-at-the-tesla-giga-texas.jpg",
+          "tid": "i28"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i40"
+        ],
+        "topic": "Hepsiburada and ministry program empowers thousands of women entrepreneurs",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "girisimcilik",
+        "entities": [
+          "Hepsiburada"
+        ],
+        "reason": "Hepsiburada destekli girişimcilik programıyla binlerce kadının e-ticarete başlaması.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "1d74a50e7e6111b2",
+          "source": "Egirisim",
+          "kind": "media",
+          "credit": "Egirisim",
+          "url": "https://egirisim.com/2026/12/08/hepsiburada-girisimci-kadinlar-15-bin-kadin-e-ticaret/",
+          "via": null,
+          "via_url": null,
+          "title": "Hepsiburada’nın desteğiyle iki yılda 15 bini aşkın kadın e-ticarete başladı",
+          "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Hepsiburada iş birliğinde yürütülen program kapsamında beş şehirde 1000'e yakın kadın girişimci, girişimci adayı ve kooperatif temsilcisine e-ticaret eğitimi verildi.",
+          "published": "2026-12-08T14:15:59Z",
+          "html_source": false,
+          "image": null,
+          "tid": "i40"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i42"
+        ],
+        "topic": "German study proposes iron powder for long-term renewable energy storage",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "inovasyon",
+        "entities": [],
+        "reason": "Yenilenebilir enerjinin demir tozu ile uzun süre depolanabileceğini gösteren araştırma.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "45c7b0cd63b83f9a",
+          "source": "DonanımHaber",
+          "kind": "media",
+          "credit": "DonanımHaber",
+          "url": "https://www.donanimhaber.com/yenilenebilir-enerjiyi-depolamak-icin-sira-disi-metot-demir-tozu--213908",
+          "via": null,
+          "via_url": null,
+          "title": "Yenilenebilir enerjiyi depolamak için sıra dışı yöntem: Demir tozu",
+          "summary": "Güneş ve rüzgâr enerjisini aylar boyunca depolamak için demir tozundan yararlanılabilir. Almanya'da yapılan araştırma, bu sıra dışı yöntemin milyarlarca euroluk tasarruf sağlayabileceğini gösteriyor.",
+          "published": "2026-12-08T14:15:00Z",
+          "html_source": false,
+          "image": "https://www.donanimhaber.com/images/images/haber/213908/1200x675yenilenebilir-enerjiyi-depolamak-icin-sira-disi-metot-demir-tozu.jpg",
+          "tid": "i42"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
+    },
+    {
+      "story": {
+        "item_ids": [
+          "i49"
+        ],
+        "topic": "Guardian investigation exposes AI tools used to generate abuse imagery of minors",
+        "on_topic": true,
+        "duplicate_of": "",
+        "importance": 7,
+        "category": "super-zeka",
+        "entities": [],
+        "reason": "Yapay zeka araçlarının çocuk fotoğraflarını istismar materyaline dönüştürmesi hakkında araştırma.",
+        "must_read": 0,
+        "big_brand": false,
+        "preview": false,
+        "replaces": "",
+        "editor_reason": ""
+      },
+      "items": [
+        {
+          "key": "b77123f8cb59cbb1",
+          "source": "The Guardian Teknoloji",
+          "kind": "media",
+          "credit": "The Guardian Teknoloji",
+          "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+          "via": null,
+          "via_url": null,
+          "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+          "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media apps including Instagram and TikTok and used artificial intelligence bots on Telegram to transform them into explicit images. Christopher Gerald Savage also used AI software to “nudify” images of at least 23 girls in his local area in Queensland, court records show. His search history showed searches for AI tools that would create nude…",
+          "published": "2026-12-08T14:00:42Z",
+          "html_source": false,
+          "image": "https://i.guim.co.uk/img/media/69563cb92306dbc085c602260f232eb1876a4ee1/1_0_3133_2507/master/3133.jpg?width=700&quality=85&auto=format&fit=max&s=2a593545d5c665dc56d7e77b3cf34ade",
+          "tid": "i49"
+        }
+      ],
+      "at": "2026-12-08T14:49:26Z",
+      "holds": 1,
+      "held_at": "2026-12-08T14:49:39Z"
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [],
+  "indexnow_queue": [
+    "https://smarity.com.tr/otomotiv/2026/12/volta-ev1-pro-a101-satis-fiyati/"
+  ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
   "edit_log": [
-    {
-      "t": "2026-12-08T06:31:56Z",
-      "topic": "World's first autonomous electric tracked vehicle starts operating in Sweden",
-      "action": "skip",
-      "score": 5,
-      "reason": "İsveç'teki niş ticari otonom araç genel okuyucuya hitap etmiyor.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T06:31:56Z",
-      "topic": "Google MedGemma 2 offline medical AI tool launched",
-      "action": "skip",
-      "score": 6,
-      "reason": "Tıbbi odaklı teknik yapay zeka modeli genel kitleye uzak.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T06:45:14Z",
-      "topic": "Amazon Prime Turkey subscription price hike",
-      "action": "publish",
-      "score": 8,
-      "reason": "Amazon Prime Türkiye abonelik fiyatına zam yapıldı.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T06:45:14Z",
-      "topic": "NASA shares first images from the Roman Space Telescope",
-      "action": "skip",
-      "score": 5,
-      "reason": "Genel izleyici kitlesi için öncelikli değil.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T06:45:14Z",
-      "topic": "Android Quick Share gains AirDrop compatibility across 12 brands",
-      "action": "skip",
-      "score": 6,
-      "reason": "Ayrıntılı cihaz listesi ve niceliksel yenilik.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T06:45:14Z",
-      "topic": "Tesla Cybercab to feature built-in Starlink WiFi for riders",
-      "action": "skip",
-      "score": 6,
-      "reason": "Henüz çıkmamış bir araç için özellik iddiası.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T06:45:14Z",
-      "topic": "Rode introduces its first wireless headphone model NTH-50 Wireless",
-      "action": "skip",
-      "score": 6,
-      "reason": "Niş bir stüdyo ve marka kulaklık modeli.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T07:00:52Z",
-      "topic": "BMW iX production end date confirmed",
-      "action": "skip",
-      "score": 5,
-      "reason": "11 saat önce yayımlanan BMW iX haberinin tekrarı.",
-      "target": "10172a39f7"
-    },
-    {
-      "t": "2026-12-08T07:00:52Z",
-      "topic": "Android Auto widgets might require Android 17",
-      "action": "skip",
-      "score": 5,
-      "reason": "Android Auto widget haberiyle benzer, henüz kesinleşmemiş teknik iddia.",
-      "target": "2716af0407"
-    },
-    {
-      "t": "2026-12-08T07:00:52Z",
-      "topic": "Aptera solar EV enters production after 20 years",
-      "action": "skip",
-      "score": 6,
-      "reason": "Türkiye'de satılmayan niş markanın seri üretim haberi genel kitleye uzak.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T07:15:43Z",
-      "topic": "Google Photos Recap 2026 rollout",
-      "action": "publish",
-      "score": 7,
-      "reason": "Google Photos 2026 özeti ve Gemini özellikleriyle kullanıma sunuldu.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T07:15:43Z",
-      "topic": "YouTube tests new mobile app UI design",
-      "action": "skip",
-      "score": 6,
-      "reason": "YouTube mobil arayüz için yeni bir tasarımı test ediyor.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T07:29:37Z",
-      "topic": "OpenAI, Nvidia, Microsoft and Notion form alliance for AI agents",
-      "action": "skip",
-      "score": 6,
-      "reason": "Zaten yayında olan yapay zeka ajanları haberiyle aynı.",
-      "target": "c4e0749ccc"
-    },
-    {
-      "t": "2026-12-08T07:44:13Z",
-      "topic": "Foton Tunland G7 launched in Turkey by Otokar",
-      "action": "publish",
-      "score": 8,
-      "reason": "Otokar tarafından Türkiye'de satışa sunulan Foton Tunland G7 duyuruldu.",
-      "target": ""
-    },
-    {
-      "t": "2026-12-08T07:44:13Z",
-      "topic": "Nvidia, Microsoft, OpenAI and Notion collaborate on AI agents standard",
-      "action": "skip",
-      "score": 5,
-      "reason": "Daha önce yayınlanan yapay zeka ajanları ortaklığı haberinin tekrarı.",
-      "target": "c4e0749ccc"
-    },
     {
       "t": "2026-12-08T07:44:13Z",
       "topic": "NASA shares first images from Nancy Grace Roman Space Telescope",
@@ -2652,6 +2972,126 @@
       "score": 7,
       "reason": "Roblox yeni yapay zeka oyun yapma aracını ABD'de yayınladı.",
       "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Lucid Cosmos and Earth electric models confirmed with fast-charging batteries",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Microsoft calls for urgent government regulation on AI development",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Volta EV1 Pro electric car to be sold at A101 markets for 280K TL",
+      "action": "publish",
+      "score": 8,
+      "reason": "A101'de çok ucuz elektrikli otomobil satılması Türkiye'de büyük ilgi görür.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "OPPO Find X10 Pro Max launched in Turkey with three 200MP cameras",
+      "action": "publish",
+      "score": 7,
+      "reason": "Oppo'nun yeni amiral gemisi modeli Türkiye'de satışa çıktı.",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Reddit expands teen protections and recommends Apple age verification",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Roblox AI game making Build tool rolling out in the US",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Ferrari CEO admits launch color mistake for Luce electric car",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "DoorDash data breach impacts hundreds of millions of emails",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Life360 launches dedicated Apple Watch app for kids",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Sony patents Adaptive Super Resolution for potential PS6 tech",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Amazon tests four-legged delivery robots for front-step packages",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Tesla battery production chief Bonne Eggleston departs company",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Hepsiburada and ministry program empowers thousands of women entrepreneurs",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "German study proposes iron powder for long-term renewable energy storage",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
+    },
+    {
+      "t": "2026-12-08T14:49:39Z",
+      "topic": "Guardian investigation exposes AI tools used to generate abuse imagery of minors",
+      "action": "hold",
+      "score": 0,
+      "reason": "",
+      "target": ""
     }
   ],
   "reselect_try": 1,
@@ -3832,7 +4272,7 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-08T14:43:13Z",
+    "tried": "2026-12-08T14:54:41Z",
     "at": "2026-12-08T14:43:14Z",
     "data": {
       "USD": {
