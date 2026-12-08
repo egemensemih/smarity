@@ -891,19 +891,18 @@
       "auto": 9,
       "instagram": 4,
       "updates": 1,
-      "updated": 1
+      "updated": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-08T06:51:59Z",
+  "last_build": "2026-12-08T06:58:35Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/amazon-prime-turkiye-fiyati-zamlandi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2569,30 +2568,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "4143b45af2",
-      "queued_at": "2026-12-08T06:45:40Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Amazon Prime zam haberi geniş bir kitleyi ilgilendirdiği için story olarak paylaşılmaya uygundur ancak günlük post bütçesi dolmuştur.",
-      "mid": 3207,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi kurallara tam uygun, okunaklı ve son derece profesyonel görünüyor.",
-        "at": "2026-12-08T06:51:58Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-02": [
@@ -2892,7 +2868,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-08T05:52:42Z",
+  "ig_last_at": "2026-12-08T06:53:26Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3509,6 +3485,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "4143b45af2",
+      "at": "2026-12-08T06:53:26Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
