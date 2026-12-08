@@ -893,12 +893,12 @@
       "instagram": 4,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-08T08:20:37Z",
+  "last_build": "2026-12-08T08:26:58Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -946,9 +946,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/new-york-times-grok-spacexsi-telif-davasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2614,29 +2612,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "eb064fd372",
-      "queued_at": "2026-12-08T08:15:13Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yapay zeka telif davaları sektör takipçileri için önemli bir konu olduğundan hikaye formatında paylaşılabilir ancak post kotası dolduğu ve görsel gücü zayıf olduğu için post olamaz.",
-      "mid": 3212,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve güvenli alanlar marka kimliğine tamamen uygun ve sorunsuz.",
-        "at": "2026-12-08T08:20:37Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-02": [
@@ -2948,7 +2924,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-08T07:51:43Z",
+  "ig_last_at": "2026-12-08T08:22:06Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3579,6 +3555,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "eb064fd372",
+      "at": "2026-12-08T08:22:06Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3717,32 +3700,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-08T08:13:11Z",
-    "at": "2026-12-08T08:13:12Z",
+    "tried": "2026-12-08T08:26:06Z",
+    "at": "2026-12-08T08:26:08Z",
     "data": {
       "USD": {
         "v": 51.0531,
         "ch": 0.08
       },
       "EUR": {
-        "v": 55.5036,
-        "ch": 0.01
+        "v": 55.5043,
+        "ch": 0.02
       },
       "GBP": {
-        "v": 66.3965,
-        "ch": 0.07
+        "v": 66.3898,
+        "ch": 0.06
       },
       "GRA": {
-        "v": 6200.48,
-        "ch": -0.01
+        "v": 6203.37,
+        "ch": 0.04
       },
       "XU100": {
-        "v": 10676.16,
-        "ch": -0.15
+        "v": 10701.24,
+        "ch": 0.08
       },
       "BTC": {
-        "v": 47565.51,
-        "ch": -1.228
+        "v": 47474.97,
+        "ch": -1.358
       }
     }
   }
