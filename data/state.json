@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-09T10:00:45Z",
+  "last_collect": "2026-12-09T10:18:04Z",
   "last_summary_date": "2026-12-08",
   "mode_override": null,
   "paused": false,
@@ -895,12 +895,12 @@
       "published": 17,
       "auto": 17,
       "instagram": 4,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T10:16:43Z",
+  "last_build": "2026-12-09T10:23:46Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1032,9 +1032,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/android-airdrop-destegi-70-cihaza-genisletildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2700,31 +2698,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "5ec1cd84f6",
-      "queued_at": "2026-12-09T10:07:19Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Kullanıcıların günlük hayatına doğrudan dokunan ve merak edilen dosya paylaşımı özelliğini post kotamız dolduğu için hikaye olarak paylaşıyoruz.",
-      "mid": 3269,
-      "vtried": [
-        "auto",
-        "nophoto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi oldukça dengeli, safe area sınırlarına uygun ve konuyla birebir örtüşüyor.",
-        "at": "2026-12-09T10:16:43Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-03": [
@@ -3060,7 +3034,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-09T09:24:18Z",
+  "ig_last_at": "2026-12-09T10:18:29Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3754,6 +3728,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "5ec1cd84f6",
+      "at": "2026-12-09T10:18:29Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3901,32 +3882,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-09T10:11:33Z",
-    "at": "2026-12-09T10:11:34Z",
+    "tried": "2026-12-09T10:22:29Z",
+    "at": "2026-12-09T10:22:31Z",
     "data": {
       "USD": {
-        "v": 51.0803,
+        "v": 51.0792,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.5645,
+        "v": 55.5637,
         "ch": 0.08
       },
       "GBP": {
-        "v": 66.5821,
-        "ch": 0.12
+        "v": 66.5625,
+        "ch": 0.09
       },
       "GRA": {
-        "v": 6215.77,
-        "ch": 0.67
+        "v": 6207.51,
+        "ch": 0.53
       },
       "XU100": {
-        "v": 10779.86,
-        "ch": 1.07
+        "v": 10766.41,
+        "ch": 0.95
       },
       "BTC": {
-        "v": 48418.93,
-        "ch": 1.936
+        "v": 48980.26,
+        "ch": 2.968
       }
     }
   }
