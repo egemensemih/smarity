@@ -893,12 +893,13 @@
       "drafts": 5,
       "published": 5,
       "auto": 5,
-      "instagram": 1
+      "instagram": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T05:18:26Z",
+  "last_build": "2026-12-09T05:24:49Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2571,27 +2572,6 @@
   ],
   "ig_queue": [
     {
-      "id": "09a33e85ee",
-      "queued_at": "2026-12-08T21:26:35Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yapay zeka ajanlarinin kendi aralarinda iletisim dili gelistirmesi ilgi cekici bir konu oldugu icin hikaye olarak paylasilmaya uygundur.",
-      "mid": 3248,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tipografi, güvenli alanlar ve marka standartları açısından kusursuz bir Instagram hikayesi.",
-        "at": "2026-12-08T21:31:52Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "465644d6d7",
       "queued_at": "2026-12-08T23:05:51Z",
       "tries": 0,
@@ -2924,7 +2904,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-09T05:02:02Z",
+  "ig_last_at": "2026-12-09T05:19:50Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3583,6 +3563,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "09a33e85ee",
+      "at": "2026-12-09T05:19:50Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3726,32 +3713,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-09T05:12:30Z",
-    "at": "2026-12-09T05:00:54Z",
+    "tried": "2026-12-09T05:23:51Z",
+    "at": "2026-12-09T05:23:52Z",
     "data": {
       "USD": {
-        "v": 51.087,
+        "v": 51.0875,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.5556,
-        "ch": 0.04
+        "v": 55.5473,
+        "ch": 0.03
       },
       "GBP": {
-        "v": 66.5407,
-        "ch": 0.06
+        "v": 66.5294,
+        "ch": 0.04
       },
       "GRA": {
-        "v": 6210.18,
-        "ch": 0.58
+        "v": 6182.0,
+        "ch": 0.12
       },
       "XU100": {
         "v": 10665.3,
         "ch": -0.25
       },
       "BTC": {
-        "v": 47533.88,
-        "ch": 0.409
+        "v": 47524.99,
+        "ch": 0.233
       }
     }
   }
