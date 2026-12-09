@@ -1,0 +1,151 @@
+{
+  "id": "5cc1f3e21e",
+  "created_at": "2026-12-09T21:13:40Z",
+  "title": "NemesIIS zafiyeti için acil siber güvenlik uyarısı",
+  "summary": "Siber Güvenlik Başkanlığı, Microsoft sistemlerinde kritik bir uzaktan kod çalıştırma zafiyeti olan NemesIIS için acil güncelleme uyarısı yayınladı.",
+  "body": "Türkiye Cumhuriyeti Siber Güvenlik Başkanlığı, Microsoft .NET Framework altyapısını etkileyen ve NemesIIS olarak adlandırılan kritik seviyedeki bir güvenlik açığı için acil bir uyarı yayınladı. CVE-2026-142748 kodlu bu zafiyet, özellikle ASP.NET tabanlı IIS sunucularını hedef alıyor ve saldırganların kimlik doğrulamasına gerek kalmadan sunucuda yetkisiz kod çalıştırmasına imkan tanıyor. ## NemesIIS saldırıları nasıl işliyor? Siber Güvenlik Başkanlığı'nın açıklamasına göre, söz konusu zafiyetin istismar kodlarının internet ortamında paylaşılmasının ardından saldırganlar, yaması henüz kurulmamış sistemleri taramaya başladı. İlk 24 saat içinde yüzlerce sunucuya yönelik istismar girişimi tespit edildi. Uzmanlar, saldırganların bu açık sayesinde uygulama verilerine erişebildiğini, sistemleri değiştirebildiğini veya hizmet kesintilerine yol açabildiğini belirtiyor. Microsoft, zafiyetin ASP.NET çalışma zamanı derleme sürecinden kaynaklandığını, dolayısıyla bu süreci kullanan üçüncü taraf uygulamaların da risk altında olduğunu vurguladı. ## Kurumlar ne yapmalı? Siber Güvenlik Başkanlığı, Türkiye genelinde ulusal ölçekte güvenlik taramaları başlattığını duyurdu. Kamu kurumları, kritik altyapı işletmecileri ve özel sektör kuruluşları için acil güvenlik bildirimleri iletildi. Yetkililer, kurumların vakit kaybetmeden Microsoft tarafından sağlanan güvenlik güncellemelerini sistemlerine uygulamalarını, geçmiş log kayıtlarını geriye dönük olarak incelemelerini ve herhangi bir şüpheli bulguya rastlamaları durumunda durumu Başkanlığa bildirmelerini talep ediyor. Şu an için bu açık nedeniyle saldırıya uğramış veya veri kaybı yaşamış herhangi bir kuruluşun bilgisi kamuoyuyla paylaşılmadı. **Neden önemli?** NemesIIS, internete açık sunucularda doğrudan yetkisiz kod çalıştırılmasına olanak tanıdığı için kritik altyapıların ve dijital hizmetlerin sürekliliğini tehdit eden yüksek riskli bir zafiyet olarak değerlendiriliyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Siber Güvenlik Başkanlığı",
+    "Microsoft",
+    "Türkiye",
+    "NemesIIS",
+    "siber güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "NemesIIS zafiyeti için uyarı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A series of interconnected digital server racks rendered in translucent matte grey, with thin, glowing red laser lines indicating a vulnerability, surrounded by soft, neutral studio lighting.",
+  "focus_keyword": "NemesIIS zafiyeti",
+  "seo_title": "NemesIIS zafiyeti için acil siber güvenlik uyarısı",
+  "meta_description": "Siber Güvenlik Başkanlığı, Microsoft sistemlerinde ortaya çıkan kritik NemesIIS zafiyeti için acil güvenlik güncellemesi çağrısı yaptı.",
+  "seo_slug": "nemesiis-zafiyeti-icin-acil-siber-guvenlik-uyarisi",
+  "image_alt": "Siber güvenlik uyarısını temsil eden dijital sunucu rafları ve kırmızı uyarı çizgileri",
+  "cover_text": "NemesIIS zafiyeti",
+  "carousel_points": [
+    "Microsoft sistemlerinde kritik bir uzaktan kod çalıştırma zafiyeti tespit edildi.",
+    "Siber Güvenlik Başkanlığı, Türkiye genelinde acil güvenlik taraması başlattı.",
+    "Kurumların güvenlik yamalarını hemen yüklemeleri ve log kayıtlarını incelemeleri gerekiyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "NemesIIS zafiyeti için acil uyarı",
+  "cover_highlight": "NemesIIS",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": false,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Siber Güvenlik Başkanlığı'nın kritik Microsoft uyarısı geniş kitleleri etkiliyor.",
+  "entities": [
+    "Siber Güvenlik Başkanlığı",
+    "Microsoft"
+  ],
+  "topic": "Turkish Cyber Security Directorate issues urgent warning over NemesIIS ASP.NET vulnerability",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/nemesiis-tehlikesi--213991",
+      "title": "Siber Güvenlik Başkanlığı acil uyarı yayınladı, NemesIIS tehlike saçıyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-09T20:40:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/213991/1200x675nemesiis-tehlikesi.jpg"
+    },
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/siber-guvenlik-baskanligindan-kritik-siber-guvenlik-uyarisi/",
+      "title": "Siber Güvenlik Başkanlığı’ndan kritik siber güvenlik uyarısı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-09T19:59:28Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2026/10/2026-10-22_08-48-01_8DQiZ-660x371.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber",
+    "LOG"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3300
+  },
+  "photos": [
+    {
+      "src": "https://www.log.com.tr/wp-content/uploads/2026/10/2026-10-22_08-48-01_8DQiZ-660x371.jpg",
+      "credit": "LOG",
+      "page": "https://www.log.com.tr/siber-guvenlik-baskanligindan-kritik-siber-guvenlik-uyarisi/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 47.3,
+      "src_w": 660,
+      "file": "5cc1f3e21e-g0.webp",
+      "w": 660,
+      "h": 371
+    },
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261209233137&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/213991/nemesiis-tehlikesi213991_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/nemesiis-tehlikesi--213991",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 49.4,
+      "src_w": 720,
+      "file": "5cc1f3e21e-g1.webp",
+      "w": 720,
+      "h": 376
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "nemesiis-zafiyeti-icin-acil-siber-guvenlik-uyarisi",
+  "published_at": "2026-12-09T21:13:59Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/nemesiis-zafiyeti-icin-acil-siber-guvenlik-uyarisi",
+  "social": {
+    "format": "story",
+    "score": 7,
+    "reason": "Kritik siber güvenlik uyarısı takipçileri bilgilendirmek adına önemli ancak teknik doğası nedeniyle post yerine story formatında paylaşılması daha uygun bulundu.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "post",
+        "score": 8,
+        "reason": "Ulusal düzeyde kritik bir siber güvenlik uyarısı ve devlet kurumunun resmi çağrısı olması nedeniyle önemi yüksek."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Konu çok önemli ancak teknik detaylar genel Instagram kullanıcısını bir post ile durdurmakta zorlanabilir, story daha uygun."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Haberin görseli oldukça jenerik ve dikkat çekici bir 'ana olay' karesi barındırmıyor, post için yetersiz."
+      }
+    ],
+    "at": "2026-12-09T21:14:09Z"
+  },
+  "photos_vetted": "2026-12-09T21:14:44Z",
+  "photos_vet_v": 2
+}
