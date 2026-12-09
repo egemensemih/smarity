@@ -887,8 +887,8 @@
       "updated": 1
     },
     "2026-12-10": {
-      "tok_in": 232350,
-      "tok_out": 37201,
+      "tok_in": 237478,
+      "tok_out": 37216,
       "cost_usd": 0.0,
       "drafts": 5,
       "published": 5,
@@ -898,7 +898,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T22:59:49Z",
+  "last_build": "2026-12-09T23:06:48Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -987,9 +987,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/google-gemini-minis-yapay-zeka-ajani-tanitildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3957,32 +3955,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-09T22:51:31Z",
-    "at": "2026-12-09T22:51:32Z",
+    "tried": "2026-12-09T23:05:20Z",
+    "at": "2026-12-09T23:05:21Z",
     "data": {
       "USD": {
-        "v": 51.1026,
+        "v": 51.0747,
         "ch": 0.01
       },
       "EUR": {
-        "v": 56.0183,
-        "ch": 0.19
+        "v": 55.8669,
+        "ch": 0.2
       },
       "GBP": {
-        "v": 67.0789,
-        "ch": 0.11
+        "v": 67.0659,
+        "ch": 0.12
       },
       "GRA": {
-        "v": 6292.92,
-        "ch": -0.46
+        "v": 6282.82,
+        "ch": -0.61
       },
       "XU100": {
         "v": 10812.17,
         "ch": 1.38
       },
       "BTC": {
-        "v": 50322.99,
-        "ch": 5.89
+        "v": 50294.72,
+        "ch": 5.731
       }
     }
   }
