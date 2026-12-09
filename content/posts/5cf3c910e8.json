@@ -79,9 +79,12 @@
     "message_id": 3256
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "5cf3c910e8-g0.webp",
+    "credit": "Digital Trends",
+    "page": "https://www.digitaltrends.com/computing/apple-services-hiccup-disrupts-music-shows-and-app-downloads-yet-again/",
+    "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/07/DT-2026-07-12T060329.149.jpg?w=2000&ssl=1",
     "layout": "manset",
-    "palette": "teknoloji-1",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -116,7 +119,7 @@
     ],
     "at": "2026-12-09T05:46:55Z"
   },
-  "photos_filled": "2026-12-09T09:54:01Z",
+  "photos_filled": "2026-12-09T11:55:08Z",
   "photos_tried": "2026-12-09T05:47:46Z",
   "coverage": [
     {
@@ -127,5 +130,37 @@
       "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/DT-2026-09-07T012850.034.jpg?resize=440%2C292&ssl=1",
       "at": "2026-12-09T10:00:53Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/07/DT-2026-07-12T060329.149.jpg?w=2000&ssl=1",
+      "credit": "Digital Trends",
+      "page": "https://www.digitaltrends.com/computing/apple-services-hiccup-disrupts-music-shows-and-app-downloads-yet-again/",
+      "alt": "Apple Music App",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 76.4,
+      "src_w": 2000,
+      "file": "5cf3c910e8-g0.webp",
+      "w": 1600,
+      "h": 960
+    },
+    {
+      "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/03/Apple-TV-with-Remote.jpg?w=1800&ssl=1",
+      "credit": "Digital Trends",
+      "page": "https://www.digitaltrends.com/computing/apple-services-hiccup-disrupts-music-shows-and-app-downloads-yet-again/",
+      "alt": "Apple TV with Remote",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 24.6,
+      "src_w": 1800,
+      "file": "5cf3c910e8-g1.webp",
+      "w": 1600,
+      "h": 960
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-09T05:46:51Z"
 }
