@@ -893,13 +893,13 @@
       "drafts": 15,
       "published": 15,
       "auto": 15,
-      "instagram": 3,
+      "instagram": 4,
       "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T09:22:31Z",
+  "last_build": "2026-12-09T09:29:17Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1072,9 +1072,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/google-meet-turkce-dil-destegi-otomatik-not-alma/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2740,31 +2738,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "f66f7bc43e",
-      "queued_at": "2026-12-09T09:17:04Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Google Meet'in Türkçe otomatik not alma desteği Türkiye'deki geniş kitleler için doğrudan fayda sağlayan önemli bir yenilik olduğu için gönderi olarak seçildi.",
-      "mid": 3266,
-      "vtried": [
-        "auto",
-        "contain",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller düzgün tasarlanmış, metinler okunaklı ve hikaye güvenli alan kurallarına tam uyulmuştur.",
-        "at": "2026-12-09T09:22:30Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-03": [
@@ -3094,7 +3068,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-09T08:20:02Z",
+  "ig_last_at": "2026-12-09T09:24:18Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3781,6 +3755,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "f66f7bc43e",
+      "at": "2026-12-09T09:24:18Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -3928,32 +3909,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-09T09:13:07Z",
-    "at": "2026-12-09T08:48:46Z",
+    "tried": "2026-12-09T09:28:18Z",
+    "at": "2026-12-09T09:28:20Z",
     "data": {
       "USD": {
-        "v": 51.0769,
+        "v": 51.0781,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.5326,
-        "ch": 0.02
+        "v": 55.5399,
+        "ch": 0.04
       },
       "GBP": {
-        "v": 66.5815,
+        "v": 66.5872,
         "ch": 0.12
       },
       "GRA": {
-        "v": 6197.32,
-        "ch": 0.37
+        "v": 6203.61,
+        "ch": 0.47
       },
       "XU100": {
-        "v": 10725.22,
-        "ch": 0.56
+        "v": 10812.52,
+        "ch": 1.38
       },
       "BTC": {
-        "v": 48389.86,
-        "ch": 1.441
+        "v": 48242.19,
+        "ch": 0.541
       }
     }
   }
