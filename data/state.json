@@ -893,13 +893,13 @@
       "drafts": 6,
       "published": 6,
       "auto": 6,
-      "instagram": 1,
+      "instagram": 2,
       "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T05:32:56Z",
+  "last_build": "2026-12-09T05:44:56Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -3007,27 +3007,6 @@
   ],
   "ig_queue": [
     {
-      "id": "465644d6d7",
-      "queued_at": "2026-12-08T23:05:51Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Geniş bir kitleye hitap eden yüksek güçlü yeni elektrikli Mercedes modeli, güçlü görseliyle feed için ideal bir post oluşturuyor.",
-      "mid": 3252,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, tüm görseller kusursuz.",
-        "at": "2026-12-08T23:11:23Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "b8d99bb1aa",
       "queued_at": "2026-12-09T05:27:14Z",
       "tries": 0,
@@ -3367,7 +3346,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-09T05:19:50Z",
+  "ig_last_at": "2026-12-09T05:39:31Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4033,6 +4012,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "465644d6d7",
+      "at": "2026-12-09T05:39:31Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
