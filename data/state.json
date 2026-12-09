@@ -893,20 +893,18 @@
       "drafts": 7,
       "published": 7,
       "auto": 7,
-      "instagram": 2,
+      "instagram": 3,
       "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T05:53:22Z",
+  "last_build": "2026-12-09T06:00:30Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/apple-servislerinde-kesinti-app-store-apple-music/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2572,30 +2570,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "b8d99bb1aa",
-      "queued_at": "2026-12-09T05:27:14Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Samsung'un devasa yapay zeka yatırımı, teknoloji dünyası için kritik öneme sahip olduğu ve kaliteli bir görseli bulunduğu için post olarak paylaşıyoruz.",
-      "mid": 3255,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel düzen, tipografi ve kurumsal kimlik standartlarımıza tamamen uygun; içerik profesyonel ve okunabilir durumda.",
-        "at": "2026-12-09T05:32:55Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-03": [
@@ -2913,7 +2888,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-09T05:39:31Z",
+  "ig_last_at": "2026-12-09T05:55:14Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3583,6 +3558,13 @@
     {
       "id": "465644d6d7",
       "at": "2026-12-09T05:39:31Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "b8d99bb1aa",
+      "at": "2026-12-09T05:55:14Z",
       "permalink": "",
       "story": false,
       "format": "post"
