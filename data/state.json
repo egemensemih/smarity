@@ -894,12 +894,12 @@
       "published": 18,
       "auto": 18,
       "instagram": 4,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T10:44:42Z",
+  "last_build": "2026-12-09T10:51:22Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -947,9 +947,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/chatgpt-dots-e-posta-adresi-ozelligi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2615,29 +2613,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "311f394f94",
-      "queued_at": "2026-12-09T10:39:18Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Günlük post limitimizin dolmuş olması ve özelliğin henüz tüm kitleye değil Pro/Business kullanıcılarına özel olması nedeniyle içeriği story formatında paylaşıyoruz.",
-      "mid": 3271,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka kimliğine tamamen uygun, okunabilirlik ve güvenli alan kuralları eksiksiz karşılanmış.",
-        "at": "2026-12-09T10:44:41Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-03": [
@@ -2979,7 +2955,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-09T10:18:29Z",
+  "ig_last_at": "2026-12-09T10:46:06Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3677,6 +3653,13 @@
     {
       "id": "5ec1cd84f6",
       "at": "2026-12-09T10:18:29Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "311f394f94",
+      "at": "2026-12-09T10:46:06Z",
       "permalink": "",
       "story": true,
       "format": "story"
