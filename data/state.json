@@ -886,8 +886,8 @@
       "dropped": 2
     },
     "2026-12-09": {
-      "tok_in": 993321,
-      "tok_out": 135449,
+      "tok_in": 998449,
+      "tok_out": 135466,
       "cost_usd": 0.0,
       "drafts": 23,
       "published": 23,
@@ -898,14 +898,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-09T12:44:26Z",
+  "last_build": "2026-12-09T12:50:53Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/odeal-taksi-mali-cihazi-gib-onayi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3782,32 +3780,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-09T12:37:54Z",
-    "at": "2026-12-09T12:37:55Z",
+    "tried": "2026-12-09T12:49:57Z",
+    "at": "2026-12-09T12:49:59Z",
     "data": {
       "USD": {
-        "v": 51.0783,
+        "v": 51.0779,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.5777,
-        "ch": 0.11
+        "v": 55.5899,
+        "ch": 0.13
       },
       "GBP": {
-        "v": 66.6389,
-        "ch": 0.21
+        "v": 66.6716,
+        "ch": 0.25
       },
       "GRA": {
-        "v": 6201.35,
-        "ch": 0.44
+        "v": 6197.25,
+        "ch": 0.37
       },
       "XU100": {
-        "v": 10742.14,
-        "ch": 0.72
+        "v": 10739.08,
+        "ch": 0.69
       },
       "BTC": {
-        "v": 49177.45,
-        "ch": 2.794
+        "v": 49536.2,
+        "ch": 3.752
       }
     }
   }
