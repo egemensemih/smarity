@@ -65,9 +65,12 @@
     "message_id": 3285
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "cc0a392a51-g0.webp",
+    "credit": "Gizmodo",
+    "page": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998",
+    "src": "https://gizmodo.com/app/uploads/2026/12/Pichai-1280x853.jpeg",
     "layout": "manset",
-    "palette": "super-zeka-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -83,6 +86,25 @@
     "votes": [],
     "at": "2026-12-09T15:07:09Z"
   },
-  "photos_filled": "2026-12-09T23:32:02Z",
-  "photos_tried": "2026-12-09T15:07:42Z"
+  "photos_filled": "2026-12-10T01:35:53Z",
+  "photos_tried": "2026-12-09T15:07:42Z",
+  "photos": [
+    {
+      "src": "https://gizmodo.com/app/uploads/2026/12/Pichai-1280x853.jpeg",
+      "credit": "Gizmodo",
+      "page": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 26.8,
+      "src_w": 1280,
+      "archive": true,
+      "file": "cc0a392a51-g0.webp",
+      "w": 1280,
+      "h": 853
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-09T15:07:07Z"
 }
