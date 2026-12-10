@@ -888,8 +888,8 @@
       "updated": 1
     },
     "2026-12-10": {
-      "tok_in": 867152,
-      "tok_out": 131081,
+      "tok_in": 868913,
+      "tok_out": 131100,
       "cost_usd": 0.0,
       "drafts": 22,
       "published": 22,
@@ -902,7 +902,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T12:24:02Z",
+  "last_build": "2026-12-10T12:33:10Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -967,9 +967,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/turkcell-tv-plus-apple-tv-icerikleri/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3919,32 +3917,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-10T12:16:57Z",
-    "at": "2026-12-10T12:16:59Z",
+    "tried": "2026-12-10T12:31:49Z",
+    "at": "2026-12-10T12:31:51Z",
     "data": {
       "USD": {
-        "v": 51.1032,
+        "v": 51.1037,
         "ch": 0.09
       },
       "EUR": {
-        "v": 55.6886,
+        "v": 55.6877,
         "ch": 0.06
       },
       "GBP": {
-        "v": 66.7195,
-        "ch": 0.01
+        "v": 66.7402,
+        "ch": 0.04
       },
       "GRA": {
-        "v": 6203.94,
-        "ch": -1.86
+        "v": 6223.15,
+        "ch": -1.56
       },
       "XU100": {
-        "v": 10783.69,
-        "ch": -0.26
+        "v": 10772.95,
+        "ch": -0.36
       },
       "BTC": {
-        "v": 48212.81,
-        "ch": -1.019
+        "v": 48202.53,
+        "ch": -1.439
       }
     }
   }
