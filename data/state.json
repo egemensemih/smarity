@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-10T13:53:27Z",
+  "last_collect": "2026-12-10T14:07:27Z",
   "last_summary_date": "2026-12-09",
   "mode_override": null,
   "paused": false,
@@ -887,8 +887,8 @@
       "updated": 1
     },
     "2026-12-10": {
-      "tok_in": 1039333,
-      "tok_out": 157129,
+      "tok_in": 1043404,
+      "tok_out": 158334,
       "cost_usd": 0.0,
       "drafts": 26,
       "published": 26,
@@ -901,7 +901,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T13:59:46Z",
+  "last_build": "2026-12-10T14:12:53Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1046,7 +1046,9 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [],
+  "indexnow_queue": [
+    "https://smarity.com.tr/rehber/elektrikli-otomobil-fiyatlari/"
+  ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3997,32 +3999,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-10T13:58:22Z",
-    "at": "2026-12-10T13:58:24Z",
+    "tried": "2026-12-10T14:11:49Z",
+    "at": "2026-12-10T14:11:51Z",
     "data": {
       "USD": {
-        "v": 51.102,
+        "v": 51.1034,
         "ch": 0.09
       },
       "EUR": {
-        "v": 55.5602,
-        "ch": -0.17
+        "v": 55.4718,
+        "ch": -0.33
       },
       "GBP": {
-        "v": 66.6429,
-        "ch": -0.11
+        "v": 66.5421,
+        "ch": -0.26
       },
       "GRA": {
-        "v": 6217.62,
-        "ch": -1.65
+        "v": 6207.37,
+        "ch": -1.81
       },
       "XU100": {
-        "v": 10861.99,
-        "ch": 0.46
+        "v": 10841.27,
+        "ch": 0.27
       },
       "BTC": {
-        "v": 48213.3,
-        "ch": -2.906
+        "v": 48218.11,
+        "ch": -2.701
       }
     }
   }
