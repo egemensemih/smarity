@@ -1,0 +1,117 @@
+{
+  "id": "c9556b52e3",
+  "created_at": "2026-12-10T14:41:08Z",
+  "title": "NVIDIA Reflex 2 yayınlandı: Tüm RTX kartlarında gecikmeyi düşüren destek geldi",
+  "summary": "NVIDIA, oyunlardaki sistem gecikmesini yüzde 74'e kadar azaltan NVIDIA Reflex 2 teknolojisini yayınladı. Yenilik tüm GeForce RTX ekran kartlarında kullanılabiliyor.",
+  "body": "NVIDIA, oyunlardaki sistem gecikmesini azaltmayı hedefleyen **NVIDIA Reflex 2** teknolojisini 10 Aralık 2026 itibarıyla resmen yayınlandı. İlk olarak Ocak 2025'te duyurulan yenilik, fare ve kontrolcü hareketlerinin ekrana yansıma süresini belirgin şekilde düşürüyor. Şirket, daha önce yalnızca RTX 50 serisi için planlanan bu desteği GeForce RTX 20 serisi dahil tüm RTX ekran kartlarına ve RTX Spark sistemlerine genişletti.\n\n## NVIDIA Reflex 2 nasıl çalışıyor?\n\nTeknolojinin merkezinde Frame Warp adı verilen özel bir görüntü işleme yöntemi yer alıyor. Sistem, fare veya kontrolcü ile yapılan kamera dönüşlerini monitöre aktarılmadan hemen önce yakalayarak ekran kartının hazırladığı son kareyi yeni bakış açısına göre kaydırıyor. \n\nBu ani kaydırma işlemi sırasında ekran kenarlarında oluşan küçük boşluklar ise önceki karelerin renk, kamera ve derinlik verilerinden yararlanan tahmine dayalı bir algoritmayla dolduruluyor. NVIDIA Reflex 2 şu teknik detayları ve kullanım şartlarını barındırıyor:\n\n* **Desteklenen donanım:** Tüm GeForce RTX ekran kartları (RTX 20, 30, 40, 50 serisi) ve RTX Spark sistemleri.\n* **Tepki süresi (THE FINALS 4K testi):** Reflex kapalıyken 50 ms olan gecikme, Reflex 2 ile 13 ms seviyesine geriliyor.\n* **Kullanım kısıtlamaları:** Yalnızca kamera dönüşlerini hızlandırıyor; DLSS Frame Generation ile aynı anda çalışmıyor ve 70 FPS üzeri performans öneriliyor.\n\n## Hangi oyunlarda kullanılabiliyor?\n\nNVIDIA Reflex 2 şu anda ilk olarak THE FINALS oyununda etkinleştirilebiliyor. Oyuncuların bu özellikten yararlanmak için güncel GeForce Game Ready sürücüsünü yüklemesi ve oyun içi ayarlardan **NVIDIA Reflex Frame Warp** seçeneğini açması gerekiyor.\n\nŞirket, diğer geliştiricilerin teknolojiyi oyunlarına ekleyebilmesi için Reflex 2 SDK araçlarını yakın zamanda genel kullanıma sunacağını belirtti. Daha önce duyurulan Valorant içinse henüz kesin bir çıkış tarihi paylaşılmadı.\n\n**Neden önemli?** İşlemci ve ekran kartı arasındaki bekleme sürelerini yazılımsal algoritmayla en aza indiren bu teknoloji, eski nesil RTX kart sahiplerine donanım yükseltmesi yapmadan rekabetçi oyunlarda belirgin bir hız avantajı sağlıyor.",
+  "category": "gaming",
+  "tags": [
+    "NVIDIA",
+    "NVIDIA Reflex 2",
+    "GeForce RTX",
+    "THE FINALS",
+    "ekran kartı"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "NVIDIA Reflex 2 tüm RTX kartları için yayınlandı",
+  "kicker": "Lansman",
+  "hero_stat": "%74",
+  "hero_stat_label": "gecikme düşüşü",
+  "visual_style": "studio",
+  "visual_scene": "A polished dark glass prism resting on a matte black metallic surface, captured mid-rotation as a sharp laser beam passes through it and splits into vibrant cyan and amber light trails, creating a sense of ultra-fast motion and precision.",
+  "focus_keyword": "NVIDIA Reflex 2",
+  "seo_title": "NVIDIA Reflex 2 yayınlandı: Tüm RTX kartlarına destek",
+  "meta_description": "NVIDIA Reflex 2 resmi olarak yayınlandı. Frame Warp teknolojisiyle oyun içi gecikmeyi yüzde 74 azaltan yenilik tüm GeForce RTX kartlarına geliyor.",
+  "seo_slug": "nvidia-reflex-2-yayinlandi-tum-rtx-kartlarina-geldi",
+  "image_alt": "Siyah zemin üzerinde dönen prizma ve ışık huzmeleriyle gecikme süresindeki düşüşü temsil eden görsel",
+  "cover_text": "Reflex 2",
+  "carousel_points": [
+    "NVIDIA Reflex 2, fare ve kontrolcü hareketlerinin ekrana yansıma süresini yüzde 74'e kadar düşürüyor.",
+    "Teknoloji yalnızca yeni modellere değil, tüm GeForce RTX serisi ekran kartlarına ücretsiz sunuluyor.",
+    "Şimdilik THE FINALS oyununda kullanılabilen özelliğin yakında diğer oyunlara da eklenmesi bekleniyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "NVIDIA Reflex 2 gecikmeyi %74 azaltıyor",
+  "cover_highlight": "%74 azaltıyor",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "NVIDIA Reflex 2 oyunlarda gecikmeyi azaltıyor, oyuncular için büyük yenilik.",
+  "entities": [
+    "NVIDIA"
+  ],
+  "topic": "NVIDIA Reflex 2 launched with Frame Warp technology",
+  "sources": [
+    {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/nvidia-reflex-2-yayinlandi-oyunlarda-gecikme-yuzde-74-azaliyor-h230434.html",
+      "title": "NVIDIA Reflex 2 Yayınlandı: Oyunlarda Gecikme Yüzde 74 Azalıyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-10T13:34:03Z",
+      "image": "https://imgrosetta.webtekno.com/file/702520/702520-640xauto.jpg"
+    },
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/nvidia-reflex-2-kullanima-sunuldu-tum-rtx-kartlarina-geliyor--214018",
+      "title": "Nvidia Reflex 2 kullanıma sunuldu: Tüm RTX ekran kartlarına geliyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-10T13:41:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214018/1200x675nvidia-reflex-2-kullanima-sunuldu-tum-rtx-kartlarina-geliyor.jpg"
+    }
+  ],
+  "source_keys": [
+    "Webtekno",
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3335
+  },
+  "photos": [
+    {
+      "src": "https://imgrosetta.webtekno.com/file/702520/702520-640xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/nvidia-reflex-2-yayinlandi-oyunlarda-gecikme-yuzde-74-azaliyor-h230434.html",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 36.5,
+      "src_w": 640,
+      "file": "c9556b52e3-g0.webp",
+      "w": 640,
+      "h": 360
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "gaming-3",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "nvidia-reflex-2-yayinlandi-tum-rtx-kartlarina-geldi",
+  "published_at": "2026-12-10T14:41:25Z",
+  "publish_mode": "auto",
+  "path": "gaming/2026/12/nvidia-reflex-2-yayinlandi-tum-rtx-kartlarina-geldi",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-10T14:41:26Z"
+  },
+  "photos_vetted": "2026-12-10T14:42:11Z",
+  "photos_vet_v": 2
+}
