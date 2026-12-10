@@ -896,19 +896,17 @@
       "auto": 13,
       "updates": 2,
       "instagram": 4,
-      "instagram_story": 4
+      "instagram_story": 5
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T08:27:23Z",
+  "last_build": "2026-12-10T08:33:33Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/inovasyon/2026/12/yapay-zeka-destekli-insansi-robot-turkiyede-uretiliyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2574,29 +2572,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "d58ece7e18",
-      "queued_at": "2026-12-10T08:21:45Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Türkiye'de üretilen dev yapay zeka robotu yerel kitle için ilgi çekici bir gelişme olduğundan ve Anadolu Ajansı görseline sahip olduğundan kalan son story bütçesiyle paylaşılmaya uygundur.",
-      "mid": 3319,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Tasarım, görsel seçimi ve metin okuma dengesi standartlara tam uygun, paylaşıma hazır.",
-        "at": "2026-12-10T08:27:22Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-04": [
@@ -2950,7 +2926,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T08:11:15Z",
+  "ig_last_at": "2026-12-10T08:28:43Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3721,6 +3697,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "d58ece7e18",
+      "at": "2026-12-10T08:28:43Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
