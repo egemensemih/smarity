@@ -895,12 +895,12 @@
       "auto": 8,
       "updates": 2,
       "instagram": 3,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T06:27:25Z",
+  "last_build": "2026-12-10T06:38:25Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2614,30 +2614,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "9653bbe8d4",
-      "queued_at": "2026-12-10T05:18:20Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Nvidia CEO'sunun sembolik maaş indirimi ilgi çekici ve doğrulanmış bir gelişme olsaም da, geniş kitleler için pratik bir etkisi olmadığından post yerine yalnızca story formatında paylaşılması uygundur.",
-      "mid": 3309,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tipografi ve güvenli alanlar Smarity marka kimliğine ve Instagram standartlarına tamamen uygundur.",
-        "at": "2026-12-10T05:24:10Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-04": [
@@ -2973,7 +2950,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T06:15:22Z",
+  "ig_last_at": "2026-12-10T06:33:21Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3723,6 +3700,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "9653bbe8d4",
+      "at": "2026-12-10T06:33:21Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
