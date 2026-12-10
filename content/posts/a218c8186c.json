@@ -67,9 +67,12 @@
     "message_id": 2859
   },
   "image": {
-    "source": "cover",
-    "layout": "isik",
-    "palette": "super-zeka-3",
+    "source": "photo",
+    "photo": "a218c8186c-g0.webp",
+    "credit": "Digital Trends",
+    "page": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/",
+    "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/chatgpt-health-lab-results-hero-2000x1200-1.jpg?resize=2000%2C1200&ssl=1",
+    "layout": "manset",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -86,5 +89,24 @@
     "at": "2026-12-01T13:12:43Z"
   },
   "photos_filled": "2026-12-09T12:15:33Z",
-  "photos_tried": "2026-12-07T13:17:47Z"
+  "photos_tried": "2026-12-10T13:19:42Z",
+  "photos": [
+    {
+      "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/chatgpt-health-lab-results-hero-2000x1200-1.jpg?resize=2000%2C1200&ssl=1",
+      "credit": "Digital Trends",
+      "page": "https://www.digitaltrends.com/computing/chatgpt-health-wants-to-read-your-lab-results-now-and-it-can-do-more-than-explain-them/",
+      "alt": "Health in ChatGPT brings support for Labcorp and Quest Diagnostics",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 45.1,
+      "src_w": 1600,
+      "archive": true,
+      "file": "a218c8186c-g0.webp",
+      "w": 1600,
+      "h": 960
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-01T13:12:40Z"
 }
