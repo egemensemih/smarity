@@ -60,9 +60,12 @@
     "message_id": 1380
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "2832b36522-g0.webp",
+    "credit": "Motor1",
+    "page": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/",
+    "src": "https://cdn.motor1.com/images/mgl/3WBeJp/s3/2028-mercedes-amg-c53-electric-sedan.jpg",
     "layout": "manset",
-    "palette": "otomotiv-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -71,10 +74,27 @@
   "published_at": "2026-10-15T14:10:28Z",
   "publish_mode": "auto",
   "path": "otomotiv/2026/10/motorlu-tasitlardan-toplanan-otv-539-milyar-tl",
-  "photos_filled": "2026-12-07T14:42:32Z",
+  "photos_filled": "2026-12-10T14:49:11Z",
   "photos_tried": "2026-12-08T15:06:25Z",
   "photos_v": 2,
   "updated_at": "2026-10-16T15:31:07Z",
   "photos_vetted": "2026-10-16T15:30:54Z",
-  "photos_vet_v": 2
+  "photos_vet_v": 2,
+  "photos": [
+    {
+      "src": "https://cdn.motor1.com/images/mgl/3WBeJp/s3/2028-mercedes-amg-c53-electric-sedan.jpg",
+      "credit": "Motor1",
+      "page": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 37.8,
+      "src_w": 1280,
+      "archive": true,
+      "file": "2832b36522-g0.webp",
+      "w": 1280,
+      "h": 720
+    }
+  ]
 }
