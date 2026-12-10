@@ -888,20 +888,20 @@
       "updated": 1
     },
     "2026-12-10": {
-      "tok_in": 380753,
-      "tok_out": 55952,
+      "tok_in": 387610,
+      "tok_out": 55982,
       "cost_usd": 0.0,
       "drafts": 7,
       "published": 7,
       "auto": 7,
       "updates": 2,
-      "instagram": 1,
+      "instagram": 2,
       "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T05:56:49Z",
+  "last_build": "2026-12-10T06:03:47Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -990,9 +990,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/a101-forklift-satacak-aktuel-urunler/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2660,27 +2658,6 @@
   ],
   "ig_queue": [
     {
-      "id": "73e06d58ee",
-      "queued_at": "2026-12-09T21:42:41Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Rivian ve Uber iş birliğinin teknoloji dünyasındaki yankısı ve kaliteli görseli, bugünün ana postlarından biri olmasını sağlıyor.",
-      "mid": 3305,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller hem marka kimliğine uygun, hem de okunabilirlik ve kompozisyon açısından kuralları mükemmel şekilde karşılıyor.",
-        "at": "2026-12-09T21:48:29Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "b328321dce",
       "queued_at": "2026-12-09T22:54:32Z",
       "tries": 0,
@@ -3059,7 +3036,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T05:42:17Z",
+  "ig_last_at": "2026-12-10T05:58:36Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3795,6 +3772,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "73e06d58ee",
+      "at": "2026-12-10T05:58:36Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
