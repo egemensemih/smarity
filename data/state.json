@@ -896,12 +896,13 @@
       "published": 6,
       "auto": 6,
       "updates": 2,
-      "instagram": 1
+      "instagram": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T05:24:11Z",
+  "last_build": "2026-12-10T05:31:10Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -949,9 +950,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/jensen-huang-maasi-1-dolara-indirildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2619,27 +2618,6 @@
   ],
   "ig_queue": [
     {
-      "id": "5cc1f3e21e",
-      "queued_at": "2026-12-09T21:14:09Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Kritik siber güvenlik uyarısı takipçileri bilgilendirmek adına önemli ancak teknik doğası nedeniyle post yerine story formatında paylaşılması daha uygun bulundu.",
-      "mid": 3301,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel, Smarity'nin marka kimliğine uygun, profesyonel, okunaklı ve güvenli alan sınırları içerisindedir.",
-        "at": "2026-12-09T21:20:39Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "2416a51b74",
       "queued_at": "2026-12-09T21:29:17Z",
       "tries": 0,
@@ -3060,7 +3038,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T05:04:18Z",
+  "ig_last_at": "2026-12-10T05:25:39Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3782,6 +3760,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "5cc1f3e21e",
+      "at": "2026-12-10T05:25:39Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3932,8 +3917,8 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-10T05:14:41Z",
-    "at": "2026-12-10T05:14:43Z",
+    "tried": "2026-12-10T05:29:39Z",
+    "at": "2026-12-10T05:29:41Z",
     "data": {
       "USD": {
         "v": 51.1044,
@@ -3956,8 +3941,8 @@
         "ch": 1.38
       },
       "BTC": {
-        "v": 48784.45,
-        "ch": 2.635
+        "v": 48667.74,
+        "ch": 2.257
       }
     }
   }
