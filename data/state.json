@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-10T04:48:04Z",
+  "last_collect": "2026-12-10T05:03:33Z",
   "last_summary_date": "2026-12-09",
   "mode_override": null,
   "paused": false,
@@ -893,12 +893,13 @@
       "drafts": 5,
       "published": 5,
       "auto": 5,
-      "updates": 2
+      "updates": 2,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T05:02:18Z",
+  "last_build": "2026-12-10T05:09:20Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2655,28 +2656,6 @@
   ],
   "ig_queue": [
     {
-      "id": "a778a6c388",
-      "queued_at": "2026-12-09T21:13:32Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Yerli otomotiv sektöründeki büyük çaplı üretim ve yatırım haberi, geniş kitlelerin ilgisini çekecek nitelikte olduğu için ana sayfa postu olarak paylaşıldı.",
-      "mid": 3299,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel düzenleme, marka kimliğine uygun, okunaklı ve güvenli alan sınırlarına dikkat edilerek profesyonel bir şekilde hazırlanmış.",
-        "at": "2026-12-09T21:20:34Z"
-      },
-      "variant": "contain",
-      "vok": true
-    },
-    {
       "id": "5cc1f3e21e",
       "queued_at": "2026-12-09T21:14:09Z",
       "tries": 0,
@@ -3090,7 +3069,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-09T11:17:20Z",
+  "ig_last_at": "2026-12-10T05:04:18Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3805,6 +3784,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "a778a6c388",
+      "at": "2026-12-10T05:04:18Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
