@@ -895,13 +895,13 @@
       "published": 7,
       "auto": 7,
       "updates": 2,
-      "instagram": 2,
+      "instagram": 3,
       "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T06:03:47Z",
+  "last_build": "2026-12-10T06:20:27Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2658,27 +2658,6 @@
   ],
   "ig_queue": [
     {
-      "id": "b328321dce",
-      "queued_at": "2026-12-09T22:54:32Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Google'ın yeni eğlenceli yapay zeka karakterleri geniş kitlelerin ilgisini çekeceği ve kaliteli görsel materyale sahip olduğu için post olarak paylaşılıyor.",
-      "mid": 3307,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine uygun, metinler okunaklı ve güvenli alanlar içinde kusursuz yerleştirilmiş.",
-        "at": "2026-12-09T22:59:49Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "9653bbe8d4",
       "queued_at": "2026-12-10T05:18:20Z",
       "tries": 0,
@@ -3036,7 +3015,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T05:58:36Z",
+  "ig_last_at": "2026-12-10T06:15:22Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3779,6 +3758,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "b328321dce",
+      "at": "2026-12-10T06:15:22Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -3930,32 +3916,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-10T06:09:47Z",
-    "at": "2026-12-10T06:09:48Z",
+    "tried": "2026-12-10T06:19:22Z",
+    "at": "2026-12-10T06:19:23Z",
     "data": {
       "USD": {
-        "v": 51.0992,
+        "v": 51.1005,
         "ch": 0.09
       },
       "EUR": {
-        "v": 55.7788,
-        "ch": 0.18
+        "v": 55.7625,
+        "ch": 0.15
       },
       "GBP": {
-        "v": 66.806,
-        "ch": 0.11
+        "v": 66.801,
+        "ch": 0.1
       },
       "GRA": {
-        "v": 6203.74,
-        "ch": -1.87
+        "v": 6200.9,
+        "ch": -1.91
       },
       "XU100": {
         "v": 10812.17,
         "ch": 1.38
       },
       "BTC": {
-        "v": 48739.82,
-        "ch": 2.58
+        "v": 48764.67,
+        "ch": 2.49
       }
     }
   }
