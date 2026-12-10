@@ -896,12 +896,12 @@
       "auto": 11,
       "updates": 2,
       "instagram": 3,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T07:38:07Z",
+  "last_build": "2026-12-10T07:45:10Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1234,9 +1234,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/star-wars-knights-of-the-old-republic-remake-sizdi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2902,30 +2900,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "529de09b18",
-      "queued_at": "2026-12-10T07:32:55Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Star Wars: KOTOR Remake sızıntısı oyuncuların ilgisini çekecek düzeyde ancak sızıntı niteliğinde olması ve daha önce benzer bir oyun içeriği paylaşılması nedeniyle sadece story olarak değerlendirildi.",
-      "mid": 3315,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, marka kimliğimize ve şablon standartlarımıza tamamen uygun, hatasız bir şekilde hazırlanmıştır.",
-        "at": "2026-12-10T07:38:06Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-04": [
@@ -3267,7 +3242,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T06:33:21Z",
+  "ig_last_at": "2026-12-10T07:39:42Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4024,6 +3999,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "529de09b18",
+      "at": "2026-12-10T07:39:42Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4175,32 +4157,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-10T07:31:27Z",
-    "at": "2026-12-10T07:21:52Z",
+    "tried": "2026-12-10T07:43:42Z",
+    "at": "2026-12-10T07:43:43Z",
     "data": {
       "USD": {
-        "v": 51.1064,
+        "v": 51.1006,
         "ch": 0.09
       },
       "EUR": {
-        "v": 55.6863,
-        "ch": 0.06
+        "v": 55.7028,
+        "ch": 0.08
       },
       "GBP": {
-        "v": 66.7449,
-        "ch": 0.04
+        "v": 66.7564,
+        "ch": 0.06
       },
       "GRA": {
-        "v": 6202.81,
-        "ch": -1.88
+        "v": 6202.32,
+        "ch": -1.89
       },
       "XU100": {
-        "v": 10798.16,
-        "ch": -0.13
+        "v": 10788.73,
+        "ch": -0.22
       },
       "BTC": {
-        "v": 48489.52,
-        "ch": 0.434
+        "v": 48499.99,
+        "ch": 0.266
       }
     }
   }
