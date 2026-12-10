@@ -897,12 +897,12 @@
       "auto": 6,
       "updates": 2,
       "instagram": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-10T05:31:10Z",
+  "last_build": "2026-12-10T05:47:22Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2618,27 +2618,6 @@
   ],
   "ig_queue": [
     {
-      "id": "2416a51b74",
-      "queued_at": "2026-12-09T21:29:17Z",
-      "tries": 0,
-      "format": "story",
-      "note": "GTA 6 topluluğu için oldukça merak edilen ancak henüz dedikodu aşamasında olan bir gelişme olduğu için hikaye formatında paylaşılmasına karar verildi.",
-      "mid": 3303,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarımıza uygun, okunabilirlik seviyesi yüksek ve güvenli alanlar korunmuş.",
-        "at": "2026-12-09T21:34:59Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "73e06d58ee",
       "queued_at": "2026-12-09T21:42:41Z",
       "tries": 0,
@@ -3038,7 +3017,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T05:25:39Z",
+  "ig_last_at": "2026-12-10T05:42:17Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3764,6 +3743,13 @@
     {
       "id": "5cc1f3e21e",
       "at": "2026-12-10T05:25:39Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "2416a51b74",
+      "at": "2026-12-10T05:42:17Z",
       "permalink": "",
       "story": true,
       "format": "story"
