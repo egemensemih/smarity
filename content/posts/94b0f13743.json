@@ -1,0 +1,133 @@
+{
+  "id": "94b0f13743",
+  "created_at": "2026-12-11T09:12:46Z",
+  "title": "Discord Phoenix duyuruldu: Windows uygulaması Rust ile baştan yazıldı",
+  "summary": "Discord, Windows uygulamasını Rust diliyle baştan yazdı. Phoenix kod adlı yeni sürüm çok daha az RAM tüketiyor ve hızlı açılıyor.",
+  "body": "Popüler iletişim platformu Discord, Windows bilgisayarlar için geliştirdiği masaüstü uygulamasını baştan yazarak altyapısını değiştirdi. \"Phoenix\" kod adını taşıyan Discord Phoenix sürümü, önceden kullanılan Electron çatısı yerine modern programlama dili Rust ile yeniden inşa edildi. Yapılan bu köklü değişiklik ile uygulamanın sistem kaynakları üzerindeki yükünün azaltılması hedefleniyor.\n\n## RAM tüketimi düşüyor ve açılış hızlanıyor\n\nShiftDelete.Net ve LOG tarafından aktarılan detaylara göre, Rust altyapısıyla geliştirilen yeni Discord uygulaması çok daha az bellek (RAM) kullanıyor ve bilgisayarlarda eskiye kıyasla belirgin şekilde daha hızlı açılıyor. Discord'un teknoloji direktörü Stanislav Vishnevskiy, sosyal medya platformu X üzerinden yaptığı paylaşımda yeni sürümün bellek kullanımına dair bir görsel yayımladı. Vishnevskiy'nin paylaştığı görselde, yenilenen uygulamanın yalnızca **290 MB RAM** tükettiği görüldü.\n\n## Oyun performansına olumsuz etkisi azalıyor\n\nYüksek RAM kullanımı nedeniyle özellikle oyun oynarken bilgisayarı zorlayabilen eski altyapının yerini alan bu güncelleme, sisteme genel olarak çok daha az yük bindiriyor. Bu sayede arka planda çalışan uygulamanın artık oyun performansını olumsuz etkilemeyeceği ifade ediliyor.\n\n## Discord Phoenix ne zaman herkese açılacak?\n\nYenilenen sürüm bugün itibarıyla öncelikle Nitro abonelerinin kullanımı için erken erişime açılmaya başlandı. Şirket, Nitro abonelerine sunulan bu yeni altyapıyı önümüzdeki günlerde tüm Windows kullanıcılarının erişimine açmayı planlıyor. Güncellemenin Türkiye dahil tüm bölgeler için genel dağıtım takvimine dair ayrı bir özel tarih paylaşılmadı.\n\n**Neden önemli?** Discord'un yıllardır eleştirilen yüksek bellek ve kaynak kullanımı problemi, Rust mimarisine geçişle birlikte çözüme kavuşuyor. Oyun sırasında arka planda çalışan uygulamanın hafifletilmesi, özellikle sistem kaynaklarını verimli kullanmak isteyen oyuncular için daha akıcı bir deneyim anlamına geliyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Discord",
+    "Discord Phoenix",
+    "Windows",
+    "Rust"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Discord Windows uygulaması Rust ile yenilendi",
+  "kicker": "Güncelleme",
+  "hero_stat": "290 MB",
+  "hero_stat_label": "RAM kullanımı",
+  "visual_style": "studio",
+  "visual_scene": "a featherweight translucent geometric glass polyhedron resting on an ultra-minimal metallic platform, lit with soft ambient violet and blue studio light",
+  "focus_keyword": "Discord Phoenix",
+  "seo_title": "Discord Phoenix yayınlandı: Windows sürümü hafifledi",
+  "meta_description": "Discord Phoenix sürümü erken erişime açıldı. Rust diliyle baştan yazılan yeni Windows uygulaması çok daha az RAM tüketiyor ve hızlı açılıyor.",
+  "seo_slug": "discord-phoenix-windows-uygulamasi-rust",
+  "image_alt": "Şeffaf geometrik cam formun minimal zemin üzerindeki görseli: Discord'un hafifleyen yeni uygulamasını simgeliyor",
+  "cover_text": "Discord Phoenix",
+  "carousel_points": [
+    "Discord Windows uygulaması Electron yerine Rust programlama diliyle baştan yazıldı.",
+    "Phoenix kod adlı yeni sürüm çok daha az RAM harcıyor ve daha hızlı açılıyor.",
+    "Yeni uygulama ilk olarak Nitro abonelerine açıldı, yakında tüm kullanıcılara sunulacak."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Discord Windows uygulaması hafifledi",
+  "cover_highlight": "hafifledi",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Discord, Windows uygulamasını Rust ile sıfırdan yazarak hızlandırdı.",
+  "entities": [
+    "Discord"
+  ],
+  "topic": "Discord Phoenix Windows app rewritten in Rust",
+  "sources": [
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/discord-windows-uygulamasini-cok-daha-hafif-hale-getirdi/",
+      "title": "Discord, Windows uygulamasını çok daha hafif hale getirdi",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-11T08:57:38Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2023/11/discord-chatgpt-temelli-sohbet-botunu-kapatiyor-660x371.jpg"
+    },
+    {
+      "name": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/discord-phoenix-erken-erisime-acildi",
+      "title": "Discord Phoenix erken erişime açıldı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-11T08:43:19Z",
+      "image": "https://ares.shiftdelete.net/static/img/content/26-12/11/discord-phoenix-erken-erisim-kapak.jpg"
+    }
+  ],
+  "source_keys": [
+    "LOG",
+    "ShiftDelete.Net"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3374
+  },
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/11/discord-phoenix-erken-erisim-kapak.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/discord-phoenix-erken-erisime-acildi",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.9,
+      "src_w": 1920,
+      "file": "94b0f13743-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://www.log.com.tr/wp-content/uploads/2023/11/discord-chatgpt-temelli-sohbet-botunu-kapatiyor-660x371.jpg",
+      "credit": "LOG",
+      "page": "https://www.log.com.tr/discord-windows-uygulamasini-cok-daha-hafif-hale-getirdi/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 24.6,
+      "src_w": 660,
+      "file": "94b0f13743-g1.webp",
+      "w": 660,
+      "h": 371
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "94b0f13743-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/discord-phoenix-erken-erisime-acildi",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/11/discord-phoenix-erken-erisim-kapak.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "discord-phoenix-windows-uygulamasi-rust",
+  "published_at": "2026-12-11T09:12:56Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/discord-phoenix-windows-uygulamasi-rust",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-11T09:12:58Z"
+  },
+  "photos_vetted": "2026-12-11T09:13:51Z",
+  "photos_vet_v": 2
+}
