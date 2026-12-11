@@ -887,8 +887,8 @@
       "updated": 1
     },
     "2026-12-11": {
-      "tok_in": 356356,
-      "tok_out": 45148,
+      "tok_in": 358064,
+      "tok_out": 45175,
       "cost_usd": 0.0,
       "drafts": 5,
       "published": 5,
@@ -899,14 +899,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T01:42:19Z",
+  "last_build": "2026-12-11T01:51:03Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/the-witcher-4-yeni-fragman-lady-gaga-geralt/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3915,32 +3913,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-11T01:33:04Z",
-    "at": "2026-12-11T01:20:51Z",
+    "tried": "2026-12-11T01:49:48Z",
+    "at": "2026-12-11T01:49:49Z",
     "data": {
       "USD": {
-        "v": 51.2133,
+        "v": 51.2165,
         "ch": 0.21
       },
       "EUR": {
-        "v": 55.2035,
-        "ch": 0.19
+        "v": 55.2477,
+        "ch": 0.27
       },
       "GBP": {
-        "v": 66.172,
-        "ch": 0.11
+        "v": 66.1928,
+        "ch": 0.15
       },
       "GRA": {
-        "v": 6026.25,
-        "ch": -0.67
+        "v": 6026.04,
+        "ch": -0.68
       },
       "XU100": {
         "v": 10839.46,
         "ch": 0.25
       },
       "BTC": {
-        "v": 47428.03,
-        "ch": -4.387
+        "v": 47129.81,
+        "ch": -3.399
       }
     }
   }
