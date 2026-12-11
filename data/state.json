@@ -894,12 +894,13 @@
       "auto": 6,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 2
+      "instagram_story": 2,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T05:37:25Z",
+  "last_build": "2026-12-11T05:46:20Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2433,9 +2434,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/armored-core-prisoners-vigil-duyuruldu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4103,27 +4102,6 @@
   ],
   "ig_queue": [
     {
-      "id": "2cad1d68c0",
-      "queued_at": "2026-12-11T01:21:48Z",
-      "tries": 0,
-      "format": "post",
-      "note": "BioShock serisinin yeni oyunu ve ilk oyunun yeniden yapımı geniş oyuncu kitlesi için büyük önem taşırken, güçlü görselleriyle feed'de yer almayı hak ediyor.",
-      "mid": 3357,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, metinler okunaklı ve güvenli alanlar içinde yer alıyor.",
-        "at": "2026-12-11T01:27:31Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "9aee737554",
       "queued_at": "2026-12-11T01:36:46Z",
       "tries": 0,
@@ -4495,7 +4473,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T05:19:43Z",
+  "ig_last_at": "2026-12-11T05:41:10Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -5287,6 +5265,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "2cad1d68c0",
+      "at": "2026-12-11T05:41:10Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -5442,7 +5427,7 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-11T05:30:38Z",
+    "tried": "2026-12-11T05:45:11Z",
     "at": "2026-12-11T05:30:40Z",
     "data": {
       "USD": {
