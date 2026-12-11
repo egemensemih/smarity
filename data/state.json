@@ -895,12 +895,12 @@
       "auto": 5,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T05:07:05Z",
+  "last_build": "2026-12-11T05:24:47Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2573,27 +2573,6 @@
   ],
   "ig_queue": [
     {
-      "id": "8c452cf3fd",
-      "queued_at": "2026-12-10T22:15:24Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yenilenen BYD Dolphin modelinin test sürüşü görüntüleri otomobil meraklıları için zamanında ve görsel olarak uygun bir story içeriği sunuyor.",
-      "mid": 3354,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve güvenli alanlar marka kimliğine ve Instagram standartlarına tamamen uygundur.",
-        "at": "2026-12-10T22:20:46Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "2cad1d68c0",
       "queued_at": "2026-12-11T01:21:48Z",
       "tries": 0,
@@ -2959,7 +2938,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T05:01:57Z",
+  "ig_last_at": "2026-12-11T05:19:43Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3741,6 +3720,13 @@
     {
       "id": "02111a9db3",
       "at": "2026-12-11T05:01:57Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "8c452cf3fd",
+      "at": "2026-12-11T05:19:43Z",
       "permalink": "",
       "story": true,
       "format": "story"
