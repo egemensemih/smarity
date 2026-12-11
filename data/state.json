@@ -887,8 +887,8 @@
       "updated": 1
     },
     "2026-12-11": {
-      "tok_in": 1205906,
-      "tok_out": 195063,
+      "tok_in": 1207614,
+      "tok_out": 195082,
       "cost_usd": 0.0,
       "drafts": 31,
       "published": 31,
@@ -901,14 +901,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T16:09:56Z",
+  "last_build": "2026-12-11T16:20:03Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/togg-uretim-hedefi-2027-100-bin-arac/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3927,32 +3925,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-11T16:09:07Z",
-    "at": "2026-12-11T15:52:46Z",
+    "tried": "2026-12-11T16:19:05Z",
+    "at": "2026-12-11T16:19:07Z",
     "data": {
       "USD": {
-        "v": 51.2136,
+        "v": 51.212,
         "ch": 0.21
       },
       "EUR": {
-        "v": 55.2989,
-        "ch": 0.37
+        "v": 55.2899,
+        "ch": 0.35
       },
       "GBP": {
-        "v": 66.2789,
-        "ch": 0.28
+        "v": 66.2285,
+        "ch": 0.2
       },
       "GRA": {
-        "v": 6082.06,
-        "ch": 0.25
+        "v": 6107.11,
+        "ch": 0.66
       },
       "XU100": {
         "v": 10775.95,
         "ch": -0.59
       },
       "BTC": {
-        "v": 46544.54,
-        "ch": -2.092
+        "v": 46730.04,
+        "ch": -1.707
       }
     }
   }
