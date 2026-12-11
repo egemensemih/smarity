@@ -894,13 +894,13 @@
       "auto": 8,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "instagram": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T06:28:53Z",
+  "last_build": "2026-12-11T06:40:03Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -3420,27 +3420,6 @@
   ],
   "ig_queue": [
     {
-      "id": "100d33c32d",
-      "queued_at": "2026-12-11T05:50:15Z",
-      "tries": 0,
-      "format": "story",
-      "note": "God of War serisinin yeni oyunu oyuncu kitlesi için önemli bir gelişme olsa da, bugün yeterince oyun postu paylaşıldığı için bu içerik sadece story formatında paylaşılmalıdır.",
-      "mid": 3363,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve güvenli alanlar marka standartlarına tamamen uygundur.",
-        "at": "2026-12-11T05:55:39Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "2d3690c547",
       "queued_at": "2026-12-11T06:23:36Z",
       "tries": 0,
@@ -3803,7 +3782,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T06:16:20Z",
+  "ig_last_at": "2026-12-11T06:34:57Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4616,6 +4595,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "100d33c32d",
+      "at": "2026-12-11T06:34:57Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
