@@ -895,12 +895,12 @@
       "updates": 1,
       "updated": 1,
       "instagram_story": 2,
-      "instagram": 2
+      "instagram": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T06:02:35Z",
+  "last_build": "2026-12-11T06:21:07Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -4485,27 +4485,6 @@
   ],
   "ig_queue": [
     {
-      "id": "e2a81009fd",
-      "queued_at": "2026-12-11T05:32:00Z",
-      "tries": 0,
-      "format": "post",
-      "note": "FromSoftware'in yeni Armored Core oyununun duyurusu yüksek haber değeri ve görsel kalitesiyle Instagram post formatı için uygundur.",
-      "mid": 3361,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller markanın tasarım diline tamamen uygun, fotoğraflar ve tipografi kusursuz yerleştirilmiş.",
-        "at": "2026-12-11T05:37:24Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "100d33c32d",
       "queued_at": "2026-12-11T05:50:15Z",
       "tries": 0,
@@ -4862,7 +4841,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T05:57:34Z",
+  "ig_last_at": "2026-12-11T06:16:20Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -5668,6 +5647,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "e2a81009fd",
+      "at": "2026-12-11T06:16:20Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -5823,32 +5809,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-11T06:10:40Z",
-    "at": "2026-12-11T06:10:41Z",
+    "tried": "2026-12-11T06:20:21Z",
+    "at": "2026-12-11T06:20:22Z",
     "data": {
       "USD": {
-        "v": 51.2108,
+        "v": 51.2102,
         "ch": 0.22
       },
       "EUR": {
-        "v": 55.2288,
-        "ch": 0.23
+        "v": 55.2533,
+        "ch": 0.27
       },
       "GBP": {
-        "v": 66.1527,
-        "ch": 0.09
+        "v": 66.1731,
+        "ch": 0.12
       },
       "GRA": {
-        "v": 6016.72,
-        "ch": -0.83
+        "v": 6010.93,
+        "ch": -0.93
       },
       "XU100": {
         "v": 10839.46,
         "ch": 0.25
       },
       "BTC": {
-        "v": 46535.87,
-        "ch": -4.526
+        "v": 46522.46,
+        "ch": -4.601
       }
     }
   }
