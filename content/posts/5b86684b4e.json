@@ -1,0 +1,124 @@
+{
+  "id": "5b86684b4e",
+  "created_at": "2026-12-11T19:53:28Z",
+  "title": "Windows 11 acil güvenlik güncellemesi yayınlandı",
+  "summary": "Microsoft, saldırganların aktif olarak kötüye kullandığı kritik bir güvenlik açığını kapatmak için Windows 11 ve desteklenen diğer sistemler için acil bir yama yayınladı.",
+  "body": "Windows 11 acil güvenlik güncellemesi ile Microsoft, siber saldırganların halihazırda aktif olarak hedef aldığı kritik bir açığı kapatmak üzere olağan dışı bir adım attı. Normal aylık takviminin dışında yayımlanan bu ek yama, bilgisayarların güvenliğini sağlamak için kullanıcıların acilen güncelleme yapmasını gerektiriyor.\n\n## Açığın detayları ve riskler\n\nTom's Guide'ın aktardığına göre, CVE-2026-105519 takip numaralı kritik açık, Windows üzerindeki Internet Information Services (IIS) servisiyle bağlantılı bulunuyor. Bu açık, kimliği doğrulanmamış saldırganların uygulama erişim kısıtlamalarını aşmasına imkan tanıyor. Durum, kötü niyetli kişilerin hassas bilgilere ulaşmasına, korunan işlevselliğe erişmesine ve uzaktan yetkisiz kod çalıştırmasına yol açabiliyor.\n\n## Hangi sürümler etkilendi?\n\nGüvenlik açığına karşı Microsoft, sadece Windows 11 için değil, desteklenmeyen bazı eski sürümler için de yamayı sunuyor. Güncellemenin kapsamındaki sistemler şu şekildedir:\n\n* Windows 11\n* Windows Server sürümleri\n* Windows 10 22H2\n* 2016 yılına kadar uzanan eski Windows Server sürümleri\n\nŞirket, özellikle internete açık IIS sunucularının ve hassas uygulamaları barındıran sistemlerin gecikmeden güncellenmesini tavsiye ediyor.\n\n**Neden önemli?** Açığın halihazırda saldırganlar tarafından aktif olarak kötüye kullanılması ve kamuoyuna duyurulmuş olması, kullanıcıların cihazlarını korumak için hızlı hareket etmesini zorunlu kılıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Microsoft",
+    "Windows 11",
+    "Windows",
+    "siber güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Windows 11 için acil güvenlik yaması yayınlandı",
+  "kicker": "Güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a glowing blue security shield floating above a stack of dark geometric minimalist blocks on a clean neutral surface",
+  "focus_keyword": "Windows 11 acil güvenlik güncellemesi",
+  "seo_title": "Windows 11 acil güvenlik güncellemesi yayınlandı",
+  "meta_description": "Microsoft, saldırganların aktif olarak kullandığı kritik bir açı kapatmak için Windows 11 acil güvenlik güncellemesi yayınladı. Detaylar haberimizde.",
+  "seo_slug": "windows-11-acil-guvenlik-guncellemesi-yayinlandi",
+  "image_alt": "Koyu zemin üzerinde parlayan mavi güvenlik kalkanı ve geometrik bloklar",
+  "cover_text": "Windows 11",
+  "carousel_points": [
+    "Microsoft, Windows 11 için acil bir güvenlik yaması yayınladı.",
+    "Açığın saldırganlar tarafından aktif olarak kullanıldığı belirtiliyor.",
+    "Güncellemenin internete açık sunuculara hemen kurulması öneriliyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Windows 11 için acil yama yayınlandı",
+  "cover_highlight": "acil yama",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Microsoft, Windows 11 için kritik acil yama yayınladı.",
+  "entities": [
+    "Microsoft",
+    "Windows 11"
+  ],
+  "topic": "Microsoft Releases Emergency Windows 11 Patch",
+  "sources": [
+    {
+      "name": "Tom's Guide",
+      "url": "https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using",
+      "title": "Microsoft releases emergency Windows 11 patch to fix a huge flaw that attackers are already using",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-11T19:21:13Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/q2ugp6wXAFJWA74KdKx6hc-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "Tom's Guide"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3402
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/q2ugp6wXAFJWA74KdKx6hc-1920-80.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 30.8,
+      "src_w": 951,
+      "file": "5b86684b4e-g0.webp",
+      "w": 951,
+      "h": 531
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:121,cw:708,ch:531,q:80,w:708/q2ugp6wXAFJWA74KdKx6hc.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 30.1,
+      "src_w": 708,
+      "file": "5b86684b4e-g1.webp",
+      "w": 708,
+      "h": 531
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "5b86684b4e-g0.webp",
+    "credit": "Tom's Guide",
+    "page": "https://www.tomsguide.com/computing/windows-operating-systems/microsoft-releases-emergency-windows-11-patch-to-fix-a-huge-flaw-that-attackers-are-already-using",
+    "src": "https://cdn.mos.cms.futurecdn.net/q2ugp6wXAFJWA74KdKx6hc-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "windows-11-acil-guvenlik-guncellemesi-yayinlandi",
+  "published_at": "2026-12-11T19:53:37Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/windows-11-acil-guvenlik-guncellemesi-yayinlandi",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-11T19:53:39Z"
+  },
+  "photos_vetted": "2026-12-11T19:53:45Z",
+  "photos_vet_v": 2,
+  "updated_at": "2026-12-11T19:53:37Z"
+}
