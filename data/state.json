@@ -895,13 +895,13 @@
       "auto": 9,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "instagram": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T06:48:04Z",
+  "last_build": "2026-12-11T06:56:59Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -1878,9 +1878,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/hgs-gecis-ucretleri-e-devlet-odeme/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3548,27 +3546,6 @@
   ],
   "ig_queue": [
     {
-      "id": "2d3690c547",
-      "queued_at": "2026-12-11T06:23:36Z",
-      "tries": 0,
-      "format": "story",
-      "note": "KOTOR Remake duyurusu oyuncularin ilgisini cekecek gucte bir gelisme ancak gun icinde baska oyun postlari paylasildigi icin bunu story formatinda yayinliyoruz.",
-      "mid": 3365,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-11T06:28:52Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "e11a5b9f99",
       "queued_at": "2026-12-11T06:42:10Z",
       "tries": 0,
@@ -3937,7 +3914,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T06:34:57Z",
+  "ig_last_at": "2026-12-11T06:51:32Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4754,6 +4731,13 @@
     {
       "id": "100d33c32d",
       "at": "2026-12-11T06:34:57Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "2d3690c547",
+      "at": "2026-12-11T06:51:32Z",
       "permalink": "",
       "story": true,
       "format": "story"
