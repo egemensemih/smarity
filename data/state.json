@@ -895,13 +895,13 @@
       "auto": 9,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "instagram": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T06:56:59Z",
+  "last_build": "2026-12-11T07:12:46Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -3544,29 +3544,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "e11a5b9f99",
-      "queued_at": "2026-12-11T06:42:10Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Milyonlarca araç sahibini ilgilendiren önemli bir gelişme olsa da, görsel materyalin bir ekran görüntüsü veya stok görselden ibaret olması nedeniyle post yerine story formatında paylaşılması daha uygundur.",
-      "mid": 3367,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi kurallara tam uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-11T06:48:04Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-05": [
@@ -3914,7 +3892,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T06:51:32Z",
+  "ig_last_at": "2026-12-11T07:07:47Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4741,6 +4719,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "e11a5b9f99",
+      "at": "2026-12-11T07:07:47Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4897,32 +4882,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-11T07:02:20Z",
-    "at": "2026-12-11T07:02:21Z",
+    "tried": "2026-12-11T07:11:47Z",
+    "at": "2026-12-11T07:11:49Z",
     "data": {
       "USD": {
         "v": 51.212,
         "ch": 0.22
       },
       "EUR": {
-        "v": 55.244,
-        "ch": 0.27
+        "v": 55.2832,
+        "ch": 0.34
       },
       "GBP": {
-        "v": 66.1904,
-        "ch": 0.14
+        "v": 66.2023,
+        "ch": 0.16
       },
       "GRA": {
-        "v": 6031.04,
-        "ch": -0.59
+        "v": 6042.3,
+        "ch": -0.41
       },
       "XU100": {
         "v": 10839.46,
         "ch": 0.0
       },
       "BTC": {
-        "v": 46809.51,
-        "ch": -4.03
+        "v": 46796.82,
+        "ch": -4.005
       }
     }
   }
