@@ -895,12 +895,12 @@
       "updates": 1,
       "updated": 1,
       "instagram_story": 2,
-      "instagram": 1
+      "instagram": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T05:55:40Z",
+  "last_build": "2026-12-11T06:02:35Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -2817,9 +2817,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/god-of-war-laufey-yeni-fragmani-yayinlandi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4487,27 +4485,6 @@
   ],
   "ig_queue": [
     {
-      "id": "9aee737554",
-      "queued_at": "2026-12-11T01:36:46Z",
-      "tries": 0,
-      "format": "post",
-      "note": "The Witcher 4 duyurusu ve sürpriz oyuncu kadrosu geniş bir kitleyi heyecanlandıracağı için post formatında paylaşılmalıdır.",
-      "mid": 3359,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, metinler okunaklı ve güvenli alanlarda yer alıyor.",
-        "at": "2026-12-11T01:42:18Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "e2a81009fd",
       "queued_at": "2026-12-11T05:32:00Z",
       "tries": 0,
@@ -4885,7 +4862,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T05:41:10Z",
+  "ig_last_at": "2026-12-11T05:57:34Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -5681,6 +5658,13 @@
     {
       "id": "2cad1d68c0",
       "at": "2026-12-11T05:41:10Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "9aee737554",
+      "at": "2026-12-11T05:57:34Z",
       "permalink": "",
       "story": false,
       "format": "post"
