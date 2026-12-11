@@ -887,8 +887,8 @@
       "updated": 1
     },
     "2026-12-11": {
-      "tok_in": 601302,
-      "tok_out": 84704,
+      "tok_in": 603076,
+      "tok_out": 84731,
       "cost_usd": 0.0,
       "drafts": 11,
       "published": 11,
@@ -901,7 +901,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T07:39:31Z",
+  "last_build": "2026-12-11T07:46:06Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -962,9 +962,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/hgs-gecisleri-tek-islemle-odeme/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3968,32 +3966,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-11T07:33:33Z",
-    "at": "2026-12-11T07:33:34Z",
+    "tried": "2026-12-11T07:44:55Z",
+    "at": "2026-12-11T07:44:57Z",
     "data": {
       "USD": {
-        "v": 51.2154,
+        "v": 51.2144,
         "ch": 0.22
       },
       "EUR": {
-        "v": 55.3131,
-        "ch": 0.4
+        "v": 55.3567,
+        "ch": 0.48
       },
       "GBP": {
-        "v": 66.2624,
-        "ch": 0.25
+        "v": 66.3248,
+        "ch": 0.35
       },
       "GRA": {
-        "v": 6059.51,
-        "ch": -0.13
+        "v": 6070.37,
+        "ch": 0.05
       },
       "XU100": {
-        "v": 10695.99,
-        "ch": -1.32
+        "v": 10710.97,
+        "ch": -1.19
       },
       "BTC": {
-        "v": 46714.63,
-        "ch": -3.722
+        "v": 46531.19,
+        "ch": -4.081
       }
     }
   }
