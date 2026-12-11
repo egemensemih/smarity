@@ -894,12 +894,13 @@
       "published": 5,
       "auto": 5,
       "updates": 1,
-      "updated": 1
+      "updated": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-11T04:51:02Z",
+  "last_build": "2026-12-11T05:07:05Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2572,28 +2573,6 @@
   ],
   "ig_queue": [
     {
-      "id": "02111a9db3",
-      "queued_at": "2026-12-10T21:09:16Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Normal degeri 1.149 TL olan buyuk bir yapimin kisa sureligine ucretsiz olmasi genis oyuncu kitlesi icin story formatinda paylasilmaya degecek bir firsattir.",
-      "mid": 3351,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Hikaye tasarımı marka kimliğine uygun, renkler ve yazı tipi son derece okunaklı ve güvenli alanlar içinde yer alıyor.",
-        "at": "2026-12-10T21:15:25Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    },
-    {
       "id": "8c452cf3fd",
       "queued_at": "2026-12-10T22:15:24Z",
       "tries": 0,
@@ -2980,7 +2959,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-10T08:28:43Z",
+  "ig_last_at": "2026-12-11T05:01:57Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3758,6 +3737,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "02111a9db3",
+      "at": "2026-12-11T05:01:57Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3913,32 +3899,32 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-11T04:56:31Z",
-    "at": "2026-12-11T04:56:32Z",
+    "tried": "2026-12-11T05:05:57Z",
+    "at": "2026-12-11T05:05:59Z",
     "data": {
       "USD": {
-        "v": 51.2206,
+        "v": 51.2189,
         "ch": 0.21
       },
       "EUR": {
-        "v": 55.2297,
-        "ch": 0.21
+        "v": 55.2367,
+        "ch": 0.23
       },
       "GBP": {
-        "v": 66.1373,
-        "ch": 0.06
+        "v": 66.1495,
+        "ch": 0.07
       },
       "GRA": {
-        "v": 6010.33,
-        "ch": -0.94
+        "v": 6018.93,
+        "ch": -0.79
       },
       "XU100": {
         "v": 10839.46,
         "ch": 0.25
       },
       "BTC": {
-        "v": 46739.44,
-        "ch": -4.418
+        "v": 46758.69,
+        "ch": -4.184
       }
     }
   }
