@@ -1,0 +1,105 @@
+{
+  "id": "89051604a2",
+  "created_at": "2026-12-11T16:23:45Z",
+  "title": "Cloudflare korsan yayın engeli nedeniyle Belçika'dan çekiliyor",
+  "summary": "Belçika'da korsan yayınları engellemesi istenen Cloudflare, günlük 100 bin euro ceza tehdidi üzerine 2 Ocak 2027'de 1.1.1.1 DNS hizmetini durduracağını açıkladı.",
+  "body": "DonanımHaber'in aktardığına göre, internet altyapı ve güvenlik şirketi Cloudflare, korsan yayınlarla mücadele kapsamındaki hukuki süreçler nedeniyle Belçika'daki hizmetlerini kısıtlama kararı aldı. Şirket, ülkedeki mahkemelerin belirli siteleri engelleme talimatı vermesi ve bu karara uyulmaması durumunda günlük 100 bin euro ceza uygulanacağını bildirmesi üzerine 2 Ocak 2027 tarihinde Belçika'da 1.1.1.1 DNS çözümleyicisini kapatacağını duyurdu.\n\n## 1.1.1.1 DNS hizmetinin durdurulması ne anlama geliyor?\n\nCloudflare tarafından geliştirilen 1.1.1.1, internet üzerindeki alan adlarını çözümleyerek cihazların sitelere ulaşmasını sağlayan, gizlilik odaklı bir DNS (Alan Adı Sistemi) hizmetidir. Şirketin açıklamasına göre bu hizmetin durdurulması, ülkede söz konusu sistemi DNS sunucusu olarak kullanan tüm cihazların web sitelerine erişiminde sorun yaşanmasına neden olabilir. Cloudflare, bu durumdan yalnızca bireysel kullanıcıların değil; bankalar, hastaneler, üniversiteler, enerji işletmeleri ve kamu kurumlarının da etkilenebileceği konusunda uyarıda bulundu.\n\n## Neden şimdi çekiliyor?\n\nŞirket yetkilileri, 1.1.1.1'in varsayılan olarak herhangi bir filtreleme yapmayan bir yapıya sahip olduğunu ve ülkelere özel engelleme listeleri oluşturmanın sistemin çalışma yapısına aykırı olduğunu belirtiyor. Cloudflare'a göre, bu tür DNS seviyesindeki engellemeler korsan yayıncılığı durdurmada etkisiz kalırken, internetin genel işleyişine ve güvenliğine zarar veriyor. Şirket, hukuki mücadelesine devam edeceğini ve bu engelin geçici olmasını umduğunu ifade ediyor.\n\n## İnternette yeni bir parçalanma mı?\n\nBu gelişme, Avrupa genelinde artan benzer tartışmaların bir parçası olarak görülüyor. Daha önce Fransa'da Quad9, korsan yayın engelleme talepleri nedeniyle hizmetini geri çekmişti. Benzer şekilde Cisco'nun OpenDNS hizmeti de Belçika'da daha önce hukuki süreçler nedeniyle çekilip sonradan geri dönmüştü. İtalya'da ise Piracy Shield sistemi üzerinden benzer bir engelleme talebiyle hukuki süreç devam ediyor.\n\n**Neden önemli?** İnternetin kritik bileşenlerinden biri olan DNS servislerinin yerel yasalarla engelleme mekanizmalarına zorlanması, küresel internetin tarafsız ve bütünleşik yapısını zedeleyerek meşru kurumların da kesintiler yaşamasına yol açıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Cloudflare",
+    "Belçika",
+    "DNS",
+    "internet"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Cloudflare Belçika'da hizmetini durduruyor",
+  "kicker": "İnternet altyapısı",
+  "hero_stat": "100 bin €",
+  "hero_stat_label": "günlük ceza tehdidi",
+  "visual_style": "studio",
+  "visual_scene": "A sleek, minimalist fiber-optic cable node resting on a pedestal, with a single, sharp light beam slicing through the dark air, representing the abrupt disconnection of a data link.",
+  "focus_keyword": "Cloudflare",
+  "seo_title": "Cloudflare korsan yayın engeli yüzünden Belçika'dan çekiliyor",
+  "meta_description": "Cloudflare, korsan yayın engelleme talepleri ve günlük ceza tehdidi nedeniyle 2 Ocak 2027 itibarıyla Belçika'da 1.1.1.1 DNS hizmetini durduracağını açıkladı.",
+  "seo_slug": "cloudflare-belcika-dns-hizmetini-durduruyor",
+  "image_alt": "Cloudflare'ın Belçika'dan çekilme kararını temsil eden bir veri bağlantısı görseli.",
+  "cover_text": "Cloudflare",
+  "carousel_points": [
+    "Cloudflare, Belçika mahkemelerinin korsan yayın engelleme kararına uymayarak ülkeden çekilme kararı aldı.",
+    "Şirketin 1.1.1.1 DNS hizmeti 2 Ocak 2027 tarihinden itibaren Belçika'da kullanılamayacak.",
+    "Bu durumun bireysel kullanıcıların yanı sıra banka ve hastane gibi kritik kurumların erişimini etkileyebileceği belirtiliyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Cloudflare 1.1.1.1 hizmetini Belçika'da kapatıyor",
+  "cover_highlight": "1.1.1.1",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Cloudflare'in çekilmesi internet kullanıcıları için oldukça önemli bir gelişme.",
+  "entities": [
+    "Cloudflare"
+  ],
+  "topic": "Cloudflare pulls out of Belgium over anti-piracy website blocking fines",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/cloudflare-korsan-yayin-engeli-nedeniyle-belcika-dan-cekiliyor--214068",
+      "title": "Korsan yayın engeli bu kez DNS hizmetlerini vurdu: Cloudflare Belçika'dan çekiliyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-11T16:09:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214068/1200x675cloudflare-korsan-yayin-engeli-nedeniyle-belcika-dan-cekiliyor.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3393
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261211133735&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214068/cloudflare-korsan-yayin-engeli-nedeniyle-belcika-dan-cekiliyor214068_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/cloudflare-korsan-yayin-engeli-nedeniyle-belcika-dan-cekiliyor--214068",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 20.9,
+      "src_w": 720,
+      "file": "89051604a2-g0.webp",
+      "w": 720,
+      "h": 404
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "cloudflare-belcika-dns-hizmetini-durduruyor",
+  "published_at": "2026-12-11T16:23:51Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/cloudflare-belcika-dns-hizmetini-durduruyor",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-11T16:23:53Z"
+  },
+  "photos_vetted": "2026-12-11T16:23:59Z",
+  "photos_vet_v": 2
+}
