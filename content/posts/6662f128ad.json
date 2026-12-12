@@ -1,0 +1,130 @@
+{
+  "id": "6662f128ad",
+  "created_at": "2026-12-12T06:03:21Z",
+  "title": "OpenAI yapay zekânın su ve elektrik tüketim verilerini paylaştı",
+  "summary": "OpenAI, ChatGPT sorgularının veri merkezlerinde neden olduğu su ve elektrik tüketim verilerini raporladı. Şirket, verimlilikte artış olduğunu belirtiyor.",
+  "body": "## Yapay zeka sorguları ne kadar kaynak tüketiyor?  \n\nOpenAI, yapay zeka modellerinin veri merkezlerindeki operasyonel süreçlerine dair kaynak tüketimi verilerini yayımladı. Şirketin sunduğu rapora göre, ChatGPT ve Codex modellerine yöneltilen sorguların enerji ve su ihtiyacı, işlemin karmaşıklığına göre önemli ölçüde değişiklik gösteriyor. OpenAI, medyan değer olarak tek bir sorgunun veri merkezinde 0,33 watt-saat elektrik tükettiğini ve doğrudan 0,002 mililitre su harcadığını belirtiyor.  \n\n## Ortalamalar daha yüksek tablo çiziyor  \n\nOpenAI tarafından paylaşılan verilerde, medyan değerler ile ortalama değerler arasında belirgin farklar bulunuyor. Ortalama bir ChatGPT sorgusunun enerji tüketimi 2,9 watt-saat seviyesine ulaşırken, veri merkezindeki doğrudan su kullanımı 1 mililitrenin biraz altında kalıyor. Elektrik üretimi sırasında tüketilen dolaylı su miktarı da işin içine girdiğinde, özellikle ABD merkezli veri merkezlerinde sorgu başına tüketim 11 mililitre seviyesine kadar çıkabiliyor. Şirket, Mart-Temmuz 2026 döneminde yeni modeller ve daha verimli çipler sayesinde sorgu başına elektrik tüketiminde yüzde 27, doğrudan su tüketiminde ise yüzde 49 oranında bir iyileşme sağladığını ifade ediyor.  \n\n## Araştırmanın sınırları neler?  \n\nDonanımHaber’in aktardığına göre OpenAI'ın bu hesaplamaları, yapay zeka faaliyetlerinin sadece küçük bir kısmını yansıtıyor. Ölçümler, Temmuz 2026 dönemindeki sorguların yalnızca yüzde 0,1'lik bir örneklemini kapsıyor. Ayrıca bu rakamlara büyük dil modellerinin eğitimi sırasında harcanan yoğun enerji ve su, donanım üretimi, veri merkezlerinin inşası ve API üzerinden gelen trafik dahil edilmiyor. Uzmanlar, toplam çevresel etkiyi anlamak için eğitimin de hesaba katıldığı bağımsız ve daha kapsamlı çalışmalara ihtiyaç duyulduğuna dikkat çekiyor.  \n\n**Neden önemli?** OpenAI tarafından paylaşılan veriler, yapay zeka modellerinin bireysel sorgu maliyetlerini anlamak adına önemli bir adım olsa da, eğitim süreçlerini dışarıda bıraktığı için teknolojinin toplam çevresel ayak izini tam olarak yansıtmıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "yapay zeka",
+    "enerji tüketimi",
+    "çevre"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "OpenAI kaynak tüketim verilerini açıkladı",
+  "kicker": "Yapay zeka",
+  "hero_stat": "11 ml",
+  "hero_stat_label": "ortalama su tüketimi",
+  "visual_style": "studio",
+  "visual_scene": "A single clear glass droplet suspended in mid-air above a sleek, matte black data center server rack, with soft diffused light highlighting the translucency of the water against the dark industrial texture.",
+  "focus_keyword": "yapay zeka tüketim",
+  "seo_title": "OpenAI yapay zeka tüketim verilerini paylaştı",
+  "meta_description": "OpenAI, ChatGPT sorgularının ne kadar elektrik ve su tükettiğine dair verileri yayımladı. Yapay zeka tüketim raporundaki detaylar haberimizde.",
+  "seo_slug": "openai-yapay-zeka-tuketim-verileri",
+  "image_alt": "Su damlası ve veri merkezi sunucularını temsil eden görsel",
+  "cover_text": "Yapay zeka tüketim",
+  "carousel_points": [
+    "OpenAI, ChatGPT sorgularının elektrik ve su tüketim verilerini ilk kez paylaştı.",
+    "Veriler, işlem karmaşıklığına göre sorgu başına 11 mililitreye kadar su tüketebileceğini gösteriyor.",
+    "Rapor sadece operasyonel verileri kapsıyor ve modellerin eğitim maliyetlerini içermiyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "OpenAI yapay zekanın tüketimini açıkladı",
+  "cover_highlight": "tüketimini açıkladı",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "OpenAI elektrik ve su tüketim verilerini şeffaf şekilde paylaştı.",
+  "entities": [
+    "OpenAI",
+    "ChatGPT"
+  ],
+  "topic": "OpenAI electricity and water consumption data",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/openai-yapay-zekanin-su-ve-elektrik-tuketim-rakamlarini-paylasti--214083",
+      "title": "OpenAI, yapay zekânın su ve elektrik tüketimi konusunda kendi verilerini paylaştı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-12T06:00:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214083/1200x675openai-yapay-zekanin-su-ve-elektrik-tuketim-rakamlarini-paylasti.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3410
+  },
+  "photos": [
+    {
+      "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/chatgpt-on-web.jpg?resize=2000%2C1200&ssl=1",
+      "credit": "Digital Trends",
+      "page": "https://www.digitaltrends.com/computing/a-60-year-old-man-asked-chatgpt-to-fix-a-computer-problem-and-it-caught-his-mini-stroke-instead/",
+      "alt": "chatgpt on web",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 59.1,
+      "src_w": 1600,
+      "archive": true,
+      "file": "6662f128ad-g0.webp",
+      "w": 1600,
+      "h": 960
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "6662f128ad-g0.webp",
+    "credit": "Digital Trends",
+    "page": "https://www.digitaltrends.com/computing/a-60-year-old-man-asked-chatgpt-to-fix-a-computer-problem-and-it-caught-his-mini-stroke-instead/",
+    "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/chatgpt-on-web.jpg?resize=2000%2C1200&ssl=1",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "openai-yapay-zeka-tuketim-verileri",
+  "published_at": "2026-12-12T06:03:37Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/openai-yapay-zeka-tuketim-verileri",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Yapay zekanın çevresel maliyeti teknoloji takipçileri için önemli bir veri, bu yüzden story formatında paylaşılması uygun görülmüştür.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zekanın çevresel etkileri güncel bir tartışma konusu, ancak veriler teknik ve eğitim maliyetlerini içermediği için genel bir 'post' etkisi yaratmıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Kullanıcıların günlük ChatGPT kullanımıyla doğrudan ilişkili olduğu için dikkat çekici ancak geniş kitleleri etkileyecek bir devrim niteliğinde değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elde bulunan kaliteli veri merkezi fotoğrafı story formatında ilgi çekici bir arka plan oluşturabilir."
+      }
+    ],
+    "at": "2026-12-12T06:03:40Z"
+  },
+  "photos_vetted": "2026-12-12T06:04:02Z",
+  "photos_vet_v": 2
+}
