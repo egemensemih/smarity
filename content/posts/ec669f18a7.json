@@ -1,0 +1,110 @@
+{
+  "id": "ec669f18a7",
+  "created_at": "2026-12-12T15:36:52Z",
+  "title": "Samsung veri sızıntısı iddiasını inceliyor: Tedarikçi üzerinden sızıldı",
+  "summary": "Samsung, bulut altyapısında çalışan bir tedarikçiden şirket içi belgelerin sızdırıldığı iddiaları üzerine kapsamlı bir siber saldırı incelemesi başlattı.",
+  "body": "Güney Kore merkezli teknoloji devi Samsung Electronics, şirket içi belgelerin internete sızdırıldığı yönündeki raporların ardından olası bir siber saldırıyı araştırıyor. Güney Kore basınında 11 Aralık'ta yer alan haberlere göre ortaya çıkan **Samsung veri sızıntısı**, saldırganların şirketin ana kurumsal ağı yerine bulut altyapısını yöneten bir iş ortağını hedef almasıyla gerçekleşti.\n\n## Belgeler bulut ortağı üzerinden ele geçirildi\n\nYetkililerden ve şirket kaynaklarından aktarılan bilgilere göre sızıntı, Samsung'un doğrudan kendi sunucularından kaynaklanmadı. Saldırganların, şirketin bulut tabanlı kurumsal iş sistemlerinin bir bölümünü yürüten üçüncü taraf bir tedarikçi firmanın güvenlik duvarını aştığı belirtiliyor. Bu dış ortak üzerinden yetki kazanan korsanlar, ardından Samsung'un bulut ortamına erişim sağladı.\n\nOlayla ilgili paylaşılan ilk ayrıntılar şu şekilde sıralanıyor:\n\n* **Veri boyutu:** Sızdırılan şirket içi ofis belgeleri ve çalışma dosyalarının onlarca gigabayt büyüklüğe ulaştığı tahmin ediliyor.\n* **Etkilenen kitle:** Samsung henüz hangi belgelerin ele geçirildiğini veya son kullanıcılara ait hassas müşteri verilerinin sızıp sızmadığını doğrulamadı.\n* **Saldırganların kimliği:** Sisteme yetkisiz erişen korsanların kimliği ile güvenlik açığı yaşayan tedarikçi firmanın adı henüz kamuoyuna açıklanmadı.\n\nSaldırının tam olarak ne zaman başladığı ve sızan kişilerin sistemde ne kadar süre kaldığı da araştırılan başlıklar arasında bulunuyor. Türkiye'deki kullanıcıların veya tüketiciye yönelik servislerin bu durumdan etkilenip etkilenmediğine dair şirket tarafından yapılmış özel bir açıklama bulunmuyor.\n\n## Güney Kore'de teknoloji devlerine peş peşe saldırılar\n\nSamsung cephesindeki bu gelişme, Güney Kore'deki büyük teknoloji şirketlerini hedef alan organize siber saldırı dalgasının hemen ardından geldi. Aralık ayının başında LG Electronics, bulut bilişim hizmeti sunan LG CNS ve batarya üreticisi LG Energy Solution benzer güvenlik sorunlarıyla karşılaştı. LG Energy Solution, yaşanan ihlal nedeniyle dünya genelindeki 15 batarya fabrikasında üretimi geçici olarak durdurmak zorunda kalmış ve operasyonlarını ancak 9 Aralık'ta normale döndürebilmişti. Güney Kore Bilim ve Bilişim Teknolojileri Bakanlığı, LG şirketlerini kapsayan olaylar için kamu ve özel sektör ortaklığında bir soruşturma komisyonu kurdu.\n\n**Neden önemli?** Küresel tedarik zincirine entegre iş ortakları üzerinden yapılan sızmalar, ana ağları ne kadar korunaklı olursa olsun büyük teknoloji şirketlerinin dolaylı olarak hedef alınabileceğini gösteriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Samsung",
+    "Samsung Electronics",
+    "LG Electronics",
+    "LG Energy Solution",
+    "Güney Kore"
+  ],
+  "confidence": "orta",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Olay henüz resmi olarak doğrulanmamış Güney Kore basını kaynaklı bir iddia; Samsung inceleme başlattığını kabul etti.",
+  "short_title": "Samsung'da tedarikçi kaynaklı veri sızıntısı incelemesi",
+  "kicker": "Güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "A large translucent glass safe cracked open on a matte dark stone pedestal, with dozens of paper sheets and thin glowing acrylic cards scattering out into soft directional light.",
+  "focus_keyword": "Samsung veri sızıntısı",
+  "seo_title": "Samsung veri sızıntısı şüphesiyle inceleme başlattı",
+  "meta_description": "Samsung veri sızıntısı iddiasıyla inceleme başlattı. Bulut tedarikçisine yapılan saldırıda onlarca gigabaytlık şirket içi belgenin sızdığı öne sürülüyor.",
+  "seo_slug": "samsung-veri-sizintisi-iddiasi-tedarikci-uzerinden-sizildi",
+  "image_alt": "Karanlık bir stüdyoda aralanmış cam kasadan saçılan ışıklı kartlar: kurumsal veri sızıntısını simgeleyen görsel",
+  "cover_text": "Samsung",
+  "carousel_points": [
+    "Samsung, şirket içi belgelerin sızdırıldığı iddiaları üzerine geniş çaplı inceleme başlattı.",
+    "Saldırganların ana ağ yerine bulut sistemini yöneten bir tedarikçi üzerinden sızdığı belirtiliyor.",
+    "Sızdırılan dosya boyutunun onlarca gigabayt olduğu belirtilirken kullanıcı verisi durumu belirsiz."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Samsung'da tedarikçiden sızıntı şüphesi",
+  "cover_highlight": "sızıntı şüphesi",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Samsung'un iç belgelerine yönelik olası siber sızıntı incelemesi kritik.",
+  "entities": [
+    "Samsung"
+  ],
+  "topic": "Samsung investigates suspected data breach of internal documents",
+  "sources": [
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/samsung-cyberattack-data-breach/",
+      "title": "Samsung could be facing a major data breach involving thousands of internal files",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-12T15:32:30Z",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Samsung-campus-scaled.jpg?resize=440%2C292&ssl=1"
+    }
+  ],
+  "source_keys": [
+    "Digital Trends"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3429
+  },
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "samsung-veri-sizintisi-iddiasi-tedarikci-uzerinden-sizildi",
+  "published_at": "2026-12-12T15:37:00Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/samsung-veri-sizintisi-iddiasi-tedarikci-uzerinden-sizildi",
+  "social": {
+    "format": "none",
+    "score": 4,
+    "reason": "Görsel materyal eksikliği ve kullanıcı verilerinin sızdığının kesinleşmemiş olması nedeniyle paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Kullanıcı verilerinin etkilendiği kesinleşmemiş, dahili bir şirket sızıntısı incelemesinden ibaret."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 4,
+        "reason": "Kullanıcıya doğrudan dokunan somut bir durum yok ve merak uyandıracak bir görsel bulunmuyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 2,
+        "reason": "Konuyla ilgili gerçek bir fotoğraf yok, sadece renkli arka plan görsel olarak kullanılamaz."
+      }
+    ],
+    "at": "2026-12-12T15:37:17Z"
+  },
+  "photos_filled": "2026-12-12T15:37:32Z",
+  "photos_tried": "2026-12-12T15:37:39Z"
+}
