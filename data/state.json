@@ -895,19 +895,18 @@
       "updates": 2,
       "updated": 2,
       "instagram_story": 1,
-      "dropped": 3
+      "dropped": 3,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-12T19:00:05Z",
+  "last_build": "2026-12-12T19:08:06Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/openai-gpt-6-3-astra-persistent-mode/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2573,30 +2572,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "52364527f5",
-      "queued_at": "2026-12-12T18:54:13Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Yapay zeka teknolojilerindeki bu önemli gelişme, geniş bir kitleyi ilgilendirdiği ve kaliteli bir görselle desteklendiği için ana akışa uygun.",
-      "mid": 3434,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Tasarımlar marka kimliğimize uygun, okunabilirlik seviyesi yüksek ve teknik kurallarımıza tam uyum sağlıyor.",
-        "at": "2026-12-12T19:00:04Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-06": [
@@ -2926,7 +2902,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-12T05:01:51Z",
+  "ig_last_at": "2026-12-12T19:02:25Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3774,6 +3750,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "52364527f5",
+      "at": "2026-12-12T19:02:25Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
