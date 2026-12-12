@@ -1,0 +1,128 @@
+{
+  "id": "31a8f9ce20",
+  "created_at": "2026-12-12T14:05:28Z",
+  "title": "GTA 6 PC indirme bağlantılarında zararlı yazılım tehlikesi: Siber güvenlik uyarısı",
+  "summary": "Siber güvenlik firması Huntress, henüz resmi olarak çıkmamış olan GTA 6 PC sürümünün sahte indirme bağlantıları üzerinden zararlı yazılımlar yayıldığı konusunda uyardı.",
+  "body": "TechRadar'ın aktardığına göre, siber güvenlik araştırmacıları henüz bilgisayarlar için yayımlanmamış olan **GTA 6 PC** sürümünü indirdiğini iddia eden kullanıcıları hedef alan yeni bir zararlı yazılım dalgası tespit etti. Siber güvenlik şirketi Huntress tarafından yayımlanan rapora göre, siber saldırganlar oyuna olan yoğun ilgiyi fırsat bilerek sahte yükleme dosyaları üzerinden bilgi hırsızı yazılımlar ve arka kapılar yayıyor.\n\n## GTA 6 PC sahte indirmeleri nasıl yayılıyor?\n\nHuntress araştırmacıları Grant Wilsey ve Matt Poto tarafından hazırlanan raporda, saldırganların sahte indirme dosyalarını GitHub depoları, korsan içerik siteleri ve YouTube gibi platformlarda yaydığı belirtiliyor. Özellikle güvenilir bir alan adı olan GitHub'ın tercih edildiği, saldırganların depo yıldız sayılarını ve açıklama metinlerini manipüle ederek sahte projeleri meşru gibi gösterdiği aktarılıyor.\n\nSaldırıda kullanılan başlıca yöntemler ve sahte indirme teknikleri şunlardır:\n- **GitHub ve korsan siteler:** Güvenilir görünen sahte depolar üzerinden zararlı script'lerin indirilmesi.\n- **ClickFix yöntemi:** Kullanıcıları Microsoft Defender korumasını kapatmaya ve PowerShell komutları çalıştırmaya yönlendiren sayfalar.\n- **DLL yüklemesi:** Meşru gVim metin düzenleyicisi ile birlikte zararlı DLL dosyalarının çalıştırılması.\n- **Doğrudan çalıştırılabilir dosyalar:** RuntimeBroker.exe ismiyle yayılan ve bilgisayara REVSTEALER yazılımını yükleyen dosyalar.\n\n## Hangi veriler risk altında?\n\nZararlı yazılımlar sisteme sızdıktan sonra kullanıcıların kritik verilerini hedef alıyor. Araştırmacılar, bulaşan yazılımların internet tarayıcısı şifrelerini, oturum çerezlerini, Steam ve Roblox hesaplarını, kripto para cüzdanlarını, şifre yöneticisi dosyalarını ve VPN erişim bilgilerini çaldığını vurguluyor.\n\nRockstar Games, oyunu 19 Kasım'da Sony PlayStation ve Microsoft Xbox konsolları için resmi olarak yayımlamıştı ancak oyunun bilgisayar sürümü henüz çıkmadı. Yayıncı şirket Take-Two Interactive, daha önce oyunu bilgisayarda çalıştırmayı hedefleyen 180 bin üyeli Leonida adlı Discord projesine telif ihbarı göndererek ilgili projeleri kaldırtmıştı. Türkiye'deki oyuncuların da merakla beklediği GTA 6 PC sürümünün resmi çıkış tarihi veya Türkiye fiyatı konusunda Rockstar Games tarafından henüz bir açıklama yapılmış değil.\n\n**Neden önemli?** Resmi bir bilgisayar sürümü bulunmayan popüler oyunların sahte indirme bağlantıları, kullanıcıların kişisel verilerini ve dijital hesaplarını ciddi riske atıyor. Siber güvenlik uzmanları, yayıncı şirket tarafından resmi olarak duyurulmamış hiçbir PC yükleyicisinin indirilmemesi gerektiğinin altını çiziyor.",
+  "category": "gaming",
+  "tags": [
+    "GTA 6",
+    "Rockstar Games",
+    "Huntress",
+    "Take-Two Interactive",
+    "siber güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Sahte GTA 6 PC indirmelerine karşı virüs uyarısı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A dark wooden desk with a metallic padlock surrounding a glowing digital drive, illuminated by soft amber lighting, smooth matte materials, macro product photography style.",
+  "focus_keyword": "GTA 6 PC",
+  "seo_title": "GTA 6 PC sahte indirmelerine virüs uyarısı",
+  "meta_description": "Sahte GTA 6 PC yükleyicileri ve indirme bağlantıları üzerinden bulaşan zararlı yazılımlara karşı siber güvenlik uzmanları kritik uyarıda bulundu.",
+  "seo_slug": "gta-6-pc-sahte-indirme-virus-uyarisi",
+  "image_alt": "Ahşap masa üzerinde dijital bir sürücüyü koruyan kilit: Sahte GTA 6 PC indirmelerindeki güvenlik riskini temsil eden görsel",
+  "cover_text": "GTA 6 PC",
+  "carousel_points": [
+    "GTA 6 oyununun henüz bir PC sürümü resmi olarak yayımlanmadı.",
+    "Siber saldırganlar sahte indirme dosyalarıyla kullanıcı verilerini çalmayı hedefliyor.",
+    "GitHub ve korsan siteler üzerinden yayılan zararlı yazılımlara karşı dikkatli olunması öneriliyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Sahte GTA 6 PC dosyalarında virüs tuzağı",
+  "cover_highlight": "virüs tuzağı",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Sahte GTA 6 PC yükleyicileri veri çalan virüs saçıyor.",
+  "entities": [
+    "GTA 6"
+  ],
+  "topic": "Fake GTA 6 PC installers distributing infostealers",
+  "sources": [
+    {
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/fake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors",
+      "title": "Fake GTA VI PC installers seen distributing infostealers and backdoors",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-12T14:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/d6hyJSK4zeovfpUATgzRGZ-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "TechRadar"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3426
+  },
+  "image": {
+    "source": "photo",
+    "photo": "31a8f9ce20-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/irakta-gta-6-yasaklandi",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/09/gta-6-jason-lucia-kapak-0912.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "gta-6-pc-sahte-indirme-virus-uyarisi",
+  "published_at": "2026-12-12T14:05:40Z",
+  "publish_mode": "auto",
+  "path": "gaming/2026/12/gta-6-pc-sahte-indirme-virus-uyarisi",
+  "social": {
+    "format": "none",
+    "score": 4,
+    "reason": "Görsel materyal bulunmaması ve haberin standart bir korsan yazılım uyarısı olması nedeniyle paylaşılmama kararı alındı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Henüz yayınlanmamış GTA 6 PC sürümü için sahte indirme uyarısı yapmak genel bir güvenlik hatırlatmasıdır."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "GTA 6 ismi ilgi çekse de korsan dosya uyarısı geniş kitlelerin akışı durdurup kaydedeceği bir içerik değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 2,
+        "reason": "Konuya ait gerçek bir fotoğraf bulunmuyor, sadece renkli arka plan olduğu için akışa veya hikayeye uygun değil."
+      }
+    ],
+    "at": "2026-12-12T14:05:54Z"
+  },
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/09/gta-6-jason-lucia-kapak-0912.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/irakta-gta-6-yasaklandi",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 31.4,
+      "src_w": 1600,
+      "archive": true,
+      "file": "31a8f9ce20-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-12T14:05:40Z"
+}
