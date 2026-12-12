@@ -893,12 +893,13 @@
       "published": 3,
       "auto": 3,
       "updates": 1,
-      "updated": 1
+      "updated": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-12T04:36:17Z",
+  "last_build": "2026-12-12T05:06:59Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2569,29 +2570,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "d629ea52be",
-      "queued_at": "2026-12-11T21:08:48Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Voyager 1'in yeniden sinyal vermesi bilim ve teknoloji meraklıları için değerlidir ancak genel kitlenin kaydırma alışkanlığında story formatı için daha uygundur.",
-      "mid": 3404,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve renk uyumuyle tamamen standartlarımıza uygun ve sorunsuz bir hikaye tasarımı.",
-        "at": "2026-12-11T21:14:36Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-06": [
@@ -2915,7 +2894,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-11T08:44:47Z",
+  "ig_last_at": "2026-12-12T05:01:51Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3756,6 +3735,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "d629ea52be",
+      "at": "2026-12-12T05:01:51Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3917,8 +3903,8 @@
   ],
   "last_weekly": "2026-12-07",
   "markets": {
-    "tried": "2026-12-12T04:55:59Z",
-    "at": "2026-12-12T04:56:00Z",
+    "tried": "2026-12-12T05:05:51Z",
+    "at": "2026-12-12T05:05:52Z",
     "data": {
       "USD": {
         "v": 51.2101,
@@ -3941,8 +3927,8 @@
         "ch": -0.59
       },
       "BTC": {
-        "v": 47675.1,
-        "ch": 2.035
+        "v": 47661.53,
+        "ch": 1.934
       }
     }
   }
