@@ -1,0 +1,157 @@
+{
+  "id": "67cd32aad2",
+  "created_at": "2026-12-12T12:41:04Z",
+  "title": "HDCP şifrelemesi yapay zeka ajanıyla kırıldı: 303 monitör modeli risk altında",
+  "summary": "Güvenlik araştırmacısı Xusheng Li, yapay zeka ajanı kullanarak monitör bellenimlerinden HDCP 2.x özel anahtarlarını çıkardı ve korumalı 4K Netflix yayınlarını çözmeyi başardı.",
+  "body": "Yazılım tersine mühendislik platformu Binary Ninja geliştiricilerinden Xusheng Li, geliştirdiği yapay zeka ajanı ile HDMI bağlantılarında kullanılan **HDCP şifrelemesi** sistemini kırmayı başardı. Tom's Hardware'in haberine göre araştırmacı, üreticilerin bellenim dosyalarında unuttuğu özel anahtarları çıkararak Netflix üzerindeki 4K telif korumalı içeriklerin kaydını aldı.\n\n## Anahtarlar bellenim dosyalarından çıkarıldı\n\nXusheng Li, yapay zeka ajanı yardımıyla Samsung, LG, Asus ve Pixio gibi üreticilere ait 814 farklı bellenim dosyasını inceledi. 303 farklı monitör modelini kapsayan bu taramada, korumalı video akışlarını çözmeye yarayan 12 adet özel HDCP 2.x anahtarı keşfedildi.\n\nAraştırmacı, elde edilen anahtarları AMD/Xilinx ZCU104 geliştirme kartına yükleyerek özel bir donanım simülasyonu oluşturdu. Yapay zeka ajanı, kartın HDCP doğrulama devrelerini 24 saati aşkın bir sürede sıfırdan yazdı. Yapılan testlerde 4K çözünürlükteki telifli Netflix yayınlarının ve Sintel adlı kısa filmin ekran görüntüsü engeline takılmadan başarıyla kaydedildiği doğrulandı.\n\n## Hangi markalar ve modeller etkilendi?\n\nSızan anahtarların tek bir üreticiye ait olmaması, monitör üreticilerinin aynı HDCP alıcı çiplerini veya üçüncü taraf bileşenleri ortaklaşa kullanmasından kaynaklanıyor.\n\n| Parametre | Detay |\n| --- | --- |\n| İncelenen Bellenim Sayısı | 814 dosya |\n| Etkilenen Monitör Modeli | 303 model |\n| Ele Geçirilen Özel Anahtar | 12 adet |\n| Doğrulanan Modeller | Pixio PX278 Wave, Samsung U32J590, LG 27GR83Q-B |\n\nPixio güvenlik ekibi anahtarın bellenimde kullanıldığını doğrulayarak indirme bağlantılarını geçici olarak kaldırdı. Sızan anahtarların iptal edilmesi yetkili kurum DCP'nin elinde olsa da, bu durum meşru kullanıcıların 4K içerik izlemesini engelleyebilir.\n\nİddiaya konu olan modellerin Türkiye'deki kullanıcılarına yönelik resmi bir güncelleme veya engelleme adımı henüz duyurulmadı.\n\n**Neden önemli?** HDCP koruması daha önce 2010 ve 2012 yıllarında protokoldaki tasarım hataları nedeniyle kırılmıştı; ancak bu kez sorun sistemin kendisinde değil, üreticilerin özel anahtarları açık bellenim dosyalarında unutmasında yatıyor. Yapay zeka ajanlarının kod analizindeki hızı, donanım üreticilerinin güvenlik süreçlerini yeniden gözden geçirmesini zorunlu kılıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Samsung",
+    "LG",
+    "Asus",
+    "HDMI",
+    "Siber Güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Yapay zeka ajanı HDMI korumasını kırdı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "303",
+  "hero_stat_label": "etkilenen monitör modeli",
+  "visual_style": "studio",
+  "visual_scene": "A glowing translucent crystal monitor panel sitting on a dark matte obsidian desk, with thin lines of warm gold light fracturing through the center of the glass screen, cinematic studio lighting",
+  "focus_keyword": "HDCP şifrelemesi",
+  "seo_title": "HDCP şifrelemesi kırıldı: 303 monitör modeli etkilendi",
+  "meta_description": "HDCP şifrelemesi yapay zeka ajanı kullanılarak kırıldı. Samsung, LG ve Asus monitör bellenimlerinden sızan anahtarlar 4K korumalı içeriklerin kaydına yol açtı.",
+  "seo_slug": "hdcp-sifrelemesi-yapay-zeka-ile-kirildi",
+  "image_alt": "Bellenim kodlarını tarayarak dijital kilitleri açan mavi ışıklı soyut bir devre şeması görseli",
+  "cover_text": "HDCP 2.x",
+  "carousel_points": [
+    "Yapay zeka ajanı, monitör bellenimlerinden çıkardığı anahtarlarla HDMI korumasını aştı.",
+    "303 farklı monitör modeline ait bellenimlerde 12 özel HDCP 2.x anahtarı tespit edildi.",
+    "Elde edilen veriler sayesinde 4K telif korumalı Netflix yayınları başarıyla kaydedildi."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Yapay zeka ajanı HDMI korumasını kırdı",
+  "cover_highlight": "HDMI korumasını kırdı",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Yapay zekanın HDCP korumasını kırıp 4K Netflix videolarını kaydetmesi önemli gelişme.",
+  "entities": [
+    "Samsung",
+    "LG"
+  ],
+  "topic": "AI agent cracks HDCP video encryption",
+  "sources": [
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-12T12:35:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "Tom's Hardware"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3422
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 37.0,
+      "src_w": 1920,
+      "file": "67cd32aad2-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/zaere5swET9V7ULpttPGr6.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 34.2,
+      "src_w": 1440,
+      "file": "67cd32aad2-g1.webp",
+      "w": 1440,
+      "h": 1080
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/zaere5swET9V7ULpttPGr6.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 32.6,
+      "src_w": 1080,
+      "file": "67cd32aad2-g2.webp",
+      "w": 1080,
+      "h": 1080
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "67cd32aad2-g0.webp",
+    "credit": "Tom's Hardware",
+    "page": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+    "src": "https://cdn.mos.cms.futurecdn.net/zaere5swET9V7ULpttPGr6-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "hdcp-sifrelemesi-yapay-zeka-ile-kirildi",
+  "published_at": "2026-12-12T12:41:12Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/hdcp-sifrelemesi-yapay-zeka-ile-kirildi",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Yapay zekanın HDCP şifrelemesini kırıp 4K Netflix yayınlarını çözmesi teknoloji meraklıları için ilgi çekici bir gelişme olduğundan hikaye olarak paylaşılmasına karar verildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zekanın HDCP korumasını kırarak Netflix 4K yayınlarını kopyalanabilir hale getirmesi teknik açıdan önemli bir güvenlik gelişmesidir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zeka ve Netflix detayları takipçilerin ilgisini çeker ancak konu genel kitle için fazla teknik kalıyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Monitör ve donanım odaklı gerçek fotoğraf hikaye formatında kullanıma uygundur."
+      }
+    ],
+    "at": "2026-12-12T12:41:22Z"
+  },
+  "photos_vetted": "2026-12-12T12:41:29Z",
+  "photos_vet_v": 2
+}
