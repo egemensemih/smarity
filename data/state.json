@@ -895,19 +895,18 @@
       "published": 12,
       "auto": 12,
       "instagram": 1,
-      "dropped": 2
+      "dropped": 2,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-13T11:40:49Z",
+  "last_build": "2026-12-13T11:47:15Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/openai-riemann-hipotezi-kaniti-yayimladi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2573,29 +2572,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "52484d22bb",
-      "queued_at": "2026-12-13T11:33:46Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yapay zekanın büyük bir matematik problemine getirdiği sıra dışı yaklaşım dikkat çekici olsa da teyit süreci yeni başladığından ve kitle için fazla soyut kaldığından hikaye olarak paylaşılması uygun bulundu.",
-      "mid": 3451,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel seçimi konuyla birebir örtüşüyor, metin hiyerarşisi ve güvenli alan yerleşimi kusursuz.",
-        "at": "2026-12-13T11:40:48Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-07": [
@@ -2907,7 +2884,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-13T07:21:54Z",
+  "ig_last_at": "2026-12-13T11:42:16Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3769,6 +3746,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "52484d22bb",
+      "at": "2026-12-13T11:42:16Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
