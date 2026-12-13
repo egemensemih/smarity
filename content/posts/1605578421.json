@@ -1,0 +1,126 @@
+{
+  "id": "1605578421",
+  "created_at": "2026-12-13T14:06:02Z",
+  "title": "Meta beyin taraması verilerinden video ve ses üreten yapay zeka geliştirdi",
+  "summary": "Meta'nın geliştirdiği Brain Perception Decoder, 30 saniyelik fMRI beyin taramalarını analiz ederek izlenen sahnelerin videosunu, ses kaydını ve konuşma dökümünü oluşturuyor.",
+  "body": "Meta, beyin taramalarından video, ses ve konuşma dökümü oluşturabilen yeni bir yapay zeka modeli geliştirdi. DonanımHaber'in aktardığı araştırmaya göre **Brain Perception Decoder** adı verilen bu sistem, insanların izlediği sahneleri ve duyduğu sesleri zihinsel aktiviteler üzerinden yeniden inşa edebiliyor. Şirket, Meta beyin taraması verilerini çözümleyen modeli eğitirken fonksiyonel manyetik rezonans görüntüleme (**fMRI**) yönteminden yararlandı.\n\n## Meta beyin taraması modelini nasıl eğitti?\n\nSistemin eğitimi için dört gönüllü katılımcı fMRI cihazında kişi başına 60 saatten fazla zaman geçirdi. Katılımcılara bu süreçte Friends dizisinin altı sezonu ile The Wolf of Wall Street, The Bourne Supremacy ve Hidden Figures filmleri izletildi. Cihaz, beyindeki kan akışı değişikliklerini takip ederek aktivite örüntülerini kaydetti.\n\nYapay zeka, beyin aktiviteleri ile izlenen sahneler arasındaki ilişkiyi öğrendikten sonra, sadece 30 saniyelik bir taramadan yola çıkarak o süreye karşılık gelen video, ses kaydı ve konuşma metni üretebilir hale geldi. Daha önceki bilimsel çalışmalarda yalnızca durağan görüntüler veya tekil kelimeler yeniden oluşturulabilirken, bu çalışmada uzun sahnelerin hem görsel hem işitsel detayları birlikte çözümlendi.\n\nSistemin öne çıkan özellikleri ve parametreleri şöyle:\n- **Eğitim verisi:** Katılımcı başına 60 saatten fazla fMRI taraması\n- **Girdi süresi:** 30 saniyelik beyin aktivitesi kaydı\n- **Çıktı türleri:** Eş zamanlı video, ses kaydı ve konuşma dökümü\n- **Katılımcı sayısı:** 4 gönüllü\n\n## Sistem ne kadar başarılı ve hangi engeller var?\n\nAraştırmacılar teknolojinin henüz düşünce okuma seviyesinde olmadığını vurguluyor. Model, izlenen sahnenin genel ortamını ve yapısını korusa da detaylarda belirgin hatalar yapıyor. Örneğin sahnelerdeki kişilerin yüzleri ve kimlikleri tam yansıtılamıyor, konuşmalar birebir eşleşmiyor ve bazen ortamda bulunmayan nesneler türetilebiliyor.\n\nTeknolojinin günlük hayata girmesinin önünde ciddi engeller bulunuyor. Her birey için ayrı bir model eğitilmesi gerekiyor; bir kişide eğitilen yapay zekanın başka bir kişideki performansı yarı yarıya düşüyor. Ayrıca fMRI cihazlarının büyük, pahalı ve yavaş yapısı nedeniyle teknolojinin şu an için gerçek zamanlı veya taşınabilir cihazlarda kullanımı mümkün görünmüyor.\n\n## Tıbbi kullanım potansiyeli\n\nTeknolojinin temel hedefi, gelecekte konuşma yetisini veya hareket kabiliyetini kaybetmiş ancak bilinci açık olan hastaların dış dünyayla iletişim kurmasını sağlamak olarak açıklanıyor. Araştırma aşamasındaki bir proje olan sistemin ticari bir çıkış tarihi veya son kullanıcı fiyatı bulunmuyor.\n\n**Neden önemli?** Beyin aktivitelerinden aynı anda hem görsel hem işitsel içerik üretebilen bu yöntem, ilerleyen yıllarda felçli veya konuşamayan bireyler için yeni nesil iletişim araçlarının geliştirilmesine zemin hazırlayabilir.",
+  "category": "super-zeka",
+  "tags": [
+    "Meta",
+    "Brain Perception Decoder",
+    "fMRI",
+    "nörobilim"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Meta beyin taramasından video ve ses üretti",
+  "kicker": "Yeni araştırma",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "sculpture",
+  "visual_scene": "a delicate sculpture of translucent glass ribbons twisting inside a dark matte sphere, illuminated from within by soft amber light, resting on a polished dark surface",
+  "focus_keyword": "Meta beyin taraması",
+  "seo_title": "Meta beyin taramasından video üreten yapay zeka",
+  "meta_description": "Meta beyin taraması verilerini video, ses ve konuşmaya dönüştüren Brain Perception Decoder modelini geliştirdi. Araştırmanın öne çıkan detayları.",
+  "seo_slug": "meta-beyin-taramasi-video-ses-yapay-zeka",
+  "image_alt": "Koyu renk yüzey üzerinde ışık saçan cam şeritlerden yapılmış soyut beyin aktivitesi sembolü",
+  "cover_text": "Brain Decoder",
+  "carousel_points": [
+    "Meta, fMRI taramalarından video, ses ve konuşma üreten Brain Perception Decoder sistemini geliştirdi.",
+    "Model, 60 saatin üzerinde film ve dizi izleyen gönüllülerin beyin aktiviteleriyle eğitildi.",
+    "Sistem henüz araştırma aşamasında olup gelecekte konuşamayan hastalar için iletişim olanağı sunabilir."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Meta beyin verisini videoya dönüştürdü",
+  "cover_highlight": "videoya dönüştürdü",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Meta'nın beyin dalgalarından görüntü ve ses üreten yapay zekası ilgi çekici.",
+  "entities": [
+    "Meta",
+    "Brain Perception Decoder"
+  ],
+  "topic": "Meta Brain Perception Decoder AI reconstructs audio and video from brain scans",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/beyin-taramalarindan-video-ve-ses-ureten-yapay-zeka-gelistirildi--214127",
+      "title": "Meta, beyin taramalarından video ve ses oluşturabilen yapay zeka geliştirdi",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-13T14:00:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214127/1200x675beyin-taramalarindan-video-ve-ses-ureten-yapay-zeka-gelistirildi.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3454
+  },
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "super-zeka-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "meta-beyin-taramasi-video-ses-yapay-zeka",
+  "published_at": "2026-12-13T14:06:15Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/meta-beyin-taramasi-video-ses-yapay-zeka",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Konu ilgi çekici ve önemli olsa da habere ait gerçek bir görselin olmaması nedeniyle sosyal medyada paylaşılmamasına karar verildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Meta'nın beyin taramalarından video ve ses üreten yapay zekası önemli bir bilimsel ve teknolojik yenilik."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Zihin okuma algısı yaratan yapay zeka haberleri ilgi görse de henüz araştırma safhasında."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 3,
+        "reason": "İçeriğe eşlik eden gerçek bir fotoğraf veya etkileyici bir görsel bulunmuyor."
+      }
+    ],
+    "at": "2026-12-13T14:06:24Z"
+  },
+  "photos_filled": "2026-12-13T14:06:46Z",
+  "photos_tried": "2026-12-13T14:06:58Z",
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261212231403&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214127/beyin-taramalarindan-video-ve-ses-ureten-yapay-zeka-gelistirildi214127_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/beyin-taramalarindan-video-ve-ses-ureten-yapay-zeka-gelistirildi--214127",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.0,
+      "src_w": 720,
+      "file": "1605578421-g0.webp",
+      "w": 720,
+      "h": 467
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-13T14:06:15Z"
+}
