@@ -1,0 +1,125 @@
+{
+  "id": "1c2d20729d",
+  "created_at": "2026-12-13T07:44:27Z",
+  "title": "GitHub siber saldırı bilançosunu güncelledi: 4.300 dahili depo çalındı",
+  "summary": "GitHub, gerçekleşen siber saldırıda çalınan dahili kod deposu sayısının 4.300 olduğunu doğruladı. Şirket, müşteri verilerinin güvende olduğunu açıkladı.",
+  "body": "Geliştirici platformu GitHub, uğradığı siber saldırı sonrasında yürütülen detaylı soruşturmanın sonuçlarını güncelledi. Şirketin CISO'su Alexis Wales tarafından yapılan açıklamaya göre, **GitHub siber saldırı** olayında kopyalanan dahili kod deposu sayısının 4.300'e ulaştığı doğrulandı. Şirket, 20 Mayıs tarihinde yaptığı ilk resmi duyuruda sızdırılan depo sayısını yaklaşık 3.800 olarak bildirmişti.\n\n## Saldırı çalışan bilgisayarından başlatıldı\n\nŞirketin paylaştığı teknik detaylara göre saldırganlar, bir GitHub çalışanının dizüstü bilgisayarında bulunan GitHub CLI OAuth belirtecini ele geçirerek platformun dahili sistemlerine sızdı. Bu erişim anahtarının, TanStack npm tedarik zinciri saldırısı sırasında dağıtılan kötü amaçlı bir Nx Console Visual Studio Code eklentisi aracılığıyla çalındığı ifade edildi.\n\nSaldırı sürecinde tespit edilen ihlaller ve alınan önlemler şöyle listelendi:\n- Toplam 11 dahili depoda yetkisiz GitHub Actions iş akışları çalıştırıldı.\n- Dahili API ve Slack çalışma alanındaki gizli bilgiler sorgulanarak dışarı aktarılmaya çalışıldı.\n- Potansiyel olarak açığa çıkan tüm kimlik bilgileri derhal iptal edildi.\n- **GitHub Enterprise Server** güncellemelerini imzalamak için kullanılan özel anahtar geçersiz kılındı.\n\n## GitHub siber saldırı müşteri verilerini etkiledi mi?\n\nGitHub, yürütülen soruşturmada müşteri verilerine uzanan herhangi bir erişim bulgusuna rastlanmadığını açıkladı. Müşterilerin organizasyonlarına, özel depolarına veya barındırılan verilere ulaşılamadığı belirtildi. Türkiye'deki yazılımcılar ve kurumlar da dahil olmak üzere bireysel müşteri hesaplarının olaydan etkilenmediği vurgulandı.\n\nSaldırıyı üstlenen TeamPCP adlı siber suç grubunun çalındığını iddia ettiği veriler için 50 bin dolar talep ettiği aktarıldı. FBI ve Avustralya güvenlik birimleri, bu grubun küresel çapta 1.000'den fazla kuruluşu hedef aldığını bildiriyor.\n\n**Neden önemli?** Dünyanın en büyük geliştirici platformunda yaşanan bu güvenlik ihlali, popüler kod eklentileri üzerinden yapılan tedarik zinciri saldırılarının teknoloji devleri için bile ciddi bir tehdit oluşturduğunu gösteriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "GitHub",
+    "VS Code",
+    "siber güvenlik",
+    "siber saldırı",
+    "TeamPCP"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "GitHub siber saldırıda 4.300 kod deposu sızdırıldı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "4.300",
+  "hero_stat_label": "çalınan kod deposu",
+  "visual_style": "still_life",
+  "visual_scene": "a dark metallic laptop placed on a sleek frosted dark glass surface, with hundreds of tiny glowing translucent data keys scattered around it like fallen puzzle pieces",
+  "focus_keyword": "GitHub siber saldırı",
+  "seo_title": "GitHub siber saldırı sonucu 4.300 kod deposu çalındı",
+  "meta_description": "GitHub siber saldırı soruşturmasında çalınan dahili kod deposu sayısı 4.300 olarak açıklandı. Şirket müşteri verilerinin güvende olduğunu duyurdu.",
+  "seo_slug": "github-siber-saldiri-4300-kod-deposu-calindi",
+  "image_alt": "Karanlık bir cam yüzey üzerinde duran dizüstü bilgisayar ve etrafa dağılmış ışıklı veri parçaları",
+  "cover_text": "GitHub",
+  "carousel_points": [
+    "GitHub siber saldırıda kopyalanan dahili kod deposu sayısının 4.300 olduğunu doğruladı.",
+    "Saldırının zararlı bir VS Code eklentisi ve çalınan çalışan anahtarıyla yapıldığı açıklandı.",
+    "Şirket müşteri verilerinin ve depolarının olaydan kesinlikle etkilenmediğini bildirdi."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "GitHub'da 4.300 dahili kod deposu çalındı",
+  "cover_highlight": "4.300 dahili kod",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "GitHub'a düzenlenen siber saldırı ve kod hırsızlığı önemli güvenlik gündemi.",
+  "entities": [
+    "GitHub"
+  ],
+  "topic": "GitHub confirms cyber attack and internal repository theft",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/github-tan-siber-saldiri-dogrulamasi-4-300-kod-deposu-calindi--214132",
+      "title": "GitHub'tan siber saldırı doğrulaması: 4.300 dahili kod deposu çalındı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-13T07:30:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214132/1200x675github-tan-siber-saldiri-dogrulamasi-4-300-kod-deposu-calindi.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3446
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261213031510&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214132/github-tan-siber-saldiri-dogrulamasi-4-300-kod-deposu-calindi214132_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/github-tan-siber-saldiri-dogrulamasi-4-300-kod-deposu-calindi--214132",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 49.0,
+      "src_w": 720,
+      "file": "1c2d20729d-g0.webp",
+      "w": 720,
+      "h": 405
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "isik",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "github-siber-saldiri-4300-kod-deposu-calindi",
+  "published_at": "2026-12-13T07:44:32Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/github-siber-saldiri-4300-kod-deposu-calindi",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Müşteri verilerini etkilemeyen ve geliştirici odaklı kalan bu güvenlik gelişmesi genel Instagram kitlesi için uygun değildir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "GitHub'ın dahili kod depolarının çalınması önemli ancak müşteri verileri etkilenmediği için geniş kitleye hitap etmiyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Yazılımcılar dışında genel Instagram takipçisinin ilgisini çekmeyecek, etkileşimi düşük kalacak bir konu."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Siber saldırı haberi soyut bir içerik sunduğu için görsel açıdan Instagram akışında öne çıkacak bir fotoğraf bulunmuyor."
+      }
+    ],
+    "at": "2026-12-13T07:44:42Z"
+  },
+  "photos_vetted": "2026-12-13T07:44:45Z",
+  "photos_vet_v": 2
+}
