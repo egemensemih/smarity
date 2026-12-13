@@ -893,20 +893,18 @@
       "cost_usd": 0.0,
       "drafts": 7,
       "published": 7,
-      "auto": 7
+      "auto": 7,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-13T07:20:19Z",
+  "last_build": "2026-12-13T07:27:02Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/google-search-live-gorsel-yanitlar-sunmaya-basladi/",
-    "https://smarity.com.tr/otomotiv/2026/12/mercedes-amg-c-53-tanitildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2572,29 +2570,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "f578c21ec7",
-      "queued_at": "2026-12-13T07:14:54Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Mercedes-AMG'nin yeni elektrikli performans modeli geniş kitlelerin ilgisini çekecek görsel ve teknik özelliklere sahip olduğu için post olarak paylaşıldı.",
-      "mid": 3445,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller markanın kimliğine tam uygun, temiz, okunabilir ve yayına hazır.",
-        "at": "2026-12-13T07:20:18Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-07": [
@@ -2900,7 +2876,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-12T19:02:25Z",
+  "ig_last_at": "2026-12-13T07:21:54Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3752,6 +3728,13 @@
     {
       "id": "52364527f5",
       "at": "2026-12-12T19:02:25Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "f578c21ec7",
+      "at": "2026-12-13T07:21:54Z",
       "permalink": "",
       "story": false,
       "format": "post"
