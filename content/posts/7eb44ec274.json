@@ -1,0 +1,126 @@
+{
+  "id": "7eb44ec274",
+  "created_at": "2026-12-13T20:41:36Z",
+  "title": "Magenta RealTime 3 duyuruldu: Google'dan müzisyenlerle canlı doğaçlama yapabilen yapay zekâ",
+  "summary": "Google, müzisyenlerle canlı doğaçlama yapabilen ve internete ihtiyaç duymadan bilgisayarlarda çalışabilen açık ağırlıklı yapay zekâ modeli Magenta RealTime 3'ü tanıttı.",
+  "body": "Magenta RealTime 3 duyuruldu; Google, canlı ses akışını anlık olarak analiz ederek müzisyenlerle gerçek zamanlı doğaçlama yapabilen yeni yapay zekâ modelini kullanıcıların beğenisine sundu. DonanımHaber'in aktardığına göre Magenta RealTime 3 (MRT3) adı verilen bu açık ağırlıklı model, yalnızca önceden belirlenmiş bir ritmi takip etmekle kalmıyor, aynı zamanda çalınan müziğin armoni ve ritmindeki değişimlere uyum sağlıyor.\n\n## Müzikle eş zamanlı çalışmak için 320 milisaniye ileriyi tahmin ediyor\n\nGerçek zamanlı müzik üretiminde en büyük engellerden biri olan ses işleme gecikmesini aşmak için model, gelen sesin 320 milisaniye ilerisine yönelik tahminler yapıyor. Sistem her adımda üreteceği ses karesini, kendisine ulaşan son ses karesinden sekiz adım önceki girdiye göre hesaplıyor. Geliştiriciler, modelin müzisyeni aşırı taklit etmesini önlemek amacıyla eğitim sırasında Distance-Aware Dropout (DAD) yöntemini kullandı. Böylece model, kendi önceki çıktılarından ziyade canlı ses girişine daha duyarlı hale getirildi. Ayrıca sistemin içinde, biri gelen sesin diğeri ise modelin kendi ürettiği müziğin ritmini takip eden birbirinden bağımsız iki iç ritim saati yer alıyor.\n\n## MacBook'larda yerel olarak çalışabiliyor\n\nBulut sunucularına olan ihtiyacı ortadan kaldıran MRT3, Apple Silicon işlemcili Mac'ler için geliştirilen açık kaynaklı C++/MLX akış motoru sayesinde doğrudan bilgisayarlarda çalışabiliyor. Modelin donanım üzerinde verimli çalışmasını sağlayan tekniklerden bazıları şunlardır:\n\n- Sabit boyutlu kayan pencere KV önbelleği ile bellek tüketiminin sınırsız artması engelleniyor.\n- 8 bit nicemleme sayesinde model ağırlıklarının hassasiyeti düşürülerek hesaplama gereksinimleri azaltılıyor.\n- Tek geçişli CFG damıtma yöntemiyle dört ayrı yönlendirme geçişi tek adıma indirilerek çıkarım hızı artırılıyor.\n\nGrammy ödüllü kemancı ve besteci Charles Yang ile yapılan testlerin ardından geliştirilen sistem, Google Zeitgeist etkinliğinde de canlı olarak sergilendi. Google, gelecekteki sürümlerde müzikal eserlerin uzun vadeli yapısını ve bölümlerini kontrol etmeye yönelik özellikler sunmayı planlıyor.\n\n**Neden önemli?** Yapay zekânın internet bağlantısına gerek duymadan yerel bilgisayarlarda, gecikmeyi önleyen öngörü teknikleriyle canlı müzik performanslarına gerçek zamanlı eşlik edebilmesi, müzik üretim süreçlerinde yapay zekânın rolünü pratik bir boyuta taşıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Google",
+    "Magenta RealTime 3",
+    "Apple Silicon",
+    "Mac",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Google'dan canlı doğaçlama yapabilen yapay zekâ: Magenta RealTime 3",
+  "kicker": "Yeni model",
+  "hero_stat": "320 ms",
+  "hero_stat_label": "öngörü penceresi",
+  "visual_style": "studio",
+  "visual_scene": "a sleek minimalist studio setting with a dark wooden musical instrument resting beside a glowing translucent glass sphere that casts soft warm light patterns across a smooth metallic surface",
+  "focus_keyword": "Magenta RealTime 3 duyuruldu",
+  "seo_title": "Magenta RealTime 3 duyuruldu: Google'dan müzik yapay zekâsı",
+  "meta_description": "Google, müzisyenlerle canlı doğaçlama yapabilen, gecikmeyi önleyen ve bilgisayarlarda çalışabilen Magenta RealTime 3 modelini duyurdu.",
+  "seo_slug": "magenta-realtime-3-duyuruldu",
+  "image_alt": "Müzik stüdyosunda parlayan cam küp ve müzik yapay zekâsını temsil eden tasarım",
+  "cover_text": "Magenta RealTime 3",
+  "carousel_points": [
+    "Google, canlı doğaçlama yapabilen Magenta RealTime 3 modelini tanıttı.",
+    "Model, gecikmeyi önlemek için ses akışının 320 milisaniye ilerisini tahmin ediyor.",
+    "İnternete ihtiyaç duymadan Apple Silicon işlemcili Mac'lerde yerel olarak çalışabiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Magenta RealTime 3 müzisyenlerle doğaçlama yapıyor",
+  "cover_highlight": "Magenta RealTime 3",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Google'ın müzisyenlerle gerçek zamanlı doğaçlama yapan yeni yapay zekası dikkat çekici.",
+  "entities": [
+    "Google",
+    "Magenta RealTime"
+  ],
+  "topic": "Google Magenta RealTime 3 music improvisation AI",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/yapay-zeka-artik-muzisyenlerle-birlikte-dogaclama-yapabiliyor--214151",
+      "title": "Bu yapay zekâ, müzisyenlere eşlik edip onlarla birlikte doğaçlama müzik yapabiliyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-13T20:30:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214151/1200x675yapay-zeka-artik-muzisyenlerle-birlikte-dogaclama-yapabiliyor.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3467
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261213232437&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214151/yapay-zeka-artik-muzisyenlerle-birlikte-dogaclama-yapabiliyor214151_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/yapay-zeka-artik-muzisyenlerle-birlikte-dogaclama-yapabiliyor--214151",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 53.0,
+      "src_w": 720,
+      "file": "7eb44ec274-g0.webp",
+      "w": 720,
+      "h": 405
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "super-zeka-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "magenta-realtime-3-duyuruldu",
+  "published_at": "2026-12-13T20:41:41Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/magenta-realtime-3-duyuruldu",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Googlein yeni müzik yapay zekâsı genel kitleden ziyade ilgili niş kitleye hitap ettiği ve görseli sınırlı olduğu için story formatında paylaşılmalıdır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Googlein müzik alanındaki yeni yapay zekâ modeli teknoloji meraklıları için güncel ve önemli bir gelişme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "Müzisyenlere hitap eden bu tarz niş yapay zekâ araçları genel kitleyi çok fazla sarmayabilir ancak hikaye formatında ilgi görebilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Elimizde gerçek bir görsel var ancak görselin kalitesi ve konusu ana akışta bir post için yeterince çarpıcı değil, sadece story için uygundur."
+      }
+    ],
+    "at": "2026-12-13T20:41:54Z"
+  },
+  "photos_vetted": "2026-12-13T20:41:58Z",
+  "photos_vet_v": 2
+}
