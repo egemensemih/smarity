@@ -895,12 +895,13 @@
       "auto": 9,
       "instagram": 3,
       "updates": 2,
-      "updated": 1
+      "updated": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-14T06:50:51Z",
+  "last_build": "2026-12-14T06:57:50Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -948,9 +949,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/yeni-hyundai-bayon-seri-uretimi-izmitte-basladi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2616,29 +2615,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "944282cc5f",
-      "queued_at": "2026-12-14T06:45:17Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Türkiye'de üretilen yeni Bayon'un seri üretim haberi otomobil meraklıları için değer taşıyor ancak geniş kitleler için post yerine story formatında paylaşılması daha uygundur.",
-      "mid": 3482,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, kategori çipi ve güvenli alan yerleşimi Smarity marka kimliğine ve Instagram standartlarına tamamen uygun.",
-        "at": "2026-12-14T06:50:51Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-08": [
@@ -2920,7 +2897,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-14T06:03:52Z",
+  "ig_last_at": "2026-12-14T06:52:29Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3810,6 +3787,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "944282cc5f",
+      "at": "2026-12-14T06:52:29Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3977,32 +3961,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-14T06:44:02Z",
-    "at": "2026-12-14T06:34:37Z",
+    "tried": "2026-12-14T06:56:29Z",
+    "at": "2026-12-14T06:56:31Z",
     "data": {
       "USD": {
-        "v": 51.2382,
+        "v": 51.2396,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.2996,
+        "v": 55.2936,
         "ch": 0.05
       },
       "GBP": {
-        "v": 66.208,
-        "ch": 0.05
+        "v": 66.2223,
+        "ch": 0.07
       },
       "GRA": {
-        "v": 6110.2,
-        "ch": -0.24
+        "v": 6116.61,
+        "ch": -0.14
       },
       "XU100": {
         "v": 10775.95,
         "ch": -0.59
       },
       "BTC": {
-        "v": 47530.45,
-        "ch": -2.167
+        "v": 47537.42,
+        "ch": -1.799
       }
     }
   }
