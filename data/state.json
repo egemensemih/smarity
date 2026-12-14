@@ -896,20 +896,18 @@
       "instagram": 4,
       "updates": 2,
       "updated": 1,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-14T13:36:56Z",
+  "last_build": "2026-12-14T13:43:46Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/hbo-max-spongeworthy-yapay-zeka-filmleri/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2575,29 +2573,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "0b820f9035",
-      "queued_at": "2026-12-14T13:31:30Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yerli girişim başarısı olması sebebiyle takipçilerimiz için değerli bir içerik ancak günlük post kotası dolduğu ve genel kitle için kısıtlı bir ilgi alanı olduğu için story formatında paylaşılacaktır.",
-      "mid": 3502,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-14T13:36:55Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-08": [
@@ -2903,7 +2879,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-14T09:32:24Z",
+  "ig_last_at": "2026-12-14T13:38:36Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3821,6 +3797,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "0b820f9035",
+      "at": "2026-12-14T13:38:36Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
