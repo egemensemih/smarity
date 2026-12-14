@@ -896,13 +896,13 @@
       "instagram": 4,
       "updates": 2,
       "updated": 1,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-14T14:29:09Z",
+  "last_build": "2026-12-14T14:36:42Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -949,9 +949,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/gaming-stars-pubg-mobile-dunya-ikincisi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2617,30 +2615,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "66693e8c91",
-      "queued_at": "2026-12-14T14:20:08Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Türkiye'nin espordaki uluslararası başarısı takipçilerimiz için önemli bir haber, kalan son story kotamızı bu içerikle değerlendiriyoruz.",
-      "mid": 3505,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, sorunsuz bir şekilde yayına alınabilir.",
-        "at": "2026-12-14T14:29:09Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-08": [
@@ -2952,7 +2927,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-14T13:38:36Z",
+  "ig_last_at": "2026-12-14T14:30:50Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3877,6 +3852,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "66693e8c91",
+      "at": "2026-12-14T14:30:50Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4045,32 +4027,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-14T14:24:24Z",
-    "at": "2026-12-14T14:11:37Z",
+    "tried": "2026-12-14T14:34:51Z",
+    "at": "2026-12-14T14:34:52Z",
     "data": {
       "USD": {
-        "v": 51.2384,
+        "v": 51.2376,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.1835,
-        "ch": -0.14
+        "v": 55.1718,
+        "ch": -0.16
       },
       "GBP": {
-        "v": 66.0748,
-        "ch": -0.15
+        "v": 66.04,
+        "ch": -0.21
       },
       "GRA": {
-        "v": 6102.05,
-        "ch": -0.37
+        "v": 6086.33,
+        "ch": -0.63
       },
       "XU100": {
-        "v": 10891.46,
-        "ch": 1.07
+        "v": 10889.67,
+        "ch": 1.06
       },
       "BTC": {
-        "v": 46944.98,
-        "ch": -1.957
+        "v": 46864.32,
+        "ch": -2.202
       }
     }
   }
