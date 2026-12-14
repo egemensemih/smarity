@@ -895,14 +895,14 @@
       "drafts": 7,
       "published": 7,
       "auto": 7,
-      "instagram": 2,
+      "instagram": 3,
       "updates": 1,
       "updated": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-14T06:01:32Z",
+  "last_build": "2026-12-14T06:09:38Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -949,9 +949,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/meta-coktu-whatsapp-instagram-facebook-erisilemiyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2617,29 +2615,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "8ef7445d92",
-      "queued_at": "2026-12-14T05:54:38Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Meta servislerindeki devasa kesinti tüm Türkiye'nin gündeminde olduğu için ana akışta mutlaka paylaşılmalıdır.",
-      "mid": 3478,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, okunabilirlik ve güvenilirlik seviyesi kusursuz.",
-        "at": "2026-12-14T06:01:31Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-08": [
@@ -2915,7 +2891,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-14T05:22:43Z",
+  "ig_last_at": "2026-12-14T06:03:52Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3798,6 +3774,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "8ef7445d92",
+      "at": "2026-12-14T06:03:52Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -3962,34 +3945,34 @@
     "83421200b1",
     "42c227a40d"
   ],
-  "last_weekly": "2026-12-07",
+  "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-14T05:52:41Z",
-    "at": "2026-12-14T05:52:42Z",
+    "tried": "2026-12-14T06:07:55Z",
+    "at": "2026-12-14T06:07:57Z",
     "data": {
       "USD": {
-        "v": 51.235,
+        "v": 51.2483,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.3034,
-        "ch": 0.07
+        "v": 55.3068,
+        "ch": 0.06
       },
       "GBP": {
-        "v": 66.2428,
-        "ch": 0.1
+        "v": 66.217,
+        "ch": 0.06
       },
       "GRA": {
-        "v": 6108.29,
-        "ch": -0.27
+        "v": 6116.04,
+        "ch": -0.15
       },
       "XU100": {
         "v": 10775.95,
         "ch": -0.59
       },
       "BTC": {
-        "v": 47370.09,
-        "ch": -2.258
+        "v": 47603.4,
+        "ch": -1.651
       }
     }
   }
