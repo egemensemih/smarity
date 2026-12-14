@@ -1,0 +1,126 @@
+{
+  "id": "2bb81f1c0c",
+  "created_at": "2026-12-14T05:21:26Z",
+  "title": "GitHub saldırısında çalınan depo sayısı arttı",
+  "summary": "ShiftDelete.Net'in aktardığına göre, GitHub'a yönelik siber saldırıda çalınan depo sayısı 4.300'e ulaştı.",
+  "body": "ShiftDelete.Net'in aktardığına göre, GitHub saldırısında çalınan depo sayısı arttı ve etkilenen dahili kod deposu sayısı 4.300 oldu. Güvenlik olayının kaynağının, bir çalışanın bilgisayarında otomatik olarak güncellenen zararlı bir VS Code eklentisi olduğu belirlendi.\n\n## Saldırının detayları ve güvenlik önlemleri\n\nYetkililerin yaptığı incelemelere göre saldırıya yol açan zararlı yazılım, çalışanların yazılım geliştirmede kullandığı bir editör eklentisi üzerinden sisteme sızdı. Yaşanan bu güvenlik açığının ardından platformdaki GHES yöneticilerinin hesap güvenliği için imza anahtarını acilen yenilemesi gerekiyor.\n\n## Müşteri verileri güvende mi\n\nÖnceki açıklamalarda şirket, yaşanan siber saldırıya rağmen müşteri verilerinin güvende olduğunu ve koruma altında bulunduğunu doğrulamıştı. Güncellenen son raporlar ise saldırının kapsamının ve sızdırılan dahili kod miktarının boyutunu gözler önüne seriyor.\n\n**Neden önemli?** Yazılım geliştirme süreçlerinde kullanılan araçların güvenliği ve eklenti kaynaklı sızıntılar, tüm platform güvenliğini doğrudan tehdit ediyor.",
+  "category": "teknoloji",
+  "tags": [
+    "GitHub",
+    "Siber güvenlik",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "GitHub saldırısında çalınan depo sayısı arttı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "4.300",
+  "hero_stat_label": "çalınan depo sayısı",
+  "visual_style": "studio",
+  "visual_scene": "a dark minimalist desk with a glowing abstract key glowing in soft red light, surrounded by scattered translucent glass tiles representing digital code repositories",
+  "focus_keyword": "GitHub saldırısı",
+  "seo_title": "GitHub saldırısında çalınan depo sayısı arttı",
+  "meta_description": "ShiftDelete.Net'in aktardığına göre GitHub saldırısında çalınan depo sayısı 4.300'e ulaştı. Zararlı eklenti detayları haberimizde.",
+  "seo_slug": "github-saldirisinda-calinan-depo-sayisi-artti",
+  "image_alt": "GitHub siber saldırısını ve çalınan depoları temsil eden dijital güvenlik görseli",
+  "cover_text": "GitHub",
+  "carousel_points": [
+    "GitHub saldırısında çalınan dahili depo sayısı 4.300'e ulaştı.",
+    "Saldırının kaynağı bir çalışanın bilgisayarındaki zararlı VS Code eklentisi oldu.",
+    "GHES yöneticilerinin güvenlik için imza anahtarını yenilemesi gerekiyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "GitHub saldırısında 4.300 depo çalındı",
+  "cover_highlight": "4.300 depo",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "GitHub saldırısında çalınan depo bilançosu güncellendi",
+  "entities": [
+    "GitHub"
+  ],
+  "topic": "GitHub updates security briefing confirming expanded repository theft in recent breach",
+  "sources": [
+    {
+      "name": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/github-saldirisi-son-rapor-4300-depo-ghes-imza-anahtari",
+      "title": "GitHub saldırısında çalınan depo sayısı arttı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-14T04:37:04Z",
+      "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/github-guvenlik-olayi-rapor-kapak-1412.jpg"
+    }
+  ],
+  "source_keys": [
+    "ShiftDelete.Net"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3475
+  },
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/14/github-guvenlik-olayi-rapor-kapak-1412.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/github-saldirisi-son-rapor-4300-depo-ghes-imza-anahtari",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 30.7,
+      "src_w": 1920,
+      "file": "2bb81f1c0c-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "2bb81f1c0c-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/github-saldirisi-son-rapor-4300-depo-ghes-imza-anahtari",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/14/github-guvenlik-olayi-rapor-kapak-1412.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "github-saldirisinda-calinan-depo-sayisi-artti",
+  "published_at": "2026-12-14T05:21:30Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/github-saldirisinda-calinan-depo-sayisi-artti",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Saldırı teknik bir siber güvenlik olayı olduğundan ve geniş kitleler için doğrudan bir eylem planı içermediğinden paylaşılmamıştır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "GitHub gibi küresel bir platformun güvenlik ihlali önemli bir haber ancak doğrudan son kullanıcıyı etkileyen pratik bir boyutu yok."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Geniş kitlelerin akışta durup okuyacağı veya etkileşime gireceği bir tüketici haberi değil, dar bir teknik kitleyi ilgilendiriyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Haber için elimizde gerçek ve çarpıcı bir görsel materyal bulunmuyor, ekran görüntüleri veya logolar Instagram akışı için yetersiz."
+      }
+    ],
+    "at": "2026-12-14T05:21:33Z"
+  },
+  "photos_vetted": "2026-12-14T05:21:49Z",
+  "photos_vet_v": 2
+}

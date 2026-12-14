@@ -1,41 +1,41 @@
 {
   "id": "733e94c2ed",
   "created_at": "2026-12-14T03:14:28Z",
-  "title": "Microsoft Azure kesintisi havayolu seferlerini vurdu",
-  "summary": "Microsoft Azure'da dokuz saati aşan depolama kesintisi nedeniyle Hindistan merkezli havayolu şirketi IndiGo bazı uçuşlarını iptal etti.",
-  "body": "Microsoft Azure altyapısında yaşanan geniş çaplı depolama kesintisi dokuz saati geride bırakırken, Hindistan'ın önde gelen havayolu şirketlerinden IndiGo yaşanan aksaklıklar yüzünden bazı seferlerini iptal etmek zorunda kaldı. ShiftDelete.Net'in aktardığına göre, bulut bilişim hizmetlerindeki bu erişim sorunu sanal makineleri ve veritabanı sistemlerini de doğrudan etkiledi.\n\n## Kesintinin detayları ve etkileri\n\nYaşanan teknik aksaklık nedeniyle Microsoft'un bulut platformu Azure üzerinde barındırılan pek çok kritik sistem ve veri depolama birimi erişilemez duruma geldi. Havacılık sektöründen gelen ilk yansımalara göre, IndiGo operasyonlarında aksamalar yaşandığını duyurarak bazı uçuşlarını iptal ettiğini açıkladı. Kesintinin havacılık dışındaki diğer sektörlere ve şirketlere olan faturası hakkında henüz resmi bir açıklama yapılmadı.\n\n**Neden önemli?** Küresel ölçekte hizmet veren bulut altyapılarındaki aksamalar, havayolu operasyonları gibi kritik günlük süreçlerin durmasına yol açarak dijital bağımlılığın risklerini gözler önüne seriyor.",
+  "title": "Microsoft Azure kesintisi bellek bozulmasından kaynaklandı",
+  "summary": "Microsoft Azure'da altı kıtayı etkileyen küresel kesintinin bir siber saldırıdan değil, ana bilgisayar aracındaki bellek bozulmasından kaynaklandığı açıklandı.",
+  "body": "Microsoft Azure altyapısında 13 Aralık 2026 Pazar günü başlayan geniş çaplı kesintinin altı kıtada 37 bölgeyi etkilediği ve sorunun bir siber saldırıdan kaynaklanmadığı duyuruldu. Digital Trends'in aktardığına göre, küresel çapta sanal makineleri ve veritabanı sistemlerini devre dışı bırakan aksaklık, Hindistan'ın en büyük havayolu şirketi IndiGo'nun 250'den fazla uçuşunu iptal etmesine yol açtı.\n\n## Kesintinin nedeni ve etkilenen sistemler\n\nMicrosoft mühendislerinin yaptığı incelemelere göre sorun, Azure Depolama birimlerini yöneten ana bilgisayar yazılımı Host Agent içerisindeki bellek bozulmalarından kaynaklandı. Yazılım veya yapılandırma değişiklikleri nedeniyle çöken bu aracın depolama birimlerini erişilemez kıldığı belirtildi. Microsoft Azure depolama altyapısına bağımlı olan Azure SQL Veritabanı, MySQL, App Services ve sanal makineler Kuzey Amerika, Güney Amerika, Avrupa, Asya, Afrika ve Avustralya genelinde etkilendi.\n\n## Güncel durum ve kurtarma çalışmaları\n\nMicrosoft'un paylaştığı son bilgilere göre kesinti sonrasında kademeli olarak başlatılan onarım çalışmalarında sanal makinelerin önemli bir kısmı yeniden çevrimiçi oldu. Sızdırılan veya paylaşılan resmi verilere göre sanal makinelerin yaklaşık yüzde 80'i kurtarılmış durumda. Ancak geri kalan depolama damgalarının manuel olarak onarılması gerektiği ve havayolu ile kurumsal operasyonlardaki birikmelerin temizlenmesinin saatler süreceği uyarısı yapıldı.\n\n**Neden önemli?** Küresel bulut altyapılarında yaşanan teknik hatalar, havayolu operasyonları gibi kritik günlük süreçlerin aksamasına ve milyonlarca kişinin seyahat planlarının sekteye uğramasına neden oluyor.",
   "category": "teknoloji",
   "tags": [
     "Microsoft",
     "Azure",
-    "IndiGo",
+    "bulut",
     "Hindistan",
-    "Bulut bilişim"
+    "havacılık"
   ],
   "confidence": "yuksek",
   "flags": [],
   "editor_note": "",
-  "short_title": "Azure kesintisi havayolu seferlerini vurdu",
-  "kicker": "Bulut kesintisi",
-  "hero_stat": "9 saat",
-  "hero_stat_label": "kesinti süresi",
+  "short_title": "Microsoft Azure kesintisinin nedeni açıklandı",
+  "kicker": "Bulut bilişim",
+  "hero_stat": "%80",
+  "hero_stat_label": "kurtarılan sanal makineler",
   "visual_style": "studio",
   "visual_scene": "a stack of smooth dark stone tablets resting on a reflective gray surface, one tablet glowing faintly with an amber line of light across its center",
   "focus_keyword": "Microsoft Azure kesintisi",
-  "seo_title": "Microsoft Azure kesintisi havayolu seferlerini vurdu",
-  "meta_description": "Microsoft Azure depolama kesintisi dokuz saati aştı; Hindistan'da IndiGo bazı uçuşlarını iptal etti. Detaylar haberimizde.",
+  "seo_title": "Microsoft Azure kesintisi bellek bozulmasından çıktı",
+  "meta_description": "Microsoft Azure kesintisi altı kıtayı etkiledi. Sorunun siber saldırıdan değil bellek bozulmasından kaynaklandığı açıklandı.",
   "seo_slug": "microsoft-azure-kesintisi-havayolu-seferlerini-vurdu",
-  "image_alt": "Koyu renkli taş tabletler üzerinde parlayan amber ışık çizgisi, bulut kesintisini temsil ediyor.",
-  "cover_text": "Azure kesintisi",
+  "image_alt": "Mavi ve amber ışıklı sunucu raflarını temsil eden stüdyo görseli",
+  "cover_text": "Microsoft Azure",
   "carousel_points": [
-    "Microsoft Azure depolama hizmetlerinde kesinti dokuz saati aştı.",
-    "Sanal makineler ve veritabanı sistemleri bu aksaklıktan etkilendi.",
-    "Hindistan merkezli IndiGo bazı uçuşlarını iptal etmek zorunda kaldı."
+    "Microsoft Azure altyapısında altı kıtayı etkileyen büyük bir kesinti yaşandı.",
+    "Sorunun siber saldırıdan değil ana bilgisayar yazılımındaki bellek bozulmasından kaynaklandığı belirlendi.",
+    "Havayolu uçuşlarını vuran kesintide sanal makinelerin büyük kısmı kademeli olarak geri getirildi."
   ],
-  "appeal": 6,
+  "appeal": 8,
   "update_note": "",
-  "cover_headline": "Azure kesintisi uçuşları iptal ettirdi",
-  "cover_highlight": "uçuşları iptal",
+  "cover_headline": "Azure kesintisinin sebebi bellek bozulması",
+  "cover_highlight": "bellek bozulması",
   "cover_line_v": 3,
   "importance": 8,
   "big_brand": true,
@@ -57,10 +57,21 @@
       "via_url": null,
       "published": "2026-12-14T03:11:18Z",
       "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/azure-depolama-kesintisi-veri-merkezi-kapak-1412.jpg"
+    },
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/microsoft-azure-down-impacting-over-250-flights-and-multiple-services-in-over-37-regions/",
+      "title": "Microsoft’s Azure cloud stumbled across six continents overnight, but it wasn’t a cyberattack",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-14T05:14:06Z",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/05/Microsoft-Logo-on-a-building-office.jpg?resize=440%2C292&ssl=1"
     }
   ],
   "source_keys": [
-    "ShiftDelete.Net"
+    "ShiftDelete.Net",
+    "Digital Trends"
   ],
   "rewrites": 0,
   "telegram": {
@@ -125,5 +136,26 @@
     "at": "2026-12-14T03:14:34Z"
   },
   "photos_vetted": "2026-12-14T03:14:37Z",
-  "photos_vet_v": 2
+  "photos_vet_v": 2,
+  "coverage": [
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/microsoft-azure-down-impacting-over-250-flights-and-multiple-services-in-over-37-regions/",
+      "title": "Microsoft’s Azure cloud stumbled across six continents overnight, but it wasn’t a cyberattack",
+      "kind": "media",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/05/Microsoft-Logo-on-a-building-office.jpg?resize=440%2C292&ssl=1",
+      "at": "2026-12-14T05:21:15Z"
+    }
+  ],
+  "updated_at": "2026-12-14T05:21:41Z",
+  "refreshed_at": "2026-12-14T05:21:41Z",
+  "updates": [
+    {
+      "at": "2026-12-14T05:21:41Z",
+      "note": "Microsoft Azure kesintisinin siber saldırıdan kaynaklanmadığı, bellek bozulmasından ileri geldiği ve kurtarma oranları eklendi.",
+      "sources": [
+        "Digital Trends"
+      ]
+    }
+  ]
 }
