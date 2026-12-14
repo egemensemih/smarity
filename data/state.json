@@ -896,12 +896,12 @@
       "instagram": 3,
       "updates": 2,
       "updated": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-14T07:05:46Z",
+  "last_build": "2026-12-14T07:17:59Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2572,29 +2572,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "4540fbff6d",
-      "queued_at": "2026-12-14T07:00:19Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Elon Musk'ın açıklaması otomotiv ve teknoloji tutkunları için ilgi çekici bir gelişme olsa da henüz uygulamaya geçmediği için story olarak paylaşılması uygun görüldü.",
-      "mid": 3484,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, logo ve güvenli alan yerleşimi marka standartlarına tamamen uygun ve sorunsuz.",
-        "at": "2026-12-14T07:05:46Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-08": [
@@ -2882,7 +2860,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-14T06:52:29Z",
+  "ig_last_at": "2026-12-14T07:12:15Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3776,6 +3754,13 @@
     {
       "id": "944282cc5f",
       "at": "2026-12-14T06:52:29Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "4540fbff6d",
+      "at": "2026-12-14T07:12:15Z",
       "permalink": "",
       "story": true,
       "format": "story"
