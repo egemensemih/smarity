@@ -1,0 +1,113 @@
+{
+  "id": "a1830257f8",
+  "created_at": "2026-12-14T17:44:41Z",
+  "title": "Elon Musk'tan yeni Grok modeli için 1.8 trilyon parametre iddiası",
+  "summary": "Elon Musk, SpaceXSI bünyesinde geliştirilen yeni nesil Grok modelinin 1.8 trilyon parametreye sahip olacağını ve döngüsel mimari kullanacağını açıkladı.",
+  "body": "Elon Musk, SpaceXSI tarafından geliştirilen Grok yapay zeka ailesinin yeni üyeleri hakkında dikkat çeken açıklamalarda bulundu. Wccftech'in aktardığı bilgilere göre Musk, henüz yayınlanmamış 1.7 trilyon parametreli bir modelin, 2.5 trilyon parametreli Grok 4.8 modelinden daha başarılı sonuçlar verdiğini belirtti. Şirket, bu yeni nesil performans artışını sağlamak için eğitim altyapısını tamamen C++ ile yeniden yapılandırmıştı. Musk, bir sonraki aşamada ise 1.8 trilyon parametreye sahip döngüsel (looped) bir Grok modelinin yolda olduğunu duyurdu.\n\n## Döngüsel mimari nedir?\n\nYapay zeka dünyasında giderek daha fazla tercih edilen döngüsel transformatörler, standart modellerden farklı bir çalışma prensibine sahip. Geleneksel modeller veriyi katmanlar boyunca tek bir geçişte işleyip nihai çıktıya ulaşırken, döngüsel modeller aynı katman bloğunu defalarca kullanıyor. Musk'ın ifadesiyle bu yöntem, modelin yanıt üretmeden önce tıpkı bir insanın düşüncelerini gözden geçirmesi gibi çıktılarını her döngüde daha rafine hale getirmesine olanak tanıyor. Bu sayede model, boyutuna oranla çok daha büyük sistemlerin performansını sergileyebiliyor.\n\n## Rekabetin yönü değişiyor\n\nYapay zeka sektöründe döngüsel mimariler OpenAI'ın GPT-6 Astra modeliyle ana akım haline gelmişti. Ardından Zhipu'nun GLM-5.4 modeli ve Anthropic'in üzerinde çalıştığı tahmin edilen Model 7 ile bu teknoloji yaygınlaştı. Eylül ayında Grok'un rakiplerinin gerisinde kaldığını kabul eden Musk, yeni duyurularıyla birlikte rekabeti daha ileri bir seviyeye taşıma niyetinde. Bu süreçte hedge fonu yöneticisi Bill Ackman da Musk'ın iş dünyasındaki başarısına dikkat çekerek, girişimlerinin göz ardı edilmemesi gerektiğini vurguladı.\n\n**Neden önemli?** SpaceXSI'nın daha az parametre ile daha yüksek performans elde etme çabası, yapay zeka eğitiminde kaynak kullanım verimliliğini artırmayı hedefliyor. Grok'un bu yeni mimariye geçişi, şirketin sektördeki lider modellerle arasındaki farkı kapatma stratejisinin merkezinde yer alıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Elon Musk",
+    "Grok",
+    "SpaceXSI",
+    "yapay zeka",
+    "yazılım"
+  ],
+  "confidence": "yuksek",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Musk'ın 1.8T model ile ilgili ifadeleri resmi bir duyuru olarak geçse de, henüz geliştirme aşamasında olduğu için iddia olarak işaretlenmiştir.",
+  "short_title": "Yeni Grok modeli için 1.8 trilyon parametre hedefi",
+  "kicker": "Yeni model",
+  "hero_stat": "1,8 trilyon",
+  "hero_stat_label": "Grok model parametresi",
+  "visual_style": "studio",
+  "visual_scene": "A series of glowing, translucent glass rings nested one inside the other, creating a dense core, surrounded by soft, ethereal blue light particles floating in a dark minimalist space.",
+  "focus_keyword": "Grok modeli",
+  "seo_title": "Elon Musk'tan yeni Grok modeli için 1.8 trilyon parametre…",
+  "meta_description": "Elon Musk, SpaceXSI bünyesinde geliştirilen yeni döngüsel Grok modeli için 1.8 trilyon parametre hedefini ve performans artışını açıkladı.",
+  "seo_slug": "elon-musk-yeni-grok-modeli-iddiasi",
+  "image_alt": "Soyut cam halkalardan oluşan, yeni nesil yapay zeka mimarisini temsil eden sanatsal bir görsel.",
+  "cover_text": "Grok 1.8T",
+  "carousel_points": [
+    "Elon Musk, 1.8 trilyon parametreli yeni bir Grok modeli üzerinde çalıştıklarını doğruladı.",
+    "Yeni model, döngüsel mimarisi sayesinde veriyi tekrar tekrar işleyerek daha yüksek performans sunuyor.",
+    "Musk'ın açıklamasına göre henüz piyasaya sürülmemiş 1.7T model, önceki 2.5T modelinden daha başarılı."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "Grok yeni mimariyle 1.8 trilyon parametreye çıkıyor",
+  "cover_highlight": "1.8 trilyon",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": true,
+  "replaces": "",
+  "triage_reason": "Elon Musk'ın yeni Grok modeli için yaptığı sızıntı/teaser.",
+  "entities": [
+    "Elon Musk",
+    "Grok",
+    "SpaceX"
+  ],
+  "topic": "Elon Musk teases new Grok model",
+  "sources": [
+    {
+      "name": "Wccftech",
+      "url": "https://wccftech.com/elon-musk-teases-1-8t-parameter-looped-grok-model-as-bill-ackman-says-he-wouldnt-bet-against-elon-on-any-aspect-of-his-business/",
+      "title": "Elon Musk Teases 1.8T-Parameter Looped Grok Model As Bill Ackman Says He “Wouldn’t Bet Against Elon On Any Aspect Of His Business”",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-14T17:33:45Z",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Elon-Musk-2-1-1456x819.jpg"
+    }
+  ],
+  "source_keys": [
+    "Wccftech"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3514
+  },
+  "photos": [
+    {
+      "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Elon-Musk-2-1-1456x819.jpg",
+      "credit": "Wccftech",
+      "page": "https://wccftech.com/elon-musk-teases-1-8t-parameter-looped-grok-model-as-bill-ackman-says-he-wouldnt-bet-against-elon-on-any-aspect-of-his-business/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 22.6,
+      "src_w": 1456,
+      "file": "a1830257f8-g0.webp",
+      "w": 1456,
+      "h": 819
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "a1830257f8-g0.webp",
+    "credit": "Wccftech",
+    "page": "https://wccftech.com/elon-musk-teases-1-8t-parameter-looped-grok-model-as-bill-ackman-says-he-wouldnt-bet-against-elon-on-any-aspect-of-his-business/",
+    "src": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Elon-Musk-2-1-1456x819.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "elon-musk-yeni-grok-modeli-iddiasi",
+  "published_at": "2026-12-14T17:44:52Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/elon-musk-yeni-grok-modeli-iddiasi",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-14T17:44:54Z"
+  },
+  "photos_vetted": "2026-12-14T17:44:58Z",
+  "photos_vet_v": 2
+}
