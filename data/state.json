@@ -896,19 +896,17 @@
       "instagram": 3,
       "updates": 2,
       "updated": 1,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-14T07:39:48Z",
+  "last_build": "2026-12-14T07:46:36Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/xbox-gta-6-oyuncularini-yanlislikla-banladi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2574,29 +2572,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "df47d5ba7c",
-      "queued_at": "2026-12-14T07:34:34Z",
-      "tries": 0,
-      "format": "story",
-      "note": "GTA 6 ve Xbox gibi popüler konuları birleştiren bu hata oyuncuların ilgisini çekecek düzeyde ancak günün kalan post bütçesini korumak ve dengeyi sağlamak adına story formatında paylaşılması kararlaştırıldı.",
-      "mid": 3486,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, renk şeması ve güvenli alanlar marka kimliğimize tamamen uygun ve sorunsuz.",
-        "at": "2026-12-14T07:39:47Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-08": [
@@ -2890,7 +2866,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-14T07:12:15Z",
+  "ig_last_at": "2026-12-14T07:41:20Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3794,6 +3770,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "df47d5ba7c",
+      "at": "2026-12-14T07:41:20Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -3961,32 +3944,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-14T07:32:57Z",
-    "at": "2026-12-14T07:32:58Z",
+    "tried": "2026-12-14T07:45:20Z",
+    "at": "2026-12-14T07:45:21Z",
     "data": {
       "USD": {
-        "v": 51.2339,
+        "v": 51.2383,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.2771,
-        "ch": 0.03
+        "v": 55.2726,
+        "ch": 0.02
       },
       "GBP": {
-        "v": 66.1894,
-        "ch": 0.01
+        "v": 66.1704,
+        "ch": -0.01
       },
       "GRA": {
-        "v": 6101.48,
+        "v": 6101.83,
         "ch": -0.38
       },
       "XU100": {
-        "v": 10957.17,
-        "ch": 1.68
+        "v": 10951.29,
+        "ch": 1.63
       },
       "BTC": {
-        "v": 47352.85,
-        "ch": -2.441
+        "v": 47355.95,
+        "ch": -2.625
       }
     }
   }
