@@ -1,41 +1,39 @@
 {
   "id": "a80ec2e2a7",
   "created_at": "2026-12-14T18:16:50Z",
-  "title": "iOS 27.3 yayınlandı: Siri AI Türkçe desteğine kavuştu",
-  "summary": "Apple'ın yeni iOS 27.3 güncellemesi, Siri AI için Türkçe desteği, yenilenen Sağlık uygulaması ve iPhone Duo için özel kolaylıklar getiriyor.",
-  "body": "Apple, iPhone kullanıcıları için kapsamlı bir güncelleme olan iOS 27.3'ü kullanıma sundu. 9to5Mac'in aktardığına göre, bu yeni sürümle birlikte Siri AI artık Türkçe dil desteğine sahip oldu. Güncelleme, sadece dil seçeneklerini genişletmekle kalmıyor, aynı zamanda yapay zeka destekli Siri'nin uygulama içi yeteneklerini artırarak mesajları düzenleme, e-postaları işaretleme ve dosya organize etme gibi işlemleri kolaylaştırıyor. Apple Intelligence özelliklerini kullanan bu yeni Siri deneyimi için sistemde artık bazı kullanım limitleri bulunuyor ve ileri düzey özelliklere erişim iCloud+ planlarına bağlı olarak genişletilebiliyor.\n\n## Sağlık uygulamasında büyük değişim\n\niOS 27.3 ile birlikte yenilenen Sağlık uygulaması, Apple Intelligence altyapısını kullanarak kullanıcılara daha detaylı veriler sunuyor. Yeni arayüzde yer alan Insights ve Longevity gibi sekmeler, kişiselleştirilmiş sağlık trendlerini ve Apple Watch ölçümlerine dayanan biyolojik yaş tahminlerini kullanıcılara sunuyor. Bu özellikten yararlanabilmek için Apple Intelligence uyumlu bir iPhone modeline ve bu özelliğin aktif edilmesine ihtiyaç duyuluyor.\n\n## iPhone Duo için yeni özellikler\n\nKatlanabilir yapısıyla dikkat çeken iPhone Duo modelleri, 27.3 güncellemesiyle birlikte yeni işlevler kazandı. Cihaz kapalıyken ön kamerayla yüz tanıma yoluyla kilit açma imkanı sağlayan 'Unlock with Front Camera' özelliği, tek elle kullanımı kolaylaştıran 'Reachability' ve cihazı katlayarak kilitlemeye yarayan yeni bir ayar bu güncellemeyle sisteme eklendi. Ayrıca Safari tarayıcısı, iPhone Duo kullanıcıları için iç ekranda dikey sekme görünümüne kavuştu.\n\n## Diğer cihazlar ve güncellemeler\n\nApple aynı gün içerisinde HomePod mini 2 için de Siri AI desteğini getiren HomePod 27.3 güncellemesini yayınladı. visionOS 27.3 sürümü ise Vision Pro cihazlarında ses tabanlı işlem yapmayı daha verimli hale getiriyor. Güncelleme, Safari'de yerleşik karanlık mod desteği bulunmayan web siteleri için 'Adaptive Dark Mode' özelliğini getirirken, Takvim ve Apple Music gibi uygulamalarda da arayüz iyileştirmeleri sunuyor.\n\n**Neden önemli?** iOS 27.3, Apple'ın yapay zeka destekli Siri hizmetini Türkçe gibi yeni dillere açması ve mevcut donanımlar için özel arayüz geliştirmeleri sunması açısından serinin en büyük güncellemelerinden biri olarak öne çıkıyor.",
+  "title": "iOS 27.3 güncellemesi ile Siri AI özelliklerine kullanım sınırı geldi",
+  "summary": "Apple, iOS 27.3 ile Siri AI ve bazı yapay zeka araçlarına günlük kullanım limitleri getirdi. Limitler iCloud+ abonelikleri ile artırılabiliyor.",
+  "body": "Apple, kısa süre önce yayınladığı iOS 27.3 güncellemesiyle birlikte Siri AI ve bazı yapay zeka özellikleri için yeni kullanım limitlerini uygulamaya koydu. Tom's Guide'ın aktardığına göre, bu kısıtlamalar özellikle bulut tabanlı sunucu işlemlerine dayanan yapay zeka yeteneklerini kapsıyor. Güncelleme, Siri AI için Türkçe desteği ve çeşitli arayüz iyileştirmeleri getirmesinin yanı sıra, kullanıcıların günlük yapay zeka tüketimlerine de bir düzenleme getirmiş oldu.\n\n## Hangi özellikler sınırlandırıldı?\n\nApple'ın belirlediği yeni kurallara göre, özellikle sunucu tabanlı işlemler gerektiren dört temel kategori günlük kullanım limitlerine tabi tutuluyor. Bunlar arasında Siri AI'ın bulut üzerinden çalışan özellikleri, Image Playground, Clean Up ve Spatial Reframing gibi görsel düzenleme araçları, Apple Foundation Model Cloud üzerinden çalışan Shortcuts otomasyonları ve bu modelleri kullanan üçüncü taraf uygulamalar yer alıyor. Cihaz üzerinde gerçekleşen temel Siri komutları gibi işlemler ise herhangi bir kesintiye uğramadan kullanılmaya devam edilebilecek.\n\n## iCloud+ ile limitler nasıl artıyor?\n\nGetirilen kullanım limitleri cihaz bazlı olarak uygulanıyor. Kullanıcılar, iCloud+ abonelikleri üzerinden daha yüksek erişim hakları elde edebiliyor. Ücretsiz kullanım hakkı dolan kullanıcılar, sahip oldukları iCloud+ planına göre ek kapasite kazanıyor:\n\n* 200GB planı: Günlük kullanım limitini iki katına çıkarıyor.\n* 2TB planı: Normal kullanım hakkını beş katına çıkarıyor.\n* 6TB planı: Erişimi altı katına kadar genişletiyor.\n* 12TB planı: Kullanıcılara normal hakkın 20 katı kadar erişim sağlıyor.\n\nAile paylaşımı hesaplarında ise limitler ortak bir havuzdan karşılanıyor ve ilk gelen ilk hizmet alır mantığıyla yönetiliyor. Apple henüz kesin limit değerlerini açıklamazken, kullanıcılar limite yaklaştıklarında sistem üzerinden uyarı alıyor.\n\n**Neden önemli?** Apple, bu adımla yapay zeka tabanlı hizmetlerin sunucu maliyetlerini optimize etmeyi ve iCloud+ abonelik ekosistemini yapay zeka avantajlarıyla daha da genişletmeyi hedefliyor.",
   "category": "super-zeka",
   "tags": [
     "Apple",
-    "iOS 27",
-    "Siri",
-    "iPhone",
-    "Türkiye"
+    "iOS 27.3",
+    "Siri AI",
+    "iCloud+",
+    "yapay zeka"
   ],
   "confidence": "yuksek",
   "flags": [],
-  "editor_note": "",
-  "short_title": "iOS 27.3 yayınlandı",
+  "editor_note": "Güncelleme ile gelen yeni kullanım limitleri detaylandırıldı ve içerik buna göre güncellendi.",
+  "short_title": "Siri AI özelliklerine kullanım sınırı geldi",
   "kicker": "Yeni güncelleme",
-  "hero_stat": "",
-  "hero_stat_label": "",
   "visual_style": "studio",
   "visual_scene": "A sleek, minimalist smartphone silhouette resting on a polished dark stone surface, with soft, ambient light reflecting off the edges and a faint, abstract digital wave pattern emanating from the device, symbolizing intelligence and connectivity.",
-  "focus_keyword": "iOS 27.3",
-  "seo_title": "iOS 27.3 yayınlandı: Siri AI Türkçe desteği geldi",
-  "meta_description": "Apple, iOS 27.3 güncellemesini yayınladı. Yeni sürümle Siri AI Türkçe desteğine kavuşurken, yenilenen Sağlık uygulaması ve iPhone Duo özellikleri dikkat çekiyor.",
+  "focus_keyword": "Siri AI",
+  "seo_title": "iOS 27.3 ile Siri AI özelliklerine günlük kullanım sınırı…",
+  "meta_description": "Apple, iOS 27.3 güncellemesiyle Siri AI ve bulut tabanlı yapay zeka özelliklerine günlük kullanım limiti getirdi. Detaylar ve iCloud+ etkileri haberimizde.",
   "seo_slug": "ios-27-3-yayinlandi-siri-ai-turkce-destegi",
-  "image_alt": "iOS 27.3 güncellemesini alan bir iPhone cihazı ve arka planda Apple Intelligence arayüzünü temsil eden modern grafikler.",
-  "cover_text": "iOS 27.3",
+  "image_alt": "iPhone ekranında beliren yapay zeka kullanım limitini simgeleyen grafiksel bir arayüz görseli.",
+  "cover_text": "Siri AI",
   "carousel_points": [
-    "Siri AI artık Türkçe dil desteğiyle birlikte kullanılabiliyor.",
-    "Yenilenen Sağlık uygulaması, biyolojik yaş tahminleri ve kişisel veriler sunuyor.",
-    "iPhone Duo modelleri için özel tek elle kullanım ve kamera kilidi özellikleri eklendi."
+    "iOS 27.3 güncellemesiyle Siri AI ve bulut tabanlı yapay zeka araçlarına günlük kullanım limitleri geldi.",
+    "Cihaz içi temel komutlar etkilenmezken, görsel düzenleme ve bulut tabanlı işlemler sınırlandırıldı.",
+    "Kullanıcılar iCloud+ abonelik planlarını yükselterek günlük yapay zeka kullanım limitlerini artırabiliyor."
   ],
   "appeal": 10,
   "update_note": "",
-  "cover_headline": "iOS 27.3 ile Siri AI Türkçeleşti",
-  "cover_highlight": "Türkçeleşti",
+  "cover_headline": "Siri AI artık günlük kullanım sınırına tabi",
+  "cover_highlight": "kullanım sınırına",
   "cover_line_v": 3,
   "importance": 7,
   "big_brand": true,
@@ -88,11 +86,22 @@
       "via_url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/#respond",
       "published": "2026-12-14T18:13:12Z",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ipados-27.jpg?quality=82&#038;strip=all&#038;w=1600"
+    },
+    {
+      "name": "Tom's Guide",
+      "url": "https://www.tomsguide.com/ai/apple-intelligence/siri-ai-just-got-usage-limits-with-ios-27-3-what-you-need-to-know",
+      "title": "Siri AI just got usage limits with iOS 27.3 — what you need to know",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-15T15:20:28Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/oXs6jjhLRBuB4LLguAHFHk-1920-80.jpg"
     }
   ],
   "source_keys": [
     "9to5Mac",
-    "MacRumors"
+    "MacRumors",
+    "Tom's Guide"
   ],
   "rewrites": 0,
   "telegram": {
@@ -327,6 +336,17 @@
       "kind": "media",
       "image": "https://cdn.webrazzi.com/uploads/2026/12/siri-ai-615.png",
       "at": "2026-12-15T13:06:55Z"
+    }
+  ],
+  "updated_at": "2026-12-15T15:37:41Z",
+  "refreshed_at": "2026-12-15T15:37:41Z",
+  "updates": [
+    {
+      "at": "2026-12-15T15:37:41Z",
+      "note": "iOS 27.3 ile birlikte Siri AI ve bulut tabanlı yapay zeka özelliklerine getirilen yeni günlük kullanım limitleri eklendi.",
+      "sources": [
+        "Tom's Guide"
+      ]
     }
   ]
 }
