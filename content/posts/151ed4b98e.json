@@ -1,0 +1,126 @@
+{
+  "id": "151ed4b98e",
+  "created_at": "2026-12-15T18:34:01Z",
+  "title": "Windows 11, Legacy BIOS desteğine veda ediyor",
+  "summary": "Microsoft, 2027 itibarıyla Windows 11 ve Windows Server sürümlerinden Legacy BIOS desteğini kaldırarak yalnızca UEFI sistemlere geçiş yapacağını duyurdu.",
+  "body": "Microsoft, uzun süredir bilgisayarların açılış süreçlerinde kullanılan ve 46 yıllık geçmişi bulunan Legacy BIOS desteğini sonlandırma kararı aldı. Şirketin resmî açıklamasına göre, Ocak 2027'de yayınlanacak Windows Insider Preview sürümlerinden itibaren Windows 11 ve Windows Server işletim sistemlerinde eski ürün yazılımı arayüzü tamamen devreden çıkarılacak. Bu değişiklikle birlikte gelecek Windows sürümleri yalnızca UEFI modunda çalışacak şekilde tasarlanacak.\n\n## UEFI zorunluluğu ne getiriyor?\n\nBu hamle, sistem güvenliğini artırmayı amaçlıyor. Microsoft, Legacy BIOS ve Uyumluluk Destek Modülü (CSM) kullanan sistemlerde Güvenli Önyükleme (Secure Boot) gibi modern güvenlik özelliklerinin eksikliğinin ciddi bir risk oluşturduğunu belirtiyor. Değişiklik devreye girdiğinde, bu eski modları kullanan sistemler yeni Windows güncellemelerini alamayacak ve işletim sisteminin yeni sürümlerini temiz kurulumla yükleyemeyecek. \n\n## Sanal makineler ve mevcut sistemler\n\nSöz konusu düzenleme fiziksel bilgisayarların yanı sıra Hyper-V 1. Nesil sanal makineleri de kapsıyor. Gelecekteki Windows sürümlerini çalıştırmak isteyen sanal makine kullanıcılarının UEFI tabanlı 2. Nesil yapılandırmalara geçmesi gerekecek. Öte yandan, hâlihazırda Windows 11 kullanan mevcut sistemler, destek döngüleri devam ettiği sürece güvenlik güncellemelerini almaya devam edecek. \n\nKullanıcılar, bilgisayarlarının mevcut durumunu \"msinfo32\" aracı üzerinden \"BIOS Modu\" kısmına bakarak öğrenebiliyor. Microsoft, UEFI'ye geçişi kolaylaştırmak amacıyla ilerleyen dönemde çeşitli araçlar ve kurulum yönergeleri sunmayı planlıyor.\n\n**Neden önemli?** Bu adım, Windows ekosistemini daha modern ve güvenli bir altyapıya taşımak için atılmış, yıllardır süregelen eski teknolojilerin tamamen terk edildiği kritik bir eşik olarak öne çıkıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Microsoft",
+    "Windows 11",
+    "UEFI",
+    "BIOS"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Windows 11 Legacy BIOS desteğini bitiriyor",
+  "kicker": "Yeni dönem",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A vintage metallic circuit board with aged brown components being carefully removed and replaced by a sleek, glowing translucent modern glass interface chip.",
+  "focus_keyword": "Windows 11",
+  "seo_title": "Windows 11, Legacy BIOS desteğine veda ediyor",
+  "meta_description": "Microsoft, 2027 itibarıyla Windows 11 ve Windows Server sürümlerinde Legacy BIOS desteğini kaldırarak sadece UEFI moduna geçeceğini açıkladı.",
+  "seo_slug": "windows-11-legacy-bios-destegi-sonlaniyor",
+  "image_alt": "Bilgisayar anakartı ve modern arayüz yazılımını temsil eden görsel",
+  "cover_text": "Windows 11",
+  "carousel_points": [
+    "Microsoft, 46 yıllık Legacy BIOS desteğini 2027'de sonlandırıyor.",
+    "Yeni Windows sürümleri sadece UEFI modunda kurulumu destekleyecek.",
+    "Güvenlik endişeleri nedeniyle eski önyükleme bileşenleri sistemden tamamen çıkarılıyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Windows 11 BIOS desteğini bitiriyor",
+  "cover_highlight": "BIOS",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Windows 11 için 46 yıllık BIOS dönemini bitiren önemli karar.",
+  "entities": [
+    "Microsoft",
+    "Windows 11"
+  ],
+  "topic": "Microsoft ending Legacy BIOS support in Windows 11 starting January 2027",
+  "sources": [
+    {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/microsoft-windows-11-46-yillik-bios-donemini-bitiriyor-h230701.html",
+      "title": "Microsoft, Windows 11'de 46 Yıllık BIOS Dönemini Bitiriyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-15T15:06:50Z",
+      "image": "https://imgrosetta.webtekno.com/file/703147/703147-640xauto.jpg"
+    }
+  ],
+  "source_keys": [
+    "Webtekno"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3568
+  },
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "windows-11-legacy-bios-destegi-sonlaniyor",
+  "published_at": "2026-12-15T18:34:08Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/windows-11-legacy-bios-destegi-sonlaniyor",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Konu çok teknik olduğu ve genel kullanıcıya somut bir etkisi bulunmadığı için yayınlanmamasına karar verilmiştir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Teknik bir değişiklik ancak genel kullanıcı kitlesi için 2027'ye kadar acil bir karşılığı bulunmuyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Günlük kullanıcıyı doğrudan ilgilendirmeyen, çok niş ve teknik bir konu, etkileşim potansiyeli düşük."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Görsel olarak sadece bir BIOS ekranı veya Windows logosu ile ifade edilebilecek, ilgi çekici bir fotoğrafı yok."
+      }
+    ],
+    "at": "2026-12-15T18:34:32Z"
+  },
+  "photos_vetted": "2026-12-15T18:34:38Z",
+  "photos_vet_v": 2,
+  "photos": [
+    {
+      "src": "https://imgrosetta.webtekno.com/file/702532/702532-640xauto.png",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/microsoft-windows-11-46-yillik-bios-donemini-bitiriyor-h230701.html",
+      "alt": "KGM SsangYong Aralık 2026 Sıfır Araç Fiyat Listesi, İndirimler, Güncel Kampanyalar ve Kredi Fırsatları",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 61.0,
+      "src_w": 640,
+      "file": "151ed4b98e-g0.webp",
+      "w": 640,
+      "h": 361
+    }
+  ],
+  "updated_at": "2026-12-15T18:34:44Z"
+}

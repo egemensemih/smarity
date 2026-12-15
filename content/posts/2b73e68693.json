@@ -159,5 +159,31 @@
   "photos_v": 2,
   "updated_at": "2026-12-15T18:18:28Z",
   "photos_vetted": "2026-12-15T18:25:31Z",
-  "photos_vet_v": 2
+  "photos_vet_v": 2,
+  "coverage": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "title": "A more helpful creative agent in Google Flow",
+      "kind": "official",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+      "at": "2026-12-15T18:32:48Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "kind": "media",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "at": "2026-12-15T18:32:48Z"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2026/12/15/lyria-4-music/",
+      "title": "Lyria 4 lets you start songs with hummed melody, vocal sample as Google Flow Music gets redesign",
+      "kind": "media",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Lyria-4-Flow-Music.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "at": "2026-12-15T18:32:48Z"
+    }
+  ]
 }
