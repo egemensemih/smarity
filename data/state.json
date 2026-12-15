@@ -896,19 +896,17 @@
       "auto": 26,
       "instagram": 4,
       "dropped": 1,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-15T14:29:10Z",
+  "last_build": "2026-12-15T14:36:27Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/paribu-terminal-tum-kullanicilara-acildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2575,30 +2573,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "0995ca1d7e",
-      "queued_at": "2026-12-15T14:23:03Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Konu ilgi çekici ancak özel bir kullanıcı kitlesine hitap ettiği ve günlük post kotası dolduğu için hikaye formatında paylaşılmasına karar verildi.",
-      "mid": 3554,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tasarım standartlarımıza tam uygun; profesyonel, okunaklı ve marka kimliğimizi yansıtan temiz bir yapıya sahip.",
-        "at": "2026-12-15T14:29:10Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-09": [
@@ -2904,7 +2879,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-15T09:46:49Z",
+  "ig_last_at": "2026-12-15T14:30:49Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3885,6 +3860,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "0995ca1d7e",
+      "at": "2026-12-15T14:30:49Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
