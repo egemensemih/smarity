@@ -894,21 +894,19 @@
       "drafts": 16,
       "published": 15,
       "auto": 15,
-      "instagram": 3,
+      "instagram": 4,
       "dropped": 1,
       "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-15T09:45:03Z",
+  "last_build": "2026-12-15T09:51:58Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/zorunlu-trafik-sigortasi-indirim-duzenlemesi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2574,29 +2572,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "db468a6275",
-      "queued_at": "2026-12-15T09:38:24Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Türkiye'deki milyonlarca araç sahibini doğrudan ilgilendiren resmi sigorta indirimi düzenlemesi geniş kitleye hitap ettiği için post formatında paylaşıldı.",
-      "mid": 3542,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller haber içeriğiyle tamamen uyumlu, okunaklı ve Instagram standartlarına tam uygun şekilde hazırlanmış.",
-        "at": "2026-12-15T09:45:02Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-09": [
@@ -2896,7 +2872,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-15T09:27:15Z",
+  "ig_last_at": "2026-12-15T09:46:49Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3870,6 +3846,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "db468a6275",
+      "at": "2026-12-15T09:46:49Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
