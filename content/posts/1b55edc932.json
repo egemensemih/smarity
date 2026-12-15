@@ -1,7 +1,7 @@
 {
   "id": "1b55edc932",
   "created_at": "2026-12-15T07:46:49Z",
-  "title": "yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı",
+  "title": "Yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı",
   "summary": "Microsoft'un açıklamasına göre, yapay zeka destekli siber saldırı Almanya merkezli DEUTZ'un güncelleme sistemi üzerinden 1.000'den fazla cihaza ulaştı.",
   "body": "DonanımHaber'in aktardığına göre, yapay zeka destekli siber saldırıların kapsamı genişliyor. Microsoft tarafından paylaşılan bilgilere göre, Almanya merkezli motor üreticisi **DEUTZ**'un yazılım güncelleme altyapısı hedef alındı ve zararlı yazılım yüzlerce kuruluşa ait 1.000'den fazla cihaza bulaştı.\n\n## Resmi güncelleme kanalı ele geçirildi\n\nSaldırının ilk izleri 2 Aralık 2026'da görülürken, zararlı dosyaların geniş çapta dağıtımı 3 Aralık'ta başladı. Saldırganlar, DEUTZ'un motor arıza tespit ve teşhis yazılımı SerDia'nın güncellemeleri indirdiği sunucuyu ele geçirdi. Resmi güncelleme kanalı üzerinden yayılan zararlı yazılım, sürekli değiştirilen yapısıyla dikkat çekti. Saldırganlar, bilgi toplamak için hazırladıkları betikleri iki saatten kısa sürede yedi kez güncelledi ve son üç sürümü yaklaşık dokuz dakika içinde dağıttı. Microsoft, kullanılan dosya isimleri ve kimlik numaraları üzerinden saldırının yapay zeka tarafından gerçekleştirildiğini değerlendiriyor.\n\n## Hedefte parolalar ve bulut anahtarları vardı\n\nZararlı yazılımın temel amacı, etkilenen bilgisayarlarda saklanan hassas verileri ele geçirmekti. İnternet tarayıcılarında kayıtlı parolalar, oturum çerezleri, SSH özel anahtarları, AWS ve Git hesap bilgileri, Docker yapılandırmaları ile VPN bağlantı ayarları hedef alınan veriler arasında yer aldı. Toplanan dosyaların HTTPS bağlantıları üzerinden saldırganların sunucusuna gönderilmek üzere hazırlandığı belirtildi ancak hangi bilgilerin gerçekten çalındığı doğrulanamadı.\n\n## Temizlik için tek başına kaldırma yetmiyor\n\nMicrosoft, etkilenen cihazlarda yalnızca SerDia yazılımını kaldırmanın yeterli olmadığını vurguladı. Zararlı dosyaların Windows'un başlangıç klasörlerine yerleştirilmesi nedeniyle cihazların temizlenmesi, zararlı dosyaların ayıklanması ve tüm erişim anahtarları ile parolaların yenilenmesi gerekiyor.\n\n**Neden önemli?** Bu olay, yapay zeka ajanlarının siber saldırılarda süreci otomatikleştiren sistemler olarak kullanılabildiğini gösteren önemli vakalar arasında yer alıyor.",
   "category": "super-zeka",
@@ -14,15 +14,15 @@
   "confidence": "yuksek",
   "flags": [],
   "editor_note": "",
-  "short_title": "yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı",
+  "short_title": "Yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı",
   "kicker": "Siber Güvenlik",
   "hero_stat": "1.000+",
   "hero_stat_label": "etkilenen cihaz",
   "visual_style": "studio",
   "visual_scene": "a dark metallic server rack with a subtle warm amber glow emanating from a single vented panel, suggesting automated digital intrusion without explicit screens or text",
   "focus_keyword": "yapay zeka siber saldırı",
-  "seo_title": "yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı",
-  "meta_description": "yapay zeka siber saldırı ile DEUTZ'un güncelleme sistemi ele geçirildi ve 1.000'den fazla cihaz etkilendi. Microsoft'un açıklamaları haberimizde.",
+  "seo_title": "Yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı",
+  "meta_description": "Yapay zeka siber saldırı ile DEUTZ'un güncelleme sistemi ele geçirildi ve 1.000'den fazla cihaz etkilendi. Microsoft'un açıklamaları haberimizde.",
   "seo_slug": "yapay-zeka-siber-saldiri-deutz-sistemlerine-sizdi",
   "image_alt": "Karanlık bir sunucu rafında dijital sızmayı temsil eden hafif kehribar rengi ışık süzmesi",
   "cover_text": "DEUTZ",
@@ -135,5 +135,6 @@
     "at": "2026-12-15T07:47:02Z"
   },
   "photos_vetted": "2026-12-15T07:47:07Z",
-  "photos_vet_v": 2
+  "photos_vet_v": 2,
+  "updated_at": "2026-12-15T07:46:58Z"
 }

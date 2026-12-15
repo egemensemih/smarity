@@ -1,7 +1,7 @@
 {
   "id": "6b7bdc29b4",
   "created_at": "2026-12-10T11:17:37Z",
-  "title": "youtube mekansal video yükleme desteğini kullanıma sundu",
+  "title": "YouTube mekansal video yükleme desteğini kullanıma sundu",
   "summary": "YouTube, iPhone ve Apple Vision Pro ile çekilen mekansal videolar için yükleme desteği sunmaya başladı. Videolar Vision Pro'da 3D olarak izlenebiliyor.",
   "body": "YouTube, iPhone ve Apple Vision Pro kullanıcıları tarafından çekilen mekansal video içerikleri için doğrudan yükleme desteği sunmaya başladı. MacRumors'ın haberine göre Google, yardım merkezinde yer alan \"3D videoları yükleyin\" sayfasını güncelleyerek MV-HEVC formatındaki içeriklerin platforma eklenebileceğini doğruladı.\n\n## Desteğin detayları ve MV-HEVC formatı\nYouTube yardım sayfasında güncellemeye dair \"Buna iPhone veya Apple Vision Pro ile kaydedilen mekansal videolar veya özel üçüncü taraf düzenleme araçlarından dışa aktarılan videolar dahildir\" ifadesine yer verildi. Google, Apple'ın kullandığı bu yapıyı dikdörtgen bir çerçeve içinde stereoskopik perspektif sunması nedeniyle \"dikdörtgen 3D video\" olarak adlandırıyor. Yeni format, platformun önceden desteklediği 360 derece videolardan farklı bir izleme deneyimi sunuyor.\n\nMekansal video desteğine ilişkin öne çıkan teknik detaylar şu şekilde sıralanıyor:\n\n- **Desteklenen Kodlayıcı:** Multi-View HEVC (MV-HEVC)\n- **Dosya Formatları:** .mov ve .mp4\n- **Maksimum Çözünürlük:** 8K yükleme sınırı\n- **3D İzleme Desteği:** Apple Vision Pro resmi YouTube uygulaması\n- **2D İzleme:** iPhone, iPad, Mac ve Apple TV\n\n## Hangi cihazlar destekliyor?\nYüklenen içeriklerin sunduğu stereoskopik 3D derinlik hissi, şu an için yalnızca Apple Vision Pro üzerindeki resmi YouTube uygulaması aracılığıyla görüntülenebiliyor. Söz konusu videolar iPhone, iPad, Mac veya Apple TV gibi diğer cihazlarda açıldığında ise standart 2D video formatında oynatılıyor.\n\nApple'ın öncülük ettiği MV-HEVC kodlayıcısı sadece Apple ekosistemiyle sınırlı değil. Samsung Galaxy XR ve Meta Quest 3 başlıkları da bu formatı destekleyen cihazlar arasında bulunuyor. Ayrıca Meta'nın gelecek dönemde tanıtılması beklenen akıllı gözlüklerinin de bu formatı desteklemesi öngörülüyor.\n\nTürkiye'deki kullanıcılar da YouTube hesapları üzerinden bu videoları yükleyebiliyor; ancak konuya ilişkin Türkiye pazarına özel ayrı bir açıklama yapılmış değil.\n\n**Neden önemli?** Dünyanın en büyük video paylaşım platformunun MV-HEVC formatını desteklemesi, karma gerçeklik cihazları için üç boyutlu içerik üretimini hızlandırabilir.",
   "category": "teknoloji",
@@ -22,7 +22,7 @@
   "visual_style": "studio",
   "visual_scene": "A floating clear glass frame displaying a glowing three-dimensional layered scene inside, with translucent geometric planes extending forward beyond its borders onto a dark velvet surface.",
   "focus_keyword": "youtube mekansal video",
-  "seo_title": "youtube mekansal video desteğini başlattı",
+  "seo_title": "YouTube mekansal video desteğini başlattı",
   "meta_description": "YouTube, iPhone ve Apple Vision Pro ile çekilen mekansal video yüklemelerini desteklemeye başladı. Yeni formatın detayları haberimizde.",
   "seo_slug": "youtube-mekansal-video-destegi-baslatildi",
   "image_alt": "Saydam cam bir çerçeve içinden dışarıya doğru taşan katmanlı üç boyutlu derinlikli sahneleri temsil eden görsel.",
@@ -145,5 +145,6 @@
       "image": "https://photos5.appleinsider.com/gallery/57671-117462-apple-vision-pro-spatial-video-xl.jpg",
       "at": "2026-12-10T13:36:11Z"
     }
-  ]
+  ],
+  "updated_at": "2026-12-10T11:17:44Z"
 }

@@ -888,8 +888,8 @@
       "dropped": 1
     },
     "2026-12-15": {
-      "tok_in": 870048,
-      "tok_out": 101907,
+      "tok_in": 870599,
+      "tok_out": 101941,
       "cost_usd": 0.0,
       "drafts": 18,
       "published": 17,
@@ -901,12 +901,17 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-15T10:34:16Z",
-  "build_sig": "35975a9a0662a5bf",
+  "last_build": "2026-12-15T10:57:47Z",
+  "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [],
+  "indexnow_queue": [
+    "https://smarity.com.tr/super-zeka/2026/12/chatgpt-skydive-bilgisayar-kontrolu-duyuruldu/",
+    "https://smarity.com.tr/super-zeka/2026/12/yapay-zeka-siber-saldiri-deutz-sistemlerine-sizdi/",
+    "https://smarity.com.tr/teknoloji/2026/12/youtube-mekansal-video-destegi-baslatildi/",
+    "https://smarity.com.tr/teknoloji/2026/11/karayollarinda-iha-pisti-donemi-basliyor/"
+  ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2570,7 +2575,8 @@
     "6f3dff829d:t:37d4f15a",
     "b95f8d73b6:t:02d60386",
     "16df9266e3:87708f28",
-    "16df9266e3:t:149f5d90"
+    "16df9266e3:t:149f5d90",
+    "abad6ec65b:1369017f"
   ],
   "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
@@ -4026,32 +4032,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-15T10:45:11Z",
-    "at": "2026-12-15T09:42:42Z",
+    "tried": "2026-12-15T10:56:37Z",
+    "at": "2026-12-15T10:56:39Z",
     "data": {
       "USD": {
-        "v": 51.2644,
+        "v": 51.2629,
         "ch": 0.05
       },
       "EUR": {
-        "v": 55.0521,
-        "ch": -0.07
+        "v": 55.1118,
+        "ch": 0.04
       },
       "GBP": {
-        "v": 65.7798,
-        "ch": -0.13
+        "v": 65.8623,
+        "ch": 0.0
       },
       "GRA": {
-        "v": 6093.49,
-        "ch": 1.01
+        "v": 6099.72,
+        "ch": 1.12
       },
       "XU100": {
-        "v": 10858.5,
-        "ch": -0.27
+        "v": 10867.58,
+        "ch": -0.19
       },
       "BTC": {
-        "v": 44694.53,
-        "ch": -4.514
+        "v": 45329.99,
+        "ch": -3.271
       }
     }
   }
