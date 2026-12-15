@@ -896,12 +896,12 @@
       "auto": 14,
       "instagram": 3,
       "dropped": 1,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-15T09:25:47Z",
+  "last_build": "2026-12-15T09:32:14Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [
@@ -991,9 +991,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/hepiyi-sigorta-uniqa-satisi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2659,29 +2657,7 @@
     "16df9266e3:87708f28",
     "16df9266e3:t:149f5d90"
   ],
-  "ig_queue": [
-    {
-      "id": "739e70fe77",
-      "queued_at": "2026-12-15T09:20:01Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Türkiye'den milyar dolarlık bir girişim satışının gerçekleşmesi önemli bir haber değeri taşısa da finans odaklı yapısı nedeniyle akış yerine hikaye formatı tercih edildi.",
-      "mid": 3540,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi son derece kaliteli, okunaklı ve Instagram hikâye standartlarına tamamen uygundur.",
-        "at": "2026-12-15T09:25:47Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-09": [
@@ -2975,7 +2951,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-15T06:56:24Z",
+  "ig_last_at": "2026-12-15T09:27:15Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3939,6 +3915,13 @@
     {
       "id": "c235d3feca",
       "at": "2026-12-15T06:56:24Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "739e70fe77",
+      "at": "2026-12-15T09:27:15Z",
       "permalink": "",
       "story": true,
       "format": "story"
