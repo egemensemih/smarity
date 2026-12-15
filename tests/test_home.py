@@ -33,6 +33,18 @@ def test_textfix():
     assert set(fx.post(p)) == {"title", "tags"} and p["tags"][0] == "akıllı gözlük"
     assert missing_turkish("Bu oyun yarin tum platformlarda cikiyor ve fiyati belli oldu")
     assert not missing_turkish("World of Warcraft Forever duyuruldu")
+    # başlık küçük harfle başlamasın; hep küçük yazılan markalara dokunulmaz
+    fx3 = Fixer(["Yapay zeka gelişiyor. YouTube yeni özellik açtı. Yapay zeka yine. microagi ve fizy büyüdü. YouTube."])
+    assert fx3.cap_first("yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı") == \
+        "Yapay zeka siber saldırı ile DEUTZ sistemlerine sızdı"
+    assert fx3.cap_first("youtube mekansal video desteğini başlattı") == "YouTube mekansal video desteğini başlattı"
+    assert fx3.cap_first("karayollarında İHA pisti dönemi") == "Karayollarında İHA pisti dönemi"
+    assert fx3.cap_first("iphone 18 tanıtıldı") == "iPhone 18 tanıtıldı"
+    for keep in ("microagi, Atlas'ı satın aldı", "fizy 2026 verileri", "e2vc yeni fon kurdu", "each::labs yatırım aldı",
+                 "iPhone 18 tanıtıldı", "macOS 27.3 yayınlandı"):
+        assert fx3.cap_first(keep) == keep
+    p2 = {"title": "yapay zeka DEUTZ'a sızdı", "body": "yapay zeka metni."}
+    assert fx3.post(p2) == ["title"] and p2["title"] == "Yapay zeka DEUTZ'a sızdı" and p2["body"] == "yapay zeka metni."
     assert [tag_display(t) for t in ("elektrikli otomobil", "iPhone 18", "ısı pompası")] == \
         ["Elektrikli otomobil", "iPhone 18", "Isı pompası"]
 
@@ -50,6 +62,16 @@ def test_hot_ranking():
     assert hot(_post(4, 1, 6, image={"source": "photo"})) > hot(_post(5, 1, 6))
     assert hot(_post(6, 20, 5, home="pin", home_at=iso(now_utc()))) > hot(fresh_high)
     assert hot(_post(7, 1, 10, home="hide")) < 0
+    # Manşet stratejisi: 17 yayının verdiği 15 saatlik büyük haber, 1 sitenin verdiği 1 saatlik haberin önünde
+    # (14 Aralık: ChatGPT Skydive sabah sigorta ve DEUTZ haberlerinin altında kalmıştı); 30 saati geçince geri çekilir
+    src = lambda n: {"name": f"Yayın {n}", "url": f"https://y{n}.com/a", "kind": "media"}  # noqa: E731
+    big = lambda h: _post(8, h, 8, importance=9, image={"source": "photo"}, sources=[src(i) for i in range(3)],  # noqa: E731
+                          coverage=[src(i) for i in range(3, 17)])
+    small = _post(9, 1, 8, importance=8, image={"source": "photo"})
+    assert hot(big(15)) > hot(small) * 1.1 and hot(big(22)) > hot(small)
+    assert hot(big(34)) < hot(small)
+    two = _post(10, 3, 7, sources=[src(1), src(2)])
+    assert hot(two) > hot(_post(11, 3, 8))                          # ikinci bir yayının da vermesi ilgi puanından değerli
 
 
 class _App:

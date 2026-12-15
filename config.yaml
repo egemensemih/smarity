@@ -33,8 +33,10 @@ analytics:
   cloudflare_token: "33078a5eed17475aac6c1ceb8c7091af"
 
 home:
-  # Ana sayfa seçkisi: her haber ana sayfaya çıkmaz. İlgi puanı (yapay zeka verir) ve tazeliğe göre en dikkat çekiciler
-  # manşete ve "Öne çıkanlar"a girer; diğerleri kategori ve "Tüm haberler" sayfalarında durur.
+  # Ana sayfa seçkisi: her haber ana sayfaya çıkmaz. Manşet "en son gelen" değil, günün en önemli haberleridir: ilgi puanı
+  # (yapay zeka verir) + haberi kaç ayrı yayının verdiği (en güçlü ölçüt) + tazelik. Tek kaynaklı haber hızlı, çok
+  # yayının verdiği büyük haber yavaş eskir (~bir gün öne çıkar); 30 saatten eski haber geri çekilir (site.py → hot).
+  # Diğer haberler "Öne çıkanlar", kategori ve "Tüm haberler" sayfalarında durur.
   # Telegram'daki "⭐ Manşete al" ve "🙈 Ana sayfada gösterme" düğmeleriyle tek tek yönetebilirsin.
   featured_count: 10       # manşetteki (kaydırmalı) haber sayısı
   max_per_category: 3      # manşette bir kategoriden en fazla bu kadar haber ("Öne çıkanlar"da en fazla 2); 0 = sınırsız
@@ -75,6 +77,8 @@ editorial:
   min_outlets: 0                 # 2: tek kaynaklı haber ikinci bir yayın da verene kadar bekler (Kasım 2026'da kapatıldı:
                                  # Türkiye'ye özel haberlerin çoğunu yayından alıkoyuyordu)
   max_per_company_per_day: 0     # Aynı şirketten 24 saatte en fazla kaç haber (0 = sınır yok)
+  same_event_check: true         # Yeni haber yayınlanmadan önce aynı şirketin son 48 saatteki haberleriyle "aynı olay mı?"
+                                 # kontrolü (Aralık 2026: ChatGPT Skydive haberi Bloomberg kaynağıyla ikinci kez yayınlanmıştı)
   max_drafts_per_run: 4          # Bir taramada aynı anda yazılan taslak (fazlası kaybolmaz, bir sonraki taramada gelir)
   max_drafts_per_day: 40         # Günlük üst sınır (Webtekno / ShiftDelete / LOG benzeri akış: günde 25-40 haber)
   big_news_extra: 3              # Sınır dolsa da yayımlanan büyük haber sayısı (önem 9+, ya da herkesin bildiği bir markada 8+;
@@ -188,6 +192,8 @@ maintenance:
     - ["c70726c28f", "b99febacda"]   # GTA 6 lansman fragmanı (19 Eki ↔ 15 Eki)
     - ["346e3cd8ab", "b99febacda"]   # GTA 6 lansman fragmanı (23 Eki ↔ 15 Eki)
     - ["ec45de1bfb", "ca6bf131f2"]   # OpenAI'ın Apple'a karşı davası (27 Kas ↔ 30 Kas, aynı dava; yeni haber kalır)
+    - ["ad2ba05df6", "3b7aa3ae42"]   # ChatGPT Skydive: Bloomberg'in aynı haberi ikinci kez yayınlandı (14 Ara 21:37 ↔ 19:16)
+    - ["38f361bb09", "3b7aa3ae42"]   # OpenAI canlı yayın ön izlemesi → asıl duyuru ChatGPT Skydive (14 Ara)
   relaunch:                          # ön izleme olarak açılıp asıl gelişmeyle güncellenen haber: yeni haber olarak yeniden yayınla
     - "248dd99ad3"                   # Tesla Roadster tanıtıldı (14 Eki "tanıtım tarihi" haberi olarak açılmıştı)
   retitle:
@@ -219,6 +225,7 @@ maintenance:
     "016ec6bb17": {title: "Lenovo, dahili bataryalı taşınabilir akıllı monitörünü tanıttı", seo_title: "Lenovo Lecoo AI taşınabilir akıllı monitör tanıtıldı"}
     "3e93c1756e": {title: "Kutudan virüslü çıkan Android telefonların sayısı hızla artıyor", summary: "Kullanıcıya ulaşmadan önce Android telefonlara yüklenen zararlı yazılımlar yaygınlaşıyor. Cihazın yazılımına yerleşen bu tehditler klasik yöntemlerle kolayca temizlenemiyor."}
     "4d4b788c5c": {title: "Neuralink, ALS hastaları için LINK klinik çalışmasına hasta kabul etmeye başladı"}
+    "abad6ec65b": {title: "Android Auto beta programı herkese açıldı: Yeni tasarım ve özellikler yayında", short_title: "Android Auto beta herkese açıldı"}
     "16df9266e3": {title: "Apple TV Aralık takvimi belli oldu: Türkiye'de iCloud+ ücretine dahil", short_title: "Apple TV'nin Aralık takvimi belli oldu", seo_title: "Apple TV Aralık takvimi: Bad Monkey geri dönüyor", summary: "Apple TV'nin Aralık yayın takvimi duyuruldu. Bad Monkey ekranlara geri dönüyor. Türkiye'de Apple TV ayrı satılmıyor; aylık 49,99 TL'den başlayan iCloud+ paketlerine dahil.", carousel_points: ["Apple TV'nin Aralık takviminde Bad Monkey dizisinin geri döneceği açıklandı.", "Fraggle Rock özel bir yılbaşı yapımı sunarken dört dizi final yapıyor.", "Türkiye'de Apple TV, aylık 49,99 TL'den başlayan iCloud+ paketlerine dahil."]}
     "73c7bf9f15": {title: "Mercedes-AMG GT SUV tanıtıldı: 1.153 beygir gücünde elektrikli SUV", seo_title: "Mercedes-AMG GT SUV tanıtıldı: 1.153 beygirlik elektrikli"}
     "787a9bdf1d": {title: "iPhone Duo tamir ücretleri açıklandı"}

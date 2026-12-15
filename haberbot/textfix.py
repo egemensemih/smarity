@@ -80,6 +80,13 @@ class Fixer:
         for k, v in SHORT_OK.items():
             if v:
                 self.map.setdefault(k, v)
+        # cümle başında büyük harfle yazılan biçimler (başlık küçük harfle başlamasın: "yapay zeka…" → "Yapay zeka…",
+        # "youtube…" → "YouTube…"); hep küçük yazılan marka (microagi, fizy, e2vc) hiç büyük görülmediği için dokunulmaz
+        self.caps: dict[str, Counter] = {}
+        for text in list(texts or []):
+            for w in WORD.findall(text or ""):
+                if w[0].isupper() and not w.isupper():
+                    self.caps.setdefault(tr_lower(w), Counter())[w] += 1
         self.brands = {b.lower(): b for b in LOWER_BRANDS}
         for text in texts or []:
             for w in re.findall(r"\b[a-z]{1,2}[A-Z][A-Za-z0-9]*\b", text or ""):
@@ -128,6 +135,27 @@ class Fixer:
     def text(self, s: str) -> str:
         return slips(self.brands_case(self.diacritics(s))) if s else s
 
+    def cap_first(self, s: str) -> str:
+        """Başlık / özet küçük harfle başlamasın. Türkçe sözcük büyütülür; diğerleri metinlerde cümle başında en sık
+        görülen biçimiyle yazılır (youtube → YouTube). iPhone, macOS gibi içinde büyük harf olanlar ve hiç büyük harfle
+        görülmemiş adlar (microagi, fizy) olduğu gibi kalır."""
+        m = re.match(r"\s*([A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû][\w:]*)", s or "")
+        if not m:
+            return s
+        w = m.group(1)
+        if not w[0].islower() or not w.isalpha() or any(c.isupper() for c in w[1:]):
+            return s
+        if w.lower() in self.brands:          # iphone → iPhone
+            rep = self.brands[w.lower()]
+        elif any(ch in TR_LETTERS for ch in w):
+            rep = tr_upper_first(w)
+        else:
+            forms = self.caps.get(tr_lower(w))
+            if not forms or sum(forms.values()) < 2:
+                return s
+            rep = forms.most_common(1)[0][0]
+        return s[:m.start(1)] + rep + s[m.end(1):]
+
     def post(self, p: dict) -> list[str]:
         """Bir haberin metin alanlarını düzelt; değişen alan adlarını döndür."""
         changed = []
@@ -137,6 +165,8 @@ class Fixer:
             v = p.get(k)
             if isinstance(v, str) and v:
                 nv = self.text(v)
+                if k in ("title", "short_title", "seo_title", "summary", "meta_description"):
+                    nv = self.cap_first(nv)
                 if nv != v:
                     p[k] = nv
                     changed.append(k)

@@ -22,6 +22,7 @@ from .extract import full_text
 from .instagram import Instagram, InstagramError, TokenStore, Zernio, fingerprint, head_ok, is_fb_token, is_meta_token
 from .llm import LLMError, MockLLM, estimate_cost, make_llm
 from .prompts import (APPEAL_SCHEMA, COVERLINE_SCHEMA, EDIT_SCHEMA, FLAG_LABELS, FLAGS, PHOTO_SCHEMA, SEO_SCHEMA, TRIAGE_SCHEMA,
+                      SAME_EVENT_SCHEMA, same_event_system, same_event_user,
                       SOCIAL_SCHEMA, social_system, social_user, VISUAL_SCHEMA, visual_system, visual_user,
                       photo_system, photo_user,
                       WRITE_SCHEMA, appeal_system, appeal_user, coverline_system, coverline_user, edit_system, edit_user,
@@ -508,7 +509,65 @@ class App:
             if x.get("action") not in ("publish", "update", "skip", "hold"):
                 x["action"] = "hold"
             decisions[i] = x
-        return self._guard(queue, decisions, slots, min_score, covered + older)
+        decisions = self._guard(queue, decisions, slots, min_score, covered + older)
+        return self._same_event(queue, decisions, covered)
+
+    def _same_event(self, queue: list[dict], decisions: dict[int, dict], covered: list[dict]) -> dict[int, dict]:
+        """Kopya haber emniyeti: yönetmenin "yeni haber" dediği aday, aynı şirketin son 48 saatte yayınlanan bir haberiyle
+        aynı olaysa yeni haber açılmaz (ör. 14 Aralık: "ChatGPT Skydive duyuruldu" yayındayken Bloomberg'in aynı haberi
+        "ChatGPT ile bilgisayar sesle yönetilecek" diye ikinci kez yayınlandı ve manşette asıl haberin yerini aldı).
+        Aynı olaysa aday geçilir, veren site haberin kapsamına eklenir (haber büyür); onay bekleyen taslaksa kaynak olarak
+        eklenir. Aday, yayındaki bir ön izlemenin (canlı yayın / davet / tarih / sızıntı) asıl olayıysa ön izlemenin yerini alır.
+        Yapay zeka yanıt vermezse kararlar olduğu gibi kalır."""
+        if not self.cfg.get("editorial", "same_event_check", True):
+            return decisions
+        recent = [c for c in covered if c["status"] in ("published", "pending") and c["hours"] <= 48]
+        cands, rel = [], {}
+        for i, x in decisions.items():
+            if x.get("action") != "publish":
+                continue
+            s = queue[i]["story"]
+            keys = entity_keys(s)
+            near = [c for c in recent if c["keys"] & keys][:8]
+            if not near:
+                continue
+            cid = f"c{i + 1}"
+            rel[cid] = (i, {c["id"]: c for c in near})
+            cands.append({"cid": cid, "topic": s.get("topic", ""),
+                          "headlines": [f"{it.get('credit')}: {it.get('title')}" for it in queue[i]["items"]],
+                          "recent": [{"id": c["id"], "age": c["age"], "title": c["title"], "topic": c.get("topic", "")}
+                                     for c in near]})
+        if not cands:
+            return decisions
+        try:
+            out = self.llm.json(self.cfg.get("ai", "editor_model", None) or self.cfg.get("ai", "writer_model", "gemini-flash-latest"),
+                                same_event_system(), same_event_user(cands), SAME_EVENT_SCHEMA, max_tokens=2000)
+        except LLMError as e:
+            log.warning("Aynı olay kontrolü yapılamadı, yönetmenin kararı geçerli: %s", str(e)[:160])
+            return decisions
+        for r in out.get("checks") or []:
+            if not isinstance(r, dict) or str(r.get("cid")) not in rel:
+                continue
+            i, near = rel[str(r["cid"])]
+            x, q = decisions[i], queue[i]
+            same = str(r.get("same_as") or "").strip().removeprefix("s:")
+            full = str(r.get("fulfils") or "").strip().removeprefix("s:")
+            why = clip(str(r.get("reason") or ""), 90)
+            if full and full in near and full != same and near[full]["status"] == "published" \
+                    and not x.get("preview") and not x.get("replaces") and self._is_preview(full):
+                x["replaces"] = full
+                x["reason"] = clip(f"asıl olay, ön izleme haberinin yerini alır: {why or x.get('reason', '')}", 120)
+                continue
+            if not same or same not in near:
+                continue
+            if near[same]["status"] == "pending":
+                x["action"], x["target"] = "merge", same
+            else:
+                x["action"], x["target"] = "skip", same
+                self._note_coverage(same, q["items"])   # aynı haberi veren site: haberin büyüklüğüne sayılır
+            x["reason"] = clip(f"aynı olay zaten yayında: {why}", 120)
+            log.info("Kopya haber engellendi: %s → %s", clip(q["story"].get("topic", ""), 70), same)
+        return decisions
 
     @property
     def _confirmed_only(self) -> bool:

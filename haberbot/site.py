@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html as htmlmod
 import json
+import math
 import re
 import shutil
 from collections import Counter
@@ -160,9 +161,20 @@ def news_age(p: dict) -> float:
     return max(0.0, min(hours_since(p.get("published_at")), hours_since(p.get("refreshed_at") or p.get("published_at"))))
 
 
+def outlet_count(p: dict) -> int:
+    """Haberin büyüklüğü: kaç ayrı yayın kuruluşu aynı haberi verdi (kaynaklar + aynı haberi sonradan veren siteler)."""
+    return len({s.get("name") for s in (p.get("sources") or []) + (p.get("coverage") or []) if s.get("name")})
+
+
 def hot(p: dict, now=None) -> float:
-    """Ana sayfa sıralaması: ilgi puanı (1–10) × tazelik. Fotoğraflı kapak az öne çıkar; manşete sabitlenen haber
-    36 saat boyunca en üstte durur; "ana sayfada gösterme" denen haber hiç çıkmaz (kategoride kalır)."""
+    """Ana sayfa sıralaması (manşet stratejisi, Aralık 2026). Manşet "en son gelen" değil, günün en önemli haberleridir:
+
+    - ilgi puanı (1–10) + fotoğraf + haberin büyüklüğü: aynı haberi veren ayrı yayın sayısı en güçlü nesnel ölçüttür
+      (17 sitenin verdiği haber 1 sitenin verdiğinin çok önünde; 2·log2(yayın), en fazla +6)
+    - tazelik: tek kaynaklı haber hızlı, büyük haber (8+ yayın) yavaş eskir; günün büyük haberi ~bir gün öne çıkar,
+      gece yayınlanan büyük haber sabah okur geldiğinde hâlâ manşettedir
+    - 30 saatten eski haber puanının yarısını kaybeder: dünün haberi bugünün haberine yer açar
+    Manşete sabitlenen haber 36 saat boyunca en üstte durur; "ana sayfada gösterme" denen haber hiç çıkmaz."""
     home = p.get("home")
     if home == "hide":
         return -1.0
@@ -170,12 +182,14 @@ def hot(p: dict, now=None) -> float:
     base = float(p.get("appeal") or max(5, int(p.get("importance") or 6) - 1))
     if (p.get("image") or {}).get("source") == "photo":
         base += 1.0
-    # haberin büyüklüğü: kaç ayrı yayın kuruluşu aynı haberi verdi (kaynaklar + aynı haberi sonradan veren siteler)
-    outlets = len({s.get("name") for s in (p.get("sources") or []) + (p.get("coverage") or []) if s.get("name")})
-    base += min(2.0, 0.5 * max(0, outlets - 2))
+    outlets = max(1, outlet_count(p))
+    base += min(6.0, 2.0 * math.log2(outlets))
     if int(p.get("importance") or 0) >= 9:
         base += 0.5
-    score = base / (age + 4) ** 0.7
+    decay = 0.7 - 0.2 * min(1.0, (outlets - 1) / 7)
+    score = base / (age + 4) ** decay
+    if age > 30:
+        score *= 0.5
     if home == "pin" and hours_since(p.get("home_at") or p.get("published_at")) < 36:
         score += 100          # editör manşete sabitledi: 36 saat en üstte
     return score

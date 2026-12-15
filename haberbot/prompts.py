@@ -206,6 +206,58 @@ EDIT_SCHEMA = {
 }
 
 
+# ── 2b) Aynı olay kontrolü: yönetmenin "yeni haber" dediği aday, aynı şirketin son haberlerinden birinin tekrarı mı? ──
+SAME_EVENT_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "checks": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "cid": {"type": "string"},
+                    "same_as": {"type": "string"},
+                    "fulfils": {"type": "string"},
+                    "reason": {"type": "string"},
+                },
+                "required": ["cid", "same_as", "fulfils", "reason"],
+                "additionalProperties": False,
+            },
+        }
+    },
+    "required": ["checks"],
+    "additionalProperties": False,
+}
+
+
+def same_event_system() -> str:
+    return """You check a Turkish technology news site for duplicate stories. Each CANDIDATE is a story the editor wants to publish
+as a NEW article. Under it are stories about the same company that the site ALREADY published in the last two days.
+For each candidate decide:
+- same_as: the id of an already published story that reports the SAME news event: the same announcement, product, feature,
+  launch, incident, outage, deal, lawsuit or report — even if worded differently, in another language, from another outlet,
+  without the product's name (e.g. "OpenAI lets users control computers by voice" = "ChatGPT Skydive announced: computers
+  controlled by voice"), or as a reaction/commentary on it. Empty string if none.
+  NOT the same: a genuinely different event about the same company (another product, another announcement), or a later
+  development with clearly new facts (a release date or price revealed later, a court ruling after the lawsuit).
+- fulfils: if an already published story was only a teaser of this event (a livestream/event invitation, a date, a countdown,
+  a leak or rumour) and the candidate reports the actual official announcement/launch, the teaser's id. Otherwise "".
+- reason: one short sentence in Turkish.
+Be strict: when in doubt whether two stories are the same event, look at what actually happened, not at the wording."""
+
+
+def same_event_user(cands: list[dict]) -> str:
+    out = []
+    for c in cands:
+        out.append(f"CANDIDATE {c['cid']}: {c['topic']}")
+        out += [f"  headline: {h}" for h in c["headlines"][:4]]
+        out.append("  ALREADY PUBLISHED:")
+        out += [f"  - {r['id']} | {r['age']} önce | {r['title']}" + (f" | {r['topic']}" if r.get("topic") else "")
+                for r in c["recent"]]
+        out.append("")
+    return "\n".join(out)
+
+
 CONFIRMED_ONLY_RULE = """
 - CONFIRMED NEWS ONLY: we publish only confirmed facts (official announcements, launches, filings, on-record statements,
   verified data). Skip rumors, leaks, unconfirmed or anonymous-source reports and "may / is expected to / reportedly /

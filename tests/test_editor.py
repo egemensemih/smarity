@@ -153,6 +153,51 @@ def test_launch_replaces_its_preview_story():
         a.apply_maintenance()
         assert a.store.load_post("p04")["slug"] == p["slug"]
 
+def test_same_event_check_blocks_duplicates_and_retires_preview():
+    """14 Aralık: "ChatGPT Skydive duyuruldu" yayındayken aynı haber Bloomberg'den ikinci kez yayınlanmıştı."""
+    with _App() as (cfg, a):
+        a.store.save_post(_post(1, 2, entities=["OpenAI", "ChatGPT"], topic="OpenAI Skydive computer control",
+                                title="ChatGPT Skydive duyuruldu: Bilgisayarlar sesle kontrol edilecek"))
+        a.store.save_post(_post(2, 5, entities=["OpenAI"], topic="OpenAI livestream announcement", preview=True,
+                                title="OpenAI yeni bir duyuru için canlı yayın düzenliyor"))
+        a.store.save_post(_post(3, 3, entities=["Apple"], topic="Apple Watch update", title="Apple Watch güncellendi"))
+        queue = [_q("OpenAI ChatGPT voice computer control feature", 8, ["OpenAI", "ChatGPT"]),
+                 _q("OpenAI unveils GPT-7", 9, ["OpenAI", "GPT-7"]),
+                 _q("Apple Vision Air launched", 9, ["Apple"]),
+                 _q("Samsung Galaxy Ring 2", 8, ["Samsung"]),
+                 _q("OpenAI hires new CFO", 6, ["OpenAI"])]
+        dec = lambda: {0: {"action": "publish", "target": "", "must_read": 8, "reason": "yeni"},  # noqa: E731
+                       1: {"action": "publish", "target": "", "must_read": 9, "reason": "yeni"},
+                       2: {"action": "publish", "target": "", "must_read": 9, "reason": "yeni"},
+                       3: {"action": "publish", "target": "", "must_read": 8, "reason": "yeni"},
+                       4: {"action": "skip", "target": "", "must_read": 6, "reason": "küçük"}}
+        seen = {}
+
+        def fake(model, system, user, schema, **k):
+            assert "checks" in schema["properties"]
+            seen["user"] = user
+            return {"checks": [{"cid": "c1", "same_as": "p01", "fulfils": "", "reason": "Aynı Skydive duyurusu."},
+                               {"cid": "c2", "same_as": "", "fulfils": "p02", "reason": "Canlı yayında duyurulan model."},
+                               {"cid": "c3", "same_as": "p09", "fulfils": "", "reason": "listede olmayan id"}]}
+        a.llm.json = fake
+        out = a._same_event(queue, dec(), a._covered(48))
+        assert "CANDIDATE c1" in seen["user"] and "p01" in seen["user"] and "CANDIDATE c4" not in seen["user"]
+        assert "CANDIDATE c5" not in seen["user"]                          # yalnızca "yeni haber" kararları sorulur
+        assert out[0]["action"] == "skip" and out[0]["target"] == "p01" and "aynı olay" in out[0]["reason"]
+        assert [c["name"] for c in a.store.load_post("p01")["coverage"]] == ["Kaynak"]   # veren site haberi büyütür
+        assert out[1]["action"] == "publish" and out[1]["replaces"] == "p02"            # ön izlemenin asıl olayı
+        assert out[2]["action"] == "publish" and out[3]["action"] == "publish"          # bilinmeyen id / ilgisiz şirket
+        from haberbot.llm import LLMError
+
+        def boom(*a_, **k):
+            raise LLMError("HTTP 503")
+        a.llm.json = boom
+        assert a._same_event(queue, dec(), a._covered(48)) == dec()       # yapay zeka yoksa yönetmenin kararı geçerli
+        cfg.raw["editorial"]["same_event_check"] = False
+        a.llm.json = fake
+        assert a._same_event(queue, dec(), a._covered(48)) == dec()
+
+
 def test_edit_uses_llm_and_falls_back():
     with _App() as (cfg, a):
         queue = [_q("Starship reaches orbit", 9, ["SpaceX"]), _q("Vivo unboxing", 6, ["Vivo"])]
