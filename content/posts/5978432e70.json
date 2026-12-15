@@ -1,0 +1,126 @@
+{
+  "id": "5978432e70",
+  "created_at": "2026-12-15T07:03:25Z",
+  "title": "Xbox PC uygulaması Rust ile baştan yazılıyor: Açılış süresi 1,7 saniyeye düşecek",
+  "summary": "Microsoft, Xbox PC uygulamasını Rust diliyle yeniliyor. Yeni sürüm 1,7 saniyede açılırken bellek kullanımını yüzde 70'e varan oranda azaltacak.",
+  "body": "Microsoft, bilgisayar oyuncularının performans şikayetlerine yanıt vermek amacıyla **Xbox PC uygulaması** için kapsamlı bir altyapı yenilemesine gitti. Şirket tarafından yapılan açıklamaya göre, küçük bir ekibin modern programlama dili Rust ile baştan yazdığı yeni sürüm yalnızca 1,7 saniyede açılacak.\n\n## Rust sürümü belleği yüzde 70 daha az kullanacak\n\nXbox CEO'su Asha Sharma, yaklaşık iki hafta önce mevcut uygulamanın hızını yüzde 60 oranında artırdıklarını hatırlattı. Sharma'nın verdiği bilgilere göre Rust kullanılarak geliştirilen yeni uygulama, iki saniyenin altında başlatılabiliyor. Yeni sürüm, kasım ayında güncellenen önceki versiyona kıyasla sistem belleğini (RAM) yüzde 70'e varan oranda daha az tüketiyor. İlk aşamada Xbox Insider kullanıcılarının testine sunulan bu sürümün, arka planda çalışan sistem yükünü hafifletmesi hedefleniyor.\n\n## ASUS ROG Ally X20 testinde belirgin performans artışı\n\nMicrosoft'un el konsolu ASUS ROG Ally X20 üzerinde gerçekleştirdiği testler, yenilemenin boyutunu göz önüne seriyor. Mevcut Xbox PC uygulamasının cihazdaki açılış süresi 10,7 saniyeyi bulurken, bir sonraki güncellemede bu sürenin 4,6 saniyeye indirilmesi planlanıyor. Rust altyapısına sahip nihai sürümle birlikte ise açılış süresi 1,7 saniyeye kadar gerileyecek.\n\n| Sürüm / Test | Açılış Süresi | Bellek Tasarrufu |\n| --- | --- | --- |\n| Mevcut Sürüm (ASUS ROG Ally X20) | 10,7 saniye | - |\n| Bir Sonraki Güncelleme | 4,6 saniye | - |\n| Rust Tabanlı Yeni Sürüm | 1,7 saniye | Yüzde 70'e kadar |\n\nGeçtiğimiz günlerde iletişim platformu Discord da Windows uygulamasını Electron yapısından Rust diline taşıdığını ve \"Phoenix\" kod adlı bu yeni sürümün bellek kullanımını belirgin şekilde düşürdüğünü açıklamıştı.\n\nTürkiye'deki oyuncular için özel bir fiyatlandırma veya bölge kısıtlaması gerektirmeyen bu güncelleme, Insider testlerinin ardından tüm Windows kullanıcılarına sunulacak.\n\n**Neden önemli?** Masaüstü oyun istemcilerinin yüksek bellek tüketimi ve yavaş açılış süreleri, özellikle el konsollarında ve orta segment bilgisayarlarda oyun performansını olumsuz etkiliyordu. Rust gibi modern dillerle yapılan bu dönüşüm, arka plan uygulamalarının sistem kaynakları üzerindeki yükünü azaltarak oyunculara daha akıcı bir deneyim sunuyor.",
+  "category": "gaming",
+  "tags": [
+    "Microsoft",
+    "Xbox",
+    "Rust",
+    "ASUS ROG Ally X20",
+    "Discord"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Xbox PC uygulaması Rust ile 1,7 saniyede açılacak",
+  "kicker": "Yazılım güncellemesi",
+  "hero_stat": "1,7 saniye",
+  "hero_stat_label": "açılış süresi",
+  "visual_style": "studio",
+  "visual_scene": "a minimalist sculpted metallic geometric timer mechanism resting on a polished slate surface, glowing soft emerald light through precision laser cuts",
+  "focus_keyword": "Xbox PC uygulaması",
+  "seo_title": "Xbox PC uygulaması Rust ile 1,7 saniyede açılacak",
+  "meta_description": "Microsoft, Xbox PC uygulamasını Rust diliyle baştan yazıyor. Yeni sürüm 1,7 saniyede açılacak ve sistem belleğini yüzde 70 daha az kullanacak.",
+  "seo_slug": "xbox-pc-uygulamasi-rust-ile-hizlaniyor",
+  "image_alt": "Koyu renkli zemin üzerinde yeşil ışık yayan hassas bir zamanlayıcı mekanizmasını gösteren görsel",
+  "cover_text": "Xbox PC",
+  "carousel_points": [
+    "Xbox PC uygulaması Rust diliyle tamamen baştan yazılıyor.",
+    "Yeni sürümün açılış süresi 10,7 saniyeden 1,7 saniyeye kadar düşecek.",
+    "Bellek tüketimi kasım ayındaki sürüme kıyasla yüzde 70 azalacak."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Xbox PC uygulaması 1,7 saniyede açılacak",
+  "cover_highlight": "1,7 saniyede",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "PC Game Pass kullanıcılarını ilgilendiren önemli performans güncellemesi.",
+  "entities": [
+    "Microsoft",
+    "Xbox"
+  ],
+  "topic": "Xbox PC app rewritten in Rust",
+  "sources": [
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/rust-ile-yeniden-yazilan-xbox-pc-uygulamasi-oldukca-hizlanacak/",
+      "title": "Rust ile yeniden yazılan Xbox PC uygulaması oldukça hızlanacak",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-15T06:59:06Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-15_09-48-37_5Kqc4-660x371.jpg"
+    }
+  ],
+  "source_keys": [
+    "LOG"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3534
+  },
+  "photos": [
+    {
+      "src": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-15_09-48-37_5Kqc4-660x371.jpg",
+      "credit": "LOG",
+      "page": "https://www.log.com.tr/rust-ile-yeniden-yazilan-xbox-pc-uygulamasi-oldukca-hizlanacak/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 41.0,
+      "src_w": 660,
+      "file": "5978432e70-g0.webp",
+      "w": 660,
+      "h": 371
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "gaming-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "xbox-pc-uygulamasi-rust-ile-hizlaniyor",
+  "published_at": "2026-12-15T07:03:28Z",
+  "publish_mode": "auto",
+  "path": "gaming/2026/12/xbox-pc-uygulamasi-rust-ile-hizlaniyor",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Xbox uygulamasındaki performans artışı oyuncu kitlesi için değerli bir gelişme olduğundan sadece story formatında paylaşıyoruz.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Microsoft'un Xbox PC uygulamasını tamamen yenilemesi teknik açıdan önemli bir gelişme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "Oyuncuların ilgisini çekebilir ancak genel kitle için çok kritik bir son dakika haberi değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Uygulama arayüzü görseliyle hikaye formatında paylaşılabilir, kalıcı post için yeterince çarpıcı değil."
+      }
+    ],
+    "at": "2026-12-15T07:03:31Z"
+  },
+  "photos_vetted": "2026-12-15T07:03:35Z",
+  "photos_vet_v": 2
+}
