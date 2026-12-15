@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-15T04:48:42Z",
+  "last_collect": "2026-12-15T05:03:15Z",
   "last_summary_date": "2026-12-14",
   "mode_override": null,
   "paused": false,
@@ -893,12 +893,13 @@
       "cost_usd": 0.0,
       "drafts": 5,
       "published": 5,
-      "auto": 5
+      "auto": 5,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-15T04:22:51Z",
+  "last_build": "2026-12-15T05:09:09Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2571,27 +2572,6 @@
   ],
   "ig_queue": [
     {
-      "id": "db6bbe2a80",
-      "queued_at": "2026-12-14T21:09:04Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Lady Gaga'nın The Witcher 4'te rol alması hem oyuncuların hem de geniş kitlenin ilgisini çekecek nitelikte büyük bir gelişme.",
-      "mid": 3522,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görseller yüksek kalitede, metin okunabilirliği mükemmel ve hikaye güvenli alan kurallarına tam uyuyor.",
-        "at": "2026-12-14T21:15:59Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "ad2ba05df6",
       "queued_at": "2026-12-14T21:37:34Z",
       "tries": 0,
@@ -2938,7 +2918,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-14T14:30:50Z",
+  "ig_last_at": "2026-12-15T05:03:48Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3870,6 +3850,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "db6bbe2a80",
+      "at": "2026-12-15T05:03:48Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
