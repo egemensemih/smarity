@@ -1,0 +1,141 @@
+{
+  "id": "f7632991da",
+  "created_at": "2026-12-15T22:00:03Z",
+  "title": "Gemini Decision 2 duyuruldu: Google'ın yeni karar modeli neler sunuyor?",
+  "summary": "Google, metin, görsel ve videoları doğrudan olasılık skorlarına dönüştüren yeni karar modeli Gemini Decision 2'yi duyurdu.",
+  "body": "Google DeepMind'ın duyurusuna göre, metinleri kelime kelime yazan geleneksel yapay zeka modellerinden farklı olarak doğrudan olasılık skorları döndüren yeni nesil **Gemini Decision 2** modeli tanıtıldı. Yapay zeka dünyasında karar modelleri sınıfında yer alan bu yeni sürüm, sunulan girdileri metin, görsel, ses, video ya da PDF formatında alarak tek adımda yüzlerce evet/hayır veya çoktan seçmeli soruyu yanıtlayabiliyor.\n\n## Daha hızlı ve gelişmiş yetenekler\n\nArtificial Analysis Decision Index üzerinde 79 puan alarak en üst sırayı paylaşan model, uçtan uca API gecikmesini 120 ila 170 milisaniyeye kadar düşürüyor. Google'ın paylaştığı bilgilere göre yeni model; çok adımlı akıl yürütme, 256 bin token uzun bağlam değerlendirmesi, çok dilli anlama ve çok modlu görevlerde belirgin iyileştirmeler sunuyor. Geliştiriciler bu modeli Google AI Studio üzerinden Gemini Kararlar API'si ile kullanabiliyor.\n\n## Kullanım alanları ve fiyatlandırma\n\nGoogle ve harici geliştiriciler, API üzerinden bugüne kadar 30 milyar karar puanladı. YouTube öneri sistemleri içerik kalitesini değerlendirirken, Google Shopping ekibi ise en uygun teklifleri seçmek için bu altyapıdan yararlanıyor. Şirketlerin müşteri çağrılarını doğrudan ses kayıtlarından incelemesine ve uzun belgeleri taramasına olanak tanıyan model, 1 milyon girdi tokenı başına 0,10 dolar maliyetle sunulurken çıkış tokenlerinden ücret alınmıyor. Türkiye'deki kurumsal kullanıcılar için kamu ön izlemesi Google Cloud üzerindeki Gemini Decisions API aracılığıyla erişilebilir durumda.\n\n**Neden önemli?** Geleneksel üretken modellerin aksine metin üretmek yerine doğrudan karar ve olasılık skorları üreten Gemini Decision 2, büyük ölçekli sistemlerde işlem hızını artırıyor ve maliyetleri düşürüyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Google",
+    "Google DeepMind",
+    "Gemini",
+    "Yapay zeka",
+    "API"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Gemini Decision 2 duyuruldu",
+  "kicker": "Yeni model",
+  "hero_stat": "79",
+  "hero_stat_label": "Decision Index puanı",
+  "visual_style": "studio",
+  "visual_scene": "a tall stack of translucent frosted-glass cubes rising like a bar chart, the top cube glowing warm amber, tiny ceramic spheres rolling off the edge onto a soft surface",
+  "focus_keyword": "Gemini Decision 2",
+  "seo_title": "Gemini Decision 2 duyuruldu: Google'ın karar modeli…",
+  "meta_description": "Google, metin, ses ve videoları doğrudan olasılık skorlarına dönüştüren yeni karar modeli Gemini Decision 2'yi tanıttı. İşte yenilikler.",
+  "seo_slug": "gemini-decision-2-duyuruldu",
+  "image_alt": "Saydam cam küplerden yükselen grafik ve parlayan amber renkli üst blok",
+  "cover_text": "Gemini Decision 2",
+  "carousel_points": [
+    "Google, metin ve multimedya girdilerini tek adımda olasılık skorlarına dönüştüren Gemini Decision 2 modelini tanıttı.",
+    "Model, Artificial Analysis Decision Index'te 79 puan alarak en üst sırada yer alıyor.",
+    "Google AI Studio üzerinden sunulan model, 1 milyon girdi tokenı başına 0,10 dolar fiyatla ücretlendiriliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Gemini Decision 2 ile doğrudan kararlar",
+  "cover_highlight": "Gemini Decision 2",
+  "cover_line_v": 3,
+  "importance": 9,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Google, yeni karar modeli Gemini Decision 2'yi tanıttı.",
+  "entities": [
+    "Google",
+    "Google DeepMind"
+  ],
+  "topic": "Gemini Decision 2",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "kind": "official",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-15T21:00:00Z",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp"
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "kind": "official",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-15T09:55:26Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "Google",
+    "Google DeepMind"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3576
+  },
+  "photos": [
+    {
+      "src": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg",
+      "credit": "WIRED",
+      "page": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.7,
+      "src_w": 1600,
+      "archive": true,
+      "file": "f7632991da-g0.webp",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "f7632991da-g0.webp",
+    "credit": "WIRED",
+    "page": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "src": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "gemini-decision-2-duyuruldu",
+  "published_at": "2026-12-15T22:00:26Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/gemini-decision-2-duyuruldu",
+  "social": {
+    "format": "story",
+    "score": 7,
+    "reason": "Google'in yeni yapay zeka modeli teknoloji meraklilarinin ilgisini cekecek duzeyde oldugu icin hikaye formatinda paylasima uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Google'in yeni yapay zeka karar modeli onemli bir teknolojik gelisme ancak genel kitle icin biraz teknik."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Takipciler yapay zeka gelismelerini seviyor fakat detaylar genel kitleye fazla teknik gelebilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "WIRED'dan gelen gercek gorsel hikaye formatinda iyi durur ancak ana akis icin yeterince carpii degil."
+      }
+    ],
+    "at": "2026-12-15T22:00:35Z"
+  },
+  "photos_vetted": "2026-12-15T22:00:42Z",
+  "photos_vet_v": 2
+}
