@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-15T05:22:04Z",
+  "last_collect": "2026-12-15T05:39:03Z",
   "last_summary_date": "2026-12-14",
   "mode_override": null,
   "paused": false,
@@ -894,13 +894,13 @@
       "drafts": 6,
       "published": 5,
       "auto": 5,
-      "instagram": 2,
+      "instagram": 3,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-15T05:28:09Z",
+  "last_build": "2026-12-15T05:45:03Z",
   "build_sig": "35975a9a0662a5bf",
   "commands_version": 6,
   "queue": [],
@@ -2573,27 +2573,6 @@
   ],
   "ig_queue": [
     {
-      "id": "cf2bd635c3",
-      "queued_at": "2026-12-14T21:37:50Z",
-      "tries": 0,
-      "format": "post",
-      "note": "SpaceX projeleri yüksek teknoloji ilgisi uyandırdığı ve elimizdeki kaliteli görselle birleştiğinde dikkat çekici bir içerik oluşturduğu için post olarak paylaşıyoruz.",
-      "mid": 3527,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, metinler okunaklı ve güvenli alan sınırlarına riayet edilmiş.",
-        "at": "2026-12-14T21:44:22Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "a158b96312",
       "queued_at": "2026-12-15T04:17:05Z",
       "tries": 0,
@@ -2897,7 +2876,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-15T05:23:03Z",
+  "ig_last_at": "2026-12-15T05:39:45Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3840,6 +3819,13 @@
     {
       "id": "ad2ba05df6",
       "at": "2026-12-15T05:23:03Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "cf2bd635c3",
+      "at": "2026-12-15T05:39:45Z",
       "permalink": "",
       "story": false,
       "format": "post"
