@@ -66,9 +66,12 @@
     "message_id": 3597
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "d6ce65c4a3-g0.webp",
+    "credit": "TechRadar",
+    "page": "https://www.techradar.com/televisions/rgb-tv-tech-is-going-to-need-a-new-name-lg-will-launch-rgb-tvs-with-a-fourth-cyan-led-in-2027-following-hisenses-lead-rgbc-is-claimed-to-cover-up-to-130-percent-bt2020-color-gamut",
+    "src": "https://cdn.mos.cms.futurecdn.net/TwJk48doz7f6v3XRPrCi9U-1920-80.jpg",
     "layout": "manset",
-    "palette": "teknoloji-1",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -103,7 +106,7 @@
     ],
     "at": "2026-12-16T10:33:45Z"
   },
-  "photos_filled": "2026-12-16T12:38:11Z",
+  "photos_filled": "2026-12-16T14:43:16Z",
   "photos_tried": "2026-12-16T10:34:23Z",
   "coverage": [
     {
@@ -146,5 +149,51 @@
       "image": "https://cdn.mos.cms.futurecdn.net/TwJk48doz7f6v3XRPrCi9U-1920-80.jpg",
       "at": "2026-12-16T14:27:11Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/TwJk48doz7f6v3XRPrCi9U-1920-80.jpg",
+      "credit": "TechRadar",
+      "page": "https://www.techradar.com/televisions/rgb-tv-tech-is-going-to-need-a-new-name-lg-will-launch-rgb-tvs-with-a-fourth-cyan-led-in-2027-following-hisenses-lead-rgbc-is-claimed-to-cover-up-to-130-percent-bt2020-color-gamut",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.4,
+      "src_w": 1200,
+      "file": "d6ce65c4a3-g0.webp",
+      "w": 1200,
+      "h": 659
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:161,cw:878,ch:659,q:80,w:878/TwJk48doz7f6v3XRPrCi9U.jpg",
+      "credit": "TechRadar",
+      "page": "https://www.techradar.com/televisions/rgb-tv-tech-is-going-to-need-a-new-name-lg-will-launch-rgb-tvs-with-a-fourth-cyan-led-in-2027-following-hisenses-lead-rgbc-is-claimed-to-cover-up-to-130-percent-bt2020-color-gamut",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 42.6,
+      "src_w": 878,
+      "file": "d6ce65c4a3-g1.webp",
+      "w": 878,
+      "h": 659
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:270,cw:659,ch:659,q:80,w:659/TwJk48doz7f6v3XRPrCi9U.jpg",
+      "credit": "TechRadar",
+      "page": "https://www.techradar.com/televisions/rgb-tv-tech-is-going-to-need-a-new-name-lg-will-launch-rgb-tvs-with-a-fourth-cyan-led-in-2027-following-hisenses-lead-rgbc-is-claimed-to-cover-up-to-130-percent-bt2020-color-gamut",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 44.4,
+      "src_w": 659,
+      "file": "d6ce65c4a3-g2.webp",
+      "w": 659,
+      "h": 659
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-16T10:33:39Z"
 }
