@@ -894,13 +894,13 @@
       "drafts": 23,
       "published": 23,
       "auto": 23,
-      "instagram": 3,
+      "instagram": 4,
       "instagram_story": 5
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T12:54:16Z",
+  "last_build": "2026-12-16T13:03:32Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1024,9 +1024,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/byd-sarj-istasyonunda-alev-aldi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2693,30 +2691,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "52754ff0bb",
-      "queued_at": "2026-12-16T12:48:34Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Megawatt gücündeki ultra hızlı şarj istasyonlarında yaşanan ilk yangın olayı, elektrikli araç güvenliği tartışmalarını alevlendireceği için ana akışta paylaşılmaya uygundur.",
-      "mid": 3604,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve içerikler marka kimliğine tamamen uygun, okunabilirlik ve yerleşim kurallarına kusursuz bir şekilde uyuyor.",
-        "at": "2026-12-16T12:54:15Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-10": [
@@ -3022,7 +2997,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-16T11:17:24Z",
+  "ig_last_at": "2026-12-16T12:58:07Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4066,6 +4041,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "52754ff0bb",
+      "at": "2026-12-16T12:58:07Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4246,32 +4228,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-16T12:52:51Z",
-    "at": "2026-12-16T12:52:52Z",
+    "tried": "2026-12-16T13:02:07Z",
+    "at": "2026-12-16T13:02:08Z",
     "data": {
       "USD": {
-        "v": 51.29,
+        "v": 51.2885,
         "ch": 0.06
       },
       "EUR": {
-        "v": 54.9656,
-        "ch": -0.47
+        "v": 54.9587,
+        "ch": -0.49
       },
       "GBP": {
-        "v": 65.5086,
-        "ch": -0.57
+        "v": 65.495,
+        "ch": -0.59
       },
       "GRA": {
-        "v": 6037.87,
-        "ch": -1.06
+        "v": 6028.96,
+        "ch": -1.2
       },
       "XU100": {
-        "v": 10779.05,
-        "ch": -1.08
+        "v": 10790.22,
+        "ch": -0.98
       },
       "BTC": {
-        "v": 44160.41,
-        "ch": -3.58
+        "v": 44160.5,
+        "ch": -3.81
       }
     }
   }
