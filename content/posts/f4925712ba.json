@@ -1,0 +1,126 @@
+{
+  "id": "f4925712ba",
+  "created_at": "2026-12-16T09:09:40Z",
+  "title": "Apple, App Store grup abonelikleri özelliğini kullanıma sundu",
+  "summary": "Apple, App Store üzerinde ekiplerin ve küçük işletmelerin tek işlemle abonelik almasını sağlayan grup abonelikleri özelliğini resmen yayınladı.",
+  "body": "Apple, App Store platformunun iş modelini genişleterek işletmeler ve ekipler için yeni bir abonelik yapısı getirdi. Haziran ayındaki WWDC 2026 etkinliğinde duyurulan **App Store grup abonelikleri** özelliği, yayınlanan güncellemeyle resmen aktif edildi. Yeni sistem sayesinde küçük işletmeler ve çalışma grupları, tek bir uygulama içi satın alma işlemiyle birden fazla kişiye abonelik tanımlayabiliyor.\n\n## App Store grup abonelikleri nasıl çalışıyor?\n\nWebrazzi'nin aktardığı bilgilere göre grup aboneliğini başlatan kişi, diğer kullanıcıları aboneliğe davet edebiliyor. Her üye kendi Apple hesabı üzerinden gruba dahil oluyor. Ekipten ayrılan çalışanların erişim hakları ise yeni üyelere aktarılabiliyor. Sistem kapsamında oluşturulabilen tek bir grubun en fazla 100 kişiden meydana gelebildiği belirtiliyor.\n\n## Geliştiriciler için esnek fiyatlandırma ve geçiş imkanı\n\nGeliştiriciler, gruptaki kullanıcı sayısı arttıkça kişi başı ücreti düşüren 5 farklı indirim kademesi belirleme imkanına sahip oluyor. Çoklu satın alma seçeneği App Store Connect üzerinde varsayılan olarak sunulurken, entegrasyon StoreKit 2 API'leri üzerinden sağlanıyor. Ayrıca iOS 27.2 ve iPadOS 27.2 güncellemeleriyle sunulan \"App Replacement\" özelliği, kullanıcı onayıyla verileri koruyarak yeni uygulamalara geçiş yapmayı kolaylaştırıyor.\n\n| Özellik | Detay |\n| --- | --- |\n| Maksimum Grup Kapasitesi | 100 üye |\n| İndirim Seçeneği | 5 farklı kademe |\n| Desteklenen İşletim Sistemleri | iOS 27.2, iPadOS 27.2 |\n| Altyapı API | StoreKit 2 |\n\nTürkiye'deki kullanıcılar için özel bir fiyatlandırma ya da ayrı bir takvim belirtilmedi; yenilik tüm bölgelerde App Store altyapısı üzerinden erişime açıldı. Apple ayrıca mağazadaki yaklaşık 2 milyon uygulamadan 500 binden fazlasının **iPhone Duo** için optimize edildiğini duyurdu.\n\n**Neden önemli?** ABD'deki mahkeme kararları ve harici ödeme yolları nedeniyle hizmet gelirlerindeki artış yavaşlayan Apple, kurumsal ekipleri hedefleyerek App Store üzerinden elde ettiği gelirleri güçlendirmeyi amaçlıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Apple",
+    "App Store",
+    "iOS 27.2",
+    "iPadOS 27.2",
+    "iPhone Duo"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "App Store için grup abonelikleri erişime açıldı",
+  "kicker": "Yeni özellik",
+  "hero_stat": "100 kişi",
+  "hero_stat_label": "grup başına azami üye",
+  "visual_style": "still_life",
+  "visual_scene": "A collection of polished translucent glass badges and connection nodes placed neatly on a neutral slate surface, illuminated by a warm single light source, conveying team access and unified subscriptions.",
+  "focus_keyword": "App Store grup abonelikleri",
+  "seo_title": "App Store grup abonelikleri kullanıma sunuldu",
+  "meta_description": "Apple'ın duyurduğu App Store grup abonelikleri sayesinde 100 kişiye kadar ekipler tek bir satın almayla uygulama aboneliklerini paylaşabiliyor.",
+  "seo_slug": "app-store-grup-abonelikleri-kullanima-sundu",
+  "image_alt": "Birkaç saydam cam rozet ve bağlantı düğümünün düzgünce dizildiği minimalist görsel",
+  "cover_text": "App Store",
+  "carousel_points": [
+    "Apple, App Store'da ekiplerin tek işlemle abonelik almasını sağlayan sistemi başlattı.",
+    "Bir grupta en fazla 100 kullanıcı yer alabiliyor ve ayrılanların hakları devredilebiliyor.",
+    "Geliştiriciler kullanıcı sayısına göre 5 farklı indirim kademesi sunabiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "App Store'da grup abonelikleri başladı",
+  "cover_highlight": "grup abonelikleri",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "App Store kullanıcıları için önemli yeni grup aboneliği özelliği.",
+  "entities": [
+    "Apple",
+    "App Store"
+  ],
+  "topic": "Apple introduces group subscriptions on App Store",
+  "sources": [
+    {
+      "name": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/16/apple-app-storeda-grup-aboneliklerini-kullanima-sundu/",
+      "title": "Apple, App Store'da grup aboneliklerini kullanıma sundu",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://webrazzi.com/2026/12/16/apple-app-storeda-grup-aboneliklerini-kullanima-sundu/#comments",
+      "published": "2026-12-16T09:00:00Z",
+      "image": "https://cdn.webrazzi.com/uploads/2026/12/app-store-group-plans-48.png"
+    }
+  ],
+  "source_keys": [
+    "Webrazzi"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3593
+  },
+  "photos": [
+    {
+      "src": "https://cdn.webrazzi.com/uploads/2026/12/app-store-group-plans-48.png",
+      "credit": "Webrazzi",
+      "page": "https://webrazzi.com/2026/12/16/apple-app-storeda-grup-aboneliklerini-kullanima-sundu/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 46.9,
+      "src_w": 1280,
+      "file": "f4925712ba-g0.webp",
+      "w": 1280,
+      "h": 720
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "app-store-grup-abonelikleri-kullanima-sundu",
+  "published_at": "2026-12-16T09:09:42Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/app-store-grup-abonelikleri-kullanima-sundu",
+  "social": {
+    "format": "none",
+    "score": 4,
+    "reason": "İşletmelere özel B2B niteliğindeki bu güncelleme geniş kitleye hitap etmediği ve hikaye kotası bittiği için paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "App Store grup abonelikleri işletme ve geliştirici odaklı bir B2B özelliği olduğu için genel okuyucuya hitap etmiyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 4,
+        "reason": "Ekip ve küçük işletmelere yönelik bu güncelleme genel Instagram kitlesinin ilgisini çekmeyecek nitelikte."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Görselin grafik ve ekran görüntüsü ağırlıklı olması ana akış gönderisi için yetersiz kalıyor."
+      }
+    ],
+    "at": "2026-12-16T09:10:52Z"
+  },
+  "photos_vetted": "2026-12-16T09:10:55Z",
+  "photos_vet_v": 2
+}
