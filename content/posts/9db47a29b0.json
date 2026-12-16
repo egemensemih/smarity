@@ -1,0 +1,127 @@
+{
+  "id": "9db47a29b0",
+  "created_at": "2026-12-16T09:48:47Z",
+  "title": "iPhone güvenlik açığı: Hotd0g verileri tehdit ediyor mu?",
+  "summary": "Güvenlik araştırmacısı Simon Munch, iPhone'lardaki uygulama verilerine erişime imkan tanıyan ve Hotd0g adı verilen yeni bir güvenlik açığı keşfetti.",
+  "body": "## Uygulama izolasyonunu aşan yeni açık\n\nGüvenlik araştırmacısı Simon Munch, iPhone ve iPad cihazlarda yüklü uygulamaların birbirlerinden izole edilmesini sağlayan \"sandbox\" (kum havuzu) güvenlik mekanizmasını geçersiz kılabilecek bir açık tespit etti. \"Hotd0g\" olarak adlandırılan bu açık, cihazda çalışan kötü niyetli bir uygulamanın, diğer uygulamalara ait özel dosyalara erişmesine veya bu dosyalar üzerinde değişiklik yapmasına olanak tanıyabiliyor. Webtekno'nun aktardığına göre, bu güvenlik açığı iOS 15.0'dan iOS 27.3 sürüm adayına kadar olan geniş bir yazılım yelpazesini etkiliyor.\n\n## Apple ve güvenlik durumu\n\nKeşfini 24 Temmuz'da Apple'a bildirdiğini ifade eden Munch, bulgularını 11 Aralık'ta kamuoyuyla paylaştı. Şu an için Hotd0g açığının gerçek dünyada kötü niyetli kişiler tarafından kullanıldığına dair herhangi bir rapor bulunmuyor. Apple'ın en güncel güvenlik notlarında Hotd0g ismine doğrudan yer verilmemiş olsa da, bazı sandbox sorunlarına yönelik düzeltmelerin listelendiği görülüyor. ŞANS Internet Storm Center uzmanları, açığın bu düzeltmelerden birinin kapsamında kapatılmış olabileceği ihtimalini değerlendiriyor.\n\n## Güncel sürümler etkileniyor mu?\n\nSöz konusu açığın iOS 27.3'ün nihai sürümü üzerindeki etkisi şu aşamada net değil. Munch, Hacker News platformu üzerinden yaptığı açıklamada, benzer bir yöntemin başka kişiler tarafından da daha önce keşfedilmiş olabileceği tahminini paylaştı. Bağımsız testler ise açığın iPadOS 27.0.1 gibi çeşitli eski sistem sürümlerinde de varlığını doğruluyor.\n\n**Neden önemli?** Mobil cihazlarda uygulamaların birbirinden izole edilmesi, kullanıcı gizliliği ve veri güvenliği için temel bir standart oluşturuyor. Bu sınırın aşılabilmesi, uygulamaların birbirinin verisine erişebileceği potansiyel bir zafiyet yarattığı için güvenlik uzmanları tarafından ciddiyetle takip ediliyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Apple",
+    "iPhone",
+    "iPad",
+    "iOS",
+    "güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Açığın tam olarak kapatılıp kapatılmadığına dair kesin bir resmi bilgi bulunmuyor.",
+  "short_title": "iPhone'larda kritik güvenlik açığı iddiası",
+  "kicker": "Güvenlik uyarısı",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A modern smartphone lying on a dark, minimalist desk, with semi-transparent, overlapping geometric glass layers hovering above the screen to represent digital boundaries being crossed.",
+  "focus_keyword": "iPhone güvenlik açığı",
+  "seo_title": "iPhone güvenlik açığı: Hotd0g nedir?",
+  "meta_description": "Güvenlik araştırmacısı Simon Munch, iPhone'lardaki uygulama verilerine erişimi mümkün kılan Hotd0g isimli yeni bir güvenlik açığı ortaya çıkardı.",
+  "seo_slug": "iphone-guvenlik-acigi-hotdog",
+  "image_alt": "Karanlık bir masa üzerinde duran ve üzerinde dijital sınırları temsil eden katmanlar bulunan bir akıllı telefon.",
+  "cover_text": "Hotd0g",
+  "carousel_points": [
+    "Güvenlik araştırmacısı Simon Munch, iPhone'larda uygulama verilerine erişim sağlayan bir açık buldu.",
+    "Hotd0g adlı açık, uygulamaları koruyan sandbox güvenlik mekanizmasını aşabiliyor.",
+    "Açığın güncel iOS sürümlerinde düzeltilmiş olup olmadığı henüz kesin olarak bilinmiyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "iPhone'da yeni Hotd0g açığı çıktı",
+  "cover_highlight": "Hotd0g",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "iPhone ve iPad'lerde uygulama veri güvenliğini bozan açık keşfedildi.",
+  "entities": [
+    "Apple"
+  ],
+  "topic": "Hotd0g security vulnerability affects iPhone and iPad data isolation",
+  "sources": [
+    {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/iphone-uygulama-verilerini-tehlikeye-atan-guvenlik-acigi-h230728.html",
+      "title": "iPhone’larda Uygulama Verilerini Tehlikeye Atan Bir Güvenlik Açığı Ortaya Çıktı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-16T08:52:23Z",
+      "image": "https://imgrosetta.webtekno.com/file/703198/703198-640xauto.jpg"
+    }
+  ],
+  "source_keys": [
+    "Webtekno"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3595
+  },
+  "photos": [
+    {
+      "src": "https://imgrosetta.webtekno.com/file/703198/703198-640xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/iphone-uygulama-verilerini-tehlikeye-atan-guvenlik-acigi-h230728.html",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 25.5,
+      "src_w": 640,
+      "file": "9db47a29b0-g0.webp",
+      "w": 640,
+      "h": 360
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "isik",
+    "palette": "super-zeka-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "iphone-guvenlik-acigi-hotdog",
+  "published_at": "2026-12-16T09:48:55Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/iphone-guvenlik-acigi-hotdog",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Hikaye kotamız dolduğu ve haberin teknik detayları son kullanıcı için aksiyona dönüştürülebilir bir netlikte olmadığı için paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Güvenlik açığı kritik olsa da, henüz somut bir tehdit kanıtı ve güncel bir yama bilgisi bulunmadığı için kullanıcıları paniğe sürüklememek adına beklemeliyiz."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "iPhone kullanıcıları için önemli bir konu ancak günlük hikaye kotamız dolduğu için ve net bir çözüm önerisi sunulmadığı için paylaşılmamalı."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Haberin görselliği yeterince dikkat çekici değil ve teknik bir güvenlik açığı olduğu için ilgi çekici bir görsel oluşturmak zor."
+      }
+    ],
+    "at": "2026-12-16T09:48:58Z"
+  },
+  "photos_vetted": "2026-12-16T09:49:02Z",
+  "photos_vet_v": 2
+}
