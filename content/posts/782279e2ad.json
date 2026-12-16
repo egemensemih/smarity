@@ -66,9 +66,12 @@
     "message_id": 3613
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "782279e2ad-g0.webp",
+    "credit": "New York Times Teknoloji",
+    "page": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+    "src": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
     "layout": "manset",
-    "palette": "super-zeka-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -84,7 +87,7 @@
     "votes": [],
     "at": "2026-12-16T16:23:40Z"
   },
-  "photos_filled": "2026-12-16T16:23:53Z",
+  "photos_filled": "2026-12-16T18:24:16Z",
   "photos_tried": "2026-12-16T16:23:59Z",
   "coverage": [
     {
@@ -111,5 +114,23 @@
       "image": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
       "at": "2026-12-16T17:39:26Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
+      "credit": "New York Times Teknoloji",
+      "page": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 38.3,
+      "src_w": 1800,
+      "file": "782279e2ad-g0.webp",
+      "w": 1600,
+      "h": 1600
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-16T16:23:38Z"
 }
