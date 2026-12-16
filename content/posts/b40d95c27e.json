@@ -68,9 +68,12 @@
     "message_id": 3543
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "b40d95c27e-g0.webp",
+    "credit": "WIRED",
+    "page": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "src": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png",
     "layout": "manset",
-    "palette": "super-zeka-1",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -105,6 +108,80 @@
     ],
     "at": "2026-12-15T10:13:20Z"
   },
-  "photos_filled": "2026-12-16T08:52:24Z",
-  "photos_tried": "2026-12-15T10:13:52Z"
+  "photos_filled": "2026-12-16T10:52:31Z",
+  "photos_tried": "2026-12-15T10:13:52Z",
+  "photos": [
+    {
+      "src": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png",
+      "credit": "WIRED",
+      "page": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.8,
+      "src_w": 1440,
+      "file": "b40d95c27e-g0.webp",
+      "w": 1440,
+      "h": 900
+    },
+    {
+      "src": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/191:100/w_1280,c_limit/Nano%20Banana%203%20Promo%20(Dark).png",
+      "credit": "WIRED",
+      "page": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 53.4,
+      "src_w": 1280,
+      "file": "b40d95c27e-g1.webp",
+      "w": 1280,
+      "h": 670
+    },
+    {
+      "src": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/16:9/w_1440,h_810,c_limit/Nano%20Banana%203%20Promo%20(Dark).png",
+      "credit": "WIRED",
+      "page": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.1,
+      "src_w": 1440,
+      "file": "b40d95c27e-g2.webp",
+      "w": 1440,
+      "h": 810
+    },
+    {
+      "src": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/4:3/w_1200,h_900,c_limit/Nano%20Banana%203%20Promo%20(Dark).png",
+      "credit": "WIRED",
+      "page": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 44.0,
+      "src_w": 1200,
+      "file": "b40d95c27e-g3.webp",
+      "w": 1200,
+      "h": 900
+    },
+    {
+      "src": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/1:1/w_900,h_900,c_limit/Nano%20Banana%203%20Promo%20(Dark).png",
+      "credit": "WIRED",
+      "page": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 41.3,
+      "src_w": 900,
+      "remote": true,
+      "w": 900,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-15T10:13:09Z"
 }
