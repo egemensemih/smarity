@@ -888,8 +888,8 @@
       "updated": 2
     },
     "2026-12-16": {
-      "tok_in": 406573,
-      "tok_out": 58334,
+      "tok_in": 417831,
+      "tok_out": 58408,
       "cost_usd": 0.0,
       "drafts": 9,
       "published": 9,
@@ -900,7 +900,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T06:48:45Z",
+  "last_build": "2026-12-16T06:55:46Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -948,9 +948,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/youtube-music-crossfade-ozelligi-basladi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4114,32 +4112,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-16T06:39:59Z",
-    "at": "2026-12-16T06:40:00Z",
+    "tried": "2026-12-16T06:54:25Z",
+    "at": "2026-12-16T06:54:26Z",
     "data": {
       "USD": {
-        "v": 51.2978,
+        "v": 51.3,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.1288,
+        "v": 55.126,
         "ch": -0.21
       },
       "GBP": {
-        "v": 65.7699,
-        "ch": -0.17
+        "v": 65.7594,
+        "ch": -0.19
       },
       "GRA": {
-        "v": 6065.6,
-        "ch": -0.6
+        "v": 6068.92,
+        "ch": -0.55
       },
       "XU100": {
         "v": 10896.56,
         "ch": 0.08
       },
       "BTC": {
-        "v": 44375.88,
-        "ch": 0.84
+        "v": 44346.44,
+        "ch": 1.527
       }
     }
   }
