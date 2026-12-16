@@ -67,9 +67,12 @@
     "message_id": 3605
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "2fcafb39b0-g0.webp",
+    "credit": "Electrek",
+    "page": "https://electrek.co/2026/11/20/renault-undercuts-byd-new-ev-costs-less-than-20000/",
+    "src": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Renault-Twingo-E-Tech-price.jpeg?quality=82&#038;strip=all&#038;w=1400",
     "layout": "manset",
-    "palette": "otomotiv-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -85,7 +88,7 @@
     "votes": [],
     "at": "2026-12-16T13:08:41Z"
   },
-  "photos_filled": "2026-12-16T15:11:01Z",
+  "photos_filled": "2026-12-16T17:13:35Z",
   "photos_tried": "2026-12-16T13:09:25Z",
   "coverage": [
     {
@@ -96,5 +99,24 @@
       "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/renault-twingo-2026-jb20260903_3631.jpg?itok=NlFnqA3u",
       "at": "2026-12-16T13:57:52Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Renault-Twingo-E-Tech-price.jpeg?quality=82&#038;strip=all&#038;w=1400",
+      "credit": "Electrek",
+      "page": "https://electrek.co/2026/11/20/renault-undercuts-byd-new-ev-costs-less-than-20000/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": null,
+      "src_w": 1400,
+      "archive": true,
+      "file": "2fcafb39b0-g0.webp",
+      "w": 1400,
+      "h": 700
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-16T13:08:39Z"
 }
