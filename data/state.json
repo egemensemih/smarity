@@ -893,12 +893,12 @@
       "published": 6,
       "auto": 6,
       "instagram": 1,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T05:45:30Z",
+  "last_build": "2026-12-16T06:01:54Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2572,27 +2572,6 @@
   ],
   "ig_queue": [
     {
-      "id": "40a4fcb5b5",
-      "queued_at": "2026-12-15T23:46:40Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Elon Musk'ın yeni telekom hamlesi teknoloji meraklılarının ilgisini çekecek düzeyde ancak henüz erken aşamada olduğu için post yerine story formatında paylaşıldı.",
-      "mid": 3579,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve marka kimliği standartlarımıza tamamen uygun; güvenle paylaşılabilir.",
-        "at": "2026-12-15T23:53:19Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "c42eda50b6",
       "queued_at": "2026-12-15T23:46:55Z",
       "tries": 0,
@@ -2895,7 +2874,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-16T05:40:23Z",
+  "ig_last_at": "2026-12-16T05:56:38Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3904,6 +3883,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "40a4fcb5b5",
+      "at": "2026-12-16T05:56:38Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4082,32 +4068,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-16T05:50:54Z",
-    "at": "2026-12-16T05:50:55Z",
+    "tried": "2026-12-16T06:00:38Z",
+    "at": "2026-12-16T06:00:39Z",
     "data": {
       "USD": {
-        "v": 51.295,
+        "v": 51.2919,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.1399,
+        "v": 55.1312,
         "ch": -0.18
       },
       "GBP": {
-        "v": 65.7764,
-        "ch": -0.16
+        "v": 65.7687,
+        "ch": -0.18
       },
       "GRA": {
-        "v": 6074.01,
-        "ch": -0.47
+        "v": 6075.76,
+        "ch": -0.44
       },
       "XU100": {
         "v": 10896.56,
         "ch": 0.08
       },
       "BTC": {
-        "v": 44828.76,
-        "ch": 0.932
+        "v": 44732.8,
+        "ch": 0.773
       }
     }
   }
