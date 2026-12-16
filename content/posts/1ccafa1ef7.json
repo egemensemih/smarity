@@ -1,0 +1,126 @@
+{
+  "id": "1ccafa1ef7",
+  "created_at": "2026-12-16T08:06:55Z",
+  "title": "Microsoft 365 açığı üzerinden milyonlarca sahte e-posta gönderildi",
+  "summary": "Microsoft 365 sistemindeki bir açık, saldırganların 100'den fazla markayı taklit ederek kullanıcıları hedef almasına neden oldu.",
+  "body": "## SoftSeal saldırısı nasıl gerçekleşti?\n\nMicrosoft 365 altyapısında keşfedilen bir güvenlik açığı, Ekim 2026'da başlayan ve \"SoftSeal\" adı verilen büyük bir e-posta sahteciliği kampanyasına kapı araladı. Saldırganlar, Microsoft'un kendi altyapısını kötüye kullanarak GitHub, Cisco, Accenture, Hilton, American Airlines ve UBS gibi 100'den fazla markayı taklit eden milyonlarca sahte e-postayı güvenlik filtrelerine takılmadan kullanıcıların gelen kutularına ulaştırdı. \n\nDonanımHaber'in aktardığına göre saldırganlar, kontrol ettikleri bir Microsoft 365 hesabına harici bir sunucu bağladı ve e-postalara taklit ettikleri kurumların IP adreslerini ekledi. Microsoft 365'in şirket içi posta sunucuları için tasarladığı bir özelliği istismar eden korsanlar, SPF, DMARC ve ARC gibi kimlik doğrulama kontrollerini başarıyla aşmayı başardı. Guardio araştırmacısı Shaked Biner, sistemin güvenilir kabul edilen sunuculardan gelen iletileri doğrudan kabul etme mantığının bu saldırıya olanak tanıdığını belirtti.\n\n## Microsoft'un önlemleri ve tartışmalar\n\nGuardio, 9 Kasım 2026'da Microsoft'a bildirdiği güvenlik açığına karşı 6 Aralık'ta bir güncelleme yayımlandı. Microsoft Defender for Office 365 için devreye alınan acil güncelleme ile bu yöntemle gönderilen e-postaların kimlik doğrulaması engellenmiş oldu. Şirket, saldırı sürecinde herhangi bir kullanıcı verisine veya posta kutusuna yetkisiz erişim sağlandığına dair bir bulgu olmadığını açıkladı.\n\nAncak, güvenlik konusundaki soru işaretleri henüz tam anlamıyla giderilemedi. Microsoft, söz konusu özelliğin varsayılan olarak kapalı olduğunu ve açılması için destek onayı gerektiğini savunurken; Guardio, ücretsiz deneme hesaplarında bile herhangi bir kısıtlamayla karşılaşmadıklarını raporladı. Bu durum, güvenlik önlemlerinin pratikte neden yetersiz kaldığına dair tartışmaları beraberinde getirdi.\n\n**Neden önemli?** Gerçek şirketlerden gelmiş gibi görünen bu e-postalar, standart güvenlik sistemlerini aşabildiği için kullanıcılar üzerinde büyük bir güvenlik riski oluşturdu.",
+  "category": "teknoloji",
+  "tags": [
+    "Microsoft",
+    "Microsoft 365",
+    "siber güvenlik",
+    "SoftSeal",
+    "e-posta"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Microsoft 365'te sahte e-posta açığı",
+  "kicker": "Güvenlik açığı",
+  "hero_stat": "100",
+  "hero_stat_label": "taklit edilen marka sayısı",
+  "visual_style": "still_life",
+  "visual_scene": "A series of identical clean white envelopes lined up on a dark surface, one envelope in the middle has a subtle translucent digital glitch effect flickering over its surface like a pixelated shadow.",
+  "focus_keyword": "Microsoft 365 açığı",
+  "seo_title": "Microsoft 365 açığı üzerinden sahte e-posta saldırısı",
+  "meta_description": "Microsoft 365'teki güvenlik açığı nedeniyle 100'den fazla markayı taklit eden milyonlarca sahte e-posta kullanıcıların gelen kutularına ulaştı.",
+  "seo_slug": "microsoft-365-acigi-sahte-e-posta",
+  "image_alt": "Dijital hata efekti içeren beyaz e-posta zarfları",
+  "cover_text": "Microsoft 365",
+  "carousel_points": [
+    "Microsoft 365'teki bir açık, 100'den fazla markanın taklit edilmesine neden oldu.",
+    "SoftSeal adlı saldırıyla milyonlarca sahte e-posta güvenlik kontrollerini aştı.",
+    "Microsoft 6 Aralık'ta yayımladığı güncelleme ile güvenlik açığını kapattı."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Microsoft 365 açığı 100 markayı taklit etti",
+  "cover_highlight": "100 markayı taklit etti",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Microsoft 365 sahte e-posta güvenlik açığı geniş kitleleri etkiliyor.",
+  "entities": [
+    "Microsoft",
+    "Microsoft 365"
+  ],
+  "topic": "Microsoft 365 security vulnerability exploited for phishing",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/microsoft-365-acigi-yuzunden-milyonlarca-sahte-e-posta-gonderildi--214251",
+      "title": "Microsoft 365 açığı yüzünden \"gerçek\" gibi görünen milyonlarca sahte e-posta gönderildi",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-16T07:52:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214251/1200x675microsoft-365-acigi-yuzunden-milyonlarca-sahte-e-posta-gonderildi.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3590
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261215202310&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214251/microsoft-365-acigi-yuzunden-milyonlarca-sahte-e-posta-gonderildi214251_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/microsoft-365-acigi-yuzunden-milyonlarca-sahte-e-posta-gonderildi--214251",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 55.8,
+      "src_w": 720,
+      "file": "1ccafa1ef7-g0.webp",
+      "w": 720,
+      "h": 450
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "isik",
+    "palette": "teknoloji-3",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "microsoft-365-acigi-sahte-e-posta",
+  "published_at": "2026-12-16T08:07:07Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/microsoft-365-acigi-sahte-e-posta",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Olayın teknik yapısı ve görsel yetersizliği nedeniyle geniş kitleye hitap edecek bir paylaşım potansiyeli taşımıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Microsoft 365 gibi yaygın bir platformdaki güvenlik açığı önemli ancak yama çoktan yayınlandığı için güncelliğini kısmen yitirdi."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "Kullanıcıları doğrudan ilgilendiren bir dolandırıcılık riski olsa da teknik detaylar genel kitle için fazla karmaşık kalabilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Elde gerçek bir ürün veya olay fotoğrafı yok, sadece ekran görüntüsü/grafik olması post formatına uygun değil."
+      }
+    ],
+    "at": "2026-12-16T08:07:10Z"
+  },
+  "photos_vetted": "2026-12-16T08:07:15Z",
+  "photos_vet_v": 2
+}
