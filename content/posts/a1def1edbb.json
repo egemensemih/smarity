@@ -1,0 +1,147 @@
+{
+  "id": "a1def1edbb",
+  "created_at": "2026-12-16T16:10:25Z",
+  "title": "Google, siber savunma için Gemini Titanium modelini tanıttı",
+  "summary": "Google, siber saldırıları tespit etmek ve önlemek amacıyla geliştirdiği yeni yapay zeka modeli Gemini Titanium'u seçkin ortaklarının kullanımına açtı.",
+  "body": "Google, siber güvenlik dünyasında artan yapay zeka destekli saldırılara karşı bir yanıt olarak yeni frontier yapay zeka modeli Gemini Titanium'u duyurdu. Şirketin resmi açıklamasına göre bu model, siber savunma görevlerinde uzmanlaşmış bir altyapı olarak tasarlandı. Gemini Titanium, genel amaçlı modellerin sınırlarını aşarak zafiyet tespiti, kod yamama ve sızma testleri gibi karmaşık güvenlik süreçlerinde yüksek performans sunmayı hedefliyor.\n\n## Gemini Titanium nasıl çalışıyor?\nGoogle'ın paylaştığı bilgilere göre Titanium, özellikle Chrome tarayıcısının C++ kod tabanındaki hataların bulunması ve düzeltilmesi süreçlerinde kullanıldı. Model, benzer sınıftaki diğer modellerden 5 kat daha fazla doğrulanmış zafiyet tespit ederken, 140'tan fazla daha önce bilinmeyen güvenlik açığını ortaya çıkardı. Ayrıca, tespit edilen hatalar için %97 oranında daha kaliteli yama oluşturabildiği belirtiliyor.\n\n## Güvenlik ve erişim kriterleri\nGemini Titanium, Google'ın \"Fairwind\" adlı güvenilir ortak programının bir parçası olan \"Fairwind Beacon\" adlı yeni ve daha katı bir katman üzerinden sunuluyor. Google'ın aktardığına göre bu modele erişim, genel kullanıma açık değil. Yalnızca kritik altyapı operatörleri, müttefik devlet kurumları ve yetkilendirilmiş güvenlik araştırmacıları gibi özel kriterleri karşılayan kurumlar bu modele erişebiliyor. Modelin sunulma amacı ise, yüksek güvenlik gerektiren test süreçlerinde hatasız ve hızlı sonuçlar elde etmek.\n\n## Farklı alanlarda test sonuçları\nModel, kurumsal ağların güçlendirilmesi ve tehdit araştırmalarının hızlandırılması gibi konularda da test edildi. Mandiant Consulting tarafından yapılan simülasyonlarda, Titanium'un bir programı bayt düzeyinde yeniden yapılandırarak güvenlik analizini hızlandırdığı ve senior red-team uzmanlarının performansına ulaştığı ifade edildi. Google'ın Security Operations ekibi ise modelin, karmaşık olayların kök nedenlerini belirleme sürecinde önceki modellere göre 2,3 kat daha hızlı sonuç verdiğini paylaştı.\n\n**Neden önemli?** Gemini Titanium, siber saldırıların otomatize edildiği bir çağda, savunma tarafının da benzer düzeyde yapay zeka araçlarına sahip olması gerektiğini gösteren önemli bir adım olarak öne çıkıyor. Google, modelin güvenliğini sağlamak amacıyla yüksek düzeyde denetim ve özel kısıtlamalar uyguladığını vurguluyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Google",
+    "Gemini Titanium",
+    "siber güvenlik",
+    "yapay zeka",
+    "Fairwind"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Google'dan siber savunma için Gemini Titanium",
+  "kicker": "Yeni model",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "A series of interconnected, translucent geometric shields made of dark obsidian glass, reflecting a soft blue light, arranged in a protective, defensive circular formation on a matte grey surface.",
+  "focus_keyword": "Gemini Titanium",
+  "seo_title": "Google, siber savunma odaklı Gemini Titanium modelini duyurdu",
+  "meta_description": "Google, karmaşık siber saldırıları tespit etmek ve sistemleri korumak için geliştirdiği yeni uzman yapay zeka modeli Gemini Titanium'u tanıttı.",
+  "seo_slug": "google-gemini-titanium-siber-savunma",
+  "image_alt": "Siber savunmayı temsil eden, birbirine bağlı siyah cam kalkanlar ve mavi ışık yansımaları.",
+  "cover_text": "Gemini Titanium",
+  "carousel_points": [
+    "Google, siber güvenlik görevleri için özel olarak geliştirdiği Gemini Titanium modelini tanıttı.",
+    "Model, zafiyet tespiti ve kod yamama gibi kritik güvenlik süreçlerinde yüksek başarı oranları sunuyor.",
+    "Gemini Titanium genel erişime kapalı olup sadece yetkili ortaklar ve güvenlik kurumları tarafından kullanılabiliyor."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Google siber savunmada Gemini Titanium'u başlattı",
+  "cover_highlight": "Gemini Titanium",
+  "cover_line_v": 3,
+  "importance": 9,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Google'ın yeni siber güvenlik odaklı yapay zeka modeli Gemini Titanium tanıtıldı.",
+  "entities": [
+    "Google",
+    "Gemini",
+    "Gemini Titanium"
+  ],
+  "topic": "Google announces Gemini Titanium cybersecurity model",
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "kind": "official",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-16T16:00:35Z",
+      "image": null
+    },
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "kind": "official",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-16T16:00:00Z",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
+      "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://9to5google.com/2026/12/16/gemini-titanium/#respond",
+      "published": "2026-12-16T16:00:01Z",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-titanium-cover.jpg?quality=82&#038;strip=all&#038;w=1600"
+    }
+  ],
+  "source_keys": [
+    "Google DeepMind",
+    "Google",
+    "9to5Google"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3612
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "credit": "Google DeepMind",
+      "page": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 29.5,
+      "src_w": 1300,
+      "file": "a1def1edbb-g0.webp",
+      "w": 1300,
+      "h": 731
+    },
+    {
+      "src": "https://i0.wp.com/9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?w=1500&quality=82&strip=all&ssl=1",
+      "credit": "9to5Google",
+      "page": "https://9to5google.com/2026/12/16/gemini-titanium/",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 27.4,
+      "src_w": 1500,
+      "file": "a1def1edbb-g1.webp",
+      "w": 1500,
+      "h": 843
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "a1def1edbb-g0.webp",
+    "credit": "Google DeepMind",
+    "page": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "google-gemini-titanium-siber-savunma",
+  "published_at": "2026-12-16T16:10:43Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/google-gemini-titanium-siber-savunma",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-16T16:10:45Z"
+  },
+  "photos_vetted": "2026-12-16T16:10:49Z",
+  "photos_vet_v": 2
+}
