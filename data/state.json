@@ -893,12 +893,13 @@
       "cost_usd": 0.0,
       "drafts": 5,
       "published": 5,
-      "auto": 5
+      "auto": 5,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T04:52:11Z",
+  "last_build": "2026-12-16T05:09:19Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2572,28 +2573,6 @@
   ],
   "ig_queue": [
     {
-      "id": "8a6127385b",
-      "queued_at": "2026-12-15T21:15:19Z",
-      "tries": 0,
-      "format": "post",
-      "note": "İki süper gücün yapay zeka regülasyonu üzerine görüşmesi geniş kitlelerin ilgisini çekecek önemli bir küresel haber.",
-      "mid": 3573,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka kimliğimize tam uyumlu, okunabilirlik yüksek ve tüm kuralları karşılıyor.",
-        "at": "2026-12-15T21:21:50Z"
-      },
-      "variant": "contain",
-      "vok": true
-    },
-    {
       "id": "6567dd421f",
       "queued_at": "2026-12-15T21:15:50Z",
       "tries": 0,
@@ -2959,7 +2938,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-15T14:30:49Z",
+  "ig_last_at": "2026-12-16T05:03:52Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3947,6 +3926,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "8a6127385b",
+      "at": "2026-12-16T05:03:52Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
