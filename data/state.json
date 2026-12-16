@@ -895,12 +895,12 @@
       "published": 8,
       "auto": 8,
       "instagram": 2,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T06:29:42Z",
+  "last_build": "2026-12-16T06:41:18Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -2615,29 +2615,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "ea2bd2ae53",
-      "queued_at": "2026-12-16T06:23:42Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Asus'un özel seri güçlü bilgisayarı oyuncu kitlesi için dikkat çekici bir gelişme olduğundan hikaye formatında paylaşılmaya uygundur.",
-      "mid": 3585,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık, kategori çipi ve güvenli alanlar marka standartlarına tamamen uygundur.",
-        "at": "2026-12-16T06:29:41Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-10": [
@@ -2925,7 +2903,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-16T06:16:34Z",
+  "ig_last_at": "2026-12-16T06:35:58Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3948,6 +3926,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "ea2bd2ae53",
+      "at": "2026-12-16T06:35:58Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4126,32 +4111,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-16T06:27:59Z",
-    "at": "2026-12-16T06:28:00Z",
+    "tried": "2026-12-16T06:39:59Z",
+    "at": "2026-12-16T06:40:00Z",
     "data": {
       "USD": {
-        "v": 51.2901,
+        "v": 51.2978,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.1281,
-        "ch": -0.19
+        "v": 55.1288,
+        "ch": -0.21
       },
       "GBP": {
-        "v": 65.775,
+        "v": 65.7699,
         "ch": -0.17
       },
       "GRA": {
-        "v": 6071.5,
-        "ch": -0.51
+        "v": 6065.6,
+        "ch": -0.6
       },
       "XU100": {
         "v": 10896.56,
         "ch": 0.08
       },
       "BTC": {
-        "v": 44482.01,
-        "ch": 0.812
+        "v": 44375.88,
+        "ch": 0.84
       }
     }
   }
