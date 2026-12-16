@@ -887,26 +887,24 @@
       "updated": 2
     },
     "2026-12-16": {
-      "tok_in": 318868,
-      "tok_out": 48127,
+      "tok_in": 320646,
+      "tok_out": 48148,
       "cost_usd": 0.0,
       "drafts": 6,
       "published": 6,
       "auto": 6,
       "instagram": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T05:38:46Z",
+  "last_build": "2026-12-16T05:45:30Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/google-flow-yapay-zeka-video/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2575,27 +2573,6 @@
   ],
   "ig_queue": [
     {
-      "id": "f7632991da",
-      "queued_at": "2026-12-15T22:00:35Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Google'in yeni yapay zeka modeli teknoloji meraklilarinin ilgisini cekecek duzeyde oldugu icin hikaye formatinda paylasima uygundur.",
-      "mid": 3577,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve güvenli alanlar marka kimliğine ve Instagram standartlarına tamamen uygundur.",
-        "at": "2026-12-15T22:06:11Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "40a4fcb5b5",
       "queued_at": "2026-12-15T23:46:40Z",
       "tries": 0,
@@ -2919,7 +2896,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-16T05:20:41Z",
+  "ig_last_at": "2026-12-16T05:40:23Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3918,6 +3895,13 @@
     {
       "id": "6567dd421f",
       "at": "2026-12-16T05:20:41Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "f7632991da",
+      "at": "2026-12-16T05:40:23Z",
       "permalink": "",
       "story": true,
       "format": "story"
