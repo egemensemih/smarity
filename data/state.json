@@ -895,13 +895,13 @@
       "drafts": 7,
       "published": 7,
       "auto": 7,
-      "instagram": 1,
+      "instagram": 2,
       "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T06:10:02Z",
+  "last_build": "2026-12-16T06:21:51Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -2658,29 +2658,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "c42eda50b6",
-      "queued_at": "2026-12-15T23:46:55Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Steam Replay milyonlarca Türk oyuncunun ilgisini çekeceği ve yüksek etkileşim potansiyeli taşıdığı için post formatında paylaşılmalıdır.",
-      "mid": 3581,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tamamen uygun, okunabilirlik kusursuz ve güvenli alanlar korunmuş.",
-        "at": "2026-12-15T23:53:25Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-10": [
@@ -2962,7 +2940,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-16T05:56:38Z",
+  "ig_last_at": "2026-12-16T06:16:34Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3978,6 +3956,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "c42eda50b6",
+      "at": "2026-12-16T06:16:34Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
