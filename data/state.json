@@ -895,12 +895,12 @@
       "published": 13,
       "auto": 13,
       "instagram": 2,
-      "instagram_story": 4
+      "instagram_story": 5
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-16T08:40:24Z",
+  "last_build": "2026-12-16T08:47:17Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1032,9 +1032,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/meta-muse-windows-uygulamasi-yayinlandi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2701,29 +2699,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "dfb02791f6",
-      "queued_at": "2026-12-16T08:34:31Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Meta'nın Windows için yayınladığı masaüstü yapay zeka ajanı Muse, teknoloji meraklılarının ilgisini çekecek pratik bir yenilik olduğu için hikaye olarak paylaşılmasına karar verildi.",
-      "mid": 3592,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi mükemmel, hikâye güvenli alanlarına tam uyulmuş ve içerik son derece profesyonel görünüyor.",
-        "at": "2026-12-16T08:40:24Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-10": [
@@ -3017,7 +2993,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-16T06:35:58Z",
+  "ig_last_at": "2026-12-16T08:42:07Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4044,6 +4020,13 @@
     {
       "id": "ea2bd2ae53",
       "at": "2026-12-16T06:35:58Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "dfb02791f6",
+      "at": "2026-12-16T08:42:07Z",
       "permalink": "",
       "story": true,
       "format": "story"
