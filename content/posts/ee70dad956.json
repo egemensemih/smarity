@@ -1,0 +1,125 @@
+{
+  "id": "ee70dad956",
+  "created_at": "2026-12-17T09:58:16Z",
+  "title": "Cisco güvenlik duvarlarında kritik açık: 10 üzerinden 10 puanlık risk",
+  "summary": "Cisco, popüler güvenlik duvarı yazılımlarında saldırganların tam kontrol sağlamasına yol açan kritik bir açık tespit ettiğini ve güncelleme gerektiğini duyurdu.",
+  "body": "Cisco, Secure Firewall ASA ve FTD yazılımlarında yer alan ve 10 üzerinden 10 önem derecesine sahip kritik bir güvenlik açığının saldırganlar tarafından aktif olarak kullanıldığını açıkladı. CVE-2026-131524 koduyla takip edilen bu açık, saldırganların kimlik doğrulamasına gerek kalmadan cihazlara uzaktan kod enjekte etmesine ve root yetkisiyle tam kontrol ele geçirmesine olanak tanıyor.\n\n## Açık nasıl çalışıyor?\n\nSöz konusu güvenlik açığı, VPN sunucusu üzerinde bulunuyor ve SSL VPN veya IKEv2 yapılandırmasına sahip olan cihazları etkiliyor. Saldırganlar, özel olarak oluşturulmuş internet isteklerini göndererek cihazı devre dışı bırakabiliyor veya sistem üzerindeki en üst düzey yetki olan root haklarını kazanabiliyor. Cisco, güvenlik duvarlarını yöneten FMC yazılımının ise bu açıktan etkilenmediğini belirtiyor.\n\nŞirket, bu açığın kullanıldığı saldırılardan Kasım 2026'da haberdar olduğunu bildirdi. İlginç bir şekilde, açığı kapatan güncellemeler 16 Eylül 2026'da yayımlanmış olsa da, o dönemdeki kayıt karmaşası nedeniyle güvenlik duyurusu yapılmamıştı. Şu an için bu açık adına herhangi bir geçici çözüm bulunmuyor.\n\n## Dört yeni VPN açığı daha\n\nCisco, ana kritik açığın yanı sıra VPN bağlantılarının kimlik doğrulama ve oturum işlemlerini hedef alan dört farklı güvenlik açığı daha duyurdu. Bu açıkların en önemlisi, başarısız giriş denemelerindeki oturum tanımlayıcılarını kötüye kullanarak sisteme giriş yapılmasına olanak tanıyor. Diğer açıklar ise mevcut oturumların ele geçirilmesine veya çok faktörlü doğrulama adımlarının engellenmesine imkan veriyor.\n\n## Kullanıcılar ne yapmalı?\n\nCisco, tüm kullanıcılarına en güncel yazılım sürümlerine ivedilikle geçmeleri çağrısında bulunuyor. Sadece güncelleme yapmakla yetinilmemesi, cihazların halihazırda saldırıya uğrayıp uğramadığını anlamak için izlerin de incelenmesi öneriliyor.\n\n* Güncellemeler: Desteklenen en güncel yazılım sürümüne geçiş yapılmalı.\n* İnceleme: Sisteme sızılmış olma ihtimaline karşı cihazlarda saldırı izleri aranmalı.\n* Sorgulama: Cihazların durumunu kontrol etmek için Cisco Software Checker aracı kullanılmalı.\n\n**Neden önemli?** Güvenlik duvarları ağ güvenliğinin en uç noktasında yer aldığından, bu seviyede bir tam kontrol açığı, kurumsal ağların bütününe yönelik büyük bir risk oluşturuyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Cisco",
+    "siber güvenlik",
+    "VPN",
+    "ağ güvenliği",
+    "yazılım"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Cisco güvenlik duvarlarında kritik açık",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "10",
+  "hero_stat_label": "kritik risk puanı",
+  "visual_style": "studio",
+  "visual_scene": "A series of sleek, metallic server rack modules arranged in a circular formation, with a bright, sharp red light pulsing from the center of the middle unit, contrasting with the cool blue ambient lighting of the surrounding rack components.",
+  "focus_keyword": "Cisco güvenlik duvarı",
+  "seo_title": "Cisco güvenlik duvarlarında kritik açık: 10 üzerinden 10 puan",
+  "meta_description": "Cisco, Secure Firewall ASA ve FTD yazılımlarında tam kontrol sağlayan 10 puanlık kritik bir güvenlik açığı tespit etti. Yazılımlarınızı güncelleyin.",
+  "seo_slug": "cisco-guvenlik-duvarlarinda-kritik-acik",
+  "image_alt": "Kritik güvenlik açığına işaret eden kırmızı bir uyarı ışığıyla aydınlatılmış Cisco sunucu kabinleri.",
+  "cover_text": "Cisco açıkta",
+  "carousel_points": [
+    "Cisco, güvenlik duvarlarında 10 üzerinden 10 puanlık kritik bir açık olduğunu doğruladı.",
+    "Açık, saldırganların güvenlik duvarını tamamen ele geçirerek root yetkisi kazanmasını sağlıyor.",
+    "Şirket, tüm kullanıcıların cihazlarını en güncel yazılım sürümlerine yükseltmesini öneriyor."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "Cisco güvenlik duvarlarında 10 puanlık açık",
+  "cover_highlight": "10 puanlık açık",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Cisco güvenlik duvarlarındaki kritik açık kullanıcılar için önemli bir risk.",
+  "entities": [
+    "Cisco"
+  ],
+  "topic": "Cisco critical security vulnerability",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/cisco-nun-guvenlik-duvarlarinda-kritik-acik-bulundu--214308",
+      "title": "Cisco'nun güvenlik duvarlarında kritik açık bulundu, alarma geçildi",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-17T09:41:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214308/1200x675cisco-nun-guvenlik-duvarlarinda-kritik-acik-bulundu.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3644
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261217103658&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214308/cisco-nun-guvenlik-duvarlarinda-kritik-acik-bulundu214308_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/cisco-nun-guvenlik-duvarlarinda-kritik-acik-bulundu--214308",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 23.2,
+      "src_w": 720,
+      "file": "ee70dad956-g0.webp",
+      "w": 720,
+      "h": 480
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "cisco-guvenlik-duvarlarinda-kritik-acik",
+  "published_at": "2026-12-17T09:58:22Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/cisco-guvenlik-duvarlarinda-kritik-acik",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Bu tür kurumsal güvenlik açıkları kritik olsa da, genel tüketici kitlesine hitap eden bir içerik olmadığı ve günlük story kotamızın dolmuş olması nedeniyle paylaşılmamasına karar verildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "10 üzerinden 10 puanlık bir açık teknik açıdan önemli olsa da, bu kurumsal ve teknik bir güvenlik uyarısıdır; geniş kitleleri doğrudan ilgilendiren bir tüketici haberi değildir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Sıradan kullanıcıların büyük çoğunluğu için teknik bir ağ cihazı güncellemesi, etkileşim yaratmayacak kadar uzmanlık gerektiren bir konu."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Kurumsal bir ağ cihazının veya logosunun görseli Instagram'daki teknoloji meraklısı kitleyi durduracak bir çekiciliğe sahip değil."
+      }
+    ],
+    "at": "2026-12-17T09:58:27Z"
+  },
+  "photos_vetted": "2026-12-17T09:58:31Z",
+  "photos_vet_v": 2
+}
