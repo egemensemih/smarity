@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-17T05:19:09Z",
+  "last_collect": "2026-12-17T05:36:31Z",
   "last_summary_date": "2026-12-16",
   "mode_override": null,
   "paused": false,
@@ -889,12 +889,13 @@
       "drafts": 6,
       "published": 6,
       "auto": 6,
-      "instagram_story": 2
+      "instagram_story": 2,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-17T05:25:51Z",
+  "last_build": "2026-12-17T05:43:02Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2566,30 +2567,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "6b6b9b6e2d",
-      "queued_at": "2026-12-16T23:20:52Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Tesla robotaksi kazası hem güncel hem de kamuoyunda geniş yankı uyandıracak önemli bir teknolojik gelişme olduğu için post olarak paylaşıyoruz.",
-      "mid": 3631,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel kalite, mizanpaj ve marka kimliği standartlarımıza uygun, hatasız ve profesyonel bir içerik seti.",
-        "at": "2026-12-16T23:26:38Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-11": [
@@ -2859,7 +2837,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-17T05:20:29Z",
+  "ig_last_at": "2026-12-17T05:37:20Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3924,6 +3902,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "6b6b9b6e2d",
+      "at": "2026-12-17T05:37:20Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
