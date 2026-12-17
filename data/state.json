@@ -892,20 +892,18 @@
       "published": 19,
       "auto": 19,
       "instagram_story": 5,
-      "instagram": 1,
+      "instagram": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-17T11:33:51Z",
+  "last_build": "2026-12-17T11:41:23Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/tiktok-ab-cezasi-1-91-milyar-avro/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2572,30 +2570,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "5922be3615",
-      "queued_at": "2026-12-17T11:27:59Z",
-      "tries": 0,
-      "format": "post",
-      "note": "TikTok'a verilen rekor AB cezası ve sonsuz kaydırma özelliğine getirilen kısıtlamalar geniş kitleleri doğrudan ilgilendirdiği için post olarak paylaşılmalıdır.",
-      "mid": 3649,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel kullanımı, metin yerleşimi ve marka kimliği ile ilgili tüm Smarity standartlarına uygun, profesyonel bir içerik seti.",
-        "at": "2026-12-17T11:33:50Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-11": [
@@ -2889,7 +2864,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-17T07:42:55Z",
+  "ig_last_at": "2026-12-17T11:36:07Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3982,6 +3957,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "5922be3615",
+      "at": "2026-12-17T11:36:07Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
