@@ -1,0 +1,157 @@
+{
+  "id": "d0e181ccdd",
+  "created_at": "2026-12-17T06:14:07Z",
+  "title": "KVKK duyurdu: Burgan Bank, Nestle Türkiye ve Erikli'de veri ihlali",
+  "summary": "Kişisel Verileri Koruma Kurumu, Burgan Bank, Nestle Türkiye ve Erikli Su dahil dört farklı kurumda gerçekleşen veri ihlallerine dair bildirimleri yayımladı.",
+  "body": "Kişisel Verileri Koruma Kurumu (KVKK), 17 Aralık 2026 tarihinde yaptığı resmi açıklamalarla Burgan Bank, Nestle Türkiye, Nespresso Türkiye ve Erikli Su bünyesinde yaşanan veri ihlallerini duyurdu. Söz konusu ihlaller, kurumların müşterilerine ve çalışanlarına ait kişisel bilgilerin yetkisiz kişilerce erişilebilir hale geldiğini ortaya koyuyor.\n\n## Burgan Bank'ta API kaynaklı sızma\nKVKK'nın aktardığına göre, Burgan Bank'ta meydana gelen ihlal 27 Kasım 2026'da başladı ve 11 Aralık 2026'da tespit edildi. İhlalin, bankanın mobil uygulamasına hizmet veren API geçidi konfigürasyonundaki bir eksiklikten kaynaklandığı belirtildi. İlk incelemelere göre 516 müşterinin TCKN, ad-soyad, iletişim bilgileri, hesap numaraları ve yatırım hesap bilgileri; 234 müşterinin TCKN, işlem tutarı ve IBAN bilgileri ile 17.065 müşterinin TCKN ve anlık bildirim kayıtları ihlalden etkilendi.\n\n## Nestle Grubu şirketlerinde siber saldırı\nNestle bünyesindeki Nestle Türkiye, Nespresso Türkiye ve Erikli Su'da yaşanan ihlallerin ise ortak bir kaynağı bulunuyor. Şirketlerin bildirimlerine göre, Nestle Operational Services Worldwide S.A'nın bilgi sistemlerine yönelik 19 Kasım 2026 tarihinde başlayan ve 28 Kasım 2026'da sona eren bir siber saldırı düzenlendi. Bu saldırı sonucunda çalışanların kimlik, iletişim, sağlık ve özlük bilgilerine erişim sağlandığı bildirildi.\n\nKurum bazında etkilenen kişi sayıları şu şekilde paylaşıldı:\n\n*   Nestle Türkiye: 122.540 kişi (çalışanlar ve iş başvurusu yapan adaylar)\n*   Erikli Su: 1.972 kişi (çalışanlar)\n*   Nespresso Türkiye: Henüz kesin rakam açıklanmadı (çalışanlar)\n\n**Neden önemli?** Kişisel verilerin korunması konusundaki bu bildirimler, büyük ölçekli şirketlerin sistemlerindeki zafiyetlerin binlerce kullanıcının hassas verilerini risk altına atabildiğini gösteriyor. İlgili kurumlar, mükerrer kayıtların taranması ve ihlalin boyutlarının tam tespiti için incelemelerini sürdürüyor.",
+  "category": "teknoloji",
+  "tags": [
+    "KVKK",
+    "Burgan Bank",
+    "Nestle Türkiye",
+    "veri ihlali",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Dört kurumda veri ihlali bildirimi",
+  "kicker": "Güvenlik",
+  "hero_stat": "122.540",
+  "hero_stat_label": "Nestle etkilenen kişi",
+  "visual_style": "still_life",
+  "visual_scene": "A series of translucent glass folders arranged in a row on a dark surface, some folders slightly open with faint digital light patterns emanating from within, symbolising sensitive data access.",
+  "focus_keyword": "veri ihlali bildirimi",
+  "seo_title": "KVKK'dan veri ihlali bildirimi: Burgan Bank ve Nestle…",
+  "meta_description": "KVKK, Burgan Bank, Nestle Türkiye, Nespresso ve Erikli Su'da gerçekleşen veri ihlallerini duyurdu. İhlallerin detaylarını ve etkilenen kişi sayılarını inceleyin.",
+  "seo_slug": "kvkk-burgan-bank-nestle-veri-ihlali",
+  "image_alt": "Dijital güvenlik ve veri sızıntısını temsil eden soyut şeffaf cam dosyalar.",
+  "cover_text": "Veri İhlali",
+  "carousel_points": [
+    "KVKK, Burgan Bank ve Nestle Türkiye dahil dört farklı şirket için veri ihlali bildirimi yayımladı.",
+    "Burgan Bank'taki ihlalin mobil bankacılık API sistemindeki bir yapılandırma eksikliğinden kaynaklandığı açıklandı.",
+    "Nestle grubu şirketlerinde ise merkez sistemlere yapılan siber saldırı sonucu çalışanların kişisel bilgileri ele geçirildi."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "Dört kurumda veri ihlali gerçekleşti",
+  "cover_highlight": "veri ihlali",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "KVKK'nın Türkiye'deki şirketlere yönelik güncel veri ihlali bildirimleri doğrudan tüketiciyi ilgilendiriyor.",
+  "entities": [
+    "KVKK",
+    "Teknosa",
+    "Burgan Bank"
+  ],
+  "topic": "Data breaches reported at multiple companies in Turkey",
+  "sources": [
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/kvkk-burgan-bank-icin-veri-ihlali-bildirimi-gecti-api-kaynakli-eksiklik-nedeniyle-musterilerin-verilerine-erisim-saglandi/",
+      "title": "KVKK, Burgan Bank için veri ihlali bildirimi geçti: “API kaynaklı eksiklik nedeniyle müşterilerin verilerine erişim sağlandı”",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-17T06:10:49Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2023/07/kvkk-duyurdu-vodafone-toyota-ve-fazlasini-etkileyen-mivento-merkezli-siber-saldiri-660x371.jpg"
+    },
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/kvkk-erikli-su-icin-veri-ihlali-bildirimi-gecti-siber-saldiri-sonucunda-calisanlarin-kisisel-bilgilerine-erisim-saglandi/",
+      "title": "KVKK, Erikli Su için veri ihlali bildirimi geçti: “Siber saldırı sonucunda çalışanların kişisel bilgilerine erişim sağlandı”",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-17T06:06:51Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2023/07/kvkk-duyurdu-vodafone-toyota-ve-fazlasini-etkileyen-mivento-merkezli-siber-saldiri-660x371.jpg"
+    },
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/kvkk-nestle-turkiye-icin-veri-ihlali-bildirimi-gecti-siber-saldiri-sonucunda-calisanlar-ve-is-basvurusu-yapan-adaylarin-kisisel-bilgilerine-erisim-saglandi/",
+      "title": "KVKK, Nestle Türkiye için veri ihlali bildirimi geçti: “Siber saldırı sonucunda çalışanlar ve iş başvurusu yapan adayların kişisel bilgilerine erişim sağlandı”",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-17T06:03:12Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2023/07/kvkk-duyurdu-vodafone-toyota-ve-fazlasini-etkileyen-mivento-merkezli-siber-saldiri-660x371.jpg"
+    },
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/kvkk-nespresso-turkiye-icin-veri-ihlali-bildirimi-gecti-siber-saldiri-sonucunda-calisanlarin-kisisel-bilgilerine-erisim-saglandi/",
+      "title": "KVKK, Nespresso Türkiye için veri ihlali bildirimi geçti: “Siber saldırı sonucunda çalışanların kişisel bilgilerine erişim sağlandı”",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-17T05:59:42Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2023/11/kvkk-vavacars-icin-veri-ihlal-bildirimi-gecti-1-660x371.jpg"
+    }
+  ],
+  "source_keys": [
+    "LOG"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3633
+  },
+  "photos": [
+    {
+      "src": "https://www.log.com.tr/wp-content/uploads/2023/07/kvkk-duyurdu-vodafone-toyota-ve-fazlasini-etkileyen-mivento-merkezli-siber-saldiri-660x371.jpg",
+      "credit": "LOG",
+      "page": "https://www.log.com.tr/kvkk-burgan-bank-icin-veri-ihlali-bildirimi-gecti-api-kaynakli-eksiklik-nedeniyle-musterilerin-verilerine-erisim-saglandi/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 41.7,
+      "src_w": 660,
+      "file": "d0e181ccdd-g0.webp",
+      "w": 660,
+      "h": 371
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "isik",
+    "palette": "teknoloji-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "kvkk-burgan-bank-nestle-veri-ihlali",
+  "published_at": "2026-12-17T06:14:13Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/kvkk-burgan-bank-nestle-veri-ihlali",
+  "social": {
+    "format": "story",
+    "score": 7,
+    "reason": "Veri ihlali gibi kritik bir konuyu kullanıcılarımıza hızlıca duyurmak adına hikaye formatında paylaşılmasına karar verildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "KVKK'nın resmi açıklaması olması nedeniyle kullanıcılarımızın verilerinin güvenliği açısından önemli bir bilgilendirme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Kullanıcıların kendi verilerini etkileyebilecek bir durum olduğu için ilgi çeker ancak kurumsal bir haber olduğu için hikaye formatı daha uygun."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizdeki görsel ile kurum logolarını içeren bir hikaye tasarımı dikkat çekici ve bilgilendirici olabilir."
+      }
+    ],
+    "at": "2026-12-17T06:14:16Z"
+  },
+  "photos_vetted": "2026-12-17T06:14:24Z",
+  "photos_vet_v": 2
+}
