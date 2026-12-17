@@ -891,20 +891,18 @@
       "drafts": 9,
       "published": 9,
       "auto": 9,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-17T06:56:07Z",
+  "last_build": "2026-12-17T07:02:58Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/meta-muse-video-2-ve-image-2-yayinlandi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,29 +2569,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "34cfa560a2",
-      "queued_at": "2026-12-17T06:49:54Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Meta'nın duyurduğu yeni AI modelleri teknoloji takipçileri için değerli bir içerik olsa da genel kitleye hitap eden bir post olmaktan ziyade bir hikaye paylaşımı için uygundur.",
-      "mid": 3637,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi tüm kurallara uygun, marka kimliğini yansıtan temiz ve profesyonel bir çalışma olmuş.",
-        "at": "2026-12-17T06:56:06Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-11": [
@@ -2875,7 +2851,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-17T06:22:09Z",
+  "ig_last_at": "2026-12-17T06:57:45Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3951,6 +3927,13 @@
     {
       "id": "d0e181ccdd",
       "at": "2026-12-17T06:22:09Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "34cfa560a2",
+      "at": "2026-12-17T06:57:45Z",
       "permalink": "",
       "story": true,
       "format": "story"
