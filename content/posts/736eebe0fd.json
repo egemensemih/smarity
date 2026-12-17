@@ -65,9 +65,12 @@
     "message_id": 3277
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "736eebe0fd-g0.webp",
+    "credit": "Egirisim",
+    "page": "https://egirisim.com/2026/12/16/50-bin-taksiciye-1-milyar-tl-destek-yolculara-sifir-komisyon-ve-yeni-taksim-uygulamasi/",
+    "src": "https://egirisim.com/wp-content/uploads/2026/12/odeal-iteo.jpg",
     "layout": "manset",
-    "palette": "girisimcilik-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -83,7 +86,7 @@
     "votes": [],
     "at": "2026-12-09T12:39:07Z"
   },
-  "photos_filled": "2026-12-14T11:44:03Z",
+  "photos_filled": "2026-12-17T11:47:35Z",
   "photos_tried": "2026-12-15T12:44:15Z",
   "coverage": [
     {
@@ -98,5 +101,22 @@
   "photos_v": 2,
   "updated_at": "2026-12-11T07:40:47Z",
   "photos_vetted": "2026-12-11T07:40:40Z",
-  "photos_vet_v": 2
+  "photos_vet_v": 2,
+  "photos": [
+    {
+      "src": "https://egirisim.com/wp-content/uploads/2026/12/odeal-iteo.jpg",
+      "credit": "Egirisim",
+      "page": "https://egirisim.com/2026/12/16/50-bin-taksiciye-1-milyar-tl-destek-yolculara-sifir-komisyon-ve-yeni-taksim-uygulamasi/",
+      "alt": "ödeal",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.4,
+      "src_w": 1280,
+      "archive": true,
+      "file": "736eebe0fd-g0.webp",
+      "w": 1280,
+      "h": 720
+    }
+  ]
 }
