@@ -1,0 +1,131 @@
+{
+  "id": "0386f6c3bf",
+  "created_at": "2026-12-17T08:26:28Z",
+  "title": "MediaTek Wi-Fi güvenlik açığı ASUS, Xiaomi ve TP-Link router modellerini riske atıyor",
+  "summary": "MediaTek'in kablosuz ağ sürücüsünde tespit edilen SAEnguine adlı güvenlik açığı, saldırganların Wi-Fi şifresi olmadan router ağlarına girmesine olanak tanıyor.",
+  "body": "Güvenlik araştırmacısı Mohammed al-Ramadany tarafından tespit edilen **MediaTek Wi-Fi güvenlik açığı**, popüler router markalarını kapsayan ciddi bir risk oluşturuyor. SAEnguine adı verilen bu zafiyet, MediaTek'in kapalı kaynaklı mt_wifi kablosuz erişim noktası sürücüsünü kullanan ASUS, Xiaomi, TP-Link, GL.iNet ve Cudy gibi üreticilerin bazı router modellerini etkiliyor.\n\n## SAEnguine güvenlik açığı nasıl çalışıyor?\n\nDonanımHaber'in aktardığı bilgilere göre, saldırganların bu zafiyetten yararlanabilmesi için yalnızca hedef router cihazının Wi-Fi sinyal kapsama alanında bulunması yeterli oluyor. Herhangi bir ağ parolasına ihtiyaç duyulmadan, özel hazırlanan bağlantı istekleriyle WPA2 ve WPA3 korumalı ağlara şifresiz erişim sağlanabildiği ifade ediliyor.\n\nAraştırmanın öne çıkardığı teknik ayrıntılar şu şekilde sıralanıyor:\n\n* **Ağa şifresiz katılım:** Yaklaşık 0,7 saniyede dahili IP adresi elde edilebiliyor.\n* **WPA3 anahtar tespiti:** Kaydedilen bağlantı trafiği üzerinden oturum anahtarları yaklaşık 10 saniyelik bir aramayla çıkarılabiliyor.\n* **Cihazı yeniden başlatma:** Saldırganlar iki veya üç veri paketi göndererek router cihazını yeniden başlatabiliyor.\n* **Bellek zafiyetleri:** Araştırmacı, 17'si bellek güvenliğiyle ilgili toplam 47 ek güvenlik açığı daha tespit ettiğini belirtiyor.\n\n## Hangi modeller risk altında ve ne yapılabilir?\n\nRaporda GL.iNet Flint 2 (GL-MT6000) modelinde açık doğrulanırken, ASUS TUF-AX6000, RT-AX59U, TP-Link Archer AX80 ve Xiaomi BE5000 modellerinin de etkilendiği aktarılıyor. Ancak risk doğrudan markadan ziyade MediaTek MT7986 ve MT7981 gibi yonga setlerini kullanan cihazlarda ortaya çıkıyor. Üreticiler veya MediaTek tarafından onaylanmış resmi bir model listesi ya da Türkiye pazarına yönelik ayrı bir duyuru henüz yapılmış değil.\n\nZafiyet doğrudan sürücü kodundaki uygulama hatalarından kaynaklandığı için güçlü bir Wi-Fi parolası kullanmak veya WPS özelliğini kapatmak tek başına yeterli olmuyor. Araştırmacı, destekleyen cihazlarda açık kaynaklı **OpenWrt** yazılımına ve mt76 sürücüsüne geçilmesini en kapsamlı çözüm olarak öneriyor.\n\n**Neden önemli?** Donanım tabanlı sürücü zafiyetleri, kullanıcıların aldığı bireysel parola önlemlerini etkisiz kılarak ağ güvenliğini doğrudan riske atıyor. Üreticilerin güvenlik yamalarını dağıtma süreci uzadıkça, açık kaynaklı alternatif yazılımların kullanımı kullanıcılar için kritik bir güvenlik seçeneği haline geliyor.",
+  "category": "teknoloji",
+  "tags": [
+    "MediaTek",
+    "ASUS",
+    "Xiaomi",
+    "TP-Link",
+    "siber güvenlik",
+    "router"
+  ],
+  "confidence": "orta",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Güvenlik araştırmacısı PoC kodlarını yayımlamış olsa da üreticiler ve MediaTek resmi bir doğrulama listesi henüz yayımlamadı.",
+  "short_title": "MediaTek sürücülerinde şifresiz ağ erişim riski tespit edildi",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "sculpture",
+  "visual_scene": "A translucent glass Wi-Fi symbol floating above a metallic mesh surface, with a sharp red light beam penetrating directly through the center of the structure.",
+  "focus_keyword": "MediaTek Wi-Fi güvenlik açığı",
+  "seo_title": "MediaTek Wi-Fi güvenlik açığı router modellerini tehdit ediyor",
+  "meta_description": "MediaTek Wi-Fi güvenlik açığı sebebiyle ASUS, Xiaomi ve TP-Link router modelleri şifresiz erişim riskiyle karşı karşıya kaldı.",
+  "seo_slug": "mediatek-wifi-guvenlik-acigi-router-modellerini-tehdit-ediyor",
+  "image_alt": "Camdan Wi-Fi sembolünün ortasından geçen kırmızı ışık huzmesiyle ağ güvenlik açığını temsil eden görsel",
+  "cover_text": "MediaTek Wi-Fi",
+  "carousel_points": [
+    "MediaTek Wi-Fi sürücüsündeki açık nedeniyle ağlara şifresiz erişim sağlanabiliyor.",
+    "Saldırganlar 0,7 saniyede ağa katılabiliyor ve cihazları yeniden başlatabiliyor.",
+    "ASUS, Xiaomi ve TP-Link markalarının MediaTek yongalı bazı router modelleri etkileniyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "MediaTek sürücülerinde şifresiz ağ erişim riski",
+  "cover_highlight": "şifresiz ağ erişim",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "ASUS, Xiaomi ve TP-Link modemlerde şifresiz erişim sağlayan kritik açık.",
+  "entities": [
+    "ASUS",
+    "Xiaomi",
+    "TP-Link"
+  ],
+  "topic": "Critical Wi-Fi vulnerabilities in ASUS, Xiaomi and TP-Link routers",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/asus-xiaomi-ve-tp-link-router-modelleri-tehlikede--214306",
+      "title": "ASUS, Xiaomi ve TP-Link router modelleri tehlikede: Şifre olmadan ağa girilebiliyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-17T07:28:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214306/1200x675asus-xiaomi-ve-tp-link-router-modelleri-tehlikede.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3641
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261217095837&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214306/asus-xiaomi-ve-tp-link-router-modelleri-tehlikede214306_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/asus-xiaomi-ve-tp-link-router-modelleri-tehlikede--214306",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 27.1,
+      "src_w": 720,
+      "file": "0386f6c3bf-g0.webp",
+      "w": 720,
+      "h": 479
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "isik",
+    "palette": "teknoloji-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "mediatek-wifi-guvenlik-acigi-router-modellerini-tehdit-ediyor",
+  "published_at": "2026-12-17T08:26:35Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/mediatek-wifi-guvenlik-acigi-router-modellerini-tehdit-ediyor",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Router sürücülerindeki güvenlik açığı teknik bir konu olduğundan ve günün hikaye kotası dolduğundan paylaşılmaması kararlaştırıldı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "MediaTek yongalı router modellerindeki güvenlik açığı önemli ancak sürücü güncellemeleri genel kullanıcı için karmaşıktır."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Kullanıcıların router çip modelini bilmesi zor olduğundan sosyal medyada geniş kitle etkileşimi sağlamaz."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Router görselleri ana akışta dikkat çekecek güçlü ve estetik bir içerik sunmuyor."
+      }
+    ],
+    "at": "2026-12-17T08:27:40Z"
+  },
+  "photos_vetted": "2026-12-17T08:27:45Z",
+  "photos_vet_v": 2,
+  "updated_at": "2026-12-17T08:27:45Z"
+}
