@@ -891,13 +891,13 @@
       "drafts": 11,
       "published": 11,
       "auto": 11,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-17T07:41:15Z",
+  "last_build": "2026-12-17T07:48:08Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1145,9 +1145,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/moped-zorunlu-trafik-sigortasi-tuvturk-aciklamasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2814,29 +2812,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "537471233a",
-      "queued_at": "2026-12-17T07:35:18Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Milyonlarca moped kullanıcısını ilgilendiren TÜVTÜRK sigorta zorunluluğu haberi geniş kitlelerin dikkatini çekecek bir gelişme olduğundan story formatında paylaşılmalıdır.",
-      "mid": 3640,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-17T07:41:15Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-11": [
@@ -3124,7 +3100,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-17T06:57:45Z",
+  "ig_last_at": "2026-12-17T07:42:55Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4210,6 +4186,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "537471233a",
+      "at": "2026-12-17T07:42:55Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4393,32 +4376,32 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-17T07:33:54Z",
-    "at": "2026-12-17T07:33:55Z",
+    "tried": "2026-12-17T07:46:55Z",
+    "at": "2026-12-17T07:46:57Z",
     "data": {
       "USD": {
-        "v": 51.3143,
+        "v": 51.3095,
         "ch": 0.06
       },
       "EUR": {
-        "v": 54.9182,
-        "ch": 0.31
+        "v": 54.9392,
+        "ch": 0.35
       },
       "GBP": {
-        "v": 65.6855,
-        "ch": 0.33
+        "v": 65.6759,
+        "ch": 0.32
       },
       "GRA": {
-        "v": 6076.24,
-        "ch": 0.74
+        "v": 6080.65,
+        "ch": 0.82
       },
       "XU100": {
-        "v": 10804.58,
-        "ch": 0.9
+        "v": 10822.89,
+        "ch": 1.07
       },
       "BTC": {
-        "v": 45242.43,
-        "ch": 2.326
+        "v": 45263.35,
+        "ch": 1.769
       }
     }
   }
