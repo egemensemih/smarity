@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-17T04:45:48Z",
+  "last_collect": "2026-12-17T05:02:07Z",
   "last_summary_date": "2026-12-16",
   "mode_override": null,
   "paused": false,
@@ -890,12 +890,13 @@
       "cost_usd": 0.0,
       "drafts": 5,
       "published": 5,
-      "auto": 5
+      "auto": 5,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-17T04:51:25Z",
+  "last_build": "2026-12-17T05:07:52Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2569,27 +2570,6 @@
   ],
   "ig_queue": [
     {
-      "id": "579940200f",
-      "queued_at": "2026-12-16T22:31:47Z",
-      "tries": 0,
-      "format": "story",
-      "note": "BYD'nin yeni elektrikli sedan modeli otomobil meraklılarının ilgisini çekecek nitelikte ancak genel kitle için ana akım bir post olmaktan ziyade kaliteli bir story olarak paylaşılmaya uygundur.",
-      "mid": 3627,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, tipografi, güvenli alanlar ve marka kimliği Smarity standartlarına tamamen uygundur.",
-        "at": "2026-12-16T22:37:45Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "945463f0e1",
       "queued_at": "2026-12-16T22:32:08Z",
       "tries": 0,
@@ -2902,7 +2882,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-16T12:58:07Z",
+  "ig_last_at": "2026-12-17T05:02:28Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3953,6 +3933,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "579940200f",
+      "at": "2026-12-17T05:02:28Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
