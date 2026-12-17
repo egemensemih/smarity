@@ -65,9 +65,12 @@
     "message_id": 3657
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "336d234b7e-g0.webp",
+    "credit": "Engadget",
+    "page": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+    "src": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -102,7 +105,7 @@
     ],
     "at": "2026-12-17T14:58:09Z"
   },
-  "photos_filled": "2026-12-17T14:58:37Z",
+  "photos_filled": "2026-12-17T16:59:01Z",
   "photos_tried": "2026-12-17T14:58:48Z",
   "coverage": [
     {
@@ -129,5 +132,37 @@
       "image": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
       "at": "2026-12-17T16:26:30Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
+      "credit": "Engadget",
+      "page": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 22.9,
+      "src_w": 1600,
+      "file": "336d234b7e-g0.webp",
+      "w": 1600,
+      "h": 899
+    },
+    {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "credit": "The Verge",
+      "page": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "alt": "",
+      "kind": "feed",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 32.0,
+      "src_w": 2040,
+      "file": "336d234b7e-g1.webp",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-17T14:58:05Z"
 }
