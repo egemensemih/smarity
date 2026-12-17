@@ -892,14 +892,14 @@
       "published": 28,
       "auto": 28,
       "instagram_story": 5,
-      "instagram": 2,
+      "instagram": 3,
       "dropped": 1,
       "updates": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-17T15:15:19Z",
+  "last_build": "2026-12-17T15:22:06Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1031,9 +1031,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/gta-6-abd-tarihinin-en-buyuk-lansmani/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2700,30 +2698,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "48b213746b",
-      "queued_at": "2026-12-17T15:08:48Z",
-      "tries": 0,
-      "format": "post",
-      "note": "GTA 6'nın ABD rekoru, oyun dünyasında yılın en büyük gelişmelerinden biri olduğu için profil gridine taşınmaya uygundur.",
-      "mid": 3659,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görseller marka kimliğimizle uyumlu, tipografi okunaklı ve içerik kurallara uygun şekilde hazırlanmış.",
-        "at": "2026-12-17T15:15:18Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-11": [
@@ -3023,7 +2998,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-17T11:36:07Z",
+  "ig_last_at": "2026-12-17T15:16:58Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4120,6 +4095,13 @@
     {
       "id": "5922be3615",
       "at": "2026-12-17T11:36:07Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "48b213746b",
+      "at": "2026-12-17T15:16:58Z",
       "permalink": "",
       "story": false,
       "format": "post"
