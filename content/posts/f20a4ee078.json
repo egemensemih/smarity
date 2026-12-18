@@ -1,0 +1,126 @@
+{
+  "id": "f20a4ee078",
+  "created_at": "2026-12-18T13:03:43Z",
+  "title": "Windows 11 güncelleme sorunu nedeniyle bazı kullanıcıların sistemi yenilemesi gerekebilir",
+  "summary": "Microsoft, Aralık ayı güvenlik güncellemesini yükleyemeyen bazı Windows 11 kullanıcıları için sistemin yeniden kurulmasını öneriyor.",
+  "body": "## Windows 11 güncelleme hatası nedir? \n\nWccftech tarafından aktarılan bilgilere göre, Windows 11 kullanıcıları Aralık ayı güvenlik güncellemelerini (KB5135566) yüklerken ciddi bir engelle karşılaşıyor. 24H2, 25H2 ve 26H2 sürümlerini kapsayan bu sorun, güncellemelerin yüzde 99 seviyesine geldiğinde hata kodu 0x800f081f ile başarısız olmasına yol açıyor. Microsoft'un açıklamasına göre sorun, daha önce Ekim 2026'da yayınlanan isteğe bağlı önizleme güncellemesini (KB5127936) yükleyen cihazlarda ortaya çıkıyor.\n\n## Sorun nasıl çözülür?\n\nMicrosoft, sorunu yaşayan kullanıcılar için otomatik bir onarım mekanizması devreye aldığını duyurdu. Ancak bu mekanizmanın yetersiz kaldığı durumlarda şirket, işletim sisteminin mevcut sürümünün yeniden yüklenmesini öneriyor. Kullanıcıların verilerini ve uygulamalarını silmeden gerçekleştirebilecekleri bu işlem için şu adımların takip edilmesi gerekiyor:\n\n* Ayarlar > Sistem > Kurtarma menüsüne gidin.\n* \"Windows Update kullanarak sorunları gider\" bölümünü bulun.\n* \"Şimdi yeniden yükle\" seçeneğine tıklayın.\n\nBu yöntem, hasarlı sistem dosyalarını onarırken kişisel dosyaların ve ayarların korunmasını sağlıyor. Kullanıcıların bu işlem için ISO dosyası indirmesine veya harici bir USB bellek hazırlamasına gerek kalmıyor.\n\n## Microsoft'un çalışmaları devam ediyor\n\nMicrosoft, söz konusu sorunu geçici olarak hafifletmiş olsa da, hatanın kök nedenine ilişkin kalıcı bir çözüm henüz sunulmuş değil. Şirket, bu sorunu tamamen giderecek bir güncellemeyi ilerleyen dönemde yayınlayacağını bildirdi, ancak net bir takvim paylaşmadı. Benzer güncellemeleri yükleme sorunları yıl içinde Mayıs, Haziran ve Kasım aylarında da rapor edilmişti. **Neden önemli?** Güvenlik güncellemelerinin yapılamaması, sistemleri güncel tehditlere karşı savunmasız bırakabildiği için kullanıcılar açısından kritik bir risk oluşturuyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Microsoft",
+    "Windows 11",
+    "güvenlik",
+    "yazılım"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Windows 11 güncelleme sorunu",
+  "kicker": "Güncelleme uyarısı",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A minimalist desk setup with a clean monitor displaying a generic system update progress bar stuck at ninety-nine percent, beside it a small ceramic bowl holding translucent glass spheres representing digital files.",
+  "focus_keyword": "Windows 11 güncelleme sorunu",
+  "seo_title": "Windows 11 güncelleme sorunu için Microsoft'tan çözüm önerisi",
+  "meta_description": "Microsoft, Aralık ayı güvenlik güncellemesini yükleyemeyen Windows 11 kullanıcıları için sistemin yeniden yüklenmesi gerektiğini duyurdu.",
+  "seo_slug": "windows-11-guncelleme-sorunu",
+  "image_alt": "Bilgisayar ekranında ilerleme çubuğu takılmış bir Windows 11 güncelleme ekranı.",
+  "cover_text": "Windows 11",
+  "carousel_points": [
+    "Windows 11 kullanıcıları Aralık ayı güvenlik güncellemelerini yüklemekte sorun yaşıyor.",
+    "Otomatik onarımın yetersiz kaldığı durumlarda sistemin yeniden yüklenmesi öneriliyor.",
+    "Kullanıcılar dosyalarını kaybetmeden Ayarlar üzerinden bu işlemi gerçekleştirebiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Windows 11 güncellemesi hata veriyor",
+  "cover_highlight": "Windows 11",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Windows 11 kullanıcılarını doğrudan ilgilendiren kritik güncelleme ve format uyarısı.",
+  "entities": [
+    "Microsoft",
+    "Windows 11"
+  ],
+  "topic": "Windows 11 reinstall warning for security updates",
+  "sources": [
+    {
+      "name": "Wccftech",
+      "url": "https://wccftech.com/microsoft-says-some-windows-11-users-may-have-to-reinstall-the-operating-system-just-to-get-security-updates-working-again/",
+      "title": "Microsoft Says Some Windows 11 Users May Have To Reinstall The Operating System Just To Get Security Updates Working Again",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-18T12:04:41Z",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Windows-11-Updates-Failed-Feature-1456x819.jpg"
+    }
+  ],
+  "source_keys": [
+    "Wccftech"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3703
+  },
+  "photos": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/en/9/92/Windows_11_Desktop.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "credit": "Wikipedia",
+      "page": "https://en.wikipedia.org/wiki/Windows_11",
+      "alt": "Windows 11",
+      "kind": "wiki",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 39.4,
+      "src_w": 724,
+      "file": "f20a4ee078-g0.webp",
+      "w": 724,
+      "h": 406
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "windows-11-guncelleme-sorunu",
+  "published_at": "2026-12-18T13:03:54Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/windows-11-guncelleme-sorunu",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Teknik bir yazılım güncelleme sorunu olması ve çözümün kullanıcıya ekstra yük getirmesi nedeniyle genel kitleye hitap etmiyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Yazılım hatası genel bir sorun değil ve sistem yeniden kurma önerisi günlük kullanıcı için teknik bir külfet, haber değeri kısıtlı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Kullanıcıların bilgisayarlarını yeniden kurmalarını gerektiren teknik bir süreç Instagram kitlesi için fazla karmaşık ve endişe verici."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Haberin konusu teknik bir hata mesajı olduğu için görsellik açısından yeterli materyal sunmuyor."
+      }
+    ],
+    "at": "2026-12-18T13:03:57Z"
+  },
+  "photos_vetted": "2026-12-18T13:04:05Z",
+  "photos_vet_v": 2,
+  "updated_at": "2026-12-18T13:03:54Z"
+}
