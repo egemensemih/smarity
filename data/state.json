@@ -725,19 +725,6 @@
     }
   },
   "day_counts": {
-    "2026-12-05": {
-      "tok_in": 1392949,
-      "tok_out": 150173,
-      "cost_usd": 0.0,
-      "drafts": 38,
-      "published": 37,
-      "auto": 37,
-      "instagram": 4,
-      "instagram_story": 2,
-      "updates": 1,
-      "updated": 1,
-      "dropped": 1
-    },
     "2026-12-06": {
       "tok_in": 1530868,
       "tok_out": 128489,
@@ -895,11 +882,16 @@
       "instagram_story": 5,
       "instagram": 3,
       "dropped": 2
+    },
+    "2026-12-19": {
+      "tok_in": 6906,
+      "tok_out": 42,
+      "cost_usd": 0.0
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-18T20:34:53Z",
+  "last_build": "2026-12-18T21:08:38Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -4231,7 +4223,7 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-18T20:55:56Z",
+    "tried": "2026-12-18T21:06:21Z",
     "at": "2026-12-18T20:55:57Z",
     "data": {
       "USD": {
