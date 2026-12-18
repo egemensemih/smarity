@@ -68,9 +68,12 @@
     "message_id": 3691
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "9b3f6d0894-g0.webp",
+    "credit": "Android Authority",
+    "page": "https://www.androidauthority.com/samsung-galaxy-s27-pro-display-m16-oled-bezels-ultra-leak-3748044/",
+    "src": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-S26-Plus-S26-Ultra-stood-up.jpg",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -105,7 +108,7 @@
     ],
     "at": "2026-12-18T08:41:27Z"
   },
-  "photos_filled": "2026-12-18T08:42:13Z",
+  "photos_filled": "2026-12-18T10:47:34Z",
   "photos_tried": "2026-12-18T08:42:19Z",
   "coverage": [
     {
@@ -124,5 +127,65 @@
       "image": "https://cdn.mos.cms.futurecdn.net/GeALsqEUfXwLXisJokZSX9-1920-80.jpg",
       "at": "2026-12-18T09:36:31Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-S26-Plus-S26-Ultra-stood-up.jpg",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/samsung-galaxy-s27-pro-display-m16-oled-bezels-ultra-leak-3748044/",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 30.6,
+      "src_w": 1920,
+      "file": "9b3f6d0894-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/GeALsqEUfXwLXisJokZSX9-1920-80.jpg",
+      "credit": "Android Central",
+      "page": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-s27-pro-leak-reveals-just-how-close-it-could-get-to-the-ultra",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 19.1,
+      "src_w": 1920,
+      "file": "9b3f6d0894-g1.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:829,cw:2132,ch:2132,q:80,w:2132/GeALsqEUfXwLXisJokZSX9.jpg",
+      "credit": "Android Central",
+      "page": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-s27-pro-leak-reveals-just-how-close-it-could-get-to-the-ultra",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 16.6,
+      "src_w": 2132,
+      "file": "9b3f6d0894-g2.webp",
+      "w": 1600,
+      "h": 1600
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:474,cw:2842,ch:2132,q:80,w:2560/GeALsqEUfXwLXisJokZSX9.jpg",
+      "credit": "Android Central",
+      "page": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-s27-pro-leak-reveals-just-how-close-it-could-get-to-the-ultra",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 17.0,
+      "src_w": 2560,
+      "file": "9b3f6d0894-g3.webp",
+      "w": 1600,
+      "h": 1200
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-18T08:39:23Z"
 }
