@@ -1,0 +1,128 @@
+{
+  "id": "fbbad06ecf",
+  "created_at": "2026-12-18T18:15:58Z",
+  "title": "1Password güvenlik ihlali: Sahte iş görüşmesi tuzağı",
+  "summary": "1Password'ün yaşadığı siber saldırının, bir çalışanının sahte bir iş görüşmesi sırasında indirdiği zararlı yazılımdan kaynaklandığı ortaya çıktı.",
+  "body": "Popüler şifre yöneticisi 1Password, yakın zamanda yaşadığı siber saldırının perde arkasını açıkladı. Şirketin TechRadar'a aktardığı bilgilere göre, saldırı bir çalışanın LinkedIn üzerinden gelen sahte bir iş görüşmesi teklifini kabul etmesiyle tetiklendi. Fintech sektöründe faaliyet gösteren bir Avrupa şirketi adına ulaşıldığını düşünen yazılım geliştirici, 14 Kasım 2026 tarihinde yapılan bir kodlama testi için gönderilen dosyaları kişisel bilgisayarına indirdi. Bu dosyalar, geliştiricinin cihazına sızan zararlı bir yazılım içeriyordu.\n\n## İhlal nasıl gerçekleşti?\nSaldırganlar, geliştiricinin kişisel cihazındaki bağlantıyı kullanarak, sınırlı güvenlik önlemlerine sahip olan 1Password Linux cihazına erişim sağladı. Bu yolla 1Password'ün GitHub CLI OAuth belirtecini çalan saldırganlar, şirketin dahili sistemlerine sızmayı başardı. GitHub iş akışlarını manipüle eden siber suçlular, sisteme kendi kodlarını enjekte ederek arka uç servislerine erişim sağladı. Olayın fark edilmesi üzerine 1Password, etkilenen servisi geri alarak dağıtım sistemini geçici olarak durdurdu ve sonraki sızma girişimlerini engelledi.\n\n## Çalınan verilerin kapsamı\nSaldırganlar, müşterilere ait bazı idari verileri ve özel kaynak kodlarını ele geçirdi. 1Password'ün açıklamasına göre sızdırılan veriler şunları içeriyor:\n\n*   Müşteri isimleri ve e-posta adresleri\n*   Hesap kullanıcı tanımlayıcıları ile oluşturulma ve son giriş tarihleri\n*   Açık anahtarlar ve Secure Remote Password Protocol parametreleri\n*   E-posta bağlantılarında bulunan davet, sağlama ve hesap kurtarma belirteçleri\n\nŞirket, kaç kullanıcının bu durumdan etkilendiğine dair kesin bir rakam paylaşmadı. Güvenlik araştırmacıları, benzer sahte iş görüşmesi taktiklerinin genellikle Kuzey Kore destekli Lazarus Grubu tarafından kullanıldığına dikkat çekiyor. \"Operation DreamJob\" olarak adlandırılan bu tür kampanyalar, savunma, teknoloji ve havacılık sektörlerindeki şirketleri hedef alarak fikri mülkiyet ve teknik bilgileri ele geçirmeyi amaçlıyor.\n\n**Neden önemli?** Çalışanların hedef alındığı bu tür sofistike sosyal mühendislik saldırıları, en güvenli olduğu düşünülen yazılım şirketlerinin bile dahili sistemlerinin ne kadar kırılgan olabileceğini bir kez daha gözler önüne seriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "1Password",
+    "siber güvenlik",
+    "veri ihlali",
+    "GitHub",
+    "yazılım"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "1Password'de sahte iş görüşmesi saldırısı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A modern, minimalist office desk with a laptop screen displaying a blurry job offer document, next to a sleek, frosted glass padlock icon sitting on a clean surface, soft dramatic lighting.",
+  "focus_keyword": "1Password güvenlik ihlali",
+  "seo_title": "1Password güvenlik ihlali: Sahte iş görüşmesi tuzağı",
+  "meta_description": "1Password'ün yaşadığı siber saldırının bir çalışana düzenlenen sahte iş görüşmesi ve kodlama testi tuzağıyla gerçekleştiği açıklandı. Detaylar haberimizde.",
+  "seo_slug": "1password-guvenlik-ihlali-sahte-is-gorusmesi",
+  "image_alt": "Bilgisayar başında sahte iş görüşmesi tuzağını temsil eden modern ofis ortamı görseli",
+  "cover_text": "1Password",
+  "carousel_points": [
+    "1Password çalışanı, sahte bir iş görüşmesi sırasında indirilen zararlı yazılım nedeniyle saldırıya uğradı.",
+    "Saldırganlar, çalışanın GitHub erişim bilgilerini ele geçirerek sistemdeki müşteri verilerine ve kaynak kodlarına sızdı.",
+    "Şirket, saldırıyı tespit ederek etkilenen sistemleri kapattı ve güvenlik önlemlerini artırdı."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "1Password çalışanına sahte iş görüşmesi tuzağı",
+  "cover_highlight": "sahte iş görüşmesi",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Popüler şifre yöneticisi 1Password'de sosyal mühendislik kaynaklı güvenlik ihlali.",
+  "entities": [
+    "1Password"
+  ],
+  "topic": "1Password data breach via social engineering",
+  "sources": [
+    {
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/1password-says-its-recent-security-breach-was-caused-by-an-employee-accepting-a-fake-job-interview",
+      "title": "1Password says its recent security breach was caused by an employee accepting a fake job interview",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-18T18:10:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/i9zSZktoeHmTBwmxCzjmba-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "TechRadar"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3717
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/i9zSZktoeHmTBwmxCzjmba-1920-80.jpg",
+      "credit": "TechRadar",
+      "page": "https://www.techradar.com/pro/security/1password-says-its-recent-security-breach-was-caused-by-an-employee-accepting-a-fake-job-interview",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 34.7,
+      "src_w": 1920,
+      "file": "fbbad06ecf-g0.webp",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "fbbad06ecf-g0.webp",
+    "credit": "TechRadar",
+    "page": "https://www.techradar.com/pro/security/1password-says-its-recent-security-breach-was-caused-by-an-employee-accepting-a-fake-job-interview",
+    "src": "https://cdn.mos.cms.futurecdn.net/i9zSZktoeHmTBwmxCzjmba-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "1password-guvenlik-ihlali-sahte-is-gorusmesi",
+  "published_at": "2026-12-18T18:16:03Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/1password-guvenlik-ihlali-sahte-is-gorusmesi",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Bugün paylaşılan post limitimiz dolmuş durumda ve konu Instagram kitlesinin genelinden ziyade uzmanlara hitap eden, teknik detayları ağır bir olay.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "1Password gibi bir şirketin veri ihlali önemli olsa da, detaylar oldukça teknik ve operasyonel; ayrıca bugün zaten birçok önemli teknoloji haberi paylaştık."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Kullanıcılar için 1Password'ün detaylı siber saldırı yöntemi çok spesifik bir konu, Instagram kitlesinin ilgisini çekmekte zorlanacaktır."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Teknik bir güvenlik ihlali haberini görsel olarak ilgi çekici bir post haline getirmek oldukça zor, bu konu ancak haber bültenlerinde yer bulabilir."
+      }
+    ],
+    "at": "2026-12-18T18:16:07Z"
+  },
+  "photos_vetted": "2026-12-18T18:16:13Z",
+  "photos_vet_v": 2
+}
