@@ -892,12 +892,13 @@
       "auto": 5,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 1
+      "instagram_story": 1,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-18T05:09:27Z",
+  "last_build": "2026-12-18T05:27:20Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2569,29 +2570,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "d5bace0ec5",
-      "queued_at": "2026-12-18T03:11:56Z",
-      "tries": 0,
-      "format": "post",
-      "note": "OpenAI'ın Apple Watch için ilk resmi ChatGPT uygulamasını sunması geniş bir kullanıcı kitlesine hitap eden, görseli güçlü ve yüksek etkileşimli bir haberdir.",
-      "mid": 3680,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, başlıklar ve metinler son derece okunaklı ve güvenli alanlarda konumlandırılmış.",
-        "at": "2026-12-18T03:18:17Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-12": [
@@ -2849,7 +2828,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-18T05:03:06Z",
+  "ig_last_at": "2026-12-18T05:21:07Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -3963,6 +3942,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "d5bace0ec5",
+      "at": "2026-12-18T05:21:07Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
