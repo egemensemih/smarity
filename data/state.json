@@ -893,13 +893,13 @@
       "updates": 2,
       "updated": 2,
       "instagram_story": 5,
-      "instagram": 2,
+      "instagram": 3,
       "dropped": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-18T16:09:29Z",
+  "last_build": "2026-12-18T16:17:24Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1187,9 +1187,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/chatgpt-kamera-canli-goruntu-destegi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2856,29 +2854,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "05fe1c373f",
-      "queued_at": "2026-12-18T16:03:54Z",
-      "tries": 0,
-      "format": "post",
-      "note": "ChatGPT'nin yeni görsel işleme yeteneği geniş kitleleri etkileyecek önemli bir gelişme olduğundan post formatında paylaşılmaya değer bulundu.",
-      "mid": 3711,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel set markamızın görsel kimliğiyle oldukça uyumlu, temiz ve okunaklı, paylaşılmaya hazır durumda.",
-        "at": "2026-12-18T16:09:26Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-12": [
@@ -3172,7 +3148,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-18T15:41:09Z",
+  "ig_last_at": "2026-12-18T16:12:04Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4325,6 +4301,13 @@
     {
       "id": "b848c3c723",
       "at": "2026-12-18T15:41:09Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "05fe1c373f",
+      "at": "2026-12-18T16:12:04Z",
       "permalink": "",
       "story": false,
       "format": "post"
