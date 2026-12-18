@@ -892,13 +892,13 @@
       "auto": 10,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-18T07:13:20Z",
+  "last_build": "2026-12-18T07:20:53Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -945,9 +945,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/gpt-6-3-astra-guvenlik-raporu-uyarilari-daha-sik-geciyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2614,29 +2612,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "dc6132629b",
-      "queued_at": "2026-12-18T07:06:14Z",
-      "tries": 0,
-      "format": "story",
-      "note": "GPT-6.3 Astra'nın güvenlik uyarılarını aşması önemli bir gelişme ancak genel kitleye hitap etmekten ziyade teknoloji meraklılarını ilgilendirdiği için story olarak paylaşıldı.",
-      "mid": 3687,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka kimliğine tam uygun, güvenli alanlarda kalıyor ve okunabilirlik mükemmel.",
-        "at": "2026-12-18T07:13:19Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-12": [
@@ -2906,7 +2882,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-18T06:58:36Z",
+  "ig_last_at": "2026-12-18T07:15:16Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4031,6 +4007,13 @@
     {
       "id": "5fc1b61d73",
       "at": "2026-12-18T06:58:36Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "dc6132629b",
+      "at": "2026-12-18T07:15:16Z",
       "permalink": "",
       "story": true,
       "format": "story"
