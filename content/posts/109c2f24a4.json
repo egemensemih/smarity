@@ -1,0 +1,172 @@
+{
+  "id": "109c2f24a4",
+  "created_at": "2026-12-18T23:55:19Z",
+  "title": "OpenAI modelleri Qodo kod incelemelerini daha hızlı hale getiriyor",
+  "summary": "Qodo'nun OpenAI modellerini kullanan kod inceleme platformu, yeni sürümlerle birlikte daha az token harcıyor, daha hızlı çalışıyor ve hata bulma oranını artırıyor.",
+  "body": "Yazılım geliştirme süreçlerindeki yapay zeka entegrasyonu hız kazanırken, kurumsal şirketlerin kod inceleme süreçlerini ölçeklendirmesine odaklanan **Qodo**, OpenAI modelleriyle elde ettiği performans sonuçlarını paylaştı. OpenAI'ın duyurusuna göre, Qodo'nun kod incelemelerinde kullandığı GPT-5.6 modeli, önceki sürümüne kıyasla token kullanımını yüzde 50 oranında düşürürken, inceleme hızını da 1,5 katına çıkarıyor. Şirketin platformunda yer verdiği yeni nesil modeller, yazılım ekiplerinin hata ayıklama süreçlerinde önemli verimlilik artışları sağlıyor.\n\n## Qodo platformunda GPT-6 etkisi\n\nQodo, kod sorunlarını araştırmak ve mühendislik kurallarına uyumu denetlemek için GPT-6 model ailesinden faydalanıyor. Şirketin paylaştığı verilere göre, GPT-5.6 Sol modelinden GPT-6 Sol modeline geçiş yapıldığında, kullanıcıların hatalı kod bulgularına karşı harekete geçme oranı yaklaşık yüzde 20 oranında artış gösterdi. Qodo CEO'su Itamar Friedman, yeni modellerin sağladığı doğruluk payı ve hız avantajına dikkat çekerken, platformun farklı inceleme seviyeleri için GPT-6 Sol ve GPT-6 Luna gibi modelleri harmanladığını belirtti.\n\n## Kurumsal yazılım ekipleri için zaman tasarrufu\n\nQodo, her ay milyonlarca çekme isteğini (pull request) inceleyerek geliştiricilerin iş yükünü hafifletmeyi hedefliyor. Platformun sunduğu yüksek hassasiyet ve bağlam motoru sayesinde kurumsal şirketler üretim öncesi süreçlerde ciddi zaman kazanıyor. Şirketin aktardığı bilgilere göre Qodo kullanan bazı büyük işletmelerin yıllık kazanımları şu şekilde sıralanıyor:\n\n- Küresel bir perakende şirketi yılda 450 bin saat tasarruf sağlıyor.\n- Bir finansal yazılım şirketi yılda 100 bin saatten fazla zaman kazanıyor.\n- Bir iş yönetim şirketi her ay 800'den fazla potansiyel sorunu üretim aşamasına geçmeden yakalıyor.\n\n## Codex ile entegre çalışma\n\nQodo, inceleme yeteneklerini Qodo for Codex eklentisi aracılığıyla doğrudan kodlama iş akışına dahil ediyor. Bu entegrasyon sayesinde geliştiriciler, kod yazma seansı sırasında organizasyonel kurallara ve bağımsız inceleme araçlarına erişebiliyor. Codex, kod yazılmadan önce ilgili kuralları çekebiliyor ve önerilen planı inceleyerek geliştiricilere erken aşamada müdahale şansı tanıyor.\n\n**Neden önemli?** Yazılım dünyasında yapay zeka destekli kod üretiminin artmasıyla birlikte, bu kodların denetlenmesi ve kurumsal standartlara uygun hale getirilmesi kritik bir ihtiyaç haline geliyor. OpenAI modelleriyle güçlendirilen Qodo platformu, geliştiricilerin kod kalitesini düşürmeden daha hızlı hareket etmesini sağlıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "OpenAI",
+    "Qodo",
+    "GPT-6",
+    "yapay zeka",
+    "kodlama"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Qodo kod incelemelerinde OpenAI modelleriyle hızlandı",
+  "kicker": "Kod inceleme",
+  "hero_stat": "%50",
+  "hero_stat_label": "daha az token kullanımı",
+  "visual_style": "studio",
+  "visual_scene": "a tall stack of translucent frosted-glass cubes rising like a bar chart, the top cube glowing warm amber, tiny ceramic spheres rolling off the edge onto a soft surface",
+  "focus_keyword": "Qodo kod incelemeleri",
+  "seo_title": "Qodo kod incelemeleri OpenAI modelleriyle hız kazandı",
+  "meta_description": "Qodo, OpenAI modelleri sayesinde kod incelemelerini 1,5 kat daha hızlı yaparken token kullanımını yüzde 50 azaltıyor ve hata bulma oranını artırıyor.",
+  "seo_slug": "qodo-kod-incelemeleri-openai-modelleriyle-hizlandi",
+  "image_alt": "Saydam cam küplerden oluşan soyut bir yapay zeka veri görselleştirmesi",
+  "cover_text": "Qodo",
+  "carousel_points": [
+    "Qodo, OpenAI modelleriyle kod incelemelerini 1,5 kat daha hızlı yapıyor.",
+    "GPT-5.6 sürümü önceki modele göre yüzde 50 daha az token harcıyor.",
+    "Yeni modeller yazılım ekiplerinin hata bulma oranını yüzde 20 artırıyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Qodo kod incelemeleri yüzde 50 daha az token harcıyor",
+  "cover_highlight": "yüzde 50",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "OpenAI yeni kod inceleme ve token verimliliği özelliklerini duyurdu.",
+  "entities": [
+    "OpenAI",
+    "GPT-6"
+  ],
+  "topic": "OpenAI announces GPT-5.6 and GPT-6 code review and token efficiency improvements",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "kind": "official",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-18T00:00:00Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "OpenAI"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3729
+  },
+  "photos": [
+    {
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+      "credit": "OpenAI",
+      "page": "https://openai.com/business/customer-stories/qodo",
+      "alt": "OpenAI and Qodo logos beside a purple halftone panel.",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 40.1,
+      "src_w": 1600,
+      "file": "109c2f24a4-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1b77wWqxMlNBg59VRDTuuQ/46601ae75270e4d037359127eb09a76c/cogent-security-cover-sienna.png?w=3840&q=90&fm=webp",
+      "credit": "OpenAI",
+      "page": "https://openai.com/business/customer-stories/qodo",
+      "alt": "Cogent Security — cover (sienna)",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 31.5,
+      "src_w": 1080,
+      "file": "109c2f24a4-g1.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5Iyi9OkFyMFbaBotaPGNin/831aeaf6475ec50c2143d46768411a5e/momentic-quiet-repeat-card.png?w=3840&q=90&fm=webp",
+      "credit": "OpenAI",
+      "page": "https://openai.com/business/customer-stories/qodo",
+      "alt": "Momentic — Quiet repeat",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 26.5,
+      "src_w": 1080,
+      "file": "109c2f24a4-g2.webp",
+      "w": 1080,
+      "h": 1080
+    },
+    {
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1YFM9mFKP6ZzABichElFUi/9a6569f02f982f80d80941019f522a99/coderabbit-art-card-1080x1080.png?w=3840&q=90&fm=webp",
+      "credit": "OpenAI",
+      "page": "https://openai.com/business/customer-stories/qodo",
+      "alt": "CodeRabbit — Indigo texture art card",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 35.9,
+      "src_w": 1080,
+      "file": "109c2f24a4-g3.webp",
+      "w": 1080,
+      "h": 1080
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "109c2f24a4-g1.webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/business/customer-stories/qodo",
+    "src": "https://images.ctfassets.net/kftzwdyauwt9/1b77wWqxMlNBg59VRDTuuQ/46601ae75270e4d037359127eb09a76c/cogent-security-cover-sienna.png?w=3840&q=90&fm=webp",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "qodo-kod-incelemeleri-openai-modelleriyle-hizlandi",
+  "published_at": "2026-12-18T23:55:25Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/qodo-kod-incelemeleri-openai-modelleriyle-hizlandi",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Yapay zeka geliştirme araçlarıyla ilgili teknik bir haber olduğu için sadece ana sayfa hikayelerinde yer alması uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yazılım geliştiriciler için önemli bir yapay zeka güncellemesi ancak geniş kitlelerin günlük hayatına doğrudan etkisi yok."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Kod inceleme araçları Türkiye'deki genel Instagram kitlesi için fazla niş ve teknik kalıyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "OpenAI görseli mevcut ancak teknik bir araç olduğu için akışta yeterince durdurucu güce sahip değil."
+      }
+    ],
+    "at": "2026-12-18T23:55:28Z"
+  },
+  "photos_vetted": "2026-12-18T23:55:34Z",
+  "photos_vet_v": 2,
+  "updated_at": "2026-12-18T23:55:25Z"
+}
