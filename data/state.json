@@ -890,12 +890,12 @@
       "drafts": 6,
       "published": 6,
       "auto": 6,
-      "instagram": 2
+      "instagram": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-19T05:40:16Z",
+  "last_build": "2026-12-19T05:48:15Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -943,9 +943,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/anthropic-halka-arz-fiyatini-acikladi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2612,30 +2610,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "ceffddef8d",
-      "queued_at": "2026-12-19T03:24:20Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Halo ve Warcraft gibi küresel oyun devlerinin sinema ve dizi projeleri geniş kitlelerin ilgisini çekecek güçtedir.",
-      "mid": 3731,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, kusursuz bir tasarım.",
-        "at": "2026-12-19T03:30:54Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-13": [
@@ -2935,7 +2910,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-19T05:22:17Z",
+  "ig_last_at": "2026-12-19T05:42:20Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4109,6 +4084,13 @@
     {
       "id": "db3fc3d9b8",
       "at": "2026-12-19T05:22:17Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "ceffddef8d",
+      "at": "2026-12-19T05:42:20Z",
       "permalink": "",
       "story": false,
       "format": "post"
