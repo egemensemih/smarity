@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-19T04:44:44Z",
+  "last_collect": "2026-12-19T05:01:56Z",
   "last_summary_date": "2026-12-18",
   "mode_override": null,
   "paused": false,
@@ -889,12 +889,13 @@
       "cost_usd": 0.0,
       "drafts": 5,
       "published": 5,
-      "auto": 5
+      "auto": 5,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-19T04:50:34Z",
+  "last_build": "2026-12-19T05:08:08Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2568,27 +2569,6 @@
   ],
   "ig_queue": [
     {
-      "id": "0299d3878c",
-      "queued_at": "2026-12-18T21:13:45Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Bayraktar TB2'nin ulaştığı 1,5 milyon saatlik uçuş başarısı, Türkiye'nin teknolojik gelişimi adına geniş kitlelere hitap eden gurur verici bir gelişmedir.",
-      "mid": 3724,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller hem post hem de story formatında Smarity'nin marka kimliğine uygun, profesyonel, okunaklı ve güvenli alan kuralına tam uyumlu hazırlanmış.",
-        "at": "2026-12-18T21:19:37Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "db3fc3d9b8",
       "queued_at": "2026-12-18T22:00:20Z",
       "tries": 0,
@@ -2931,7 +2911,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-18T16:12:04Z",
+  "ig_last_at": "2026-12-19T05:02:37Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4091,6 +4071,13 @@
     {
       "id": "05fe1c373f",
       "at": "2026-12-18T16:12:04Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "0299d3878c",
+      "at": "2026-12-19T05:02:37Z",
       "permalink": "",
       "story": false,
       "format": "post"
