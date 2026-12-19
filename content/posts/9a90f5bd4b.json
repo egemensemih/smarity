@@ -1,0 +1,125 @@
+{
+  "id": "9a90f5bd4b",
+  "created_at": "2026-12-19T13:34:51Z",
+  "title": "Anthropic Rattle ile yapay zeka kodlarını matematiksel olarak doğruluyor",
+  "summary": "Anthropic, yapay zekanın yazdığı kodların doğruluğunu kanıtlayan Rattle adlı yeni programlama dilini araştırma ön izlemesi olarak yayımladı.",
+  "body": "Yapay zeka modelleri geliştiren Anthropic, yapay zeka tarafından yazılan yazılımların doğruluğunu matematiksel kurallarla kanıtlamayı hedefleyen yeni programlama dili **Anthropic Rattle** projesini araştırma ön izlemesi olarak duyurdu. Rust benzeri bir sözdizimine sahip olan yeni dil, programın doğruluğunu doğrudan makine koduna kadar kontrol edebilmeyi amaçlıyor.\n\n## Kodlar makine düzeyinde kanıtlanıyor\n\nGeleneksel dillerden ayrılan Rattle, bağımlı tür sistemi sayesinde bellek güvenliğini varsayılan olarak sunuyor. Sistem, programları x86 Linux yürütülebilir dosyalarına dönüştürürken anlamın her adımda korunduğunu doğrulamak için **AnTT** adı verilen bir kanıt asistanı kullanıyor. Böylece geliştiriciler fonksiyonların koşullarını ve sonuçlarını tanımladığında, derleyici bu şartların sağlandığını matematiksel olarak denetliyor.\n\nAnthropic sistemi sınamak için Intel ve AMD işlemcilerinde yer alan x86 mimarisinin yazılımsal bir modelini oluşturdu. Bu model üzerinde şu işlemler başarıyla gerçekleştirildi:\n\n* Linux işletim sisteminin başlatılması ve sanal makine çalıştırılması,\n* Doom, Python, GCC, Java ve nginx gibi gerçek yazılımların çalıştırılması,\n* Lean kütüphanesindeki 230 binden fazla matematiksel teoremin doğrulanması.\n\n## Rust'tan 10 kat hızlı derleme hedefi\n\nRattle, kod doğruluğunun yanı sıra geliştirici hızına da odaklanıyor. Şirketin paylaştığı hedeflere göre dil, hata ayıklama derlemelerinde Rust'tan 10 kat daha yüksek bir hız vadediyor. Yapılan kod değişikliklerinden sonra yeni çalıştırılabilir dosyanın oluşturulma süresinin 100 milisaniyenin altında tutulması hedefleniyor. Optimize edici derleyici arka üçünün ise LLVM O3 optimizasyon seviyesine rakip olması amaçlanıyor.\n\n## Henüz araştırma aşamasında\n\nGitHub üzerinden erişime açılan proje şu an için genel üretim ortamlarında kullanıma uygun değil. Anthropic, güvenlik denetiminden geçmeyen dilde henüz çözülmemiş açıklar bulunduğunu belirtiyor. Sürüm şimdilik yalnızca x86-64 Linux ortamını destekliyor; glibc ve paket yönetimi gibi temel eksiklikler barındırıyor. Türkiye'deki ve dünyadaki yazılımcılar açık kaynaklı projeyi test amaçlı inceleyebiliyor.\n\n**Neden önemli?** Yapay zekanın ürettiği kodların hata ve güvenlik açığı riskini matematiksel kesinlikle çözmeyi hedefleyen bu yaklaşım, yazılım doğrulama süreçlerinde yeni bir dönemin kapısını aralayabilir.",
+  "category": "super-zeka",
+  "tags": [
+    "Anthropic",
+    "Rattle",
+    "Rust",
+    "Linux",
+    "kodlama"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Anthropic yeni programlama dili Rattle'ı duyurdu",
+  "kicker": "Yeni dil",
+  "hero_stat": "10 kat",
+  "hero_stat_label": "derleme hızı hedefi",
+  "visual_style": "sculpture",
+  "visual_scene": "interlocking translucent precision-cut glass prisms forming an immaculate geometric grid, aligned cleanly on a smooth dark slate surface with soft linear amber reflections",
+  "focus_keyword": "Anthropic Rattle",
+  "seo_title": "Anthropic Rattle duyuruldu: Rust'tan 10 kat hızlı",
+  "meta_description": "Anthropic Rattle programlama dilini duyurdu. Yapay zeka kodlarını doğrulayan sistem, derleme aşamasında Rust'tan 10 kat daha yüksek hız hedefliyor.",
+  "seo_slug": "anthropic-rattle-programlama-dili-duyuruldu",
+  "image_alt": "Kusursuz dizilmiş cam prizmalar: Anthropic Rattle programlama dilinin matematiksel doğrulama yapısını simgeleyen görsel",
+  "cover_text": "Rattle",
+  "carousel_points": [
+    "Anthropic, yapay zeka kodlarını matematiksel olarak doğrulayan Rattle dilini tanıttı.",
+    "Hata ayıklama derlemelerinde Rust'a göre 10 kat daha hızlı olmayı hedefliyor.",
+    "GitHub üzerinde araştırma ön izlemesi olarak paylaşıldı, henüz test aşamasında."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Rattle Rust'tan 10 kat hızlı derleniyor",
+  "cover_highlight": "10 kat hızlı",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Anthropic'in yeni programlama dili Rattle dikkat çekici bir yapay zeka adımı.",
+  "entities": [
+    "Anthropic"
+  ],
+  "topic": "Anthropic Rattle programming language",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli--214416",
+      "title": "Anthropic kendi programlama dili Rattle’ı tanıttı: Rust’tan 10 kat hızlı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-19T13:22:12Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214416/1200x675anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3744
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261219111529&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214416/anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli214416_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli--214416",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.7,
+      "src_w": 720,
+      "file": "9a90f5bd4b-g0.webp",
+      "w": 720,
+      "h": 405
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "super-zeka-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "anthropic-rattle-programlama-dili-duyuruldu",
+  "published_at": "2026-12-19T13:34:58Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/anthropic-rattle-programlama-dili-duyuruldu",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Konu fazla niş kalıyor ve bugün zaten bir Anthropic haberi paylaşıldığı için tekrara düşmemek adına paylaşmıyoruz.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zeka güvenliği ve kodlama dünyası için önemli bir adım ancak genel kitle için fazla teknik."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Bugün zaten Anthropic hakkında bir post paylaştık ve bu konu genel takipçi kitlemizin ilgisini çekecek düzeyde popüler değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Mevcut görsel teknik bir dokümanı yansıtıyor, hikaye formatında meraklısına bilgi vermek için yeterli."
+      }
+    ],
+    "at": "2026-12-19T13:37:02Z"
+  },
+  "photos_vetted": "2026-12-19T13:37:07Z",
+  "photos_vet_v": 2
+}
