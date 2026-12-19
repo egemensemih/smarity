@@ -1,0 +1,130 @@
+{
+  "id": "e5ff14098c",
+  "created_at": "2026-12-19T16:28:37Z",
+  "title": "iOS 27 Call Context özelliği aramalar sırasında bilgileri ekrana getiriyor",
+  "summary": "Apple'ın iOS 27 ile sunduğu Call Context özelliği, arama yaparken Mail, Takvim ve Cüzdan uygulamalarındaki önemli bilgileri arama ekranında görüntülüyor.",
+  "body": "Apple, iOS 27 güncellemesiyle kullanıcıların arama yaparken ihtiyaç duyabileceği bilgileri doğrudan ekranda görmesini sağlayan **iOS 27 Call Context** özelliğini kullanıma sundu. Yapay zeka altyapısından yararlanan bu işlev, arama yapılan kişi veya kurumla bağlantılı verileri cihazdaki uygulamalardan toplayarak arama ekranına taşıyor.\n\n## iOS 27 Call Context nasıl çalışıyor?\n\nEngadget'ın aktardığına göre Call Context, arama esnasında cihazdaki Mail, Takvim, Cüzdan ve Mesajlar gibi uygulamaları tarayarak ilgili detayları tespit ediyor. Örneğin bir havayolu şirketi arandığında sistem, Cüzdan veya Mail uygulamasında yer alan uçuş onay numarası gibi bilgileri bir kart şeklinde ekranda gösteriyor. Kartın üzerine dokunulduğunda kullanıcı doğrudan kaynak uygulamadaki bilgilere ulaşıyor.\n\nİşlev, kurumsal aramaların yanı sıra kişisel görüşmelerde de devreye giriyor. Rehberdeki bir kişi arandığında, o kişinin rehber kartına eklenmiş doğum günü veya yıl dönümü gibi tarihler ekranda beliriyor. Engadget'ın yer verdiği Dating.com'un 2023 tarihli araştırmasına göre, ankete katılanların yüzde 82'si yıl dönümünü unuttuğunu belirtirken yüzde 68'i unutulan özel günler nedeniyle ilişkilerini sonlandırabileceğini ifade etmişti.\n\n## Hangi cihazlarda ve nasıl aktif ediliyor?\n\nCall Context özelliğini kullanabilmek için cihazın yapay zeka altyapısını desteklemesi gerekiyor. Gerekli şartlar ve kurulum adımları şu şekilde sıralanıyor:\n\n| Gereksinim / Adım | Detay |\n| --- | --- |\n| Desteklenen İşletim Sistemleri | iOS 27, iPadOS 27, macOS 27 Golden Gate |\n| Donanım Desteği | iPhone 15 Pro ve üzeri Apple Intelligence destekli cihazlar |\n| Aktivasyon Yolu | Ayarlar > Uygulamalar > Telefon > Apple Intelligence & Siri > Arama sırasında göster |\n\nÖzelliğin kullanımı için Türkiye'ye özel ayrı bir çıkış tarihi bulunmuyor; güncellemeyi alan uyumlu tüm cihazlarda doğrudan aktif hale getirilebiliyor.\n\n**Neden önemli?** Arama esnasında ihtiyaç duyulan belgeler veya kişisel hatırlatmalara anında erişmek, uygulamalar arasında manuel arama yapma zorunluluğunu ortadan kaldırıyor. Bu entegrasyon, Apple Intelligence altyapısının günlük telefon görüşmelerine pratik bir dokunuş sağlama yaklaşımını yansıtıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Apple",
+    "iOS 27",
+    "iPhone 15 Pro",
+    "Apple Intelligence",
+    "Call Context"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "iOS 27 aramalarda bilgileri gösteriyor",
+  "kicker": "Yeni özellik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "A sleek frosted glass smartphone silhouette floating horizontally, with layered glowing rectangular cards extending from its screen surface like floating digital index tabs in muted amber and soft violet light, clean studio lighting.",
+  "focus_keyword": "iOS 27 Call Context",
+  "seo_title": "iOS 27 Call Context özelliği kullanıma sunuldu",
+  "meta_description": "iOS 27 Call Context özelliği, arama yaparken uçuş detayları, doğum günleri ve yıl dönümleri gibi önemli bilgileri doğrudan ekrana getiriyor.",
+  "seo_slug": "ios-27-call-context-ozelligi-nasil-kullanilir",
+  "image_alt": "iPhone ekranında arama sırasında görüntülenen bilgileri simgeleyen saydam cam kart tasarımı",
+  "cover_text": "Call Context",
+  "carousel_points": [
+    "iOS 27 ile sunulan Call Context, arama yaparken Mail, Takvim ve Cüzdan bilgilerini ekrana taşıyor.",
+    "Uçuş detayları, doğum günleri ve yıl dönümleri doğrudan arama sırasında görüntülenebiliyor.",
+    "Özelliği kullanmak için Apple Intelligence destekli iPhone 15 Pro veya üzeri cihazlar gerekiyor."
+  ],
+  "appeal": 6,
+  "update_note": "",
+  "cover_headline": "iOS 27 aramalara akıllı detaylar ekliyor",
+  "cover_highlight": "akıllı detaylar",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "iOS'un yeni arama bağlamı özelliği iPhone kullanıcıları için detaylandırıldı.",
+  "entities": [
+    "Apple",
+    "iOS"
+  ],
+  "topic": "iOS Call Context feature details",
+  "sources": [
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/",
+      "title": "iOS 27 added a feature that might save your relationship",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-19T16:00:00Z",
+      "image": "https://www.engadget.com/img/gallery/ios-27-added-a-feature-that-might-save-your-relationship/l-intro-1796829144.jpg"
+    }
+  ],
+  "source_keys": [
+    "Engadget"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3750
+  },
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "e5ff14098c-g0.webp",
+    "credit": "Engadget",
+    "page": "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/",
+    "src": "https://www.engadget.com/img/gallery/ios-27-added-a-feature-that-might-save-your-relationship/l-intro-1796829144.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "ios-27-call-context-ozelligi-nasil-kullanilir",
+  "published_at": "2026-12-19T16:28:47Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/ios-27-call-context-ozelligi-nasil-kullanilir",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Post kotası dolduğu için iPhone kullanıcılarının ilgisini çekecek bu pratik iOS özelliği story olarak paylaşıma uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Apple'ın arama ekranına getirdiği yeni bağlam özelliği iPhone kullanıcıları için önemli bir yenilik."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Geniş iPhone kullanıcı kitlesinin günlük kullanımına dokunan pratik bir detay, story'de dikkat çeker."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Kaliteli bir görsel mevcut ancak arayüz odaklı olduğu için story formatı daha doğru."
+      }
+    ],
+    "at": "2026-12-19T16:29:36Z"
+  },
+  "photos_vetted": "2026-12-19T16:29:40Z",
+  "photos_vet_v": 2,
+  "updated_at": "2026-12-19T16:29:54Z",
+  "photos": [
+    {
+      "src": "https://www.engadget.com/img/gallery/ios-27-added-a-feature-that-might-save-your-relationship/l-intro-1796829144.jpg",
+      "credit": "Engadget",
+      "page": "https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 22.2,
+      "src_w": 1600,
+      "file": "e5ff14098c-g0.webp",
+      "w": 1600,
+      "h": 899
+    }
+  ]
+}
