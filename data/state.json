@@ -891,21 +891,18 @@
       "drafts": 15,
       "published": 13,
       "auto": 13,
-      "instagram": 3,
+      "instagram": 4,
       "dropped": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-19T10:39:50Z",
+  "last_build": "2026-12-19T10:48:11Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/the-witcher-4-turkce-altyazi/",
-    "https://smarity.com.tr/super-zeka/2026/12/muse-glimmer-1-5-duyuruldu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2572,30 +2569,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "e1564c6ec6",
-      "queued_at": "2026-12-19T10:32:09Z",
-      "tries": 0,
-      "format": "post",
-      "note": "The Witcher 4'ün resmi Türkçe altyazı ile geleceği haberi Türk oyuncu kitlesi için devasa bir değere sahip olduğundan günün son post hakkı için mükemmel bir seçim.",
-      "mid": 3739,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller, marka kimliğine tam uygun, temiz bir düzene ve yüksek okunabilirliğe sahip.",
-        "at": "2026-12-19T10:39:50Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-13": [
@@ -2901,7 +2875,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-19T05:42:20Z",
+  "ig_last_at": "2026-12-19T10:41:52Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4082,6 +4056,13 @@
     {
       "id": "ceffddef8d",
       "at": "2026-12-19T05:42:20Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "e1564c6ec6",
+      "at": "2026-12-19T10:41:52Z",
       "permalink": "",
       "story": false,
       "format": "post"
