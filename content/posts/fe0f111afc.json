@@ -1,0 +1,139 @@
+{
+  "id": "fe0f111afc",
+  "created_at": "2026-12-19T10:32:18Z",
+  "title": "Muse Glimmer 1.5 duyuruldu: Meta'nın yeni açık yapay zeka modeli",
+  "summary": "Meta, kodlama yetenekleri geliştirilen ve tek bir ekran kartında yerel olarak çalışabilen yeni açık yapay zeka modeli Muse Glimmer 1.5'i duyurdu.",
+  "body": "Meta, kodlama alanındaki geliştirmeleriyle öne çıkan yeni açık yapay zeka modeli Muse Glimmer 1.5'i duyurdu. The Decoder'ın aktardığına göre, öncülü Glimmer 1.0 ile aynı mimariyi ve 30 milyar parametreyi koruyan yeni model, özellikle büyük kodlama görevlerinde daha başarılı sonuçlar veriyor.\n\n## Teknik özellikler ve donanım gereksinimleri\n\nMeta'nın baş yapay zeka yöneticisi Alexandr Wang'e göre model, problemleri Glimmer 1.0'a kıyasla daha kısa akıl yürütme zincirleri ve daha az araç çağrısıyla çözüyor. Bilgisayarlarda yerel olarak çalışabilen model, 4 bit sıkıştırılmış versiyonları için ciddi donanım gereksinimleri istiyor. Minimum 24GB video belleğine sahip bir ekran kartı veya 32GB belleğe sahip M4 veya M5 çipli bir Mac gerekiyor.\n\n- RTX 4090 veya RX 7900 XTX gibi 24GB ekran kartları\n- RTX 5090 veya eşdeğer belleğe sahip Mac modelleri\n- Apache 2.0 lisansı ile Hugging Face üzerinden indirme imkanı\n\nBellek kapasitesine bağlı olarak modelin desteklediği bağlam penceresi değişiklik gösteriyor. 32GB belleğe sahip donanımlarda bir milyon tokenlık bağlam penceresi desteklenirken, 24GB ekran kartlarında bu sınır 512.000 token olarak belirlenmiş durumda. Kullanıcılar modeli çalıştırmak için Meta'nın muse-inference aracını, llama.cpp veya vLLM yazılımlarını kullanabiliyor.\n\n## Performans ve hata oranları\n\nArtificial Analysis verilerine göre model, Intelligence Index v5.1 testinde 31 puan elde etti. Bu skor, 50 milyar parametreden küçük tüm açık modellerin ve Mistral Large 4 gibi çok daha büyük sistemlerin önüne geçmesini sağladı. Yapılan değerlendirmelerde modelin olgusal bilgide zorlandığı, ancak en zorlu test sorularının yüzde 51'ini yanıtlamayı reddederek uydurma bilgi oranını yüzde 84'ten yüzde 34'e düşürdüğü belirtiliyor.\n\n**Neden önemli?** Meta'nın bu hamlesi, güçlü yapay zeka modellerinin kişisel donanımlar üzerinde yerel olarak çalıştırılabilmesi ve özellikle kodlama süreçlerinde daha az kaynakla daha verimli sonuçlar alınması açısından önem taşıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Meta",
+    "Hugging Face",
+    "yapay zeka",
+    "kodlama"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Meta Muse Glimmer 1.5 duyuruldu",
+  "kicker": "Yapay zeka",
+  "hero_stat": "30 milyar",
+  "hero_stat_label": "parametre",
+  "visual_style": "studio",
+  "visual_scene": "a single high-end computer graphics card resting on a dark matte surface, with a soft amber light glowing from its cooling fan, surrounded by floating translucent glass shards representing data tokens",
+  "focus_keyword": "Muse Glimmer 1.5",
+  "seo_title": "Muse Glimmer 1.5 duyuruldu: Meta'nın yeni açık modeli",
+  "meta_description": "Meta'nın yeni açık yapay zeka modeli Muse Glimmer 1.5 duyuruldu. Kodlama yetenekleri gelişen model tek ekranda çalışıyor.",
+  "seo_slug": "muse-glimmer-1-5-duyuruldu",
+  "image_alt": "Meta Muse Glimmer 1.5 modelini temsil eden ekran kartı ve veri görselleştirmesi",
+  "cover_text": "Muse Glimmer 1.5",
+  "carousel_points": [
+    "Meta, kodlama yetenekleri gelişen yeni açık yapay zeka modeli Muse Glimmer 1.5'i yayınladı.",
+    "Model, 24GB bellekli ekran kartlarında veya uygun Mac cihazlarda yerel olarak çalışabiliyor.",
+    "Apache 2.0 lisansıyla Hugging Face üzerinden indirilebilen model, uydurma bilgi oranını düşürüyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Muse Glimmer 1.5 tek kartta çalışıyor",
+  "cover_highlight": "tek kartta",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Meta yerel çalışabilen yeni açık yapay zeka modelini yayınladı.",
+  "entities": [
+    "Meta",
+    "Muse Glimmer 1.5"
+  ],
+  "topic": "Meta releases Muse Glimmer 1.5 open model",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/#respond",
+      "published": "2026-12-19T10:00:53Z",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png"
+    }
+  ],
+  "source_keys": [
+    "The Decoder"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3740
+  },
+  "photos": [
+    {
+      "src": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+      "credit": "The Decoder",
+      "page": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 42.8,
+      "src_w": 1536,
+      "file": "fe0f111afc-g0.webp",
+      "w": 1536,
+      "h": 864
+    },
+    {
+      "src": "https://the-decoder.com/wp-content/uploads/2026/12/meta_glimmer_15.jpg",
+      "credit": "The Decoder",
+      "page": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "alt": "Muse Glimmer 1.5 beats Muse Glimmer 1.0, Inkling 2 Mini, and two Qwen models on nearly every test.",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 49.8,
+      "src_w": 2048,
+      "file": "fe0f111afc-g1.webp",
+      "w": 1600,
+      "h": 1506
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "super-zeka-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "muse-glimmer-1-5-duyuruldu",
+  "published_at": "2026-12-19T10:32:26Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/muse-glimmer-1-5-duyuruldu",
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Teknik bir yapay zeka duyurusu oldugu ve gunluk post kotasi doldugu icin story formatinda paylasilmasi uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Meta'nin yeni acik AI modeli gelistiriciler icin onemli bir gelisme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "Yapay zeka meraklilarinin ilgisini ceker ancak genis kitleler icin biraz teknik."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizde kullanilabilir gercek bir gorsel var ancak post icin yeterince carici degil."
+      }
+    ],
+    "at": "2026-12-19T10:32:29Z"
+  },
+  "photos_vetted": "2026-12-19T10:32:49Z",
+  "photos_vet_v": 2
+}
