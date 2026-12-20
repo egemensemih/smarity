@@ -883,26 +883,23 @@
       "dropped": 2
     },
     "2026-12-20": {
-      "tok_in": 765486,
-      "tok_out": 49271,
+      "tok_in": 770742,
+      "tok_out": 49319,
       "cost_usd": 0.0,
       "drafts": 14,
       "published": 14,
       "auto": 14,
-      "instagram_story": 2
+      "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-20T11:51:59Z",
+  "last_build": "2026-12-20T12:00:31Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/openai-matematik-problemi-cozum-iddiasi/",
-    "https://smarity.com.tr/gaming/2026/12/lenovo-erazer-y800-oyuncu-tableti-duyuruldu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2569,29 +2566,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "cb83654202",
-      "queued_at": "2026-12-20T11:46:13Z",
-      "tries": 0,
-      "format": "story",
-      "note": "OpenAI'ın büyük iddiası yapay zeka takipçileri için önemli bir gelişme olduğundan ve elimizde kullanılabilir bir görsel bulunduğundan story olarak paylaşılıyor.",
-      "mid": 3777,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, okunabilirlik ve güvenilirlik açısından sorunsuz.",
-        "at": "2026-12-20T11:51:59Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-14": [
@@ -2903,7 +2878,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-20T11:30:48Z",
+  "ig_last_at": "2026-12-20T11:53:56Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4105,6 +4080,13 @@
     {
       "id": "bd8a505882",
       "at": "2026-12-20T11:30:48Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "cb83654202",
+      "at": "2026-12-20T11:53:56Z",
       "permalink": "",
       "story": true,
       "format": "story"
