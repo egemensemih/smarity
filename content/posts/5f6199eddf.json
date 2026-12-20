@@ -1,0 +1,154 @@
+{
+  "id": "5f6199eddf",
+  "created_at": "2026-12-20T05:34:59Z",
+  "title": "ChatGPT paylaşılan bağlantılara gizlice izleme kodu ekliyor",
+  "summary": "Tom's Guide'ın aktardığına göre ChatGPT, kullanıcıların paylaştığı bağlantılara otomatik olarak izleme kodları ekliyor. Bu durumun nasıl engellenebileceği merak ediliyor.",
+  "body": "ChatGPT paylaşılan bağlantılara gizlice eklediği izleme parametreleriyle kullanıcıların web sitelerine yönlendirme kaynaklarını etiketliyor. Tom's Guide'ın aktardığına göre, yapay zeka asistanı sohbet sırasında paylaşılan internet adreslerine otomatik olarak \"utm_source=chatgpt.com\" parametresini ekliyor. Bu durum, özellikle akademik veya profesyonel ortamlarda bağlantının yapay zeka tarafından üretildiğini açık ettiği için bazı kullanıcılar tarafından istenmeyen bir durum olarak değerlendiriliyor.\n\n## İzleme kodları nasıl çalışıyor?\n\nWeb siteleri ve pazarlama ekipleri, ziyaretçilerin hangi kaynaktan geldiğini anlamak için uzun yıllardır UTM parametrelerini kullanıyor. Google Analytics verilerine göre bu parametreler, trafiğin hangi kaynaktan yönlendirildiğini tanımlamaya yardımcı oluyor. ChatGPT de benzer bir yöntemle site sahiplerinin chatbot üzerinden gelen ziyaretçileri tanımasını sağlıyor. Paylaşılan bağlantı normal şekilde çalışmaya devam ediyor ancak orijinal adres izleme koduyla birlikte kopyalanmış oluyor.\n\n## Temiz bağlantı almanın yolları\n\nSistem tarafından eklenen bu etiketlerden kaçınmak için kullanıcıların uygulayabileceği bazı pratik yöntemler bulunuyor. Bağlantıları tıklanabilir köprü metinleri yerine düz metin kod bloğu olarak istemek bu yöntemlerden biri olarak öne çıkıyor. Kullanıcılar yapay zekaya şu komutu vererek temiz adresler elde edebiliyor:\n\n* Tüm kaynak URL'leri düz metin kod bloğu içinde döndür.\n* utm_source=chatgpt.com dahil tüm UTM izleme parametrelerini kaldır.\n* Bağlantıların çalışması için gereken diğer parametreleri koru.\n\nSürekli araştırma yapan kullanıcılar bu komutu ayarlardaki kişiselleştirme bölümünde yer alan özel talimatlara ekleyerek kalıcı hale getirebiliyor. Ayrıca Firefox tarayıcısının yerleşik olarak sunduğu temiz bağlantı kopyalama özelliği de bu tür takip parametrelerini kaldırmaya yardımcı oluyor.\n\n**Neden önemli?** OpenAI, kullanıcıların sohbet robotu üzerinden yönlendirdiği trafiği web sitelerinin fark etmesini amaçlasa da, bazı kullanıcılar bu takip etiketlerini kaldırmak için ek önlemler almak zorunda kalıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "ChatGPT",
+    "OpenAI"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "ChatGPT paylaşılan bağlantılara izleme kodu ekliyor",
+  "kicker": "Yapay zeka",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a sleek metal link chain resting on a dark surface, with one specific link glowing with a soft neon aura, representing digital tracking and connections",
+  "focus_keyword": "ChatGPT paylaşılan bağlantılar",
+  "seo_title": "ChatGPT paylaşılan bağlantılara gizlice izleme kodu ekliyor",
+  "meta_description": "ChatGPT'nin paylaşılan bağlantılara eklediği utm_source izleme parametreleri ve bu durumun nasıl engellenebileceği hakkında bilmeniz gerekenler.",
+  "seo_slug": "chatgpt-paylasilan-baglantilar-izleme-kodu",
+  "image_alt": "Koyu zemin üzerinde parlayan metal bağlantı zinciri ve dijital takip teması",
+  "cover_text": "ChatGPT",
+  "carousel_points": [
+    "ChatGPT paylaşılan bağlantılara otomatik olarak izleme kodu ekliyor.",
+    "Eklenen parametreler sitelerin ziyaret kaynaklarını takip etmesini sağlıyor.",
+    "Özel talimatlar veya tarayıcı özellikleri ile temiz bağlantılar elde edilebiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "ChatGPT paylaşılan bağlantılara izleme kodu ekliyor",
+  "cover_highlight": "izleme kodu",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "ChatGPT paylaşım linklerine takip etiketleri eklemeye başladı.",
+  "entities": [
+    "ChatGPT",
+    "OpenAI"
+  ],
+  "topic": "ChatGPT automatically adds tracking tags to shared links",
+  "sources": [
+    {
+      "name": "Tom's Guide",
+      "url": "https://www.tomsguide.com/ai/chatgpt/chatgpt-is-quietly-tagging-the-links-you-share-heres-how-to-stop-it",
+      "title": "ChatGPT is quietly tagging the links you share — here's how to stop it",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-20T05:30:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/HAfATfXUNtZ5C9AnG3ehAn-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "Tom's Guide"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3767
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/HAfATfXUNtZ5C9AnG3ehAn-1920-80.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/ai/chatgpt/chatgpt-is-quietly-tagging-the-links-you-share-heres-how-to-stop-it",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.5,
+      "src_w": 1920,
+      "file": "5f6199eddf-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:320,cw:1920,ch:1440,q:80,w:1920/HAfATfXUNtZ5C9AnG3ehAn.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/ai/chatgpt/chatgpt-is-quietly-tagging-the-links-you-share-heres-how-to-stop-it",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.2,
+      "src_w": 1920,
+      "file": "5f6199eddf-g1.webp",
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:560,cw:1440,ch:1440,q:80,w:1440/HAfATfXUNtZ5C9AnG3ehAn.jpg",
+      "credit": "Tom's Guide",
+      "page": "https://www.tomsguide.com/ai/chatgpt/chatgpt-is-quietly-tagging-the-links-you-share-heres-how-to-stop-it",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 35.1,
+      "src_w": 1440,
+      "file": "5f6199eddf-g2.webp",
+      "w": 1440,
+      "h": 1440
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "5f6199eddf-g0.webp",
+    "credit": "Tom's Guide",
+    "page": "https://www.tomsguide.com/ai/chatgpt/chatgpt-is-quietly-tagging-the-links-you-share-heres-how-to-stop-it",
+    "src": "https://cdn.mos.cms.futurecdn.net/HAfATfXUNtZ5C9AnG3ehAn-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "chatgpt-paylasilan-baglantilar-izleme-kodu",
+  "published_at": "2026-12-20T05:35:04Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/chatgpt-paylasilan-baglantilar-izleme-kodu",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "ChatGPT'nin gizli izleme kodu eklemesi gizlilik meraklilarinin ilgisini cekecek bir konu oldugundan hikaye olarak paylasilmasi uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "ChatGPT'nin paylasilan linklere izleme kodu eklemesi guvenlik ve gizlilik acisindan onemli bir gelisme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "Genel kullanicinin ilgisini cekebilir ancak teknik bir detay oldugu icin cok genis bir kitleyi suruklemez."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Tom's Guide'in gercek gorseli mevcut ancak haberin ozu ekran goruntusu veya teknik detay oldugu icin story formatina daha uygun."
+      }
+    ],
+    "at": "2026-12-20T05:35:08Z"
+  },
+  "photos_vetted": "2026-12-20T05:35:12Z",
+  "photos_vet_v": 2
+}
