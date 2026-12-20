@@ -1,0 +1,129 @@
+{
+  "id": "30c115af99",
+  "created_at": "2026-12-20T13:00:06Z",
+  "title": "AMD, 763 milyar parametreli DeepSeek V4.1 Flash modelini tek çipte çalıştırdı",
+  "summary": "AMD, 192 GB birleşik bellekli Ryzen AI Max PRO 400 işlemcisinde DeepSeek V4.1 Flash modelini çalıştırarak saniyede 32 token üretim hızına ulaştı.",
+  "body": "AMD, açık kaynaklı yapay zeka modeli DeepSeek V4.1 Flash'ın yeni Ryzen AI Max PRO 400 serisi işlemcili bilgisayarlarda yerel olarak çalıştırılabildiğini duyurdu. Şirketin paylaştığı test sonuçlarına göre sistem, 763 milyar parametrelik devasa modeli tek bir yonga üzerinde saniyede 32 token hızla işleyebiliyor.\n\n## Bellek ve SSD iş birliği nasıl çalışıyor?\nDeepSeek V4.1 Flash, mimari olarak farklı bileşenlerden oluşuyor. Modelin omurgasını oluşturan 552 milyar parametrelik uzman karması (MoE) yapısı, istem okuma sırasında yaklaşık 8 milyar, yazma aşamasında ise 16 milyar parametreyi aktif kullanıyor. İşlem gücünden tasarruf sağlayan 196 milyar parametrelik Engram arama tablosu ise NVMe SSD üzerinde tutuluyor. AMD, Unsloth iş birliğiyle hazırlanan 2-bit sıkıştırılmış sürüm sayesinde sistem kaynaklarını şu şekilde paylaştırıyor:\n\n* **Sistem belleği:** 165,3 GB model ağırlığı doğrudan 192 GB paylaşımlı belleğe aktarılıyor.\n* **NVMe SSD depolama:** 135,2 GB boyutundaki arama tablosu katı hal sürücüsünde tutuluyor.\n* **Yardımcı model (Drafter):** 14 milyar parametrelik küçük model sonraki kelimeleri tahmin ederek ana modelin hızını artırıyor.\n\n## Performans sonuçları ve donanım gereksinimleri\nAMD'nin Ryzen AI Max+ PRO 495 işlemcisiyle gerçekleştirdiği testlerde, yardımcı tahmin modeli devreye girdiğinde saniyede 32 token üretim hızına ulaşıldı. Yardımcı model kapatıldığında ise aynı çipin hızı saniyede 19,7 tokende kaldı. Test sırasında sistemin 184 GiB kullanılabilir belleğinden 171 GiB'ı aktif olarak yapay zekaya ayrıldı.\n\nTestte kullanılan 192 GB bellekli ve 2 TB SSD'ye sahip Ryzen AI Halo mini masaüstü bilgisayar, ABD pazarında Linux işletim sistemiyle 7.299,99 dolardan listeleniyor. Bu donanımın ve işlemcinin Türkiye satış tarihi ile fiyatlandırması ise henüz açıklanmadı. Kullanıcılar modeli LM Studio, Unsloth Desktop ve AMD'nin Lemonade platformu üzerinden hemen çalıştırabiliyor.\n\n**Neden önemli?** Devasa yapay zeka modellerini veri merkezlerine ya da pahalı sunucu kümelerine ihtiyaç duymadan, tek bir masaüstü işlemcisinde yerel olarak çalıştırmak veri gizliliği odaklı projeler için yeni bir eşik oluşturuyor.",
+  "category": "super-zeka",
+  "tags": [
+    "AMD",
+    "DeepSeek",
+    "DeepSeek V4.1 Flash",
+    "Ryzen",
+    "Yapay Zeka"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "AMD dev DeepSeek modelini tek çipte çalıştırdı",
+  "kicker": "Yapay zeka",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "A thick, perfectly polished slab of dark obsidian balanced horizontally above a warm glowing amber pedestal, tiny geometric glass prisms resting along its surface",
+  "focus_keyword": "DeepSeek V4.1 Flash",
+  "seo_title": "DeepSeek V4.1 Flash tek AMD Ryzen çipinde çalıştı",
+  "meta_description": "AMD, 763 milyar parametreli DeepSeek V4.1 Flash yapay zeka modelini 192 GB paylaşımlı bellekli Ryzen AI Max çipinde çalıştırarak saniyede 32 token hız elde etti.",
+  "seo_slug": "deepseek-v4-1-flash-amd-ryzen-uzerinde-calisti",
+  "image_alt": "Karanlık bir zemin üzerinde ışık saçan kaideye yerleştirilmiş parlak obsidyen plaka",
+  "cover_text": "DeepSeek V4.1",
+  "carousel_points": [
+    "AMD, 763 milyar parametreli DeepSeek V4.1 Flash modelini Ryzen AI Max PRO çipinde çalıştırdı.",
+    "Arama tablosu SSD'ye aktarılarak tek bir yongada saniyede 32 token işlem hızına ulaşıldı.",
+    "Model LM Studio, Unsloth Desktop ve Lemonade yazılımları üzerinden kullanılabiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "AMD dev DeepSeek modelini tek çipe sığdırdı",
+  "cover_highlight": "tek çipe sığdırdı",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "AMD, 763 milyar parametrelik DeepSeek modelini tek Ryzen çipinde çalıştırdı.",
+  "entities": [
+    "AMD",
+    "DeepSeek"
+  ],
+  "topic": "AMD runs DeepSeek V4.1 Flash on Ryzen chip",
+  "sources": [
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+      "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-20T12:50:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/wGarSfhqHHUNv7LtUyi2pH-1920-80.avif"
+    }
+  ],
+  "source_keys": [
+    "Tom's Hardware"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3781
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/wGarSfhqHHUNv7LtUyi2pH-1920-80.avif",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 56.5,
+      "src_w": 1200,
+      "file": "30c115af99-g0.webp",
+      "w": 1200,
+      "h": 675
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "30c115af99-g0.webp",
+    "credit": "Tom's Hardware",
+    "page": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+    "src": "https://cdn.mos.cms.futurecdn.net/wGarSfhqHHUNv7LtUyi2pH-1920-80.avif",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "deepseek-v4-1-flash-amd-ryzen-uzerinde-calisti",
+  "published_at": "2026-12-20T13:00:12Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/deepseek-v4-1-flash-amd-ryzen-uzerinde-calisti",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "İş istasyonu odaklı bir çipte elde edilen teknik yapay zeka başarıları genel takipçi kitlesi için fazla niş ve detayda kalıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "DeepSeek popüler olsa da profesyonel Ryzen AI Max PRO yongasındaki teknik bir benchmark ve tek kaynaklı niş bir gelişme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "SSD aktarımı ve token hızı gibi teknik detaylar geniş Instagram kitlesi için fazla karmaşık ve kaydırmayı durduracak bir tüketici faydası sunmuyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Yalnızca donanım veya işlemci görseli bulunuyor, tam ekranda etkileyici bir görsel deneyim vadetmiyor."
+      }
+    ],
+    "at": "2026-12-20T13:01:31Z"
+  },
+  "photos_vetted": "2026-12-20T13:01:37Z",
+  "photos_vet_v": 2
+}
