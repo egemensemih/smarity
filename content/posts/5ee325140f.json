@@ -1,0 +1,130 @@
+{
+  "id": "5ee325140f",
+  "created_at": "2026-12-20T05:17:47Z",
+  "title": "GitHub sahte çözüm yorumu ile bilgisayarlara zararlı yazılım bulaşıyor",
+  "summary": "GitHub depolarında yer alan sahte hata çözüm yorumları, tek satırlık PowerShell komutuyla bilgisayarlara zararlı yazılım indiriyor.",
+  "body": "GitHub platformunda OpenAI Codex ve Claude Code depolarındaki hata bildirimlerine bırakılan sahte çözüm yorumları, kullanıcıların güvenliğini tehdit ediyor. ShiftDelete.Net'in aktardığına göre, bu yorumlar içinde yer alan tek satırlık PowerShell komutu, bilgisayarlara otomatik olarak zararlı bir yükleyici indiriyor ve bir yazılımcının bu komutu çoktan çalıştırdığı belirtiliyor.\n\n## Zararlı yazılım nasıl bulaşıyor?\n\nYazılımcıların hata çözümleri için başvurduğu GitHub üzerindeki ilgili depolarda, yapay zeka araçlarına yönelik sahte yönlendirmeler bulunuyor. Hata bildirimlerine yazılan ve masum gibi görünen bu çözümler, kullanıcıların PowerShell komutunu çalıştırmasını hedefliyor. Komutun çalıştırılmasıyla birlikte sistemlere zararlı yazılım yükleniyor.\n\n**Neden önemli?** Yapay zeka kodlama asistanlarının popülaritesi artarken, saldırganlar bu platformlardaki topluluk etkileşimlerini ve hata takip alanlarını kötü amaçlı yazılım dağıtımı için yeni bir vektör olarak kullanıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "GitHub",
+    "OpenAI",
+    "Claude",
+    "PowerShell",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "GitHub'da sahte çözüm yorumu virüs yayıyor",
+  "kicker": "Güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a dark minimalist studio setting with a sleek metallic laptop angled on a concrete surface, a thin neon red light cutting across the keyboard area to symbolize a digital threat, cinematic lighting",
+  "focus_keyword": "GitHub sahte çözüm yorumu",
+  "seo_title": "GitHub sahte çözüm yorumu ile zararlı yazılım bulaşıyor",
+  "meta_description": "GitHub'da OpenAI Codex ve Claude Code depolarındaki sahte çözüm yorumları, PowerShell komutuyla bilgisayarlara zararlı yazılım bulaştırıyor.",
+  "seo_slug": "github-sahte-cozum-yorumu-zararli-yazilim",
+  "image_alt": "GitHub depolarında sahte çözüm yorumlarıyla yayılan zararlı yazılımı temsil eden karanlık stüdyo ortamında dizüstü…",
+  "cover_text": "GitHub",
+  "carousel_points": [
+    "GitHub üzerindeki popüler yapay zeka depoları hedef alındı.",
+    "Sahte hata çözümleri tek satırlık PowerShell komutu içeriyor.",
+    "Komutu çalıştıran bir yazılımcının bilgisayarına virüs bulaştı."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "GitHub'da sahte çözüm yorumu virüs bulaştırıyor",
+  "cover_highlight": "virüs bulaştırıyor",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "GitHub'daki zararlı kod enjeksiyonu saldırısı kullanıcıları ve yazılımcıları tehdit ediyor.",
+  "entities": [
+    "GitHub",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "topic": "Malicious code injection via AI coding assistant issue comments on GitHub",
+  "sources": [
+    {
+      "name": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/github-sahte-cozum-yorumu-zararli-yazilim-codex-claude-code",
+      "title": "GitHub'da sahte çözüm yorumu virüs bulaştırıyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-20T05:11:31Z",
+      "image": "https://ares.shiftdelete.net/static/img/content/26-12/20/github-sahte-cozum-yorumu-zararli-yazilim-kapak-2012.jpg"
+    }
+  ],
+  "source_keys": [
+    "ShiftDelete.Net"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3766
+  },
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/20/github-sahte-cozum-yorumu-zararli-yazilim-kapak-2012.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/github-sahte-cozum-yorumu-zararli-yazilim-codex-claude-code",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 21.4,
+      "src_w": 1600,
+      "file": "5ee325140f-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "5ee325140f-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/github-sahte-cozum-yorumu-zararli-yazilim-codex-claude-code",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/20/github-sahte-cozum-yorumu-zararli-yazilim-kapak-2012.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "github-sahte-cozum-yorumu-zararli-yazilim",
+  "published_at": "2026-12-20T05:17:51Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/github-sahte-cozum-yorumu-zararli-yazilim",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Teknik bir güvenlik açığı olduğu ve sadece dar bir kitleyi ilgilendirdiği için post olarak paylaşılamaz, ancak güncel değeri nedeniyle story sınırları içinde yer alabilir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yazılımcıları hedef alan bu tür güvenlik açıkları sektör için önemli bir haber değeri taşıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "GitHub ve PowerShell odaklı bu teknik konu geniş kitlelerin ilgisini çekmek için fazla niş."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Elimizde gerçek bir görsel var ancak teknik bir konuyu Instagram akışında görselleştirmek zor."
+      }
+    ],
+    "at": "2026-12-20T05:17:54Z"
+  },
+  "photos_vetted": "2026-12-20T05:17:57Z",
+  "photos_vet_v": 2
+}
