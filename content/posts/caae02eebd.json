@@ -1,0 +1,130 @@
+{
+  "id": "caae02eebd",
+  "created_at": "2026-12-20T17:15:53Z",
+  "title": "NVIDIA sürücülerindeki SSD yazma sorunu nasıl kontrol edilir?",
+  "summary": "NVIDIA ekran kartı sürücülerinde bazı sistemlerin SSD'ye aşırı veri yazmasına neden olan bir hata keşfedildi. Kullanıcılar bu durumu kontrol edip engelleyebiliyor.",
+  "body": "NVIDIA GeForce grafik sürücülerinde yaşanan bir hata, bazı bilgisayarlarda SSD depolama birimlerine gereğinden fazla veri yazılmasına yol açıyor. Wccftech tarafından aktarılan bilgilere göre, etkilenen sistemlerde bilgisayar boştayken bile saatte 30 GB'a varan yazma işlemleri gerçekleşebiliyor. NAND bellek fiyatlarının gündemde olduğu bu dönemde, SSD'lerin kullanım ömrünü olumsuz etkileyebilecek bu durum kullanıcılar arasında endişe yaratıyor.\n\n## Sorun nasıl tespit edilir?\nKullanıcılar, Windows'un yerleşik **Kaynak İzleyicisi** (resmon) aracını kullanarak sistemin etkilenip etkilenmediğini gözlemleyebiliyor. Disk sekmesi altında \"NVDisplay.Container.exe\" sürecini seçip yazma işlemlerine bakıldığında, \"nvlog.nvlgstg\" adlı dosyaya sürekli ve yüksek miktarda veri yazılıyorsa sorun yaşanıyor olabilir. Görev Yöneticisi üzerinden \"G/Ç yazma baytları\" sütunu takip edilerek, bu sürecin uzun süreli kümülatif etkisi de izlenebiliyor.\n\n## Çözüm yolları nelerdir?\nNVIDIA, bu hatayı gidermek için 621.35 ve 621.40 sürücü güncellemelerini yayınladı. İlk adım olarak ekran kartı sürücüsünün en güncel sürümde olduğundan emin olunması öneriliyor. Güncellemeye rağmen sorun devam ediyorsa, \"NvTopps\" adlı günlüğe kaydetme eklentisini devre dışı bırakmak için Windows Terminal üzerinde yönetici yetkisiyle kayıt defteri düzenlemeleri yapılabiliyor. Ancak bu işlem resmi olmayan bir geçici çözüm olduğu için, kullanıcıların öncesinde bir sistem geri yükleme noktası oluşturması kritik önem taşıyor.\n\nAlternatif olarak, NVIDIA Uygulaması içindeki \"Instant Replay\" veya \"Highlights\" gibi arka plan kayıt özelliklerinin kapatılması da gereksiz disk yazma işlemlerini azaltabiliyor. Sorunun çözülmemesi durumunda, hata raporlarının yaygınlaşmasından önceki sürücü versiyonlarına geri dönmek de bir seçenek olarak sunuluyor.\n\n**Neden önemli?** SSD'lerin sınırlı yazma ömrü olduğu düşünüldüğünde, sürücü tabanlı bu kontrolsüz veri yazma süreci donanımın yıpranmasını hızlandırabilir ve gereksiz depolama yükü oluşturabilir.",
+  "category": "teknoloji",
+  "tags": [
+    "NVIDIA",
+    "SSD",
+    "GeForce",
+    "sürücü",
+    "donanım"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "NVIDIA sürücülerinde SSD yazma sorunu",
+  "kicker": "Güncelleme",
+  "hero_stat": "30 GB",
+  "hero_stat_label": "saatlik yazma miktarı",
+  "visual_style": "still_life",
+  "visual_scene": "A clean, modern workspace with a digital storage drive icon partially translucent on a monitor screen, glowing with a subtle warning amber light, surrounded by scattered mechanical components and a spilled set of digital bits represented by small, glowing glass beads.",
+  "focus_keyword": "NVIDIA sürücüleri",
+  "seo_title": "NVIDIA sürücülerindeki SSD yazma sorunu nasıl çözülür?",
+  "meta_description": "NVIDIA GeForce sürücülerinde SSD'ye aşırı veri yazan hatayı tespit etme ve durdurma yöntemlerini, adım adım rehberimizle keşfedin.",
+  "seo_slug": "nvidia-suruculeri-ssd-yazma-sorunu",
+  "image_alt": "Bilgisayar ekranında SSD yazma trafiğini gösteren grafikler.",
+  "cover_text": "NVIDIA SSD Hatası",
+  "carousel_points": [
+    "NVIDIA sürücülerindeki bir hata, SSD'lere gereksiz yere saatte 30 GB'a kadar veri yazabiliyor.",
+    "Kullanıcılar Kaynak İzleyicisi'ni kullanarak sistemlerinin bu durumdan etkilenip etkilenmediğini kontrol edebiliyor.",
+    "Sürücü güncellemeleri veya kayıt defteri düzenlemeleri, bu aşırı yazma sorununu kalıcı olarak engelleyebiliyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "NVIDIA sürücüleri SSD'ye aşırı yazıyor",
+  "cover_highlight": "aşırı yazıyor",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Nvidia sürücüsünün SSD ömrünü tehdit eden kritik yazma sorunu.",
+  "entities": [
+    "NVIDIA",
+    "GeForce"
+  ],
+  "topic": "Nvidia driver excessive SSD writes issue",
+  "sources": [
+    {
+      "name": "Wccftech",
+      "url": "https://wccftech.com/how-to/how-to-check-and-stop-nvidia-drivers-from-excessively-writing-to-your-ssd/",
+      "title": "How To Check And Stop NVIDIA Drivers From Excessively Writing To Your SSD",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-20T17:12:29Z",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Guide-Feature-1456x819.jpg"
+    }
+  ],
+  "source_keys": [
+    "Wccftech"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3795
+  },
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/04/steam-anketi-rtx-5070-kapak-0412.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/steam-donanim-anketi-kasim-2026-rtx-5070",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 69.8,
+      "src_w": 1600,
+      "archive": true,
+      "file": "caae02eebd-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "caae02eebd-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/steam-donanim-anketi-kasim-2026-rtx-5070",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/04/steam-anketi-rtx-5070-kapak-0412.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "nvidia-suruculeri-ssd-yazma-sorunu",
+  "published_at": "2026-12-20T17:16:08Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/nvidia-suruculeri-ssd-yazma-sorunu",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Hikaye kotamızın dolması ve içeriğin genel kullanıcı kitlesinden ziyade teknik kullanıcıları hedeflemesi nedeniyle paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Teknik bir hata düzeltmesi olduğu ve günlük hikaye kotamız dolduğu için paylaşmıyoruz."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Sadece teknik meraklıları ilgilendiren bir hata, genel kitle için fazla teknik ve günlük limitimizi aştık."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Ekran kartı sürücüsü veya Windows arayüzü görsel olarak Instagram kitlesini heyecanlandıracak bir materyal sunmuyor."
+      }
+    ],
+    "at": "2026-12-20T17:16:11Z"
+  },
+  "photos_vetted": "2026-12-20T17:16:15Z",
+  "photos_vet_v": 2
+}
