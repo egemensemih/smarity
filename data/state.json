@@ -889,22 +889,19 @@
       "drafts": 19,
       "published": 19,
       "auto": 19,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "updates": 2,
       "updated": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-20T14:11:12Z",
+  "last_build": "2026-12-20T14:18:44Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/inovasyon/2026/12/marvel-hoverboard-cinli-mucit-ucan-tahta/",
-    "https://smarity.com.tr/super-zeka/2026/12/grok-build-mac-olmadan-iphone-uygulamasi-gelistirme/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,29 +2568,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "6d3c43622f",
-      "queued_at": "2026-12-20T14:05:10Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Ucan hoverboard deneyi genis kitlelerin ilgisini cekecek gorsel bir haber oldugu icin story formatinda paylasilmalidir.",
-      "mid": 3785,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity'nin tasarım standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-20T14:11:11Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-14": [
@@ -2911,7 +2886,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-20T11:53:56Z",
+  "ig_last_at": "2026-12-20T14:13:04Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4120,6 +4095,13 @@
     {
       "id": "cb83654202",
       "at": "2026-12-20T11:53:56Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "6d3c43622f",
+      "at": "2026-12-20T14:13:04Z",
       "permalink": "",
       "story": true,
       "format": "story"
