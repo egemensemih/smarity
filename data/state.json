@@ -889,22 +889,19 @@
       "drafts": 27,
       "published": 27,
       "auto": 27,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "updates": 2,
       "updated": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-20T17:22:17Z",
+  "last_build": "2026-12-20T17:30:24Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/apple-siri-icin-yapay-zeka-ajanlari-gelistiriyor/",
-    "https://smarity.com.tr/teknoloji/2026/12/nvidia-suruculeri-ssd-yazma-sorunu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,29 +2568,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "fd4e31fc8e",
-      "queued_at": "2026-12-20T17:15:45Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Apple'in Siri hamlesi onemli bir gelisme olsa da detaylarin belirsizligi ve kalan tek story butcesi nedeniyle story formatinda paylasilmasi kararlastirildi.",
-      "mid": 3794,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi tüm marka standartlarına uygun, okunabilirlik ve güvenli alan kullanımı başarılı.",
-        "at": "2026-12-20T17:22:16Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-14": [
@@ -2917,7 +2892,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-20T14:13:04Z",
+  "ig_last_at": "2026-12-20T17:24:08Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4136,6 +4111,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "fd4e31fc8e",
+      "at": "2026-12-20T17:24:08Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4350,8 +4332,8 @@
   ],
   "last_weekly": "2026-12-14",
   "markets": {
-    "tried": "2026-12-20T17:13:13Z",
-    "at": "2026-12-20T17:13:14Z",
+    "tried": "2026-12-20T17:28:09Z",
+    "at": "2026-12-20T17:28:11Z",
     "data": {
       "USD": {
         "v": 51.4239,
@@ -4374,8 +4356,8 @@
         "ch": 1.09
       },
       "BTC": {
-        "v": 46812.65,
-        "ch": -0.454
+        "v": 46836.78,
+        "ch": 0.136
       }
     }
   }
