@@ -70,9 +70,12 @@
     "message_id": 3770
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "4557fe1b3d-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/psn-hesabi-canli-destek-uzerinden-calindi",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/20/psn-hesabi-ps5-kapak-2012.jpg",
     "layout": "manset",
-    "palette": "gaming-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -107,22 +110,25 @@
     ],
     "at": "2026-12-20T08:44:42Z"
   },
+  "photos_v": 2,
+  "updated_at": "2026-12-20T08:54:25Z",
+  "photos_vetted": "2026-12-20T08:54:10Z",
+  "photos_vet_v": 2,
   "photos": [
     {
-      "src": "https://www.donanimhaber.com/cache-v2/?t=20261220011743&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214434/sony-playstation-6-teknolojisini-patentledi-iste-detaylar214434_0.jpg",
-      "credit": "DonanımHaber",
-      "page": "https://www.donanimhaber.com/sony-playstation-6-teknolojisini-patentledi-iste-detaylar--214434",
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/20/psn-hesabi-ps5-kapak-2012.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/psn-hesabi-canli-destek-uzerinden-calindi",
       "alt": "",
-      "kind": "body",
+      "kind": "archive",
       "graphic": false,
       "cover_ok": true,
-      "sharp": 38.7,
-      "src_w": 720,
+      "sharp": 27.9,
+      "src_w": 1280,
+      "archive": true,
       "file": "4557fe1b3d-g0.webp",
-      "w": 720,
-      "h": 379
+      "w": 1280,
+      "h": 720
     }
-  ],
-  "photos_v": 2,
-  "updated_at": "2026-12-20T08:44:36Z"
+  ]
 }
