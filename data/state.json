@@ -881,8 +881,8 @@
       "updated": 2
     },
     "2026-12-21": {
-      "tok_in": 1209393,
-      "tok_out": 109681,
+      "tok_in": 1221455,
+      "tok_out": 109730,
       "cost_usd": 0.0,
       "drafts": 26,
       "published": 26,
@@ -893,7 +893,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-21T14:02:02Z",
+  "last_build": "2026-12-21T14:10:12Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -982,9 +982,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/anthropic-nasdaq-100-endeksine-dahil-ediliyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4468,32 +4466,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-21T13:54:27Z",
-    "at": "2026-12-21T12:42:55Z",
+    "tried": "2026-12-21T14:08:30Z",
+    "at": "2026-12-21T14:08:31Z",
     "data": {
       "USD": {
-        "v": 51.4487,
+        "v": 51.4488,
         "ch": 0.05
       },
       "EUR": {
-        "v": 55.1266,
-        "ch": 0.45
+        "v": 55.1754,
+        "ch": 0.53
       },
       "GBP": {
-        "v": 65.8321,
-        "ch": 0.22
+        "v": 65.897,
+        "ch": 0.32
       },
       "GRA": {
-        "v": 6013.31,
-        "ch": -0.27
+        "v": 6001.93,
+        "ch": -0.46
       },
       "XU100": {
-        "v": 11111.07,
-        "ch": 0.92
+        "v": 11097.71,
+        "ch": 0.8
       },
       "BTC": {
-        "v": 45137.1,
-        "ch": -2.915
+        "v": 45103.33,
+        "ch": -3.116
       }
     }
   }
