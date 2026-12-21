@@ -1,0 +1,122 @@
+{
+  "id": "502d38dd47",
+  "created_at": "2026-12-21T21:05:19Z",
+  "title": "OpenAI, yeni siber güvenlik modeli GPT-6.2 Cyber'ı duyurdu",
+  "summary": "OpenAI, kaynak koda ihtiyaç duymadan güvenlik açıkları bulup yama yapabilen yapay zeka modeli GPT-6.2 Cyber'ı tanıttı.",
+  "body": "OpenAI'ın duyurusuna göre, otonom siber güvenlik araştırmalarında önemli bir adım olan GPT-6.2 Cyber modeli tanıtıldı. Şirketin en güçlü siber güvenlik odaklı modeli, kaynak koda ihtiyaç duymadan açık bulma, bu açıkları yama yapma ve kendi yamalarını test etme konularında öne çıkıyor. Yeni model, siber güvenlik görevlerinde daha az reddetme oranıyla çalışan GPT-6.3 Astra ile birlikte Daybreak Red müşterilerine sunuluyor.\n\n## Yetenekleri ve test sonuçları\n\nGPT-6.2 Cyber, siber güvenlik değerlendirmelerinde önceki modellere kıyasla büyük bir performans artışı sergiliyor. Açıklanan verilere göre modelin yetenekleri şu şekilde öne çıkıyor:\n\n- ExploitBench Plus testinde %82,7 oranında rastgele kod yürütme başarısı gösterdi.\n- ExploitGym denemelerinde %75'ten fazla oranında çalışan istismarlar geliştirdi.\n- Binary ExploitBench testinde %90'ın üzerinde başarı elde etti.\n\nModel ayrıca yazılım ikililerini (binary) analiz etme ve doğrudan yama uygulama konusunda yüksek başarı gösteriyor. Şirketin testlerinde modelin, bir yönlendiricinin donanım yazılımını doğrudan yamadığı ve kendi oluşturduğu emülatörlerde çözümleri test ettiği gözlemlendi.\n\n## Güvenlik ve erişim\n\nOpenAI, yeni modeli ve güncellenen yapay zeka araçlarını sunarken hesap güvenliğini artırdığını, kötüye kullanımı izleme süreçlerini geliştirdiğini belirtti. Onaylı kullanıcılar için dahi yüksek riskli aktiviteleri engelleyen ek kontroller getirildi. Daybreak Red ve Daybreak Blue müşterileri için erişim kapsamı kademeli olarak genişletiliyor.\n\n**Neden önemli?** GPT-6.2 Cyber, savunmacıların günümüzde karşı karşıya kaldığı yoğun güvenlik açığı raporu akışında, gelişmiş saldırganların kullanabileceği kritik açık zincirlerini tespit edip ortadan kaldırmayı amaçlıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "OpenAI",
+    "yapay zeka"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "OpenAI'dan yeni siber güvenlik modeli",
+  "kicker": "Yapay zeka",
+  "hero_stat": "%82,7",
+  "hero_stat_label": "ExploitBench Plus başarısı",
+  "visual_style": "studio",
+  "visual_scene": "a tall stack of translucent frosted-glass cubes rising like a bar chart, the top cube glowing warm amber, tiny ceramic spheres rolling off the edge onto a soft surface",
+  "focus_keyword": "GPT-6.2 Cyber",
+  "seo_title": "OpenAI, yeni siber güvenlik modeli GPT-6.2 Cyber'ı duyurdu",
+  "meta_description": "OpenAI, kaynak koda ihtiyaç duymadan güvenlik açıkları bulup yama yapabilen GPT-6.2 Cyber modelini tanıttı. Detaylar haberimizde.",
+  "seo_slug": "openai-yeni-siber-guvenlik-modeli-gpt-6-2-cyber-duyuruldu",
+  "image_alt": "Yapay zeka modelini temsil eden yarı saydam cam küpler ve parlayan turuncu detaylar",
+  "cover_text": "GPT-6.2 Cyber",
+  "carousel_points": [
+    "OpenAI, otonom siber güvenlik araştırmaları için GPT-6.2 Cyber modelini tanıttı.",
+    "Model, kaynak koda ihtiyaç duymadan güvenlik açıkları bulabiliyor ve yama yapabiliyor.",
+    "Yeni sistem Daybreak Red müşterilerinin kullanımına sunulmaya başlandı."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "OpenAI'dan yeni siber güvenlik modeli GPT-6.2 Cyber",
+  "cover_highlight": "GPT-6.2 Cyber",
+  "cover_line_v": 3,
+  "importance": 9,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "OpenAI, siber güvenlik odaklı yeni GPT-6.2 modelini duyurdu",
+  "entities": [
+    "OpenAI"
+  ],
+  "topic": "OpenAI GPT-6.2 Cyber security model",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "kind": "official",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-21T00:00:00Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "OpenAI"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3855
+  },
+  "photos": [
+    {
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/2l8kytn7TT6XHnGk6Zghgd/a21f1f6b424a28cf490507469dcfeb98/uk-aisi-zero-energy.png?w=3840&q=90&fm=webp",
+      "credit": "OpenAI",
+      "page": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "alt": "UK AI Security Institute Zero Energy results by cumulative tokens spent. GPT-6.2 Astra succeeded in 12 of 12 runs, GPT-6 Astra in 11 of 11, and GPT-5.6 Sol in 0",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 51.1,
+      "src_w": 1920,
+      "file": "502d38dd47-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "super-zeka-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "openai-yeni-siber-guvenlik-modeli-gpt-6-2-cyber-duyuruldu",
+  "published_at": "2026-12-21T21:05:26Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/openai-yeni-siber-guvenlik-modeli-gpt-6-2-cyber-duyuruldu",
+  "social": {
+    "format": "none",
+    "score": 8,
+    "reason": "Gerçek fotoğrafı olmadığı için Instagram'a gönderilmedi. Yapay zeka alanındaki bu devrim niteliğindeki gelişme geniş bir kitleyi ilgilendiriyor ve kaliteli görsele sahip.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "post",
+        "score": 9,
+        "reason": "Yapay zekanın siber güvenlikte otonomlaşması çok kritik bir teknolojik gelişme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "post",
+        "score": 8,
+        "reason": "Yapay zeka haberleri takipçilerimiz arasında en yüksek etkileşimi alan içeriklerden biri."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "post",
+        "score": 8,
+        "reason": "OpenAI'ın paylaştığı resmi görsel oldukça profesyonel ve ilgi çekici duruyor."
+      }
+    ],
+    "at": "2026-12-21T21:05:31Z"
+  },
+  "photos_vetted": "2026-12-21T21:05:58Z",
+  "photos_vet_v": 2
+}
