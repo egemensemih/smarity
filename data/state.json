@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-21T16:26:08Z",
+  "last_collect": "2026-12-21T16:39:11Z",
   "last_summary_date": "2026-12-20",
   "mode_override": null,
   "paused": false,
@@ -887,13 +887,13 @@
       "drafts": 32,
       "published": 32,
       "auto": 32,
-      "instagram": 3,
+      "instagram": 4,
       "instagram_story": 5
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-21T16:37:17Z",
+  "last_build": "2026-12-21T16:45:30Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1746,10 +1746,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/amazon-x-energy-nukleer-enerji-anlasmasi/",
-    "https://smarity.com.tr/gaming/2026/12/stalker-2-ps5-mod-destegi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3416,29 +3413,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "c5d27a189f",
-      "queued_at": "2026-12-21T16:29:25Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Amazon'un nükleer enerji yatırımı güncel, etkileyici ve genel teknoloji okurunun ilgisini çekecek düzeyde önemli bir gelişme.",
-      "mid": 3841,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller kurumsal kimliğe tam uygun, okunabilirlik yüksek ve tüm güvenli alan kurallarına uyulmuş.",
-        "at": "2026-12-21T16:37:16Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-15": [
@@ -3762,7 +3737,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-21T12:51:09Z",
+  "ig_last_at": "2026-12-21T16:39:40Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -5044,6 +5019,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "c5d27a189f",
+      "at": "2026-12-21T16:39:40Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -5261,32 +5243,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-21T16:34:24Z",
-    "at": "2026-12-21T16:34:25Z",
+    "tried": "2026-12-21T16:43:41Z",
+    "at": "2026-12-21T16:43:42Z",
     "data": {
       "USD": {
-        "v": 51.4436,
+        "v": 51.4405,
         "ch": 0.04
       },
       "EUR": {
-        "v": 55.1015,
-        "ch": 0.4
+        "v": 55.0824,
+        "ch": 0.37
       },
       "GBP": {
-        "v": 65.7895,
-        "ch": 0.16
+        "v": 65.7734,
+        "ch": 0.14
       },
       "GRA": {
-        "v": 5999.54,
-        "ch": -0.5
+        "v": 5997.5,
+        "ch": -0.53
       },
       "XU100": {
         "v": 11098.0,
         "ch": 0.8
       },
       "BTC": {
-        "v": 45168.57,
-        "ch": -2.791
+        "v": 45189.05,
+        "ch": -2.95
       }
     }
   }
