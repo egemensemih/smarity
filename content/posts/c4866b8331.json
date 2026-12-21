@@ -1,0 +1,158 @@
+{
+  "id": "c4866b8331",
+  "created_at": "2026-12-21T13:04:57Z",
+  "title": "Meta hakkında telifli kitap korsanlığı iddiası",
+  "summary": "Tom's Hardware'in aktardığı yeni dava dosyalarına göre Meta, yapay zeka eğitimi için Anna'sız Archive üzerinden binlerce sunucuyla korsan kitap dağıtımı yapmış olabilir.",
+  "body": "Meta hakkında telifli kitap korsanlığı iddiası, şirketin yapay zeka modeli Llama'yı eğitmek amacıyla yürüttüğü veri toplama süreçlerini yeniden hukuki bir tartışmanın odağına taşıdı. Tom's Hardware'in aktardığı yeni dava dosyalarına göre, hak sahipleri ve yayıncılar Meta'nın sadece veri indirmekle kalmayıp aynı zamanda eşler arası ağlar üzerinden korsan içerik dağıttığını öne sürüyor.\n\n## Dava dosyalarındaki korsanlık iddiaları\n\nHak sahiplerinin açtığı davada, Meta'nın telifli kitapları barındıran Anna’s Archive adlı platforma destek olduğu iddia ediliyor. İddialara göre şirket, dosyaları indirmekle kalmayıp aynı zamanda diğer kullanıcıların indirmesini sağlamak üzere dosyaları yeniden yükledi. Davacıların uzmanları, bu sürecin yaklaşık 21 ay boyunca, Ekim 2022 ile Haziran 2024 arasında gerçekleştiğini tahmin ediyor. \n\n## Sunucu kullanımı ve Amazon Web Services detayları\n\nDosyalarda yer alan iddialar arasında, bu süreçte yaklaşık 2.000 Amazon Web Services sunucusunun torrent işlemleri için kullanıldığı da yer alıyor. Uzmanlar, yaklaşık 82 tebibayt verinin diğer kullanıcılara sunulduğunu öne sürerken, OpenAI gibi rakip şirketlerin veri indirirken bu tür yükleme işlemleri yapmadığını da raporda vurguluyor. Meta ise daha önce eğitim amacıyla yapılan indirmelerin, dosya paylaşımı yapılmadığı sürece yasal olduğunu savunmuştu.\n\n**Neden önemli?** Yapay zeka modellerini eğiten büyük teknoloji şirketlerinin veri kaynakları ve telif hakları konusundaki yasal denetimler giderek sertleşirken, bu dava korsan veri dağıtımı iddialarını ilk kez bu ölçekte yargı önüne taşıyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Meta",
+    "Llama",
+    "Amazon Web Services",
+    "OpenAI"
+  ],
+  "confidence": "orta",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Haber, Tom's Hardware üzerinden aktarılan devam eden dava iddialarına dayanmaktadır.",
+  "short_title": "Meta hakkında telifli kitap korsanlığı iddiası",
+  "kicker": "Yapay zeka",
+  "hero_stat": "2.000",
+  "hero_stat_label": "AWS sunucusu iddiası",
+  "visual_style": "studio",
+  "visual_scene": "a tall stack of translucent frosted-glass cubes rising like a bar chart, the top cube glowing warm amber, tiny ceramic spheres rolling off the edge onto a soft surface",
+  "focus_keyword": "Meta telifli kitap korsanlığı",
+  "seo_title": "Meta hakkında telifli kitap korsanlığı iddiası",
+  "meta_description": "Tom's Hardware'e göre Meta, Llama eğitimi için açılan davada Anna's Archive üzerinden korsan kitap dağıtmakla suçlanıyor.",
+  "seo_slug": "meta-telifli-kitap-korsanligi-iddiasi",
+  "image_alt": "Buzlu cam küplerden yükselen grafik: yapay zeka veri süreçlerini temsil eden görsel",
+  "cover_text": "Meta",
+  "carousel_points": [
+    "Meta'nın Llama modeli eğitimi için açılan yeni davada korsan kitap dağıttığı iddia ediliyor.",
+    "Şirketin 2.000 AWS sunucusu kullanarak torrent üzerinden veri paylaştığı öne sürülüyor.",
+    "Süreç hak sahipleri tarafından yargıya taşındı ve yasal incelemeler sürüyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Meta hakkında telifli kitap korsanlığı iddiası",
+  "cover_highlight": "",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Meta'nın telif davası",
+  "entities": [
+    "Meta",
+    "Anna's Archive"
+  ],
+  "topic": "Lawsuit claims Meta seeded pirated books via Anna's Archive",
+  "sources": [
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "title": "Meta allegedly seeded 82 TiB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-21T12:57:20Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/zU6pb6y6sNhx54UjnJ7SYa-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "Tom's Hardware"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3833
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/zU6pb6y6sNhx54UjnJ7SYa-1920-80.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 25.7,
+      "src_w": 1200,
+      "file": "c4866b8331-g0.webp",
+      "w": 1200,
+      "h": 675
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:150,cw:900,ch:675,q:80,w:900/zU6pb6y6sNhx54UjnJ7SYa.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 23.2,
+      "src_w": 900,
+      "file": "c4866b8331-g1.webp",
+      "w": 900,
+      "h": 675
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:262,cw:675,ch:675,q:80,w:675/zU6pb6y6sNhx54UjnJ7SYa.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 22.7,
+      "src_w": 675,
+      "file": "c4866b8331-g2.webp",
+      "w": 675,
+      "h": 675
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "c4866b8331-g0.webp",
+    "credit": "Tom's Hardware",
+    "page": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+    "src": "https://cdn.mos.cms.futurecdn.net/zU6pb6y6sNhx54UjnJ7SYa-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "meta-telifli-kitap-korsanligi-iddiasi",
+  "published_at": "2026-12-21T13:05:04Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/meta-telifli-kitap-korsanligi-iddiasi",
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Bugunku hikaye butcesi doludur ve dava asamasindaki yapay zeka telif iddialari genis kitleler icin yeterince gorsel ve acil bir gundem olusturmamaktadir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Meta'nin yapay zeka egitimi icin korsan kitap kullandigi iddiasi hukuki acidan onemli bir gelisme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Dava asamasindaki iddialar genis kitlelerin dogrudan etkilenmeyecegi teknik bir haber oldugu icin akisi yavaslatabilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Gercek bir fotografi olsa da dava dosyalari ve iddialar gorsel olarak yeterince carpici degil."
+      }
+    ],
+    "at": "2026-12-21T13:05:12Z"
+  },
+  "photos_vetted": "2026-12-21T13:05:17Z",
+  "photos_vet_v": 2
+}
