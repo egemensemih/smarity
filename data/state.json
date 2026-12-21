@@ -887,13 +887,13 @@
       "drafts": 19,
       "published": 19,
       "auto": 19,
-      "instagram": 2,
+      "instagram": 3,
       "instagram_story": 3
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-21T11:27:38Z",
+  "last_build": "2026-12-21T11:46:40Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2565,29 +2565,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "8b7fb98080",
-      "queued_at": "2026-12-21T11:21:31Z",
-      "tries": 0,
-      "format": "post",
-      "note": "The Witcher markasının Türkiye'deki gücü ve oyun mekaniğindeki önemli değişiklik, takipçilerimizin dikkatini çekecek bir post formatı için uygundur.",
-      "mid": 3825,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller hem tasarım dilimize uygun hem de içerik açısından doğru ve profesyonel görünüyor.",
-        "at": "2026-12-21T11:27:38Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-15": [
@@ -2893,7 +2871,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-21T11:22:03Z",
+  "ig_last_at": "2026-12-21T11:39:56Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4154,6 +4132,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "8b7fb98080",
+      "at": "2026-12-21T11:39:56Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
