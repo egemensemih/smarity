@@ -888,20 +888,17 @@
       "published": 22,
       "auto": 22,
       "instagram": 3,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-21T12:27:02Z",
+  "last_build": "2026-12-21T12:35:14Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/yurt-disi-telefonlar-1-ocakta-acilacak-mi/",
-    "https://smarity.com.tr/rehber/imei-kayit-ucreti/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2568,30 +2565,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "6eff754726",
-      "queued_at": "2026-12-21T12:19:40Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yurt disi telefon kullananlari yakindan ilgilendiren bu guncel gelisme, genis kitlelerin ilgisini cekecegi icin story formatinda paylasilmaya uygundur.",
-      "mid": 3829,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity marka kimliğine uygun, profesyonel ve güven verici bir tonda.",
-        "at": "2026-12-21T12:27:02Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-15": [
@@ -2903,7 +2877,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-21T11:39:56Z",
+  "ig_last_at": "2026-12-21T12:29:02Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4171,6 +4145,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "6eff754726",
+      "at": "2026-12-21T12:29:02Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
