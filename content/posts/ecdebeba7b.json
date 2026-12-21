@@ -66,9 +66,12 @@
     "message_id": 3816
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "ecdebeba7b-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/haber-sitelerine-yapay-zeka-yasagi-bik-yonetmelik",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/21/haber-siteleri-yapay-zeka-yonetmelik-kapak-2112.jpg",
     "layout": "manset",
-    "palette": "inovasyon-1",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -103,7 +106,7 @@
     ],
     "at": "2026-12-21T09:02:32Z"
   },
-  "photos_filled": "2026-12-21T09:03:55Z",
+  "photos_filled": "2026-12-21T11:10:49Z",
   "photos_tried": "2026-12-21T09:04:07Z",
   "coverage": [
     {
@@ -113,6 +116,32 @@
       "kind": "media",
       "image": "https://imgrosetta.webtekno.com/file/703849/703849-640xauto.jpg",
       "at": "2026-12-21T09:12:48Z"
+    },
+    {
+      "name": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/haber-sitelerine-yapay-zeka-yasagi-bik-yonetmelik",
+      "title": "Basın İlan Kurumu, medyaya yapay zeka ile otomatik içerik oluşturma yasağı getirdi",
+      "kind": "media",
+      "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/haber-siteleri-yapay-zeka-yonetmelik-kapak-2112.jpg",
+      "at": "2026-12-21T11:04:50Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/21/haber-siteleri-yapay-zeka-yonetmelik-kapak-2112.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/haber-sitelerine-yapay-zeka-yasagi-bik-yonetmelik",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 42.8,
+      "src_w": 1600,
+      "file": "ecdebeba7b-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-21T09:01:55Z"
 }
