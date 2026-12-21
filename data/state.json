@@ -887,12 +887,13 @@
       "drafts": 4,
       "published": 4,
       "auto": 4,
-      "instagram": 1
+      "instagram": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-21T05:12:29Z",
+  "last_build": "2026-12-21T05:31:04Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
@@ -2564,29 +2565,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "8fcd5e5838",
-      "queued_at": "2026-12-21T03:03:26Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Apple'in ucuncu taraf saatlere getirecegi yenilikler ilginc olsa da simdilik sadece Japonya'ya ozel oldugu ve 2027'yi hedefledigi icin story formatinda paylasilmasi uygundur.",
-      "mid": 3805,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-21T03:09:35Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-15": [
@@ -2868,7 +2847,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-21T05:05:37Z",
+  "ig_last_at": "2026-12-21T05:24:25Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4101,6 +4080,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "8fcd5e5838",
+      "at": "2026-12-21T05:24:25Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
