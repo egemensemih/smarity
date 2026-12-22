@@ -888,20 +888,18 @@
       "published": 7,
       "auto": 7,
       "updates": 1,
-      "instagram": 2,
+      "instagram": 3,
       "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T05:56:39Z",
+  "last_build": "2026-12-22T06:05:30Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/samsung-exynos-2700-islemcisini-duyurdu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2568,30 +2566,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "0df4e4399d",
-      "queued_at": "2026-12-22T05:32:29Z",
-      "tries": 0,
-      "format": "post",
-      "note": "GTA 6'nın tarihi satış başarısı geniş kitleleri ilgilendiren ve yüksek etkileşim vaat eden, görseli güçlü bir gelişme.",
-      "mid": 3864,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel düzeni, tipografi kullanımı ve markamızın kimliği ile tam uyumlu bir set; tüm kuralları karşılıyor.",
-        "at": "2026-12-22T05:40:15Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-16": [
@@ -2891,7 +2866,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-22T05:42:03Z",
+  "ig_last_at": "2026-12-22T05:58:43Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4201,6 +4176,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "0df4e4399d",
+      "at": "2026-12-22T05:58:43Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4422,7 +4404,7 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-22T05:46:03Z",
+    "tried": "2026-12-22T06:02:44Z",
     "at": "2026-12-22T03:57:52Z",
     "data": {
       "USD": {
