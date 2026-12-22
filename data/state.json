@@ -888,21 +888,19 @@
       "auto": 28,
       "updates": 3,
       "instagram": 4,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "updated": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T15:22:31Z",
+  "last_build": "2026-12-22T15:30:20Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/jesucum-discord-sunucusu-operasyon-20-gozalti/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2569,30 +2567,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "eb13785326",
-      "queued_at": "2026-12-22T15:15:39Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Günlük post kotası dolduğu ve konu yüksek ilgi çekeceği için hikaye formatında paylaşılmasına karar verildi.",
-      "mid": 3893,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel, Smarity'nin marka kimliğine uygun, temiz ve profesyonel bir tipografi ile hazırlanmış; içerik metni net bir şekilde okunabiliyor.",
-        "at": "2026-12-22T15:22:31Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-16": [
@@ -2916,7 +2891,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-22T14:47:52Z",
+  "ig_last_at": "2026-12-22T15:24:39Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4254,6 +4229,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "eb13785326",
+      "at": "2026-12-22T15:24:39Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4478,32 +4460,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-22T15:11:27Z",
-    "at": "2026-12-22T15:00:58Z",
+    "tried": "2026-12-22T15:28:39Z",
+    "at": "2026-12-22T15:28:40Z",
     "data": {
       "USD": {
-        "v": 51.4729,
+        "v": 51.4734,
         "ch": 0.05
       },
       "EUR": {
-        "v": 55.1505,
-        "ch": 0.14
+        "v": 55.1454,
+        "ch": 0.13
       },
       "GBP": {
-        "v": 65.9078,
-        "ch": 0.23
+        "v": 65.9197,
+        "ch": 0.25
       },
       "GRA": {
-        "v": 5971.13,
-        "ch": -0.21
+        "v": 5974.8,
+        "ch": -0.15
       },
       "XU100": {
-        "v": 10951.2,
-        "ch": -1.32
+        "v": 10929.59,
+        "ch": -1.52
       },
       "BTC": {
-        "v": 45486.42,
-        "ch": 0.686
+        "v": 45402.65,
+        "ch": 0.755
       }
     }
   }
