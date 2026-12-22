@@ -888,14 +888,14 @@
       "auto": 23,
       "updates": 3,
       "instagram": 4,
-      "instagram_story": 1,
+      "instagram_story": 2,
       "updated": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T13:13:27Z",
+  "last_build": "2026-12-22T13:21:33Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1097,9 +1097,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/xbox-erisim-sorunu-oturum-acma-ve-oyunlar-durdu/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2766,29 +2764,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "33c8102758",
-      "queued_at": "2026-12-22T13:07:34Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Günün post bütçesi dolduğu ve haber sadece oyuncu kitlesini ilgilendirdiği için story olarak paylaşıldı.",
-      "mid": 3885,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity'nin marka kimliğine ve Instagram hikaye standartlarına tamamen uygundur.",
-        "at": "2026-12-22T13:13:27Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-16": [
@@ -3100,7 +3076,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-22T06:32:42Z",
+  "ig_last_at": "2026-12-22T13:15:46Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4424,6 +4400,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "33c8102758",
+      "at": "2026-12-22T13:15:46Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
