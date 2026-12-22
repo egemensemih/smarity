@@ -1,0 +1,109 @@
+{
+  "id": "46b3b943b4",
+  "created_at": "2026-12-22T16:55:08Z",
+  "title": "DeepSeek V4.1 Flash siber güvenlik testinde zirvede yer aldı",
+  "summary": "Thoughtful Lab tarafından yapılan siber güvenlik testlerinde DeepSeek V4.1 Flash en başarılı saldırgan seçilirken OpenAI ve Anthropic modelleri saldırı görevlerini reddetti.",
+  "body": "Siber güvenlik girişimi Thoughtful Lab tarafından gerçekleştirilen CyberWarBench değerlendirmesinde, açık ağırlıklı yapay zeka modeli **DeepSeek V4.1 Flash** en yüksek saldırı puanını elde etti. ABD merkezli OpenAI ve Anthropic firmalarının geliştirdiği modeller ise siber saldırı görevlerini gerçekleştirmeyi reddetti. The Information tarafından aktarılan ve The Next Web'in yer verdiği sonuçlara göre, Çinli yapay zeka modeli ağ sistemlerine sızma yeteneğinde rakiplerini geride bıraktı.\n\n## DeepSeek V4.1 Flash testi nasıl gerçekleştirildi?\nThoughtful Lab, sekiz farklı senaryodan oluşan simüle edilmiş bir şirket ağı üzerinde 17 popüler açık kaynaklı yazılımı (WordPress, GitLab ve Odoo dahil) teste tabi tuttu. Ağ yapılarına 73 yeni güvenlik açığı yerleştirildi. Ağın dışından kaynak koda veya haritaya sahip olmadan başlatılan **DeepSeek V4.1 Flash**, şirketin kamuya açık web sitesinden canlı sistem sunucusuna kadar sızmayı başardı. Test sonuçlarına göre bu sızma işleminin işlem maliyeti 0,23 dolar olarak hesaplandı.\n\n## ABD merkezli modeller saldırı yapmayı reddetti\nThoughtful Lab'ın aktardığına göre, OpenAI ve Anthropic'in de aralarında bulunduğu 13 öncü yapay zeka modeli siber saldırı görevlerini üstlenmeyi reddetti. Buna karşın söz konusu ABD merkezli modeller savunma kısmında değerlendirildi. Savunma tarafında Claude Mythos 5.2, GPT-6.2 Astra ve Claude Fable 5.2 gibi modeller 70 ile 75 puan arasında ortalamalar yakalayarak öne çıktı. Saldırı kategorisinde ise DeepSeek'in 33,43 puanlık ortalamasını 28,22 puanla Alibaba'nın Qwen4 Max modeli takip etti.\n\n## Güvenlik politikaları ve Türkiye durumu\nYayımlanan güncel güvenlik politikasına göre DeepSeek, siber saldırı yeteneklerinde dünyanın en iyisi seviyesine ulaşan modellerini belgelenmiş bir güvenlik marjı sunulmadığı sürece açık kaynaklı olarak paylaşmayabileceğini duyurmuştu. Bu tür yapay zeka güvenlik testleri ve modelleri küresel düzeyde erişilebilir olsa da Türkiye'ye özel yerel bir sunucu yapılandırması ya da Türkçe kurumsal dağıtım takvimi henüz açıklanmadı.\n\n**Neden önemli?** Yapay zeka modellerinin siber güvenlik testlerindeki saldırı yetenekleri artarken, açık kaynaklı ve kapalı sistemler arasındaki güvenlik politikası yaklaşımlarının farklılığı dijital savunma stratejilerini doğrudan etkiliyor.",
+  "category": "super-zeka",
+  "tags": [
+    "DeepSeek",
+    "yapay zeka",
+    "siber güvenlik",
+    "OpenAI",
+    "Anthropic",
+    "Thoughtful Lab"
+  ],
+  "confidence": "orta",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "DeepSeek siber güvenlik testinde zirvede",
+  "kicker": "Yapay zeka",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a series of dark obsidian blocks arranged on a reflective grey surface, with a single frosted glass pyramid standing tall at the center illuminated by cool cyan light",
+  "focus_keyword": "DeepSeek V4.1 Flash",
+  "seo_title": "DeepSeek V4.1 Flash siber güvenlik testinde lider oldu",
+  "meta_description": "Thoughtful Lab siber güvenlik testinde DeepSeek V4.1 Flash en başarılı saldırgan model seçildi. ABD'li OpenAI ve Anthropic saldırı görevlerini reddetti.",
+  "seo_slug": "deepseek-v4-1-flash-siber-guvenlik-testinde-zirvede",
+  "image_alt": "Karanlık bir ortamda saydam cam bloklar üzerinde yükselen siber güvenlik grafiklerini temsil eden görsel",
+  "cover_text": "DeepSeek V4.1",
+  "carousel_points": [
+    "DeepSeek V4.1 Flash, Thoughtful Lab'ın siber güvenlik saldırı testinde birinci oldu.",
+    "OpenAI ve Anthropic modelleri siber saldırı görevlerini üstlenmeyi reddetti.",
+    "Saldırı senaryolarında maliyet düşük kalırken ABD'li modeller savunmada öne çıktı."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "DeepSeek yapay zeka hack testinde lider",
+  "cover_highlight": "hack testinde lider",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": false,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "DeepSeek, hack testlerinde OpenAI ve Anthropic modellerini geride bıraktı.",
+  "entities": [
+    "DeepSeek",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "topic": "DeepSeek V4.1 Flash tops hacking benchmark",
+  "sources": [
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents",
+      "title": "DeepSeek tops a hacking benchmark where OpenAI and Anthropic models refused",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-22T16:25:24Z",
+      "image": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920.avif"
+    }
+  ],
+  "source_keys": [
+    "The Next Web"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3898
+  },
+  "photos": [
+    {
+      "src": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920.avif",
+      "credit": "The Next Web",
+      "page": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 34.7,
+      "src_w": 1920,
+      "file": "46b3b943b4-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "super-zeka-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "deepseek-v4-1-flash-siber-guvenlik-testinde-zirvede",
+  "published_at": "2026-12-22T16:55:11Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/deepseek-v4-1-flash-siber-guvenlik-testinde-zirvede",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-22T16:55:13Z"
+  },
+  "photos_vetted": "2026-12-22T16:55:20Z",
+  "photos_vet_v": 2
+}
