@@ -883,8 +883,8 @@
       "updated": 3
     },
     "2026-12-22": {
-      "tok_in": 1489457,
-      "tok_out": 213473,
+      "tok_in": 1490035,
+      "tok_out": 213546,
       "cost_usd": 0.0,
       "drafts": 40,
       "published": 39,
@@ -898,14 +898,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T20:12:41Z",
+  "last_build": "2026-12-22T20:20:47Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/abd-istihbaratindan-yapay-zeka-sirketleriyle-bilgi-paylasimi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4478,32 +4476,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-22T20:02:37Z",
-    "at": "2026-12-22T20:02:38Z",
+    "tried": "2026-12-22T20:18:50Z",
+    "at": "2026-12-22T20:18:52Z",
     "data": {
       "USD": {
-        "v": 51.469,
+        "v": 51.4688,
         "ch": 0.05
       },
       "EUR": {
-        "v": 55.1391,
-        "ch": 0.11
+        "v": 55.1371,
+        "ch": 0.1
       },
       "GBP": {
-        "v": 65.8993,
+        "v": 65.9019,
         "ch": 0.22
       },
       "GRA": {
-        "v": 5949.08,
-        "ch": -0.58
+        "v": 5942.36,
+        "ch": -0.69
       },
       "XU100": {
         "v": 10929.59,
         "ch": -1.52
       },
       "BTC": {
-        "v": 45467.78,
-        "ch": 1.442
+        "v": 45463.93,
+        "ch": 1.667
       }
     }
   }
