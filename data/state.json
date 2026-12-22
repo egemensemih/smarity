@@ -880,8 +880,8 @@
       "updated": 3
     },
     "2026-12-22": {
-      "tok_in": 1025320,
-      "tok_out": 137100,
+      "tok_in": 1029241,
+      "tok_out": 137123,
       "cost_usd": 0.0,
       "drafts": 26,
       "published": 25,
@@ -895,7 +895,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T14:10:54Z",
+  "last_build": "2026-12-22T14:18:39Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1397,9 +1397,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/lg-display-97-inc-oled-ekran/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4933,32 +4931,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-22T13:59:08Z",
-    "at": "2026-12-22T13:31:52Z",
+    "tried": "2026-12-22T14:16:48Z",
+    "at": "2026-12-22T14:16:49Z",
     "data": {
       "USD": {
-        "v": 51.4725,
+        "v": 51.47,
         "ch": 0.05
       },
       "EUR": {
-        "v": 55.1359,
-        "ch": 0.1
+        "v": 55.0985,
+        "ch": 0.04
       },
       "GBP": {
-        "v": 65.9647,
-        "ch": 0.32
+        "v": 65.9193,
+        "ch": 0.25
       },
       "GRA": {
-        "v": 5926.78,
-        "ch": -0.95
+        "v": 5944.27,
+        "ch": -0.66
       },
       "XU100": {
-        "v": 10930.77,
-        "ch": -1.51
+        "v": 10931.31,
+        "ch": -1.5
       },
       "BTC": {
-        "v": 45240.49,
-        "ch": 0.566
+        "v": 45431.99,
+        "ch": 0.678
       }
     }
   }
