@@ -888,14 +888,14 @@
       "auto": 29,
       "updates": 3,
       "instagram": 4,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "updated": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T15:41:07Z",
+  "last_build": "2026-12-22T15:50:34Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1066,9 +1066,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/gaming/2026/12/roblox-cocuk-guvenligi-davasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2735,29 +2733,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "c5cd1ccf17",
-      "queued_at": "2026-12-22T15:33:19Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Roblox'a açılan FTC davası küresel ve yerel kitle için önemli ancak günün post kotası dolduğu için yalnızca story olarak paylaşılabilir.",
-      "mid": 3895,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, güvenli alanlarda ve yüksek okunabilirliğe sahip.",
-        "at": "2026-12-22T15:41:06Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-16": [
@@ -3087,7 +3063,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-22T15:24:39Z",
+  "ig_last_at": "2026-12-22T15:43:31Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4432,6 +4408,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "c5cd1ccf17",
+      "at": "2026-12-22T15:43:31Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4656,32 +4639,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-22T15:38:25Z",
-    "at": "2026-12-22T15:28:40Z",
+    "tried": "2026-12-22T15:47:31Z",
+    "at": "2026-12-22T15:47:33Z",
     "data": {
       "USD": {
-        "v": 51.4734,
+        "v": 51.4685,
         "ch": 0.05
       },
       "EUR": {
-        "v": 55.1454,
+        "v": 55.1448,
         "ch": 0.13
       },
       "GBP": {
-        "v": 65.9197,
-        "ch": 0.25
+        "v": 65.9165,
+        "ch": 0.24
       },
       "GRA": {
-        "v": 5974.8,
-        "ch": -0.15
+        "v": 5970.49,
+        "ch": -0.22
       },
       "XU100": {
         "v": 10929.59,
         "ch": -1.52
       },
       "BTC": {
-        "v": 45402.65,
-        "ch": 0.755
+        "v": 45585.48,
+        "ch": 0.911
       }
     }
   }
