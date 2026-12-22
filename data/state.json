@@ -890,21 +890,19 @@
       "auto": 27,
       "updates": 3,
       "instagram": 4,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "updated": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T14:45:37Z",
+  "last_build": "2026-12-22T14:54:47Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/google-yapay-zeka-arama-trafik-dusuruyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,30 +2569,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "b4f7dc5f86",
-      "queued_at": "2026-12-22T14:39:26Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Google'ın trafik itirafı dijital dünyada yankı uyandıran önemli bir haber ancak post kotamız dolduğu için hikaye formatında paylaşıyoruz.",
-      "mid": 3891,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Hikaye görsel içermemesine rağmen markanın premium kimliğini yansıtan temiz bir arka plan tasarımına sahip ve tüm metinler güvenli alan içerisinde.",
-        "at": "2026-12-22T14:45:36Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-16": [
@@ -2912,7 +2887,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-22T13:15:46Z",
+  "ig_last_at": "2026-12-22T14:47:52Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4243,6 +4218,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "b4f7dc5f86",
+      "at": "2026-12-22T14:47:52Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4467,32 +4449,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-22T14:37:16Z",
-    "at": "2026-12-22T14:37:17Z",
+    "tried": "2026-12-22T14:51:53Z",
+    "at": "2026-12-22T14:51:54Z",
     "data": {
       "USD": {
-        "v": 51.4681,
+        "v": 51.4724,
         "ch": 0.05
       },
       "EUR": {
-        "v": 55.1642,
-        "ch": 0.17
+        "v": 55.1467,
+        "ch": 0.13
       },
       "GBP": {
-        "v": 65.9229,
-        "ch": 0.25
+        "v": 65.9031,
+        "ch": 0.22
       },
       "GRA": {
-        "v": 5949.24,
-        "ch": -0.58
+        "v": 5980.85,
+        "ch": -0.05
       },
       "XU100": {
-        "v": 10929.43,
-        "ch": -1.52
+        "v": 10930.46,
+        "ch": -1.51
       },
       "BTC": {
-        "v": 45439.67,
-        "ch": 0.927
+        "v": 45494.52,
+        "ch": 1.355
       }
     }
   }
