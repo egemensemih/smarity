@@ -887,20 +887,18 @@
       "published": 8,
       "auto": 8,
       "updates": 1,
-      "instagram": 3,
+      "instagram": 4,
       "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-22T06:30:27Z",
+  "last_build": "2026-12-22T06:39:30Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/chatgpt-windows-kontrolu-skydive-ozelligi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2567,29 +2565,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "bc03d61c02",
-      "queued_at": "2026-12-22T06:23:14Z",
-      "tries": 0,
-      "format": "post",
-      "note": "OpenAI'in Windows'u kontrol etme özelliği geniş kitlelerin ilgisini çekecek büyük bir yenilik olduğu için post formatında paylaşıldı.",
-      "mid": 3867,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity marka kimliği ile tam uyumlu; okunaklılık yüksek ve güvenli alan ihlali yok.",
-        "at": "2026-12-22T06:30:26Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-16": [
@@ -2895,7 +2871,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-22T05:58:43Z",
+  "ig_last_at": "2026-12-22T06:32:42Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4212,6 +4188,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "bc03d61c02",
+      "at": "2026-12-22T06:32:42Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4433,7 +4416,7 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-22T06:27:39Z",
+    "tried": "2026-12-22T06:36:43Z",
     "at": "2026-12-22T03:57:52Z",
     "data": {
       "USD": {
