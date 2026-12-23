@@ -1,0 +1,111 @@
+{
+  "id": "d5ecfc6473",
+  "created_at": "2026-12-23T14:43:05Z",
+  "title": "Android Auto widget desteği hakkında ilk detaylar ortaya çıktı",
+  "summary": "Google'ın Android Auto için geliştirdiği ev ekranı widget özelliğinin çalışma şartları ve ekran sınırları Android Authority'nin kod incelemesiyle belli oldu.",
+  "body": "Google'ın I/O 2026 geliştirici konferansında duyurduğu **Android Auto widget desteği** için ilk teknik detaylar ortaya çıktı. Android Authority'nin uygulamanın son kodlarında tespit ettiği bulgular, özelliğin çıkış tarihi ve çalışma şartları hakkında önemli ipuçları sunuyor. Aktarılan bilgilere göre sürücüler, araç ekranlarında kişiselleştirilebilir bilgi kartlarını kullanabilecek.\n\n## Android Auto widget desteği için Android 17 şartı\nAndroid Auto, bağımsız bir işletim sistemi olmak yerine bağlı telefonun ekranını araç göstergesine yansıttığı için widget sisteminde telefon yazılımı belirleyici oluyor. Android Authority'nin aktardığına göre, araç içi widget özelliğini kullanabilmek için akıllı telefonun Android 17 sürümünü çalıştırması gerekecek. Haziran 2026'da dağıtımı başlayan Android 17 henüz pek çok cihazda yaygınlaşmadığı için özelliğin ilk etapta kısıtlı bir kullanıcı kitlesine ulaşabileceği ifade ediliyor.\n\n## En fazla altı widget eklenebilecek\nTelefonun Android Auto ayarlarında yer alacak yeni menü üzerinden yönetilecek olan sistem, kullanıcılara çeşitli özelleştirme seçenekleri vaat ediyor. Kodlarda tespit edilen işlevler şu şekilde sıralanıyor:\n\n- Araç ekranına aynı anda en fazla 6 widget eklenebilecek.\n- Özellik açıldığında anlık hava durumu ve Pixel cihazlarda analog saat otomatik eklenecek.\n- Google Takvim, Drive, Fotoğraflar, Home, Chrome ve Kişiler widget'ları seçilebilecek.\n- Eklenecek kartlar mevcut müzik çalar bölümünün yanında duracak ve dikey kaydırmayla değiştirilebilecek.\n\nGoogle, Material 3 Express tasarımını içeren Android Auto beta sürümünü daha önce kullanıma sunmuş olsa da widget özelliğinin ne zaman aktif edileceğini henüz duyurmadı. Özelliğin Türkiye'deki kullanıcılar için erişim tarihi de henüz netleşmedi.\n\n**Neden önemli?** Sürüş esnasında telefon uygulamalarına doğrudan araç ekranından erişim sağlamak, sürücülerin dikkatini dağıtmadan takvim ve hava durumu gibi bilgilere ulaşmasını kolaylaştıracak.",
+  "category": "otomotiv",
+  "tags": [
+    "Google",
+    "Android Auto",
+    "Android 17",
+    "Google Pixel"
+  ],
+  "confidence": "orta",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Android Authority'nin uygulama kod incelemesine dayanan sızıntı detaylar içerdiği için iddia etiketi eklendi.",
+  "short_title": "Android Auto için widget dönemi başlıyor",
+  "kicker": "Yeni özellik",
+  "hero_stat": "6",
+  "hero_stat_label": "maksimum widget sayısı",
+  "visual_style": "diorama",
+  "visual_scene": "A minimalistic glass dashboard display standing inside a small isometric frame, with translucent square tiles arranged neatly on one side of a sleek black screen, softly illuminated in clear daylight.",
+  "focus_keyword": "Android Auto widget desteği",
+  "seo_title": "Android Auto widget desteği detaylandı: Android 17 şartı",
+  "meta_description": "Android Auto widget desteği hakkında yeni detaylar sızdı. Özelliğin Android 17 gerektireceği ve en fazla altı widget sunacağı belirtiliyor.",
+  "seo_slug": "android-auto-widget-destegi-detaylari-ortaya-cikti",
+  "image_alt": "Araç ekranını temsil eden minimalist cam gösterge paneli ve widget simgeleri",
+  "cover_text": "Android Auto",
+  "carousel_points": [
+    "Google'ın duyurduğu Android Auto widget desteği için kod parçaları sızdırıldı.",
+    "İlk bulgulara göre özellik Android 17 işletim sistemine sahip telefonlarda çalışacak.",
+    "Kullanıcılar araç ekranında hava durumu ve takvim dahil 6 adede kadar widget seçebilecek."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Android Auto'ya 6 widget geliyor",
+  "cover_highlight": "6 widget",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": true,
+  "replaces": "",
+  "triage_reason": "Geniş kullanıcı kitlesini ilgilendiren Android Auto özelliği.",
+  "entities": [
+    "Google",
+    "Android Auto"
+  ],
+  "topic": "Android Auto widget support details",
+  "sources": [
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+      "title": "Android Auto is finally getting widgets — here's what we know so far",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-23T13:15:00Z",
+      "image": "https://www.engadget.com/img/gallery/android-auto-is-finally-getting-widgets-heres-what-we-know-so-far/l-intro-1797998494.jpg"
+    }
+  ],
+  "source_keys": [
+    "Engadget"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3941
+  },
+  "photos": [
+    {
+      "src": "https://www.engadget.com/img/gallery/android-auto-is-finally-getting-widgets-heres-what-we-know-so-far/l-intro-1797998494.jpg",
+      "credit": "Engadget",
+      "page": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 32.7,
+      "src_w": 1600,
+      "file": "d5ecfc6473-g0.webp",
+      "w": 1600,
+      "h": 899
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "d5ecfc6473-g0.webp",
+    "credit": "Engadget",
+    "page": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+    "src": "https://www.engadget.com/img/gallery/android-auto-is-finally-getting-widgets-heres-what-we-know-so-far/l-intro-1797998494.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "android-auto-widget-destegi-detaylari-ortaya-cikti",
+  "published_at": "2026-12-23T14:43:45Z",
+  "publish_mode": "auto",
+  "path": "otomotiv/2026/12/android-auto-widget-destegi-detaylari-ortaya-cikti",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-23T14:43:47Z"
+  },
+  "photos_vetted": "2026-12-23T14:43:53Z",
+  "photos_vet_v": 2
+}
