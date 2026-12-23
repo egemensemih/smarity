@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-23T05:01:10Z",
+  "last_collect": "2026-12-23T05:16:34Z",
   "last_summary_date": "2026-12-22",
   "mode_override": null,
   "paused": false,
@@ -891,12 +891,12 @@
       "published": 4,
       "auto": 4,
       "dropped": 1,
-      "instagram": 1
+      "instagram": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-23T05:15:14Z",
+  "last_build": "2026-12-23T05:23:09Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -2612,28 +2612,6 @@
   ],
   "ig_queue": [
     {
-      "id": "aa62a4aa84",
-      "queued_at": "2026-12-22T21:44:15Z",
-      "tries": 0,
-      "format": "post",
-      "note": "OpenAI'ın yapay zeka modelindeki bu dikkat çekici yetenekler geniş kitlelerin ilgisini çekecek düzeyde ve post formatı için uygundur.",
-      "mid": 3910,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel kullanımı, metin yerleşimi ve marka kimliğimizle olan uyumu Smarity standartlarına tamamen uygundur.",
-        "at": "2026-12-22T21:51:01Z"
-      },
-      "variant": "contain",
-      "vok": true
-    },
-    {
       "id": "52ddefa579",
       "queued_at": "2026-12-22T21:44:35Z",
       "tries": 0,
@@ -2976,7 +2954,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-23T05:01:49Z",
+  "ig_last_at": "2026-12-23T05:17:14Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4332,6 +4310,13 @@
     {
       "id": "db09883c4e",
       "at": "2026-12-23T05:01:49Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "aa62a4aa84",
+      "at": "2026-12-23T05:17:14Z",
       "permalink": "",
       "story": false,
       "format": "post"
