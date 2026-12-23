@@ -890,12 +890,13 @@
       "published": 5,
       "auto": 5,
       "dropped": 1,
-      "instagram": 2
+      "instagram": 2,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-23T05:37:38Z",
+  "last_build": "2026-12-23T05:46:01Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1397,9 +1398,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/samsung-yeni-qd-oled-ekran-teknolojisi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3068,27 +3067,6 @@
   ],
   "ig_queue": [
     {
-      "id": "52ddefa579",
-      "queued_at": "2026-12-22T21:44:35Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Gelişme teknik olarak önemli ancak Instagram'daki görsel ağırlığı ve günlük post dengesi göz önüne alındığında story olarak paylaşılmasına karar verildi.",
-      "mid": 3912,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi markamızın kimliğiyle tam uyumlu, okunabilirlik üst düzeyde ve tüm güvenli alan kurallarına riayet edilmiş.",
-        "at": "2026-12-22T21:51:06Z"
-      },
-      "variant": "auto",
-      "vok": true
-    },
-    {
       "id": "5025941188",
       "queued_at": "2026-12-23T00:54:22Z",
       "tries": 0,
@@ -3438,7 +3416,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-23T05:17:14Z",
+  "ig_last_at": "2026-12-23T05:40:00Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4804,6 +4782,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "52ddefa579",
+      "at": "2026-12-23T05:40:00Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -5029,32 +5014,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-23T05:29:05Z",
-    "at": "2026-12-23T05:13:35Z",
+    "tried": "2026-12-23T05:44:00Z",
+    "at": "2026-12-23T05:44:02Z",
     "data": {
       "USD": {
-        "v": 51.5045,
+        "v": 51.4963,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.2031,
+        "v": 55.193,
         "ch": 0.09
       },
       "GBP": {
-        "v": 65.9997,
+        "v": 65.9971,
         "ch": 0.12
       },
       "GRA": {
-        "v": 5937.09,
-        "ch": -0.33
+        "v": 5948.63,
+        "ch": -0.14
       },
       "XU100": {
         "v": 10929.59,
         "ch": -1.52
       },
       "BTC": {
-        "v": 47164.35,
-        "ch": 3.369
+        "v": 47072.23,
+        "ch": 4.794
       }
     }
   }
