@@ -1,0 +1,128 @@
+{
+  "id": "5881c797ff",
+  "created_at": "2026-12-23T09:24:26Z",
+  "title": "Claude şifre kaydetme ve otomatik giriş özelliği kazandı",
+  "summary": "Anthropic'in yapay zeka asistanı Claude, web sitelerinde şifreleri kaydederek kullanıcı adına otomatik oturum açma yeteneği kazandı.",
+  "body": "Claude şifre kaydetme özelliğiyle birlikte kullanıcıların web sitelerindeki oturum açma süreçlerini otomatikleştirme yeteneğini duyurdu. Android Authority'nin aktardığına göre yapay zeka asistanı, görevler sırasında kullanıcı adına sitelere giriş yapabiliyor ve bu işlem planlanmış görevlerde de çalışabiliyor.\n\n## Otomatik giriş seçenekleri ve güvenlik önlemleri\n\nAnthropic'in açıklamasına göre kullanıcılar, şifrelerini güvenli bir kart aracılığıyla kaydedebiliyor ve iki farklı onay seçeneğinden birini seçebiliyor. Varsayılan olarak sunulan \"Her seferinde sor\" modu, her giriş için bir passkey onayı gerektirirken, \"Her zaman izin ver\" seçeneği Claude'un kullanıcOnayına ihtiyaç duymadan otomatik olarak oturum açmasını sağlıyor. Bu özellik web, Mac, iOS ve Claude Duet üzerinde çalışırken, Android ve Windows uygulamalarında henüz desteklenmiyor.\n\n## Güvenlik riskleri ve veri koruması\n\nŞifrelerin şifrelenmiş olarak saklandığını belirten Anthropic, kullanıcıların şifrelerinin sohbet içinde paylaşılmadığını ifade ediyor. Ancak uzmanlar ve destek belgeleri, yapay zeka ajanlarının web sayfalarındaki gizli zararlı komutlardan etkilenebileceği prompt injection riskine dikkat çekiyor. Ayrıca kayıtlı bir oturum silinse bile Claude'un bulut tarayıcısında oturum açık kalabiliyor.\n\n## Türkiye ve kullanım durumu\n\nŞu anda ABD'deki Pro, Max ve Ultra plan kullanıcıları için kademeli olarak kullanıma sunulan özelliğin Türkiye'de ne zaman erişime açılacağı henüz açıklanmadı.\n\n**Neden önemli?** Yapay zeka asistanlarının kullanıcı adına web sitelerinde işlem yapabilmesi süreçleri hızlandırırken, güvenlik ve şifre yönetimi konusunda yeni tartışmaları beraberinde getiriyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "yapay zeka",
+    "ABD"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Claude şifre kaydetme özelliği geldi",
+  "kicker": "Yapay zeka",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a sleek translucent geometric key floating above a dark metallic surface, soft amber light reflecting through the glass facets, minimalist technology aesthetic",
+  "focus_keyword": "Claude şifre kaydetme",
+  "seo_title": "Claude şifre kaydetme ve otomatik giriş özelliği kazandı",
+  "meta_description": "Anthropic, Claude asistanı için şifre kaydetme ve otomatik giriş özelliğini duyurdu. Özelliğin detayları ve güvenlik riskleri haberimizde.",
+  "seo_slug": "claude-sifre-kaydetme-ve-otomatik-giris",
+  "image_alt": "Claude yapay zeka asistanının şifre kaydetme ve otomatik giriş özelliğini temsil eden soyut cam anahtar görseli",
+  "cover_text": "Claude",
+  "carousel_points": [
+    "Claude, web sitelerindeki şifrelerinizi kaydederek görevler sırasında sizin adınıza oturum açabiliyor.",
+    "Kullanıcılar her giriş için onay verebiliyor ya da asistanın otomatik girmesine izin verebiliyor.",
+    "Özellik şu an ABD'deki Pro, Max ve Ultra plan kullanıcıları için kademeli olarak sunuluyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Claude şifreleri kaydedip otomatik girecek",
+  "cover_highlight": "otomatik girecek",
+  "cover_line_v": 3,
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Claude şifre kaydetme ve otomatik giriş özelliği kazandı.",
+  "entities": [
+    "Anthropic",
+    "Claude"
+  ],
+  "topic": "Claude Password Saving and Auto-Sign-In",
+  "sources": [
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/claude-saved-logins-feature-3749521/",
+      "title": "Claude can now save your passwords and sign in for you, but you should think twice",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://www.androidauthority.com/claude-saved-logins-feature-3749521/#respond",
+      "published": "2026-12-23T09:13:45Z",
+      "image": null
+    }
+  ],
+  "source_keys": [
+    "Android Authority"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3927
+  },
+  "photos": [
+    {
+      "src": "https://www.androidauthority.com/wp-content/uploads/2026/05/the-claude-app-on-a-smartphone-scaled.jpg",
+      "credit": "Android Authority",
+      "page": "https://www.androidauthority.com/claude-saved-logins-feature-3749521/",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 68.7,
+      "src_w": 2560,
+      "file": "5881c797ff-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "5881c797ff-g0.webp",
+    "credit": "Android Authority",
+    "page": "https://www.androidauthority.com/claude-saved-logins-feature-3749521/",
+    "src": "https://www.androidauthority.com/wp-content/uploads/2026/05/the-claude-app-on-a-smartphone-scaled.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "claude-sifre-kaydetme-ve-otomatik-giris",
+  "published_at": "2026-12-23T09:24:34Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/claude-sifre-kaydetme-ve-otomatik-giris",
+  "social": {
+    "format": "story",
+    "score": 7,
+    "reason": "Özellik kullanıcı dostu ve ilgi çekici ancak henüz sınırlı bir bölgeye hitap ettiği için hikaye formatında paylaşılması daha uygun.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yapay zeka asistanlarının yeteneklerinin genişlemesi önemli bir gelişme, ancak şimdilik sadece ABD'de Pro kullanıcılarına sunulması etkisini kısıtlıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Kullanıcıların günlük işlerini kolaylaştıracak bir özellik, takipçilerimizin ilgisini çeker ama çok daha acil gündem maddelerimiz var."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizdeki kaliteli görsel bu özelliği açıklayan bir içerik için yeterince ilgi çekici ve uygun."
+      }
+    ],
+    "at": "2026-12-23T09:24:38Z"
+  },
+  "photos_vetted": "2026-12-23T09:24:45Z",
+  "photos_vet_v": 2
+}
