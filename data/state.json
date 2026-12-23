@@ -890,13 +890,13 @@
       "published": 6,
       "auto": 6,
       "dropped": 1,
-      "instagram": 2,
+      "instagram": 3,
       "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-23T05:55:29Z",
+  "last_build": "2026-12-23T06:04:23Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -943,9 +943,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/tesla-cybercab-ilk-musteri-teslimati/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2614,28 +2612,6 @@
   ],
   "ig_queue": [
     {
-      "id": "5025941188",
-      "queued_at": "2026-12-23T00:54:22Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Yerli bir kripto para borsasının siber saldırıya uğraması Türkiye'deki geniş kitleler için büyük önem taşıdığı ve yüksek ilgi göreceği için post olarak paylaşılmalıdır.",
-      "mid": 3914,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine uygun, fotoğraflar ve metinler kusursuz yerleştirilmiş, güvenle paylaşılabilir.",
-        "at": "2026-12-23T01:01:15Z"
-      },
-      "variant": "contain",
-      "vok": true
-    },
-    {
       "id": "ade4a57357",
       "queued_at": "2026-12-23T05:31:23Z",
       "tries": 0,
@@ -2963,7 +2939,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-23T05:40:00Z",
+  "ig_last_at": "2026-12-23T05:57:54Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4336,6 +4312,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "5025941188",
+      "at": "2026-12-23T05:57:54Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4561,32 +4544,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-23T05:44:00Z",
-    "at": "2026-12-23T05:44:02Z",
+    "tried": "2026-12-23T06:01:55Z",
+    "at": "2026-12-23T06:01:56Z",
     "data": {
       "USD": {
-        "v": 51.4963,
+        "v": 51.5089,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.193,
-        "ch": 0.09
+        "v": 55.181,
+        "ch": 0.04
       },
       "GBP": {
-        "v": 65.9971,
-        "ch": 0.12
+        "v": 65.9773,
+        "ch": 0.09
       },
       "GRA": {
-        "v": 5948.63,
-        "ch": -0.14
+        "v": 5955.09,
+        "ch": -0.03
       },
       "XU100": {
         "v": 10929.59,
         "ch": -1.52
       },
       "BTC": {
-        "v": 47072.23,
-        "ch": 4.794
+        "v": 47125.99,
+        "ch": 5.317
       }
     }
   }
