@@ -883,8 +883,8 @@
       "dropped": 1
     },
     "2026-12-23": {
-      "tok_in": 1011352,
-      "tok_out": 135426,
+      "tok_in": 1021603,
+      "tok_out": 135456,
       "cost_usd": 0.0,
       "drafts": 28,
       "published": 25,
@@ -898,7 +898,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-23T14:50:34Z",
+  "last_build": "2026-12-23T15:00:17Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -946,9 +946,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/android-auto-widget-destegi-detaylari-ortaya-cikti/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4572,32 +4570,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-23T14:40:10Z",
-    "at": "2026-12-23T14:25:40Z",
+    "tried": "2026-12-23T14:57:06Z",
+    "at": "2026-12-23T14:57:07Z",
     "data": {
       "USD": {
-        "v": 51.4945,
+        "v": 51.4998,
         "ch": 0.06
       },
       "EUR": {
-        "v": 55.0966,
-        "ch": -0.06
+        "v": 55.0916,
+        "ch": -0.07
       },
       "GBP": {
-        "v": 65.8783,
-        "ch": -0.04
+        "v": 65.8407,
+        "ch": -0.1
       },
       "GRA": {
-        "v": 5930.26,
-        "ch": -0.45
+        "v": 5929.18,
+        "ch": -0.46
       },
       "XU100": {
-        "v": 10971.58,
-        "ch": 0.38
+        "v": 10948.72,
+        "ch": 0.18
       },
       "BTC": {
-        "v": 46774.44,
-        "ch": 3.11
+        "v": 46562.05,
+        "ch": 2.491
       }
     }
   }
