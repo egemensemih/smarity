@@ -891,12 +891,12 @@
       "auto": 7,
       "dropped": 1,
       "instagram": 4,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-23T06:33:26Z",
+  "last_build": "2026-12-23T06:41:24Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1002,9 +1002,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/paribu-yatirma-islemleri-yeniden-acildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2671,30 +2669,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "753a4790ab",
-      "queued_at": "2026-12-23T06:26:29Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Paribu'daki siber saldırı sürecine dair kullanıcıları bilgilendirmek adına story olarak paylaşılması uygundur, günlük post kotamız dolduğu için post yapılamaz.",
-      "mid": 3919,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel, Smarity'nin marka kimliğine uygun, temiz ve profesyonel bir tipografiye sahip; haber içeriğiyle uyumlu ve tüm güvenlik alanlarına uygun bir şekilde hazırlandığı için paylaşıma uygundur.",
-        "at": "2026-12-23T06:33:25Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-17": [
@@ -3006,7 +2981,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-23T06:17:14Z",
+  "ig_last_at": "2026-12-23T06:35:32Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4393,6 +4368,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "753a4790ab",
+      "at": "2026-12-23T06:35:32Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
