@@ -890,13 +890,13 @@
       "published": 6,
       "auto": 6,
       "dropped": 1,
-      "instagram": 3,
+      "instagram": 4,
       "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-23T06:04:23Z",
+  "last_build": "2026-12-23T06:24:09Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -2610,30 +2610,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "ade4a57357",
-      "queued_at": "2026-12-23T05:31:23Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Teknoloji dünyasının önde gelen üreticilerinden birinin ekran teknolojisinde ulaştığı 5.200 nit seviyesi ve yeni panel boyutu geniş kitleleri ilgilendiren önemli bir yenilik.",
-      "mid": 3916,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel set, marka kimliğimize uygun, profesyonel, okunaklı ve tüm kuralları eksiksiz karşılıyor.",
-        "at": "2026-12-23T05:37:38Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-17": [
@@ -2939,7 +2916,7 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-23T05:57:54Z",
+  "ig_last_at": "2026-12-23T06:17:14Z",
   "ig_done": [
     {
       "id": "b1cba9bafe",
@@ -4316,6 +4293,13 @@
     {
       "id": "5025941188",
       "at": "2026-12-23T05:57:54Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "ade4a57357",
+      "at": "2026-12-23T06:17:14Z",
       "permalink": "",
       "story": false,
       "format": "post"
