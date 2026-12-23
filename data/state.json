@@ -892,22 +892,19 @@
       "auto": 16,
       "dropped": 3,
       "instagram": 4,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "updates": 1,
       "updated": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-23T11:17:05Z",
+  "last_build": "2026-12-23T11:24:36Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/trump-nvidia-blackwell-cip-tasarisi/",
-    "https://smarity.com.tr/super-zeka/2026/12/chatgpt-astra-yazi-sesinden-el-yazisini-cozdu-iddiasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2574,29 +2571,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "a7a415400b",
-      "queued_at": "2026-12-23T11:10:07Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Gunun kalan tek story butcesi, Donald Trump'in Nvidia Blackwell ve çip ihracati açiklamalarini duyurmak için uygun bir fırsat sunuyor.",
-      "mid": 3931,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity marka kimliğine uygun, okunaklı ve tüm güvenlik alanlarına riayet edilmiş durumda.",
-        "at": "2026-12-23T11:17:05Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-17": [
@@ -2926,15 +2901,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-23T09:35:15Z",
+  "ig_last_at": "2026-12-23T11:19:04Z",
   "ig_done": [
-    {
-      "id": "e3ba93683d",
-      "at": "2026-11-24T11:53:41Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "1fc8915543",
       "at": "2026-11-24T12:11:20Z",
@@ -4324,6 +4292,13 @@
     {
       "id": "5881c797ff",
       "at": "2026-12-23T09:35:15Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "a7a415400b",
+      "at": "2026-12-23T11:19:04Z",
       "permalink": "",
       "story": true,
       "format": "story"
