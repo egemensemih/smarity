@@ -1,0 +1,161 @@
+{
+  "id": "cf0b96afb3",
+  "created_at": "2026-12-23T18:37:49Z",
+  "title": "Nvidia App hatası ekran görüntüsü sonrası SSD'yi gereksiz yere yoruyor",
+  "summary": "Tom's Hardware'in aktardığına göre, Nvidia App üzerindeki bir hata, ekran görüntüsü alındıktan sonra galeri indeks dosyasının binlerce kez yeniden yazılmasına ve SSD'lerin aşırı veri yazma yüküyle karşılaşmasına neden oluyor.",
+  "body": "Nvidia App uygulamasında keşfedilen yeni bir hata, ekran görüntüsü alındıktan sonra uygulamanın galeri indeks dosyasını binlerce kez yeniden yazmasına ve depolama birimlerini gereksiz yere yormasına yol açıyor. Tom's Hardware'in aktardığına göre, GeForce forumlarında ortaya çıkan bu sorun, özellikle binlerce ekran görüntüsü biriktiren kullanıcıları etkiliyor. \n\n## Hata nasıl ortaya çıkıyor?\n\nGeForce forumlarında paylaşılan bilgilere göre sorun, Nvidia Overlay yazılımının ekran görüntüsü alındıktan hemen sonra galeri klasörünün kontrol toplamını (CRC) hesaplamasından kaynaklanıyor. İlk hesaplanan sayının hatalı olması, sonraki başlangıçlarda yanlış bir uyuşmazlığa yol açıyor ve yazılım galeriyi sıfırdan yeniden taramaya başlıyor. Sadece 5,3 megabayt boyutundaki galeri indeks dosyası UGCTracker.json, bu yeniden oluşturma sırasında binlerce kez baştan yazılıyor. Bir kullanıcı, bu süreçte Windows'un uygulama düzeyinde yaklaşık 7 terabaytlık yazma işlemi kaydettiğini belirtti. \n\n## SSD'lere etkisi ne kadar büyük?\n\nUygulama düzeyinde görülen devasa yazma hacminin tamamı doğrudan depolama birimine ulaşmıyor. Yapılan incelemelere göre, 157 gigabaytlık uygulama yazmasının yalnızca yaklaşık 30 gigabaytı SSD'ye ulaşıyor. Yedi haftalık süreçte biriken bu yük, standart bir SSD'nin ömür dayanıklılığının çok küçük bir kısmına denk geliyor ve uzmanlara göre sürücüyü doğrudan bozmasa da işlemci kaynaklarını ve SSD ömrünü boşa harcıyor. \n\n## Çözüm ve geçici önlemler\n\nŞirket tarafından henüz resmi bir düzeltme yayınlanmış değil ve Nvidia çalışanları ilgili forum başlığına henüz yanıt vermedi. Kullanıcılar sorunu test etmek için yerel uygulama klasöründeki günlük dosyalarını kontrol edebiliyor. Ayrıca sistemi kapatmadan önce kısa bir video kaydı almanın, hatalı kontrol toplamını düzelterek yeniden tarama sorununu engellediği ifade ediliyor. \n\n**Neden önemli?** Yazılım hataları, donanımların gereksiz yere aşınmasına ve performans kayıplarına yol açabildiği için kullanıcı deneyimini doğrudan etkiliyor; resmi bir yama gelene kadar geçici geçici çözümler uygulamak önem taşıyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Nvidia",
+    "SSD",
+    "GeForce",
+    "Windows"
+  ],
+  "confidence": "orta",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Nvidia App hatası SSD'yi yoruyor",
+  "kicker": "Donanım",
+  "hero_stat": "7 TB",
+  "hero_stat_label": "overlay yazma verisi",
+  "visual_style": "studio",
+  "visual_scene": "a sleek internal computer component resting on a neutral dark gray surface, illuminated by a soft teal edge light, with abstract data streams subtly suggested by geometric glass prisms nearby",
+  "focus_keyword": "Nvidia App hatası",
+  "seo_title": "Nvidia App hatası ekran görüntüsü sonrası SSD'yi yoruyor",
+  "meta_description": "Nvidia App uygulamasındaki bir hata, ekran görüntüsü alındıktan sonra galeri indeks dosyasını binlerce kez yeniden yazarak SSD'yi gereksiz yere yoruyor.",
+  "seo_slug": "nvidia-app-hatasi-ekran-goruntusu-ssd",
+  "image_alt": "Bilgisayar bileşeni ve veri akışını temsil eden soyut cam prizmalar",
+  "cover_text": "Nvidia App",
+  "carousel_points": [
+    "Nvidia App üzerindeki bir hata, galeri dosyasını binlerce kez yeniden yazıyor.",
+    "Ekran görüntüsü alındıktan sonra tetiklenen hata SSD'leri gereksiz yere yoruyor.",
+    "Sorun için henüz resmi bir yama yayınlanmadı ancak geçici çözümler bulunuyor."
+  ],
+  "appeal": 6,
+  "update_note": "",
+  "cover_headline": "Nvidia App hatası SSD'yi gereksiz yoruyor",
+  "cover_highlight": "SSD'yi gereksiz yoruyor",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Nvidia App hatası SSD'yi gereksiz yere yoruyor.",
+  "entities": [
+    "Nvidia"
+  ],
+  "topic": "Nvidia App bug causes excessive file rewrites and gigabytes of overlay writes",
+  "sources": [
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-23T17:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/wK5ZZwfQH5PtqWbXXVDRVG-1920-80.jpg"
+    },
+    {
+      "name": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/nvidia-app-hatasi-ssd-galeri-tarama",
+      "title": "Nvidia App hatası SSD'yi boşuna yorabiliyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-23T18:30:32Z",
+      "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/nvidia-geforce-rtx-3080-kapak-2312.jpg"
+    }
+  ],
+  "source_keys": [
+    "Tom's Hardware",
+    "ShiftDelete.Net"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3950
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/wK5ZZwfQH5PtqWbXXVDRVG-1920-80.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 55.1,
+      "src_w": 1920,
+      "file": "cf0b96afb3-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:320,cw:1920,ch:1440,q:80,w:1920/wK5ZZwfQH5PtqWbXXVDRVG.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 51.6,
+      "src_w": 1920,
+      "file": "cf0b96afb3-g1.webp",
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/23/nvidia-geforce-rtx-3080-kapak-2312.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/nvidia-app-hatasi-ssd-galeri-tarama",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 48.7,
+      "src_w": 1600,
+      "file": "cf0b96afb3-g2.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:560,cw:1440,ch:1440,q:80,w:1440/wK5ZZwfQH5PtqWbXXVDRVG.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 47.5,
+      "src_w": 1440,
+      "file": "cf0b96afb3-g3.webp",
+      "w": 1440,
+      "h": 1440
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "cf0b96afb3-g0.webp",
+    "credit": "Tom's Hardware",
+    "page": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+    "src": "https://cdn.mos.cms.futurecdn.net/wK5ZZwfQH5PtqWbXXVDRVG-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "nvidia-app-hatasi-ekran-goruntusu-ssd",
+  "published_at": "2026-12-23T18:38:00Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/nvidia-app-hatasi-ekran-goruntusu-ssd",
+  "social": {
+    "format": "none",
+    "score": 0,
+    "reason": "Bugünkü Instagram sınırı doldu.",
+    "votes": [],
+    "at": "2026-12-23T18:38:02Z"
+  },
+  "photos_vetted": "2026-12-23T18:38:12Z",
+  "photos_vet_v": 2
+}
