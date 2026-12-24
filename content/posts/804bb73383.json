@@ -68,9 +68,12 @@
     "message_id": 3981
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "804bb73383-g0.webp",
+    "credit": "DonanımHaber",
+    "page": "https://www.donanimhaber.com/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri--214604",
+    "src": "https://www.donanimhaber.com/cache-v2/?t=20261224114252&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214604/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri214604_0.jpg",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -105,7 +108,7 @@
     ],
     "at": "2026-12-24T11:49:54Z"
   },
-  "photos_filled": "2026-12-24T11:50:29Z",
+  "photos_filled": "2026-12-24T13:53:45Z",
   "photos_tried": "2026-12-24T11:50:42Z",
   "coverage": [
     {
@@ -116,5 +119,24 @@
       "image": "https://www.donanimhaber.com/images/images/haber/214604/1200x675microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri.jpg",
       "at": "2026-12-24T12:08:23Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261224114252&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214604/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri214604_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri--214604",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 49.8,
+      "src_w": 1920,
+      "dh": "0727373f1f1f0f7b",
+      "file": "804bb73383-g0.webp",
+      "w": 1600,
+      "h": 916
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-24T11:49:49Z"
 }
