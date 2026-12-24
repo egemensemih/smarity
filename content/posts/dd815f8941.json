@@ -66,9 +66,9 @@
   "image": {
     "source": "photo",
     "photo": "dd815f8941-g0.webp",
-    "credit": "Wikipedia",
-    "page": "https://en.wikipedia.org/wiki/OpenAI",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Swipeline",
+    "page": "https://swipeline.co/openai-gelir-hedeflerinin-gerisinde-kaldi/",
+    "src": "https://swipeline.co/cdn/2026/12/o-25.webp",
     "layout": "manset",
     "cover_v": 2
   },
@@ -108,18 +108,34 @@
   "photos_vet_v": 2,
   "photos": [
     {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/960px-1515_Third_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "credit": "Wikipedia",
-      "page": "https://en.wikipedia.org/wiki/OpenAI",
-      "alt": "OpenAI",
-      "kind": "wiki",
+      "src": "https://swipeline.co/cdn/2026/12/o-25.webp",
+      "credit": "Swipeline",
+      "page": "https://swipeline.co/openai-gelir-hedeflerinin-gerisinde-kaldi/",
+      "alt": "",
+      "kind": "feed",
       "graphic": false,
       "cover_ok": true,
-      "sharp": 79.4,
-      "src_w": 960,
+      "sharp": 27.7,
+      "src_w": 1920,
+      "dh": "473707470707060f",
       "file": "dd815f8941-g0.webp",
-      "w": 960,
-      "h": 640
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://gizmodo.com/app/uploads/2026/12/sam-altman-looking-pensively-downward-1280x853.jpg",
+      "credit": "Gizmodo",
+      "page": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 30.8,
+      "src_w": 1280,
+      "dh": "18383c2c0e0cccce",
+      "file": "dd815f8941-g1.webp",
+      "w": 1280,
+      "h": 853
     }
   ],
   "updated_at": "2026-12-12T00:11:44Z",
