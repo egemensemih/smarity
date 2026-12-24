@@ -336,6 +336,10 @@ def sharpness(im: Image.Image) -> float:
     return round(sum(tiles[:5]) / 5, 1)
 
 
+def fingerprint(im: Image.Image) -> str:
+    return f"{_dhash(im):016x}"
+
+
 def cover_hash(path) -> int | None:
     """Kayıtlı fotoğrafın parmak izi (aynı kapağın yakın günlerde tekrarını bulmak için)."""
     try:
@@ -522,7 +526,7 @@ def gather(sources: list[dict], limit: int = 16, per_source: int = 12, pages: in
                 continue
             hashes.append(h)
             picked.append({"image": im, "src": c["url"], "credit": s.get("name") or urlsplit(url).netloc,
-                           "page": url, "alt": c["alt"], "kind": c["kind"], "src_kind": s.get("kind") or "media", "dh": f"{h:016x}",
+                           "page": url, "alt": c["alt"], "kind": c["kind"], "src_kind": s.get("kind") or "media", "dh": fingerprint(im),
                            **classify(im)})
             n += 1
         if len(picked) >= limit:

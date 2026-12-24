@@ -29,6 +29,11 @@ WHY_RE = re.compile(r"<p><strong>Neden önemli\?</strong>\s*(.*?)</p>", re.S)
 H2_RE = re.compile(r"<h[1-3]>(.*?)</h[1-3]>", re.S)
 
 
+def img_ver(rec: dict) -> str:
+    """Fotoğraf yenilenince adresi de değişsin: dosya adı aynı kalıyor, tarayıcı ve Cloudflare eskisini 4 saat saklıyordu."""
+    return f"?v={rec['dh'][:8]}" if rec.get("dh") else ""
+
+
 def render_body(md: str) -> str:
     safe = htmlmod.escape(drop_lead_heading(md or ""), quote=False)
     safe = re.sub(r"(?<=\d) (?=(?:TL|GB|TB|MP|mAh|Hz|kWh|km)\b)", "\u00a0", safe)   # sayı ile birimi satır sonunda ayrılmasın
@@ -389,7 +394,7 @@ class SiteBuilder:
             "abs_url": cfg.post_url(p),
             "img": disp_url,
             "og_file": f"{p['id']}-og.jpg" if has_og and not (old_og and disp_url) else "",
-            "abs_og": (og := f"{cfg.site_url}/img/{p['id']}-og.jpg" if has_og and not (old_og and disp_url)
+            "abs_og": (og := f"{cfg.site_url}/img/{p['id']}-og.jpg{img_ver((p.get('photos') or [{}])[0])}" if has_og and not (old_og and disp_url)
                        else f"{cfg.site_url}{disp_url[len(b):]}" if disp_url else f"{cfg.site_url}/static/og-default.jpg"),
             "og_w": disp.get("w") if old_og and disp_url else 1200, "og_h": disp.get("h") if old_og and disp_url else 630,
             **self._heat(p),
@@ -444,7 +449,7 @@ class SiteBuilder:
                 continue
             out.append({
                 "file": r.get("file") or "",
-                "url": f"{b}/img/{r['file']}" if local else r["src"],
+                "url": f"{b}/img/{r['file']}{img_ver(r)}" if local else r["src"],
                 "remote": not local,
                 "graphic": bool(r.get("graphic")),
                 "credit": (r.get("credit") or "") + (" (arşiv)" if r.get("archive") and r.get("credit") else ""),
@@ -489,7 +494,7 @@ class SiteBuilder:
             # ekran görüntüsü ve dikey görsel kırpılmaz: bütünüyle, arkasında kendi bulanık hâliyle gösterilir;
             # kenarları düz renkse (beyaz zeminli ürün fotoğrafı) arkası o renk olur
             fit = bool(pick.get("graphic")) or is_portrait(pick)
-            return {"kind": "photo", "file": pick["file"], "url": f"{b}/img/{pick['file']}", "w": pick.get("w") or 1600,
+            return {"kind": "photo", "file": pick["file"], "url": f"{b}/img/{pick['file']}{img_ver(pick)}", "w": pick.get("w") or 1600,
                     "h": pick.get("h") or 900, "credit": pick.get("credit") or "", "page": pick.get("page") or "",
                     "focus": p.get("photo_focus") or "50% 40%", "fit": fit,
                     "edge": plain_edge(cfg.images_dir / pick["file"]) if fit else None}

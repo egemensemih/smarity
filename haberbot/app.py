@@ -3640,8 +3640,7 @@ class App:
             rec = {"src": p["src"], "credit": p["credit"], "page": p["page"], "alt": p["alt"], "kind": p.get("kind", ""),
                    "graphic": bool(p.get("graphic")), "cover_ok": bool(p.get("cover_ok", not p.get("graphic"))),
                    "sharp": p.get("sharp"), "src_w": p["image"].width}
-            if p.get("dh"):
-                rec["dh"] = p["dh"]
+            rec["dh"] = p.get("dh") or photos.fingerprint(p["image"])
             if p.get("archive"):
                 rec["archive"] = True
             if len([r for r in recs if r.get("file")]) < keep:

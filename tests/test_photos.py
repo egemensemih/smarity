@@ -192,7 +192,7 @@ def test_attach_cover_slides_inline_and_buttons():
         view = SiteBuilder(cfg)._post_view(p)
         assert view["hero_stat"] == ""                                     # "15 bin €" yurtdışı fiyatı öne çıkarılmaz
         assert view["cover_photo"]["file"] == "p1-g0.webp" and view["disp"]["file"] == "p1-g0.webp"
-        assert view["img"] == "/img/p1-g0.webp" and view["slides"] == []
+        assert view["img"].split("?")[0] == "/img/p1-g0.webp" and view["slides"] == []
         # kaynağın sunucusundan gösterilecek 5. görsel (grafik) sitede gösterilmez: kırık görsel riski
         assert view["body_html"].count('<figure class="inl') == 3 and 'class="inl graphic"' not in view["body_html"]
         SiteBuilder(cfg).build()
@@ -618,3 +618,16 @@ def test_tiny_related_thumbnails_are_not_enlarged(monkeypatch):
     files = {"https://s.com/a-347x151.jpg": big.resize((347, 195)), "https://s.com/a.jpg": big}
     monkeypatch.setattr(photos, "fetch_image", lambda u, *a, **k: files.get(u))
     assert photos.fetch_best("https://s.com/a-347x151.jpg").width == 347
+
+
+def test_replaced_photo_gets_a_new_address():
+    from haberbot.site import SiteBuilder, img_ver
+    assert img_ver({"dh": "0123456789abcdef"}) == "?v=01234567" and img_ver({}) == ""
+    with _App() as (cfg, a):
+        got = [{"image": _photo("#446", seed=1), "src": "https://x/1.jpg", "credit": "M", "page": "https://p", "alt": "",
+                "kind": "og", "graphic": False, "sharp": 40.0}]
+        a.store.save_post(_post())
+        p = a.store.load_post("p1")
+        assert a._attach_photos(p, draft=False, got=got)
+        v = SiteBuilder(cfg)._post_view(p)
+        assert v["disp"]["url"].endswith("p1-g0.webp?v=" + p["photos"][0]["dh"][:8]) and "-og.jpg?v=" in v["abs_og"]
