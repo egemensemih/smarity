@@ -586,3 +586,17 @@ def test_same_cover_is_not_repeated_when_another_photo_fits():
     assert [g["src"] for g in photos_by_quality(got)] == ["a", "b"]
     assert [g["src"] for g in photos_by_quality(got, lambda g: g["src"] == "a")] == ["b", "a"]
     assert [g["src"] for g in photos_by_quality(got[:1], lambda g: True)] == ["a"]       # tek fotoğrafsa yine kullanılır
+
+
+def test_photo_editor_sees_file_names():
+    from haberbot.photos import file_label
+    from haberbot.prompts import photo_user
+    assert file_label("https://x.com/a/galaxy-fit-3-offwhite-sofa.jpg?w=500", "Fit 3 kanepede") == "galaxy-fit-3-offwhite-sofa / Fit 3 kanepede"
+    assert file_label("https://x.com/RQwj3qAdtQZre7rrgkmWxQ.jpg") == ""
+    assert "0: galaxy-fit-4 · 1: " in photo_user("T", "S", 2, names=["galaxy-fit-4", ""])
+    assert "FILE NAMES" not in photo_user("T", "S", 2, names=["", ""])
+
+
+def test_number_and_unit_stay_together():
+    from haberbot.site import render_body
+    assert "259,99\u00a0TL" in render_body("Fiyat 259,99 TL oldu.")

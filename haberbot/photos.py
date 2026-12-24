@@ -15,7 +15,7 @@ import io
 import json
 import re
 from pathlib import Path
-from urllib.parse import parse_qs, quote, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit, urlunsplit
 
 import requests
 from PIL import Image, ImageChops, ImageFilter, ImageOps, ImageStat
@@ -89,6 +89,13 @@ def originals(u: str) -> list[str]:
     elif re.search(r"(?:^|&)(?:w|width|resize|fit)=", p.query) and "/wp-content/" in path:
         out.append(urlunsplit((p.scheme, p.netloc, path, "", "")))
     return [x for x in dict.fromkeys(out) if x and x != u]
+
+
+def file_label(src: str, alt: str = "") -> str:
+    """Fotoğraf editörüne ipucu: dosya adı (çoğu zaman modelin adını taşır) ve kısa açıklama."""
+    name = re.sub(r"\.\w{3,5}$", "", unquote(urlsplit(src or "").path.rsplit("/", 1)[-1]))
+    name = name if re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]{3}", name) and not re.fullmatch(r"[\w]{18,}", name) else ""
+    return " / ".join(x for x in (name[:70], (alt or "").strip()[:60]) if x)
 
 
 def _largest_src(srcset: str) -> tuple[str, int]:

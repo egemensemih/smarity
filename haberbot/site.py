@@ -31,6 +31,7 @@ H2_RE = re.compile(r"<h[1-3]>(.*?)</h[1-3]>", re.S)
 
 def render_body(md: str) -> str:
     safe = htmlmod.escape(drop_lead_heading(md or ""), quote=False)
+    safe = re.sub(r"(?<=\d) (?=(?:TL|GB|TB|MP|mAh|Hz|kWh|km)\b)", "\u00a0", safe)   # sayı ile birimi satır sonunda ayrılmasın
     out = markdown.markdown(safe, extensions=["sane_lists", "tables"], output_format="html")
     out = re.sub(r'href="(?!https?://)[^"]*"', 'href="#"', out)
     out = re.sub(r"<img\b[^>]*>", "", out)          # metne dışarıdan görsel gömülmez (fotoğraflar ayrı, kaynaklı eklenir)

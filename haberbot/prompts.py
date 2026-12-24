@@ -731,6 +731,10 @@ KEEP (an article needs an image; a reasonable image is far better than none):
 - the lead image the source article chose for this story, including a styled editorial illustration of the app or brand
   (an app logo on a phone or on a designed scene, a product render), as long as no headline text is added on it.
 When unsure whether an image fits, keep it but put it after the clearer ones.
+The EXACT subject comes first: for a story about a new model, a picture or render of that model always goes before a photo
+of the previous generation or of another model of the brand, even if the older model's photo looks nicer. The file names in
+the list often name the model (e.g. "galaxy-fit-3-sofa.jpg" is NOT the Galaxy Fit 4); use them to tell similar products
+apart. If an image of the exact subject exists, drop the older model's photos.
 
 DROP only what clearly does not belong: advertisements and shopping/deal promos, thumbnails of other articles, unrelated
 products or cars, logos and banners of the news outlet itself, author photos, app-store badges, a company headquarters,
@@ -746,12 +750,13 @@ plate, a brand name, logo or model badge on the product, an app on a phone scree
 screenshot of the product's own interface), and neither does a small, unobtrusive watermark in a corner."""
 
 
-def photo_user(title: str, summary: str, n: int, archive: bool = False) -> str:
+def photo_user(title: str, summary: str, n: int, archive: bool = False, names: list[str] | None = None) -> str:
     note = ("\nTHESE ARE FILE PHOTOS from our earlier stories, not from this story's sources. Be strict here: keep an image "
             "only if it clearly shows this story's MAIN subject itself (the same app, product, model, company or person "
             "the title is about). Drop images of a different product of the same brand or shop, of a related company, or "
             "of an unrelated event. Keeping none is fine.") if archive else ""
-    return f"STORY TITLE: {title}\nSUMMARY: {summary}\nNUMBER OF IMAGES: {n} (numbered 0 to {n - 1} in order){note}"
+    files = "\nFILE NAMES: " + " · ".join(f"{i}: {x}" for i, x in enumerate(names)) if any(names or []) else ""
+    return f"STORY TITLE: {title}\nSUMMARY: {summary}\nNUMBER OF IMAGES: {n} (numbered 0 to {n - 1} in order){files}{note}"
 
 
 # ── Sosyal medya masası: yayınlanan haber Instagram'a girer mi, hangi biçimde? ──

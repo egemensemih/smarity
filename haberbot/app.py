@@ -3339,7 +3339,8 @@ class App:
         try:
             thumbs = [photos.thumb_jpeg(g["image"]) for g in got]
             out = self.llm.json(self.cfg.get("ai", "triage_model", "gemini-flash-lite-latest"), photo_system(),
-                                photo_user(d.get("title", ""), d.get("summary", ""), len(got), archive), PHOTO_SCHEMA,
+                                photo_user(d.get("title", ""), d.get("summary", ""), len(got), archive,
+                                           [photos.file_label(g.get("src") or "", g.get("alt") or "") for g in got]), PHOTO_SCHEMA,
                                 max_tokens=800, images=thumbs)
         except Exception as e:  # noqa: BLE001
             log.warning("Fotoğraf editörü yanıt vermedi, fotoğraflar ayıklanmadan kullanılacak: %s", str(e)[:160])
@@ -3478,7 +3479,12 @@ class App:
         # haberi veren başka kaynaklar da birikir, onların fotoğrafları da adaydır)
         done = self.state.setdefault("photo_redo4", [])
         folder = self.cfg.images_dir
-        todo = [p for p in self.store.posts()
+        # photo_retry: ayarlarda adı geçen haberlerin görselleri koşula bakılmadan bir kez daha seçilir
+        retry = [p for p in (self.store.load_post(str(x)) for x in self.cfg.get("images", "photo_retry", []) or [])
+                 if p and f"{p['id']}:r" not in done and not p.get("photos_removed")]
+        for p in retry:
+            done.append(f"{p['id']}:r")
+        todo = retry + [p for p in self.store.posts()
                 if (p.get("published_at") or "") >= since and p["id"] not in done and not p.get("photos_removed")
                 and hours_since(p.get("published_at")) >= 6
                 and (p.get("image") or {}).get("source") != "ai"
@@ -3489,7 +3495,7 @@ class App:
             done.append(p["id"])
             old = list(p.get("photos") or [])
             small = (self._has_display_photo(p, folder) and not self._cover_portrait(p)
-                     and any(r.get("credit") != "Wikipedia" for r in old))
+                     and any(r.get("credit") != "Wikipedia" for r in old) and p not in retry)
             if self._attach_photos(p, draft=False, better_than=self._cover_width(p) if small else 0):
                 p["updated_at"] = p.get("updated_at") or p.get("published_at")
                 log.info("Görsel yeniden seçildi: %s (%d fotoğraf)", p["id"], len(p["photos"]))

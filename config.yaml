@@ -135,6 +135,7 @@ images:
   # any: kaynak haberin görselleri de kullanılır (eski davranış).
   photo_policy: any                # Kasım 2026: kullanıcı kararıyla kaynak fotoğraflarına geri dönüldü
   photo_redo_since: "2026-12-10"  # bu tarihten beri yayımlanan fotoğrafsız / Wikipedia görselli haberler bir kez yeniden denenir
+  photo_retry: [6e5288e1e7]       # bu haberlerin görselleri bir kez yeniden seçilir (Galaxy Fit 4 haberine Fit 3 fotoğrafı gelmişti)
   press_hosts: [apple.com, samsung.com, blog.google, googleblog.com, google.com, openai.com, anthropic.com,
                 microsoft.com, nvidia.com, sony.com, playstation.com, xbox.com, nintendo.com, tesla.com, togg.com.tr,
                 bmwgroup.com, mercedes-benz.com, volkswagen-newsroom.com, stellantis.com, hyundai.com, kia.com,
