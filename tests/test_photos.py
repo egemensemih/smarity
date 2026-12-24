@@ -600,3 +600,21 @@ def test_photo_editor_sees_file_names():
 def test_number_and_unit_stay_together():
     from haberbot.site import render_body
     assert "259,99\u00a0TL" in render_body("Fiyat 259,99 TL oldu.")
+
+
+def test_wrong_model_photo_is_recognised():
+    from haberbot.photos import other_model
+    fit = "Galaxy Fit 4 sızdı: Samsung'un yeni akıllı bilekliği"
+    assert other_model(fit, "galaxy-fit-3-offwhite-sofa") and not other_model(fit, "Samsung-Galaxy-Fit-4-render")
+    assert other_model("Nothing Phone (5a) Lite özellikleri", "nothing-phone-4a")
+    assert not other_model("Nothing Phone (5a) Lite özellikleri", "nothing-phone-5a-lite / Phone (5a)")
+    assert not other_model("iPhone 20 Pro iddiaları", "l-intro-1797882895") and not other_model("Apple yatırımı", "iphone-18")
+    assert not other_model("GTA 6 ve GTA 5 karşılaştırması", "gta-5-kapak")
+
+
+def test_tiny_related_thumbnails_are_not_enlarged(monkeypatch):
+    from haberbot import photos
+    big = _photo("#446", size=(1920, 1080), seed=1)
+    files = {"https://s.com/a-347x151.jpg": big.resize((347, 195)), "https://s.com/a.jpg": big}
+    monkeypatch.setattr(photos, "fetch_image", lambda u, *a, **k: files.get(u))
+    assert photos.fetch_best("https://s.com/a-347x151.jpg").width == 347

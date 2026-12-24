@@ -3466,6 +3466,8 @@ class App:
             self.store.save_post(p)
             log.info("Konuyla eşleşmeyen Wikipedia görseli kaldırıldı: %s (%s)", p["id"], ph[0].get("alt"))
 
+    PHOTO_RETRY_V = 2
+
     def redo_recent_photos(self, per_run: int = 6) -> None:
         """Tek seferlik: "yalnızca basın görseli" kuralının açık olduğu dönemde (24 Kasım 2026'dan beri) fotoğrafsız kalan
         ya da Wikipedia yedeğiyle (logo, şirket binası…) yayımlanan haberlerin görselleri kaynaklarından yeniden seçilir."""
@@ -3481,9 +3483,9 @@ class App:
         folder = self.cfg.images_dir
         # photo_retry: ayarlarda adı geçen haberlerin görselleri koşula bakılmadan bir kez daha seçilir
         retry = [p for p in (self.store.load_post(str(x)) for x in self.cfg.get("images", "photo_retry", []) or [])
-                 if p and f"{p['id']}:r" not in done and not p.get("photos_removed")]
+                 if p and f"{p['id']}:{self.PHOTO_RETRY_V}" not in done and not p.get("photos_removed")]
         for p in retry:
-            done.append(f"{p['id']}:r")
+            done.append(f"{p['id']}:{self.PHOTO_RETRY_V}")
         todo = retry + [p for p in self.store.posts()
                 if (p.get("published_at") or "") >= since and p["id"] not in done and not p.get("photos_removed")
                 and hours_since(p.get("published_at")) >= 6
@@ -3609,6 +3611,12 @@ class App:
                 log.warning("Wikipedia fotoğrafı alınamadı (%s): %s", d.get("id"), e)
                 w = None
             vetted = self._vet_photos(d, [w]) if w else []
+        # başka modelin fotoğrafı ("Fit 4" haberinde Fit 3): uygun başka görsel varsa hiç kullanılmaz
+        exact = [g for g in vetted if not photos.other_model(d.get("title", ""), photos.file_label(g.get("src") or "",
+                                                                                                  g.get("alt") or ""))]
+        if exact and len(exact) < len(vetted):
+            log.info("Fotoğraf: %d görsel başka bir modele ait, kullanılmadı (%s)", len(vetted) - len(exact), d.get("id"))
+            vetted = exact
         recent = self._recent_covers(d.get("id") or "") if len(vetted) > 1 else []
         got = photos_by_quality(vetted, (lambda g: bool(g.get("dh")) and any(photos.same_photo(int(g["dh"], 16), h)
                                                                             for h in recent)) if recent else None)

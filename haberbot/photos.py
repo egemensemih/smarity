@@ -98,6 +98,21 @@ def file_label(src: str, alt: str = "") -> str:
     return " / ".join(x for x in (name[:70], (alt or "").strip()[:60]) if x)
 
 
+_MODEL = re.compile(r"([a-zçğıöşü]{2,})[ _-]?(\d{1,4}[a-z]?)(?![a-z0-9])")
+
+
+def other_model(title: str, label: str) -> bool:
+    """Dosya adı / açıklama, başlıktaki ürünün başka bir modelini mi söylüyor? ("Galaxy Fit 4" haberinde galaxy-fit-3-….jpg)"""
+    norm = lambda s: re.sub(r"[()\[\]+%.,:;'’\"]+", " ", (s or "").lower()).replace("_", " ").replace("-", " ")  # noqa: E731
+    want: dict[str, set[str]] = {}
+    for w, n in _MODEL.findall(re.sub(r" +", " ", norm(title))):
+        want.setdefault(w, set()).add(n)
+    have = _MODEL.findall(re.sub(r" +", " ", norm(label)))
+    if any(n in want.get(w, ()) for w, n in have):
+        return False
+    return any(w in want and n not in want[w] for w, n in have)
+
+
 def _largest_src(srcset: str) -> tuple[str, int]:
     best, bw = "", -1
     for part in (srcset or "").split(","):
@@ -274,8 +289,8 @@ def fetch_image(url: str, referer: str = "", timeout: int = 20, ua: str = "") ->
 def fetch_best(url: str, referer: str = "") -> Image.Image | None:
     """Görseli indirir; küçük geldiyse aynı fotoğrafın özgün boyutunu dener ve büyük olanı döndürür."""
     im = fetch_image(url, referer)
-    if im is not None and im.width >= FULL_W:
-        return im
+    if im is not None and not 560 <= im.width < FULL_W:
+        return im                       # zaten büyük; ya da "ilgili haberler" kutusundaki minik görsel (büyütülmez, elenir)
     for u in originals(url)[:2]:
         big = fetch_image(u, referer)
         if big is None:
