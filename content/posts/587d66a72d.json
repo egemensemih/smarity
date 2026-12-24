@@ -123,11 +123,30 @@
   "publish_mode": "auto",
   "path": "otomotiv/2026/12/euro-ncap-2026-cinli-otomobiller",
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-24T16:52:07Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Bugünkü post ve story bütçeleri tükendiği ve haber kitle odaklı bir aciliyet taşımadığı için paylaşılmamıştır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Genel güvenlik testleri sektör profesyonellerini ilgilendirse de günlük tüketiciyi doğrudan harekete geçirecek aciliyette bir haber değil."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Çinli otomobillerin güvenliği tartışmalı bir konu olsa da detaylı Euro NCAP sonuçları geniş kitlelerin Instagram'da etkileşime gireceği bir formatta değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Elimizde gerçek bir test anı veya çarpıcı bir otomobil görseli yerine genel bir basın fotoğrafı var, bu da akışta dikkat çekmek için yetersiz."
+      }
+    ],
+    "at": "2026-12-24T17:32:24Z"
   },
   "photos_vetted": "2026-12-24T16:52:16Z",
   "photos_vet_v": 2,
