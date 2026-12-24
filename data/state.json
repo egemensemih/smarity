@@ -1,6 +1,6 @@
 {
   "telegram_offset": 872816562,
-  "last_collect": "2026-12-24T09:18:20Z",
+  "last_collect": "2026-12-24T09:31:24Z",
   "last_summary_date": "2026-12-23",
   "mode_override": null,
   "paused": false,
@@ -889,7 +889,7 @@
       "published": 14,
       "auto": 14,
       "instagram": 2,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "updates": 1,
       "updated": 1,
       "dropped": 1
@@ -897,14 +897,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-24T09:30:01Z",
+  "last_build": "2026-12-24T09:37:51Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/iphone-duo-ekran-koruyucu-uyarisi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,29 +2569,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "eabc00de28",
-      "queued_at": "2026-12-24T09:22:46Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Bugün daha önce bir Apple postu paylaşıldığından marka dengesini gözeterek ve yüksek cihaz fiyatı nedeniyle haberi hikaye formatında aktarmayı uygun bulduk.",
-      "mid": 3975,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel yerleşimi, okunabilirlik ve tasarım elemanları marka standartlarına tam olarak uygundur.",
-        "at": "2026-12-24T09:30:01Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-18": [
@@ -2917,15 +2893,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-24T08:24:14Z",
+  "ig_last_at": "2026-12-24T09:31:48Z",
   "ig_done": [
-    {
-      "id": "77a474b940",
-      "at": "2026-11-25T11:53:49Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "095b6a780d",
       "at": "2026-11-25T13:05:54Z",
@@ -4315,6 +4284,13 @@
     {
       "id": "dac035c5f3",
       "at": "2026-12-24T08:24:14Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "eabc00de28",
+      "at": "2026-12-24T09:31:48Z",
       "permalink": "",
       "story": true,
       "format": "story"
