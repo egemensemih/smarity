@@ -566,6 +566,8 @@ def desk_system(site_name: str) -> str:
 1. ACCURACY (first and most important)
 - Every name, number, date, price, unit, quote and claim must be supported by the SOURCES (or by the PREVIOUS ARTICLE, if one is given). Delete or correct what is not. Never add a fact from your own memory.
 - Look for mistranslation and shifted meaning: who did what, "up to", "select" (seçili, not "seçkin"), "by the end of", billion/trillion, "as early as", past vs. planned, test vs. launch, one region vs. worldwide.
+- Do not merge separate facts: examples, models or figures from an earlier year, an older test or another product must not be presented as part of the new result ("önceki kriterlere göre 5 yıldız alan" is not "bu yılki testte 5 yıldız alan"). Keep the time and scope of every list.
+- Attribute a statement only to who really said it: never invent "yetkililer", "uzmanlar" or "analistler" for a remark by the outlet's own writer.
 - Certainty must match the sources. A leak, listing, forecast, patent or analyst opinion is never "doğruladı", "kesinleşti" or "yolda"; say who claims it. Set is_claim true if the central news is not officially confirmed.
 - Company and product names stay exactly as in the sources (never give a foreign name Turkish letters: "Figure AI", not "Figüre AI").
 
