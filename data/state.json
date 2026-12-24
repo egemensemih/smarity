@@ -889,12 +889,12 @@
       "published": 6,
       "auto": 6,
       "instagram": 1,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-24T05:41:33Z",
+  "last_build": "2026-12-24T05:49:27Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -1782,9 +1782,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/sam-altman-yapay-zeka-federal-kurum/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -3451,29 +3449,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "e12845c504",
-      "queued_at": "2026-12-24T05:34:23Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Sam Altman'ın önerisi önemli bir teknoloji gelişmesi olsa da, takipçilerimiz için daha etkileşimli bir içerik olan story formatında sunulması daha uygun görüldü.",
-      "mid": 3962,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi tüm kurallara uygun, marka kimliğini yansıtan profesyonel bir içerik.",
-        "at": "2026-12-24T05:41:33Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-18": [
@@ -3773,15 +3749,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-24T05:23:59Z",
+  "ig_last_at": "2026-12-24T05:43:25Z",
   "ig_done": [
-    {
-      "id": "44d8a6a687",
-      "at": "2026-11-24T12:44:29Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "9209321a7e",
       "at": "2026-11-25T08:27:05Z",
@@ -5171,6 +5140,13 @@
     {
       "id": "c39cc429c1",
       "at": "2026-12-24T05:23:59Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "e12845c504",
+      "at": "2026-12-24T05:43:25Z",
       "permalink": "",
       "story": true,
       "format": "story"
