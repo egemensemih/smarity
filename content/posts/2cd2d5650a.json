@@ -65,9 +65,12 @@
     "message_id": 3955
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "2cd2d5650a-g0.webp",
+    "credit": "Wikipedia",
+    "page": "https://en.wikipedia.org/wiki/Bluetooth",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Plantronics_Voyager_Legend.JPG/960px-Plantronics_Voyager_Legend.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "layout": "manset",
-    "palette": "teknoloji-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -110,18 +113,18 @@
   "photos_tried": "2026-12-23T21:28:57Z",
   "photos": [
     {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bluetooth.svg/langtr-960px-Bluetooth.svg.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Plantronics_Voyager_Legend.JPG/960px-Plantronics_Voyager_Legend.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "Wikipedia",
-      "page": "https://tr.wikipedia.org/wiki/Bluetooth",
+      "page": "https://en.wikipedia.org/wiki/Bluetooth",
       "alt": "Bluetooth",
       "kind": "wiki",
       "graphic": false,
-      "cover_ok": false,
-      "sharp": 21.2,
+      "cover_ok": true,
+      "sharp": 41.5,
       "src_w": 960,
       "file": "2cd2d5650a-g0.webp",
       "w": 960,
-      "h": 1464
+      "h": 548
     }
   ]
 }
