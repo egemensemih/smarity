@@ -15,7 +15,7 @@ import io
 import json
 import re
 from pathlib import Path
-from urllib.parse import quote, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qs, quote, urljoin, urlsplit, urlunsplit
 
 import requests
 from PIL import Image, ImageChops, ImageFilter, ImageOps, ImageStat
@@ -27,7 +27,9 @@ from .extract import UA, fetch_html
 from .util import log
 
 MAX_BYTES = 15_000_000
+MAX_SIDE = 2400        # bellekte tutulan en büyük kenar (sitede en çok 1600 px kullanılır)
 MIN_W, MIN_H = 600, 320
+FULL_W = 1200          # bundan küçük gelen görselin özgün boyutu aranır
 HERO_W = 1000          # manşet / kapak için en az genişlik (daha küçükler büyük ekranda yumuşak görünür)
 SHARP_MIN = 19.5       # netlik eşiği: altı bulanık (videodan alınmış kare, büyütülmüş küçük görsel)
 SHARP_BAD = 12.0       # bunun altı belirgin biçimde bulanık: başka seçenek varsa hiç kullanılmaz
@@ -61,6 +63,32 @@ def _key(u: str) -> str:
     path = SIZE_SUFFIX.sub("", p.path.lower())
     q = "&".join(x for x in p.query.split("&") if x and x.split("=")[0].lower() not in RESIZE_KEYS)
     return urlunsplit(("", p.netloc.lower(), path, q, ""))
+
+
+# Sitelerin sayfada gösterdiği küçültülmüş kopya → aynı fotoğrafın özgün boyutu
+def originals(u: str) -> list[str]:
+    """Aynı görselin daha büyük olması beklenen adresleri (en olasıdan başlayarak). Bilinmeyen adreste boş liste."""
+    p = urlsplit(u)
+    host, path = p.netloc.lower(), p.path
+    out: list[str] = []
+    if "donanimhaber.com" in host:                      # sayfada 720 px; "Tam Boyutta Gör" bağlantısı: /haber/ID/src/…
+        inner = parse_qs(p.query).get("path", [""])[0] if "cache" in path else u
+        m = re.match(r"(https?://[^?]+/haber/\d+)/(?!src/)([^/?]+\.\w{3,4})", inner)
+        if m:
+            out.append(f"{m.group(1)}/src/{m.group(2)}".replace("http://", "https://", 1))
+    elif host.endswith("webtekno.com"):
+        out.append(re.sub(r"-\d{2,4}x(?:auto|\d{2,4})(?=\.\w{3,4}$)", "-1200xauto", u))
+    elif host.endswith("aa.com.tr"):
+        out.append(re.sub(r"/thumbs_[a-z]_[a-z]_", "/", u))
+    elif host.endswith("gsmarena.com"):
+        out.append(re.sub(r"/-\d*x?\d+(?:x\d+)?(?:w\d+)?/", "/", u))
+    elif host.endswith("gnwcdn.com"):
+        out.append(re.sub(r"([?&]width=)\d+", r"\g<1>1600", u))
+    elif SIZE_SUFFIX.search(path):                       # WordPress: foto-660x371.jpg → foto.jpg
+        out.append(urlunsplit((p.scheme, p.netloc, SIZE_SUFFIX.sub("", path), "", "")))
+    elif re.search(r"(?:^|&)(?:w|width|resize|fit)=", p.query) and "/wp-content/" in path:
+        out.append(urlunsplit((p.scheme, p.netloc, path, "", "")))
+    return [x for x in dict.fromkeys(out) if x and x != u]
 
 
 def _largest_src(srcset: str) -> tuple[str, int]:
@@ -220,16 +248,37 @@ def fetch_image(url: str, referer: str = "", timeout: int = 20, ua: str = "") ->
         if len(data) > MAX_BYTES:
             return None
         im = Image.open(io.BytesIO(data))
+        if max(im.size) > 2 * MAX_SIDE:
+            im.draft("RGB", (MAX_SIDE, MAX_SIDE))       # dev JPEG'ler baştan küçük açılır (bellek)
         im.load()
     except (requests.RequestException, OSError, Image.DecompressionBombError, ValueError):
         return None
     im = ImageOps.exif_transpose(im)
+    if max(im.size) > MAX_SIDE:
+        im.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
     if im.mode in ("RGBA", "LA", "P"):
         im = im.convert("RGBA")
         bg = Image.new("RGBA", im.size, (255, 255, 255, 255))
         bg.alpha_composite(im)
         im = bg
     return im.convert("RGB")
+
+
+def fetch_best(url: str, referer: str = "") -> Image.Image | None:
+    """Görseli indirir; küçük geldiyse aynı fotoğrafın özgün boyutunu dener ve büyük olanı döndürür."""
+    im = fetch_image(url, referer)
+    if im is not None and im.width >= FULL_W:
+        return im
+    for u in originals(url)[:2]:
+        big = fetch_image(u, referer)
+        if big is None:
+            continue
+        if im is None:
+            return big
+        same = bin(_dhash(im) ^ _dhash(big)).count("1") <= 16      # kırpım farkı olabilir, başka fotoğraf olmasın
+        if same and big.width > im.width * 1.1:
+            return big
+    return im
 
 
 def _stats(im: Image.Image) -> tuple[float, float]:
@@ -263,6 +312,19 @@ def sharpness(im: Image.Image) -> float:
     tiles = sorted((ImageStat.Stat(e.crop((i * tw, j * th, (i + 1) * tw, (j + 1) * th))).stddev[0]
                     for i in range(8) for j in range(6)), reverse=True)
     return round(sum(tiles[:5]) / 5, 1)
+
+
+def cover_hash(path) -> int | None:
+    """Kayıtlı fotoğrafın parmak izi (aynı kapağın yakın günlerde tekrarını bulmak için)."""
+    try:
+        with Image.open(path) as im:
+            return _dhash(im.convert("RGB"))
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def same_photo(a: int, b: int) -> bool:
+    return _similar(a, b)
 
 
 def is_portrait(rec: dict) -> bool:
@@ -338,6 +400,7 @@ GENERIC_NAMES = {"türkiye", "turkey", "yapay zeka", "ai", "elektrikli otomobil"
 # Haber görseli olmaz: logo / simge, şirket binası, yapay zeka ile çizilmiş görsel (dosya adına ya da sayfa başlığına göre)
 WIKI_BAD = re.compile(r"(?<![a-z])(?:logo|icon|wordmark|emblem|hq|bina)(?![a-z])|logotype|headquart|headquater|"
                       r"building|campus|genel[_ ]merkez|dall[-_ ]?e(?![a-z])|midjourney|stable[_ ]diffusion|"
+                      r"\.svg|(?<![a-z])(?:flag|bayrak|bayrağı|coat[_ ]of[_ ]arms|arma|seal|map|harita|apple[_ ]park|street)(?![a-z])|"
                       r"ai[-_ ]generated|generated[_ ]by[_ ]ai|yapay[_ ]zeka[_ ]ile", re.I)
 
 
@@ -429,7 +492,7 @@ def gather(sources: list[dict], limit: int = 16, per_source: int = 12, pages: in
         for c in cands:
             if len(picked) >= limit or n >= per_source:
                 break
-            im = fetch_image(c["url"], url)
+            im = fetch_best(c["url"], url)
             if im is None or not usable(im):
                 continue
             h = _dhash(im)
@@ -437,7 +500,7 @@ def gather(sources: list[dict], limit: int = 16, per_source: int = 12, pages: in
                 continue
             hashes.append(h)
             picked.append({"image": im, "src": c["url"], "credit": s.get("name") or urlsplit(url).netloc,
-                           "page": url, "alt": c["alt"], "kind": c["kind"], "src_kind": s.get("kind") or "media",
+                           "page": url, "alt": c["alt"], "kind": c["kind"], "src_kind": s.get("kind") or "media", "dh": f"{h:016x}",
                            **classify(im)})
             n += 1
         if len(picked) >= limit:

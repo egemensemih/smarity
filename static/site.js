@@ -114,6 +114,9 @@
     if (t.hasAttribute("data-live") && m > 180) { var l = t.closest(".live"); if (l) l.classList.add("stale"); }
   });
 
+  // Reklam yerleri (yalnızca reklam açıksa sayfada bulunur)
+  document.querySelectorAll("ins.adsbygoogle").forEach(function () { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {} });
+
   // Yatay şerit okları
   document.querySelectorAll(".arrows").forEach(function (box) {
     var rail = document.getElementById(box.getAttribute("data-rail"));

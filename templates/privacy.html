@@ -5,7 +5,7 @@
 <header class="page-head wrap" style="--c:#6E6E73">
   <span class="eyebrow">Gizlilik</span>
   <h1>Gizlilik ve<br>çerez politikası</h1>
-  <p>Kısaca: üyelik, yorum ya da form yok; adını ve e-postanı istemiyoruz. Reklam ve takip çerezi kullanmıyoruz.</p>
+  <p>Kısaca: üyelik, yorum ya da form yok; adını ve e-postanı istemiyoruz. {% if site.ads %}Sitede Google reklamları gösterilir; reklam çerezleri yalnızca onay verirsen kullanılır.{% else %}Reklam ve takip çerezi kullanmıyoruz.{% endif %}</p>
 </header>
 <article class="narrow prose">
   <p><em>Yürürlük tarihi: {{ legal.updated or "1 Kasım 2026" }}.</em> Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında aydınlatma amacıyla hazırlanmıştır.</p>
@@ -31,7 +31,7 @@
   </ul>
 
   <h2>Çerezler</h2>
-  <p>{{ site.name }} kendisi çerez kullanmaz; reklam, pazarlama ya da takip çerezi yoktur. Cloudflare, siteyi kötü amaçlı trafiğe karşı korumak için gerektiğinde zorunlu güvenlik çerezleri kullanabilir. Bu çerezler seni tanımlamak ya da reklam göstermek için kullanılmaz.</p>
+  <p>{% if site.ads %}{{ site.name }} kendisi çerez kullanmaz; reklamları sunan Google, onay verirsen reklam çerezleri kullanır. Onayını istediğin zaman geri alabilirsin.{% else %}{{ site.name }} kendisi çerez kullanmaz; reklam, pazarlama ya da takip çerezi yoktur.{% endif %} Cloudflare, siteyi kötü amaçlı trafiğe karşı korumak için gerektiğinde zorunlu güvenlik çerezleri kullanabilir. Bu çerezler seni tanımlamak ya da reklam göstermek için kullanılmaz.</p>
 
   <h2>Yurt dışındaki hizmet sağlayıcılar</h2>
   <p>Yukarıda adı geçen hizmet sağlayıcıların (GitHub, Cloudflare, Google ve piyasa verisi sağlayıcıları) sunucuları Türkiye dışında bulunabilir. Teknik kayıtlar bu sağlayıcılar tarafından, hizmetin sunulması amacıyla ve kendi gizlilik politikaları çerçevesinde işlenir.</p>

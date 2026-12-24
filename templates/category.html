@@ -1,6 +1,6 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, crumbs %}
-{% block title %}{{ cat.seo_title }}: son dakika gelişmeler | {{ site.name }}{% endblock %}
+{% from "_macros.html" import card, crumbs, pager, guide_strip %}
+{% block title %}{{ cat.seo_title }}: son dakika gelişmeler{% if page > 1 %}, sayfa {{ page }}{% endif %} | {{ site.name }}{% endblock %}
 {% block description %}{{ cat.seo_title }}: {{ cat.intro }} Güncel ve kaynağıyla, Türkçe.{% endblock %}
 {% block main %}
 {{ crumbs([("Ana sayfa", site.base ~ "/", site.url ~ "/"), (cat.label, cat.url, cat.abs_url)]) }}
@@ -12,5 +12,7 @@
 </header>
 {% if posts %}
 <section class="wrap"><div class="grid">{% for p in posts %}{{ card(p, heading='h2') }}{% endfor %}</div></section>
+{{ pager(page, pages, prev_url, next_url) }}
+{% if page == 1 %}{{ guide_strip(guides, site.base, 'İlgili rehberler.') }}{% endif %}
 {% endif %}
 {% endblock %}

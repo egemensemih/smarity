@@ -1,6 +1,6 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, crumbs %}
-{% block title %}{{ tag.label }} haberleri: son gelişmeler | {{ site.name }}{% endblock %}
+{% from "_macros.html" import card, crumbs, pager, guide_strip %}
+{% block title %}{{ tag.label }} haberleri: son gelişmeler{% if page > 1 %}, sayfa {{ page }}{% endif %} | {{ site.name }}{% endblock %}
 {% block description %}{{ tag.label }} ile ilgili en son haberler ve gelişmeler. Her haber kaynağıyla ve Türkçe.{% endblock %}
 {% block main %}
 {{ crumbs([("Ana sayfa", site.base ~ "/", site.url ~ "/"), (tag.label, tag.url, site.url ~ "/etiket/" ~ tag.slug ~ "/")]) }}
@@ -10,4 +10,6 @@
   <p>{{ tag.label }} hakkındaki son gelişmeler, kaynağıyla.</p>
 </header>
 <section class="wrap"><div class="grid">{% for p in posts %}{{ card(p, heading='h2') }}{% endfor %}</div></section>
+{{ pager(page, pages, prev_url, next_url) }}
+{% if page == 1 %}{{ guide_strip(guides, site.base, 'İlgili rehberler.') }}{% endif %}
 {% endblock %}

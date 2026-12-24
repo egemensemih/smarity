@@ -330,6 +330,13 @@ class MockLLM:
             self.usage_cb(model, len(user) // 4, 300)
         if "fix" in schema.get("properties", {}):         # görsel yönetmen: kartlar uygun
             return {"ok": True, "score": 8, "issues": [], "fix": "none", "reason": "Test modu kontrolü"}
+        if "hold_reason" in schema.get("properties", {}):  # yazı işleri masası: taslağı olduğu gibi geçirir
+            draft = user.rsplit("\nDRAFT:\n", 1)[-1]
+            m = re.match(r"title: (.*)\nsummary: (.*)\nbody: (.*?)\nshort_title: ", draft, re.S)
+            t, sm, b = m.groups() if m else ("", "", "")
+            return {"problems": [], "verdict": "yayinla", "hold_reason": "", "score": 8, "title": t, "summary": sm, "body": b,
+                    "short_title": "", "seo_title": "", "meta_description": "", "cover_headline": "", "cover_highlight": "",
+                    "carousel_points": [], "is_claim": False}
         if "keep" in schema.get("properties", {}):        # fotoğraf editörü: hepsi ilgili
             return {"keep": list(range(len(images or []))), "text": []}
         if "stories" in schema.get("properties", {}):

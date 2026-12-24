@@ -82,13 +82,13 @@
     <p class="disclosure">
       {% if guide.checked and guide.checked.sources %}
       Bu sürümdeki fiyatlar {{ guide.checked.date }} tarihinde yukarıdaki kaynaklar karşılaştırılarak güncellendi;
-      birden fazla kaynakta aynı görünen fiyatlar kullanıldı. Fiyatlar kampanyaya, ödeme yöntemine (web, uygulama
+      birden fazla kaynakta aynı görünen fiyatlar kullanıldı; sonraki değişiklikler aşağıdaki haberlerimize göre işlenir. Fiyatlar kampanyaya, ödeme yöntemine (web, uygulama
       mağazası) ve tarihe göre değişebilir; abone olmadan önce servisin kendi sayfasından doğrulamanı öneririz.
       {% else %}
       Bu rehber, {{ site.name }}'de kaynaklarıyla yayımlanan haberlerden yapay zeka yardımıyla derlenir ve ilgili yeni
       bir haber yayımlandığında güncellenir. Rakamlar dayandığı haberlerdekiyle birebir aynıdır; fiyatlar kampanyaya,
       bayiye ve tarihe göre değişebilir, satın almadan önce resmi kaynaktan doğrulamanı öneririz.
-      {% endif %}
+      {% endif %}{{ " " }}
       {% if legal.owner %}Sorumlu editör: {{ legal.owner }}. {% endif %}<a href="{{ site.base }}/hakkinda/#ilkeler">Yayın ilkelerimiz</a> ·
       Bir hata görürsen <a href="{{ site.base }}/iletisim/">bize bildir</a>.
     </p>

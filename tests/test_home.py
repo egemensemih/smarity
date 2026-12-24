@@ -43,6 +43,10 @@ def test_textfix():
     for keep in ("microagi, Atlas'ı satın aldı", "fizy 2026 verileri", "e2vc yeni fon kurdu", "each::labs yatırım aldı",
                  "iPhone 18 tanıtıldı", "macOS 27.3 yayınlandı"):
         assert fx3.cap_first(keep) == keep
+    assert fx3.text("İphone 18 ve İphone Air 2, İstanbul") == "iPhone 18 ve iPhone Air 2, İstanbul"
+    p3 = {"body": "Satış başladı.nn## Fiyatnnİlk rakam.## Tarih\\n\\nYarın."}
+    fx3.post(p3)
+    assert p3["body"] == "Satış başladı.\n\n## Fiyat\n\nİlk rakam.\n\n## Tarih\n\nYarın."
     p2 = {"title": "yapay zeka DEUTZ'a sızdı", "body": "yapay zeka metni."}
     assert fx3.post(p2) == ["title"] and p2["title"] == "Yapay zeka DEUTZ'a sızdı" and p2["body"] == "yapay zeka metni."
     assert [tag_display(t) for t in ("elektrikli otomobil", "iPhone 18", "ısı pompası")] == \
@@ -254,8 +258,7 @@ def test_single_post_tags_are_not_linked():
         SiteBuilder(cfg).build()
         art = (cfg.out_dir / a.store.load_post("p01")["path"] / "index.html").read_text(encoding="utf-8")
         assert "/etiket/apple/" in art and "/etiket/grok-bot/" not in art
-        lone = (cfg.out_dir / "etiket" / "grok-bot" / "index.html").read_text(encoding="utf-8")
-        assert 'content="noindex' in lone                                  # eski bağlantılar için sayfa durur, dizine eklenmez
+        assert not (cfg.out_dir / "etiket" / "grok-bot").exists()             # tek haberlik konunun sayfası üretilmez
         assert "/etiket/grok-bot/" not in (cfg.out_dir / "sitemap.xml").read_text(encoding="utf-8")
 
 

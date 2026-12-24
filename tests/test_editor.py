@@ -352,3 +352,45 @@ def test_same_brand_different_product_is_not_the_same_story():
 def _AppSubject(old, new):
     from haberbot.app import App
     return App._same_update_subject(old, new)
+
+
+def test_mid_level_foreign_single_source_waits():
+    """Orta önemdeki yabancı haberi tek site yazmışsa ikinci yayın beklenir; Türkiye haberi, resmi duyuru ve 8+ beklemez."""
+    with _App() as (cfg, a):
+        cfg.raw["editorial"].update({"min_outlets": 0, "single_source_min": 8})
+        queue = [_q("Anker MagGo Power Bank 2 appears at FCC", 7, ["Anker"]),
+                 _q("Turkcell 5G tarifeleri Türkiye'de başladı", 7, ["Turkcell", "Türkiye"]),
+                 _q("Nintendo unveils new console", 8, ["Nintendo"]),
+                 _q("Apple releases update", 7, ["Apple"]),
+                 _q("Bluetooth 7 announced", 7, ["Bluetooth"])]
+        queue[3]["items"][0]["kind"] = "official"
+        queue[4]["items"].append({**queue[4]["items"][0], "credit": "İkinci", "url": "https://i.com/1"})
+        dec = {i: {"action": "publish", "target": "", "must_read": q["story"]["importance"], "reason": ""} for i, q in enumerate(queue)}
+        out = a._guard(queue, dec, slots=9, min_score=7, covered=[])
+        assert [out[i]["action"] for i in range(5)] == ["hold", "publish", "publish", "publish", "publish"]
+        assert out[0]["reason"].startswith("tek kaynak")            # tur sınırına takılmadan bekler
+
+
+def test_collapsed_body_is_rewritten_then_split():
+    """Aralık 2026: 31 haberde satır sonları kaybolmuş, alt başlıklar "## " diye paragrafın içinde kalmıştı."""
+    from haberbot.textfix import collapsed, reflow
+    lead = "Şirket yeni aracını duyurdu ve ayrıntıları paylaştı. " * 4
+    flat = f"{lead}## Neler değişiyor? {lead}Seçenekler şöyle: * Birinci * İkinci Bu liste büyüyecek. **Neden önemli?** Fiyat düşüyor."
+    assert collapsed(flat)
+    out = reflow(flat, ["Neler değişiyor?", "¶Bu liste"])
+    assert "\n\n## Neler değişiyor?\n\nŞirket" in out and "\n* Birinci\n* İkinci\n\nBu liste" in out
+    assert out.endswith("\n\n**Neden önemli?** Fiyat düşüyor.") and not collapsed(out)
+    assert not collapsed("Kısa haber.\n\n## Başlık\n\nMetin.")
+    with _App() as (cfg, a):
+        bodies = [flat, "Giriş cümlesi.\n\n## Başlık\n\nDüzgün metin.\n\n**Neden önemli?** Fiyat düşüyor."]
+        real, asked = a.llm.json, []
+
+        def fake(model, system, user, schema, **k):
+            res = real(model, system, user, schema, **k)
+            if "body" in schema["properties"]:
+                asked.append(user)
+                res["body"] = bodies[min(len(asked) - 1, 1)]
+            return res
+        a.llm.json = fake
+        src = [{"credit": "K", "kind": "media", "title": "Yeni araç", "url": "https://k.com/1", "text": "Metin"}]
+        assert a._write(src)["body"] == bodies[1] and len(asked) == 2 and "satır sonuyla" in asked[1]

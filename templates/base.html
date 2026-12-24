@@ -30,7 +30,8 @@
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}: teknoloji haberleri" href="{{ site.url }}/feed.xml">
 <link rel="icon" href="{{ site.base }}/static/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ site.base }}/static/apple-touch-icon.png">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F12" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="{{ site.base }}/manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="{{ site.name }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,6 +52,7 @@
     </div>
     <div class="nav-end">
       <a class="srch-btn" href="{{ site.search_url }}" data-search-open aria-label="Haberlerde ara" title="Haberlerde ara"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
+      {% if site.has_guides %}<a href="{{ site.base }}/rehber/" class="hide-sm">Rehberler</a>{% endif %}
       <a href="{{ site.base }}/haberler/" class="hide-sm">Tüm haberler</a>
       <a href="{{ site.base }}/hakkinda/" class="hide-sm">Hakkında</a>
       <details class="menu">
@@ -58,6 +60,7 @@
         <div class="menu-panel">
           <a href="{{ site.base }}/">Ana sayfa</a>
           {% for c in site.nav_categories %}<a href="{{ c.url }}" style="--c:{{ c.color }}"><i aria-hidden="true"></i>{{ c.label }}</a>{% endfor %}
+          {% if site.has_guides %}<a href="{{ site.base }}/rehber/">Rehberler</a>{% endif %}
           <a href="{{ site.base }}/haberler/">Tüm haberler</a>
           <a href="{{ site.base }}/hakkinda/">Hakkında</a>
         </div>
@@ -126,6 +129,7 @@
 </div>
 {% endif %}
 <script src="{{ site.base }}/static/site.js?v={{ site.asset_v }}" defer></script>
+{% if site.ads and not noindex|default(false) %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.ads.client }}" crossorigin="anonymous"></script>{% endif %}
 {% if site.cf_analytics %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cf_analytics }}"}'></script>{% endif %}
 </body>
 </html>

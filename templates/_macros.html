@@ -8,14 +8,46 @@
 {% endif %}
 {% endmacro %}
 
+{# Haberin büyüklüğü: kaç ayrı yayın verdi (4 ve üstü) #}
+{% macro heat(p) %}{% if p.outlets_n %}<span class="heat" title="Bu haberi veren ayrı yayın sayısı">{{ p.outlets_n }} yayın yazdı</span>{% endif %}{% endmacro %}
+
+{# Reklam yeri: yalnızca reklam açıksa basılır; yüksekliği baştan ayrılır, sayfa kaymaz #}
+{% macro ad(site, key) %}
+{% if site.ads and site.ads.slots.get(key) %}
+<aside class="ad" aria-label="Reklam"><span class="ad-l">Reklam</span>
+<ins class="adsbygoogle" data-ad-client="{{ site.ads.client }}" data-ad-slot="{{ site.ads.slots[key] }}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
+{% endif %}
+{% endmacro %}
+
+{% macro pager(page, pages, prev_url, next_url) %}
+{% if pages > 1 %}
+<nav class="pager wrap" aria-label="Sayfalar">
+  {% if prev_url %}<a class="more back" href="{{ prev_url }}">Daha yeni</a>{% endif %}
+  <span class="muted">{{ page }} / {{ pages }}</span>
+  {% if next_url %}<a class="more" href="{{ next_url }}">Daha eski</a>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}
+
+{% macro guide_strip(guides, base, title='Güncel rehberler.') %}
+{% if guides %}
+<section class="sec wrap" aria-labelledby="h-rehber">
+  <div class="sec-head"><h2 id="h-rehber">{{ title }}</h2><div class="sec-tools"><a class="more" href="{{ base }}/rehber/">Tümü</a></div></div>
+  <div class="gstrip">
+    {% for g in guides %}<a href="{{ g.url }}" style="--c:{{ g.cat_color }}"><b>{{ g.title }}</b><span>{{ g.updated_str }}</span></a>{% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endmacro %}
+
 {# Kart: kategori etiketi her yerde aynı (kategori adı), data-id/data-ts "yeni" ve "okundu" işaretleri için #}
 {% macro card(p, dek=true, heading='h3') %}
 <article class="card reveal" style="--c:{{ p.cat_color }}" data-id="{{ p.id }}" data-ts="{{ p.ts }}">
   <a class="ph" href="{{ p.url }}" tabindex="-1" aria-hidden="true">{{ img(p) }}</a>
-  <div class="card-top"><a class="eyebrow sm" href="{{ p.cat_url }}">{{ p.cat_label }}</a></div>
+  <div class="card-top"><a class="eyebrow sm" href="{{ p.cat_url }}">{{ p.cat_label }}</a>{{ heat(p) }}</div>
   <{{ heading }}><a href="{{ p.url }}">{{ p.title_disp }}</a></{{ heading }}>
   {% if dek %}<p class="card-dek">{{ p.summary }}</p>{% endif %}
-  <span class="t"><time datetime="{{ p.iso }}" data-rel>{{ p.date_str }}</time> · {{ p.credits|join(', ') }}</span>
+  <span class="t"><time datetime="{{ p.iso }}" data-rel>{{ p.date_str }}</time> · {{ p.credits[:2]|join(', ') }}{% if p.credits|length > 2 %} +{{ p.credits|length - 2 }}{% endif %}</span>
 </article>
 {% endmacro %}
 
@@ -23,9 +55,9 @@
 <a class="rcard" href="{{ p.url }}" style="--c:{{ p.cat_color }}" data-id="{{ p.id }}" data-ts="{{ p.ts }}">
   <span class="rcard-ph">{{ img(p) }}</span>
   <div class="rcard-body">
-    <span class="card-top"><span class="eyebrow sm">{{ p.cat_label }}</span></span>
+    <span class="card-top"><span class="eyebrow sm">{{ p.cat_label }}</span>{{ heat(p) }}</span>
     <h3>{{ p.title_disp }}</h3>
-    <span class="t"><time datetime="{{ p.iso }}" data-rel>{{ p.date_str }}</time> · {{ p.credits|join(', ') }}</span>
+    <span class="t"><time datetime="{{ p.iso }}" data-rel>{{ p.date_str }}</time> · {{ p.credits[:2]|join(', ') }}{% if p.credits|length > 2 %} +{{ p.credits|length - 2 }}{% endif %}</span>
   </div>
 </a>
 {% endmacro %}
@@ -45,19 +77,20 @@
 {% endmacro %}
 
 {% macro slide(p, i, n) %}
-<article class="slide{{ ' dark' if p.slide_dark }}" role="group" aria-roledescription="slayt" aria-label="{{ i }} / {{ n }}" style="--c:{{ p.cat_color }}; --sbg:{{ p.slide_bg or '#F5F5F7' }}" data-i="{{ i - 1 }}" data-id="{{ p.id }}" data-ts="{{ p.ts }}">
+<article class="slide{{ ' dark' if p.slide_dark }}" role="group" aria-roledescription="slayt" aria-label="{{ i }} / {{ n }}" style="--c:{{ p.cat_color }}; --sbg:{{ p.slide_bg or 'var(--bg-alt)' }}" data-i="{{ i - 1 }}" data-id="{{ p.id }}" data-ts="{{ p.ts }}">
   <a class="slide-in" href="{{ p.url }}">
     <span class="slide-txt">
       <span class="slide-top">
         <span class="chip">{{ p.cat_label }}</span>
         {% if p.update_list %}<span class="chip upd-chip">Güncellendi</span>{% endif %}
         {% if 'iddia' in (p.flags or []) %}<span class="chip upd-chip">İddia</span>{% endif %}
+        {% if p.outlets_n %}<span class="chip upd-chip heat-chip">{{ p.outlets_n }} yayın yazdı</span>{% endif %}
       </span>
       <h2>{{ p.title_disp }}</h2>
       <span class="slide-dek">{{ p.summary }}</span>
       {# güncellenen haberde son güncelleme zamanı görünür ("Güncellendi" etiketiyle birlikte): manşette eski tarih durmaz #}
       {% set u = p.update_list[0] if p.update_list else {} %}
-      <span class="slide-meta"><time datetime="{{ u.iso or p.iso }}" data-rel>{{ u.date or p.date_str }}</time> · {{ p.credits|join(', ') }}</span>
+      <span class="slide-meta"><time datetime="{{ u.iso or p.iso }}" data-rel>{{ u.date or p.date_str }}</time> · {{ p.credits[:2]|join(', ') }}{% if p.credits|length > 2 %} +{{ p.credits|length - 2 }}{% endif %}</span>
       <span class="more">Haberi oku</span>
     </span>
     <span class="slide-media">{{ img(p, 'slide-img', eager=(i == 1), sizes='(min-width: 900px) 640px, 100vw', priority=(i == 1)) }}</span>

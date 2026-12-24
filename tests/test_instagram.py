@@ -179,7 +179,8 @@ def test_social_desk_selects_and_limits():
     appmod.Instagram, appmod.head_ok = FakeIG, (lambda url: 200)
     with tempfile.TemporaryDirectory() as t:
         a = _app(Path(t))
-        a.cfg.raw["social"].update({"instagram_every_post": False, "instagram_daily_posts": 1, "instagram_daily_stories": 3})
+        a.cfg.raw["social"].update({"instagram_every_post": False, "instagram_daily_posts": 1, "instagram_daily_stories": 3,
+                                    "instagram_post_hours": None, "instagram_story_hours": None})
         a.vis.best_photo = lambda d: {"credit": "Kaynak", "w": 1600, "h": 900} if d.get("photo") else None
         posts = [_pub(1, 1, 9, photo=True), _pub(2, 1, 9, photo=True), _pub(3, 1, 5), _pub(4, 1, 8), _pub(5, 1, 8)]
         for p in posts:
@@ -502,7 +503,8 @@ def test_social_desk_shares_only_broad_stories_with_real_photos():
     appmod.Instagram, appmod.head_ok = FakeIG, (lambda url: 200)
     with tempfile.TemporaryDirectory() as t:
         a = _app(Path(t))
-        a.cfg.raw["social"].update({"instagram_every_post": False, "instagram_daily_posts": 4, "instagram_daily_stories": 9})
+        a.cfg.raw["social"].update({"instagram_every_post": False, "instagram_daily_posts": 4, "instagram_daily_stories": 9,
+                                    "instagram_post_hours": None, "instagram_story_hours": None})
         a.vis.best_photo = lambda d: d.get("ph")
 
         class Desk:
@@ -523,3 +525,33 @@ def test_social_desk_shares_only_broad_stories_with_real_photos():
         assert got == {"s3": "story", "s4": "story", "s7": "story"}
         assert "fotoğraf" in a.store.load_post("s5")["social"]["reason"]
         assert "yetersiz" in a.store.load_post("s2")["social"]["reason"]
+
+
+def test_social_budget_is_spread_over_the_day(monkeypatch):
+    """Hak sabahtan bitmesin: haber paylaşım saatini bekler, saat gelince en çok yayının verdiği seçilir; dev haber beklemez."""
+    FakeIG.calls = []
+    monkeypatch.setattr(appmod, "Instagram", FakeIG)
+    with tempfile.TemporaryDirectory() as t:
+        a = _app(Path(t))
+        a.cfg.raw["social"].update({"instagram_every_post": False, "instagram_daily_posts": 2, "instagram_daily_stories": 2,
+                                    "instagram_post_hours": [9, 18], "instagram_story_hours": [8, 19]})
+        a.vis.best_photo = lambda d: {"credit": "K", "w": 1600, "h": 900}
+        clock = {"h": 7}
+        real = appmod.local
+        monkeypatch.setattr(appmod, "local", lambda d, tz: real(d, tz).replace(hour=clock["h"], minute=30))
+        cov = [{"name": f"Y{i}", "url": f"https://y{i}.com/a"} for i in range(9)]
+        small, big = _pub(1, 1, 9), {**_pub(2, 1, 9), "coverage": cov, "importance": 8}
+        for p in (small, big):
+            a.store.save_post(p)
+            a._send_social(p)
+        assert not a.state.get("ig_queue") and a.store.load_post("s1")["social"]["format"] == "later"
+        a.social_tick()
+        assert not a.state.get("ig_queue")                       # 07.30: henüz hak yok
+        clock["h"] = 9
+        a.social_tick()
+        assert [x["id"] for x in a.state["ig_queue"]] == ["s2"]   # 09.30: çok yayının verdiği haber
+        a.state["ig_queue"] = []
+        huge = {**_pub(3, 0, 9), "coverage": cov, "importance": 9}
+        a.store.save_post(huge)
+        a._send_social(huge)
+        assert [x["id"] for x in a.state["ig_queue"]] == ["s3"]   # dev haber saatini beklemez

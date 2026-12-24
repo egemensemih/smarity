@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, crumbs %}
+{% from "_macros.html" import card, crumbs, pager %}
 {% block title %}Tüm teknoloji haberleri{% if page > 1 %}, sayfa {{ page }}{% endif %} | {{ site.name }}{% endblock %}
 {% block description %}Smarity'de yayımlanan tüm haberler, en yeniden eskiye{% if page > 1 %} (sayfa {{ page }}){% endif %}: süper zeka, teknoloji, inovasyon, girişimcilik ve gaming haberleri, kaynağıyla.{% endblock %}
 {% block head %}
@@ -13,11 +13,5 @@
   {% for c in site.categories if c.count %}<a class="chip-link" href="{{ c.url }}" style="--c:{{ c.color }}"><i aria-hidden="true"></i>{{ c.label }}</a>{% endfor %}
 </nav>
 <section class="wrap sec-tight"><div class="grid">{% for p in posts %}{{ card(p, heading='h2') }}{% endfor %}</div></section>
-{% if pages > 1 %}
-<nav class="pager wrap" aria-label="Sayfalar">
-  {% if prev_url %}<a class="more back" href="{{ prev_url }}">Daha yeni</a>{% endif %}
-  <span class="muted">{{ page }} / {{ pages }}</span>
-  {% if next_url %}<a class="more" href="{{ next_url }}">Daha eski</a>{% endif %}
-</nav>
-{% endif %}
+{{ pager(page, pages, prev_url, next_url) }}
 {% endblock %}

@@ -11,6 +11,7 @@ site:
   # Sitenin adresi (boş bırakırsan GitHub Pages adresi otomatik kullanılır)
   url: "https://smarity.com.tr"
   posts_per_page: 18
+  posts_per_list: 36       # kategori ve konu sayfalarında sayfa başına haber
   contact_email: "smarityco@gmail.com"   # Hakkında, İletişim ve Gizlilik sayfalarında görünür
   # Takip kanalları: yazılanlar sitede "Takip et" bölümünde ve alt bilgide görünür
   instagram: ""            # Instagram kullanıcı adı (boşsa bağlanan hesap kullanılır)
@@ -56,6 +57,11 @@ seo:
   prune_thin: true
   prune_before: "2026-11-25"
   thin_words: 250
+  # Yayınından bu kadar gün sonra hâlâ tek sitenin verdiği, Türkiye'yle ilgisiz, resmi duyuru olmayan haber dizinden çıkar
+  # (sitede kalır). Google'ın gözünde siteyi değersiz sayfa kalabalığından kurtarır. 0 = kapalı
+  prune_single_days: 3
+  tag_min_posts: 5               # bir konu sayfası en az bu kadar dizinli haberi varsa Google'a gösterilir
+  og_days: 45                    # bundan eski haberlerin yazılı paylaşım kapağı siteye konmaz (GitHub Pages yer sınırı 1 GB)
   # Yeni haberleri Bing ve Yandex'e anında bildir (ücretsiz, hesap gerekmez)
   indexnow: true
 
@@ -76,11 +82,13 @@ editorial:
   min_must_read: 7               # 1-10. Yayın yönetmeninin yeni haber eşiği (7: sağlam ve yayına değer, 8: geniş kitle için önemli)
   min_outlets: 0                 # 2: tek kaynaklı haber ikinci bir yayın da verene kadar bekler (Kasım 2026'da kapatıldı:
                                  # Türkiye'ye özel haberlerin çoğunu yayından alıkoyuyordu)
+  single_source_min: 8           # tek yayının verdiği yabancı haber bu puanın altındaysa ikinci bir yayın verene kadar bekler
+                                 # (Türkiye haberleri ve resmi duyurular beklemez). 0 = kapalı
   max_per_company_per_day: 0     # Aynı şirketten 24 saatte en fazla kaç haber (0 = sınır yok)
   same_event_check: true         # Yeni haber yayınlanmadan önce aynı şirketin son 48 saatteki haberleriyle "aynı olay mı?"
                                  # kontrolü (Aralık 2026: ChatGPT Skydive haberi Bloomberg kaynağıyla ikinci kez yayınlanmıştı)
   max_drafts_per_run: 4          # Bir taramada aynı anda yazılan taslak (fazlası kaybolmaz, bir sonraki taramada gelir)
-  max_drafts_per_day: 40         # Günlük üst sınır (Webtekno / ShiftDelete / LOG benzeri akış: günde 25-40 haber)
+  max_drafts_per_day: 28         # Günlük üst sınır (Aralık 2026: 40'tan indirildi; daha az ama daha dolu haber)
   big_news_extra: 3              # Sınır dolsa da yayımlanan büyük haber sayısı (önem 9+, ya da herkesin bildiği bir markada 8+;
                                  # ör. Apple'ın sürpriz yeni ürünü). Diğer haberler sırada bekler.
   burst: 2                       # Günlük sınır varsa: günün başında sınırın önüne geçebilecek taslak sayısı
@@ -95,6 +103,9 @@ editorial:
   allow_leaks: true              # tam otonomda "iddia" işaretli taslak düşürülmez (güven "düşük" değilse); sitede "İddia" etiketi çıkar
   tr_press_boost: true           # Webtekno, ShiftDelete, LOG, DonanımHaber, Webrazzi, Chip'ten en az ikisinin verdiği haber
                                  # eşiğin bir altındaysa da yayınlanır (Türk okurun gündemindeki konu)
+  quality_desk: true             # Yazı işleri masası: yazılan her haber yayından önce kaynaklarla karşılaştırılır; yanlış, eksik
+                                 # ve dolgu cümleler düzeltilir, başlık elden geçer; kaynağın desteklemediği haber yayınlanmaz
+  desk_min_score: 5              # Masanın kalite puanı (1-10) bunun altındaysa haber yayınlanmaz (önemi 8+ olanlar hariç)
   fetch_full_text: true          # Haberin tam metnini kaynağından okuyup daha doğru özet çıkar
 
 autonomy:
@@ -123,7 +134,7 @@ images:
   # Wikipedia görselleri; haber sitelerinin kendi fotoğrafları kullanılmaz, onların yerine habere özel kapak gelir.
   # any: kaynak haberin görselleri de kullanılır (eski davranış).
   photo_policy: any                # Kasım 2026: kullanıcı kararıyla kaynak fotoğraflarına geri dönüldü
-  photo_redo_since: "2026-11-21"  # bu tarihten beri yayımlanan fotoğrafsız / Wikipedia görselli haberler bir kez yeniden denenir
+  photo_redo_since: "2026-12-10"  # bu tarihten beri yayımlanan fotoğrafsız / Wikipedia görselli haberler bir kez yeniden denenir
   press_hosts: [apple.com, samsung.com, blog.google, googleblog.com, google.com, openai.com, anthropic.com,
                 microsoft.com, nvidia.com, sony.com, playstation.com, xbox.com, nintendo.com, tesla.com, togg.com.tr,
                 bmwgroup.com, mercedes-benz.com, volkswagen-newsroom.com, stellantis.com, hyundai.com, kia.com,
@@ -155,6 +166,11 @@ social:
   instagram_every_post: false      # false: her haber paylaşılmaz; sosyal medya masası seçer (gönderi + hikâye / hikâye / hiç)
   instagram_daily_posts: 4         # günlük en fazla kalıcı gönderi (her gönderinin hikâyesi de atılır)
   instagram_daily_stories: 5       # günlük en fazla hikâye (gönderilerin hikâyeleri dahil)
+  # Paylaşım saatleri: haklar güne yayılır. Saat gelince son 14 saatin en büyük haberi seçilir. Günün en büyüğü (önem 9+ ve
+  # en az 6 yayın) saatini beklemez. Boş bırakılırsa eski davranış: hak bitene kadar gelen haber hemen paylaşılır.
+  instagram_post_hours: [9, 12.5, 18, 20.5]
+  instagram_story_hours: [8, 11, 15, 19, 21.5]
+  telegram_channel_per_day: 12     # site.telegram'a kanal adı yazılınca bot kanala günde en fazla bu kadar haber atar (bot kanalda yönetici olmalı)
   instagram_post_min: 8            # masanın gönderi için istediği en düşük puan (1–10)
   instagram_story_min: 7           # hikâye için en düşük puan (ayrıca önem ya da masa puanı 8+ ve gerçek fotoğraf)
   instagram_visual_check: true     # görsel yönetmen her kartı paylaşımdan önce inceler (uygun değilse başka hâli dener ya da paylaşmaz)
@@ -194,14 +210,51 @@ maintenance:
     - ["ec45de1bfb", "ca6bf131f2"]   # OpenAI'ın Apple'a karşı davası (27 Kas ↔ 30 Kas, aynı dava; yeni haber kalır)
     - ["ad2ba05df6", "3b7aa3ae42"]   # ChatGPT Skydive: Bloomberg'in aynı haberi ikinci kez yayınlandı (14 Ara 21:37 ↔ 19:16)
     - ["38f361bb09", "3b7aa3ae42"]   # OpenAI canlı yayın ön izlemesi → asıl duyuru ChatGPT Skydive (14 Ara)
+    - ["6b4821c29c", "8ef10f29a1"]   # Tesla–SpaceX birleşme görüşmeleri bitti: aynı gün üç kez yayınlandı (7 Ara)
+    - ["218a5b3814", "8ef10f29a1"]
   relaunch:                          # ön izleme olarak açılıp asıl gelişmeyle güncellenen haber: yeni haber olarak yeniden yayınla
     - "248dd99ad3"                   # Tesla Roadster tanıtıldı (14 Eki "tanıtım tarihi" haberi olarak açılmıştı)
   retitle:
     "95a0ae8187": "Uygun fiyatlı elektrikli Dacia Hipster 2027'de geliyor"   # başlıkta yurtdışı fiyatı vardı
+  reflow:                            # yazarın satır sonlarını düşürdüğü haberler (alt başlıklar; ¶ = yeni paragraf başı)
+    "91913fbd4c": ["Küresel pazar planları ve modeller", "Markanın köklü geçmişi"]
+    "1e77e8a1e3": ["Starlink entegrasyonlu Tesla Cybercab özellikleri", "Zorunlu abonelik ve coğrafi kısıtlamalar"]
+    "2963218d4d": ["GTA 6 PS5 çökme sorunu ve CE-108255-1 hatası", "Donanım onarımı ve sıvı metal sızıntısı", "¶Bu adımların sonuç"]
+    "942f72f314": ["10 GW enerji hedefi", "Starmind projesini destekleyecek"]
+    "485f3b6526": ["Sorumluluk ve casusluk iddiaları", "Çin'e çip sevkiyatı ve Beyaz Saray bağlantısı"]
+    "0d16fecf68": ["The Witcher 4 ve Nakwon: Last Paradise heyecanı", "Disney ve FromSoftware sürprizleri"]
+    "7bd1802475": ["Gelir hedefi ön planda", "Halka arz ve rekabet ortamı"]
+    "7923ef92b2": ["Samsung ve LG televizyonlara güncelleme", "iCloud+ abonelik planları", "¶Apple TV, ilk olarak"]
+    "c60f8a6fe6": ["Görsel deneyimi nasıl değişiyor?", "Türkiye'de durum nedir?"]
+    "5cc1f3e21e": ["NemesIIS saldırıları nasıl işliyor?", "Kurumlar ne yapmalı?"]
+    "73e06d58ee": ["Tasarım ve teknolojik özellikler", "Yolcular için geliştirilmiş iç mekan", "Türkiye ve küresel pazarlar"]
+    "1578c17f51": ["Xiaomi Smart Speaker 2 Pro neler sunuyor?", "Türkiye'de satış ve fiyat durumu"]
+    "52364527f5": ["Persistent Mode nasıl çalışıyor?", "Görsel işlerde otonom tasarım"]
+    "10aef4871c": ["Daha parlak bir gizlilik modu iddiası", "Geliştirilmiş ekran teknolojisi"]
+    "11eaff3954": ["Genç kullanıcılar için neler değişiyor?", "Şubat ayında gelecek kısıtlamalar"]
+    "6268b6641d": ["Testlere özel optimizasyon iddiası", "Diğer markaların durumu", "LG'den yazılım güncellemesi"]
+    "5b4d3d0986": ["5.1 GHz saat hızına ulaşabilir", "Soğutma sistemleri önem kazanıyor"]
+    "167a6b721d": ["Siri AI evlere ve yeni dillere yayılıyor", "iPhone Duo ve diğer yenilikler"]
+    "700c6abfaa": ["İş birliği neden iptal oldu?", "Oyuncular ne yapmalı?", "¶Palworld'ün ne zaman"]
+    "77d95ec976": ["It Takes Another Two neleri konu alıyor?", "Platformlar ve çıkış tarihi"]
+    "ecdebeba7b": ["Yapay zeka ile içerik üretimine yasak", "Dijital yayıncılıkta yeni dönem"]
+    "e8961debdb": ["Oyunun gizemli dünyası büyüyor", "Keşfin detayları"]
+    "4425c719df": ["Katı hal bataryaların avantajları", "İlk model Lexus LFA olabilir"]
+    "f38957a7dc": ["Devasa ekran deneyimi ve teknik detaylar", "Yapay zeka ile üretim ve maliyet beklentisi", "İlerleyen dönemde daha büyük ekranlar yolda"]
+    "8847e8ecca": ["Ajanlar nasıl davranıyor?", "Şirketin denetim kapasitesi üzerindeki etkileri"]
+    "cbcee39cea": ["Red Dead Redemption 3 geliştiriliyor mu?", "Yapay zeka süreci hızlandıracak mı?", "Resmi bir duyuru var mı?"]
+    "fda9757fcc": ["Altyapı ve işlem gücü yatırımları", "Yazılım hamleleri ve hedefler"]
+    "7caa74dc4b": ["Teknik özellikler ve tasarım", "Daniel Arsham özel sürümü", "Fiyat ve bulunabilirlik"]
+    "2ad2c036ef": ["Yeni harita ve taraflar", "Güçlü eşyalar ve karakterler"]
+    "28111b7f12": ["Okullara ve ailelere yeni denetim hakkı", "Baskılar ve dava süreci"]
+    "817e26ea2e": ["Helyumla uçan robot tasarımı", "Yapay zeka ve duygusal etkileşim", "Satış planları ve yatırım geçmişi"]
   fix_text:                          # metin içi birebir düzeltmeler (başlık, özet, metin, paylaşım metni; bir kez uygulanır)
     "dd259c8b8d": [["havüleleri", "havaleleri"]]
     "8090aaa5fd": [["sınır sistem", "sinir sistem"], ["Sınır sistem", "Sinir sistem"]]
     "90f92d6497": [["30# Çikolata", "30# Choco-SEB"]]
+    "c39cc429c1": [["Figüre AI", "Figure AI"]]
+    "cf0b96afb3": [["geçici geçici çözümler", "geçici çözümler"]]
+    "5881c797ff": [["kullanıcOnayına", "kullanıcı onayına"]]
     "6f3dff829d": [["ile nüzler değişti", "ile neler değişti"]]
     "b95f8d73b6": [["sınırlandırılmalar", "sınırlamalar"]]
     "16df9266e3": [["Apple TV Aralık takvimi detayları ve Türkiye platform erişim ücreti açıklandı.", "Apple TV Aralık takvimi detayları açıklandı."],
@@ -225,6 +278,7 @@ maintenance:
     "016ec6bb17": {title: "Lenovo, dahili bataryalı taşınabilir akıllı monitörünü tanıttı", seo_title: "Lenovo Lecoo AI taşınabilir akıllı monitör tanıtıldı"}
     "3e93c1756e": {title: "Kutudan virüslü çıkan Android telefonların sayısı hızla artıyor", summary: "Kullanıcıya ulaşmadan önce Android telefonlara yüklenen zararlı yazılımlar yaygınlaşıyor. Cihazın yazılımına yerleşen bu tehditler klasik yöntemlerle kolayca temizlenemiyor."}
     "4d4b788c5c": {title: "Neuralink, ALS hastaları için LINK klinik çalışmasına hasta kabul etmeye başladı"}
+    "dd815f8941": {title: "OpenAI kurumsal satış hedefini yüzde 42 kaçırdı", short_title: "OpenAI satış hedefini yüzde 42 kaçırdı", seo_title: "OpenAI kurumsal satış hedefini yüzde 42 kaçırdı"}
     "abad6ec65b": {title: "Android Auto beta programı herkese açıldı: Yeni tasarım ve özellikler yayında", short_title: "Android Auto beta herkese açıldı"}
     "16df9266e3": {title: "Apple TV Aralık takvimi belli oldu: Türkiye'de iCloud+ ücretine dahil", short_title: "Apple TV'nin Aralık takvimi belli oldu", seo_title: "Apple TV Aralık takvimi: Bad Monkey geri dönüyor", summary: "Apple TV'nin Aralık yayın takvimi duyuruldu. Bad Monkey ekranlara geri dönüyor. Türkiye'de Apple TV ayrı satılmıyor; aylık 49,99 TL'den başlayan iCloud+ paketlerine dahil.", carousel_points: ["Apple TV'nin Aralık takviminde Bad Monkey dizisinin geri döneceği açıklandı.", "Fraggle Rock özel bir yılbaşı yapımı sunarken dört dizi final yapıyor.", "Türkiye'de Apple TV, aylık 49,99 TL'den başlayan iCloud+ paketlerine dahil."]}
     "73c7bf9f15": {title: "Mercedes-AMG GT SUV tanıtıldı: 1.153 beygir gücünde elektrikli SUV", seo_title: "Mercedes-AMG GT SUV tanıtıldı: 1.153 beygirlik elektrikli"}
@@ -693,15 +747,43 @@ guides:
       need: ["fiyat", "zam"]
       need_also: ["türkiye"]
       skip: ["geely"]
+    - slug: epic-games-ucretsiz-oyunlar
+      title: "Epic Games ücretsiz oyunlar"
+      h1: "Epic Games ücretsiz oyunlar: bu hafta hangi oyun ücretsiz?"
+      about: "Epic Games Store'da şu an ücretsiz olan oyun, bitiş tarihi, sıradaki oyun ve son dönemde ücretsiz verilen oyunların listesi"
+      category: gaming
+      match: ["epic games"]
+      match_in: title
+      need: ["ücretsiz"]
+      lookback_days: 40
+      min_posts: 3
+    - slug: playstation-plus-oyunlari
+      title: "PlayStation Plus oyunları"
+      h1: "PlayStation Plus oyunları: bu ayın ücretsiz oyunları ve Türkiye fiyatları"
+      about: "PS Plus Essential, Extra ve Deluxe'e bu ay eklenen oyunlar, erişim tarihleri, ayrılan oyunlar"
+      category: gaming
+      match: ["playstation plus", "ps plus"]
+      match_in: title
+      need: ["oyun", "ocak", "şubat", "mart", "aralık", "kasım"]
+      lookback_days: 75
+    - slug: galaxy-s27
+      title: "Galaxy S27 hakkında her şey"
+      h1: "Galaxy S27 ne zaman çıkacak? Özellikler, modeller ve fiyat beklentisi"
+      about: "Samsung Galaxy S27, S27+, S27 Pro ve S27 Ultra: tanıtım ve çıkış tarihi, beklenen özellikler, sızıntılar, fiyat"
+      category: teknoloji
+      match: ["galaxy s27"]
+      match_in: title
+      max_posts: 22
     - slug: dijital-abonelik-fiyatlari
       title: "Dijital abonelik fiyatları"
       h1: "Dijital abonelik fiyatları: Netflix, Spotify, YouTube Premium ve diğerleri"
       about: "Netflix, Spotify, YouTube Premium, Disney+, Amazon Prime, Apple TV, PlayStation Plus, Xbox Game Pass, X gibi servislerin Türkiye abonelik ücretleri ve son zamlar"
       category: teknoloji
       match: ["netflix", "spotify", "youtube premium", "disney", "prime video", "amazon prime", "apple tv", "playstation plus",
-              "ps plus", "game pass", "abonelik", "üyelik"]
+              "ps plus", "game pass", "hbo max", "abonelik", "üyelik"]
       match_in: title
-      need: ["fiyat", "ücret", "zam"]
+      need: ["fiyat", "ücret", "zam", "paket"]
+      carry: true              # önceki sürümdeki fiyatlar korunur; yeni haber yalnızca ilgili satırı değiştirir
       need_also: ["türkiye", " tl"]
 
 # ── Haftalık rapor (Telegram) ──────────────────────────────
@@ -717,3 +799,12 @@ report:
   # Google arama verisi (Search Console): GitHub'da GSC_SERVICE_ACCOUNT sırrı (hizmet hesabının JSON anahtarı) gerekir;
   # hizmet hesabı Search Console → Ayarlar → Kullanıcılar ve izinler'e "Kısıtlı" olarak eklenir.
   gsc_site: "https://smarity.com.tr/"
+
+# ── Reklam (Google AdSense) ────────────────────────────────
+# Kapalı. Açmak için: AdSense onayı alınınca enabled: true, client: "ca-pub-…" ve reklam birimi numaralarını yaz. Site
+# reklam yerlerini, ads.txt dosyasını ve gizlilik metnini kendiliğinden ekler. AdSense panelinde "Gizlilik ve mesajlaşma"
+# bölümünden onay penceresini (KVKK / GDPR) açmayı unutma.
+ads:
+  enabled: false
+  client: ""
+  slots: {article: "", home: ""}

@@ -21,7 +21,7 @@ from .covers import COVER_VERSION, PHOTO_COVER_VERSION, photo_design
 from .extract import full_text
 from .instagram import Instagram, InstagramError, TokenStore, Zernio, fingerprint, head_ok, is_fb_token, is_meta_token
 from .llm import LLMError, MockLLM, estimate_cost, make_llm
-from .prompts import (APPEAL_SCHEMA, COVERLINE_SCHEMA, EDIT_SCHEMA, FLAG_LABELS, FLAGS, PHOTO_SCHEMA, SEO_SCHEMA, TRIAGE_SCHEMA,
+from .prompts import (APPEAL_SCHEMA, COVERLINE_SCHEMA, DESK_SCHEMA, desk_system, desk_user, EDIT_SCHEMA, FLAG_LABELS, FLAGS, PHOTO_SCHEMA, SEO_SCHEMA, TRIAGE_SCHEMA,
                       SAME_EVENT_SCHEMA, same_event_system, same_event_user,
                       SOCIAL_SCHEMA, social_system, social_user, VISUAL_SCHEMA, visual_system, visual_user,
                       photo_system, photo_user,
@@ -29,7 +29,9 @@ from .prompts import (APPEAL_SCHEMA, COVERLINE_SCHEMA, EDIT_SCHEMA, FLAG_LABELS,
                       seo_system, seo_user, triage_system, triage_user, write_system, write_user)
 from .sources import fetch_all
 from .store import Store, read_json, write_json
-from .textfix import Fixer, entity_keys, is_car_story, looks_english, title_words
+from .site import about_turkiye, hot, outlet_count
+from .textfix import (Fixer, collapsed, copy_notes, drop_lead_heading, entity_keys, is_car_story, looks_english, reflow,
+                      title_words, unsourced_numbers)
 from .telegram import MockTelegram, Telegram, TelegramError
 from .util import (clip, hours_since, iso, local, log, now_utc, short_hash, slugify,
                    tr_date)
@@ -113,15 +115,20 @@ TR_PRESS = {"Webtekno", "ShiftDelete.Net", "LOG", "DonanımHaber", "Webrazzi", "
             "Donanım Arşivi", "Teknoseyir", "Egirisim", "Swipeline"}
 
 
-def photos_by_quality(got: list[dict]) -> list[dict]:
+def photos_by_quality(got: list[dict], used=None) -> list[dict]:
     """Fotoğraf editörünün sırasını koruyarak kaliteye göre diz: önce büyük ve net gerçek fotoğraflar (kapak bunlardan
     olur), sonra küçük ama net olanlar, sonra bulanıklar, en son ekran görüntüleri. Belirgin biçimde bulanık görseller
-    (videodan alınmış kare, büyütülmüş küçük görsel) başka seçenek varsa hiç kullanılmaz."""
+    (videodan alınmış kare, büyütülmüş küçük görsel) başka seçenek varsa hiç kullanılmaz.
+    used(g): bu fotoğraf yakın günlerde başka bir haberin kapağı oldu mu? Olduysa, uygun başka fotoğraf varken kapak olmaz."""
     rank = lambda g: photos.hero_rank({**g, "w": g["image"].width if g.get("image") is not None else g.get("w")})  # noqa: E731
     clear = [g for g in got if g.get("graphic") or g.get("sharp") is None or g["sharp"] >= photos.SHARP_BAD]
     if clear:
         got = clear
-    return sorted(got, key=rank)
+    if used is None:
+        return sorted(got, key=rank)
+    seen = [bool(used(g)) for g in got]
+    order = sorted(range(len(got)), key=lambda i: (rank(got[i]) >= 2, seen[i], rank(got[i])))
+    return [got[i] for i in order]
 
 
 def esc(s) -> str:
@@ -631,6 +638,7 @@ class App:
         sınırı. Günlük adet sınırı yoktur: eşiği geçen her haber gelir, geçemeyen gelmez."""
         cap = int(self.cfg.get("editorial", "max_per_company_per_day", 0) or 0)   # 0 = sınır yok
         min_out = int(self.cfg.get("editorial", "min_outlets", 0) or 0)            # tek kaynaklı haber bekler
+        solo_min = int(self.cfg.get("editorial", "single_source_min", 0) or 0)    # tek yayının verdiği yabancı haber eşiği
         tr_boost = bool(self.cfg.get("editorial", "tr_press_boost", False))
         day_keys: dict[str, int] = {}
         for c in covered:
@@ -701,6 +709,12 @@ class App:
                 x["action"], x["reason"] = "skip", f"önem {mr}/10, eşik {min_score}"
             elif min_out and len(outlets) < min_out and not official and mr < 9:
                 # Google tek kaynaktan yeniden yazılmış haberi değersiz sayıyor: ikinci bir yayın da verene kadar bekle
+                x["action"], x["reason"] = "hold", "tek kaynak, ikinci bir yayın bekleniyor"
+            elif (solo_min and len(outlets) < 2 and mr < solo_min and not official and not x.get("replaces")
+                  and not about_turkiye({"title": s.get("topic"), "tags": s.get("entities"),
+                                         "summary": " ".join(it.get("title") or "" for it in its)})):
+                # orta önemdeki yabancı haberi tek site yazmışsa bekler: ikinci bir yayın da verince (çoğu birkaç saatte
+                # verir) daha dolu bir haber olarak çıkar; kimse vermezse yayımlanmaz
                 x["action"], x["reason"] = "hold", "tek kaynak, ikinci bir yayın bekleniyor"
             elif cap and mr < 9 and any(day_keys.get(k, 0) >= cap for k in keys):
                 x["action"], x["reason"] = "skip", "aynı şirketten son 24 saatte haber var"
@@ -926,8 +940,90 @@ class App:
             log.warning("Başlık İngilizce kaldı, yeniden yazılıyor: %s", res["title"])
             fix = "Başlık ve metnin tamamı Türkçe olmalı; kaynağın İngilizce başlığını olduğu gibi kullanma."
             return self._write(sources, previous, f"{instruction}\n{fix}" if instruction else fix, _retry=False)
+        if collapsed(res["body"]):      # satır sonları kaybolmuş: alt başlıklar metnin içinde kalır, haber duvar gibi görünür
+            if _retry:
+                log.warning("Metin tek blok geldi, yeniden yazılıyor: %s", res["title"])
+                fix = ("body alanı düzgün Markdown olmalı: her alt başlık, paragraf ve liste maddesi gerçek satır sonuyla "
+                       "ayrılmalı (paragraflar ve başlıklar arasında boş satır).")
+                return self._write(sources, previous, f"{instruction}\n{fix}" if instruction else fix, _retry=False)
+            res["body"] = reflow(res["body"], [h + "?" for h in re.findall(r"#{2,3} ([^#?\n]{8,90})\?", res["body"])])
+        res["body"] = drop_lead_heading(res["body"])
         self.fixer.post(res)          # Türkçe karakter ve marka yazımı düzeltmeleri
-        return res
+        return self._desk(sources, res, previous)
+
+    def _desk(self, sources: list[dict], w: dict, previous: dict | None = None) -> dict:
+        """Yazı işleri masası: yazılan haber kaynaklarla karşılaştırılır, yanlış / eksik / dolgu cümleler düzeltilir ve
+        yayına değip değmediğine karar verilir (w["desk"]). Masa yanıt vermezse ya da düzeltmesi güven vermezse (metin
+        kısalmış, bozulmuş, kaynakta olmayan sayı eklenmiş) yazarın metni olduğu gibi kalır."""
+        cfg = self.cfg
+        if not cfg.get("editorial", "quality_desk", False) or cfg.mock or not self.llm:
+            return w
+        prev = previous if previous and previous.get("body") else None
+        src = "\n".join(f"{s.get('title', '')}\n{s.get('text') or s.get('summary') or ''}" for s in sources)
+        if prev:
+            src += f"\n{prev.get('title')}\n{prev.get('summary')}\n{prev.get('body')}"
+        notes = copy_notes(w, src)
+        try:
+            out = self.llm.json(cfg.get("ai", "writer_model", "claude-sonnet-5"), desk_system(self.brand),
+                                desk_user(sources, w, self.today(), notes, prev), DESK_SCHEMA, max_tokens=12000,
+                                effort=cfg.get("ai", "writer_effort", "medium"))
+        except Exception as e:  # noqa: BLE001
+            log.warning("Yazı işleri masası yanıt vermedi, yazarın metni kullanılacak: %s", str(e)[:160])
+            return w
+        score = out.get("score")
+        desk = {"score": max(1, min(10, int(score))) if str(score).lstrip("-").isdigit() else 0,
+                "verdict": out.get("verdict") or "yayinla", "hold": out.get("hold_reason") or "",
+                "problems": [clip(str(x), 120) for x in out.get("problems") or []][:6]}
+        new = {k: str(out.get(k) or "").strip() for k in ("title", "summary", "body")}
+        new["title"] = clip(new["title"].rstrip("."), 120)
+        new["summary"] = clip(new["summary"], 280)
+        new["body"] = drop_lead_heading(new["body"])
+        old_n, n = len(w["body"].split()), len(new["body"].split())
+        added = set(unsourced_numbers(new["body"] + " " + new["title"], src)) - set(unsourced_numbers(
+            w["body"] + " " + w["title"], src))
+        why = ("eksik alan" if not all(new.values()) else
+               "metin bozuk" if collapsed(new["body"]) else
+               "başlık İngilizce" if looks_english(new["title"]) else
+               "metin çok kısaldı" if n < min(90, old_n * 0.8) or n < old_n * 0.4 else
+               "metin çok uzadı" if n > max(700, old_n * 1.8) else
+               f"kaynakta olmayan sayı: {', '.join(sorted(added)[:4])}" if added else "")
+        if why:
+            log.warning("Yazı işleri düzeltmesi kullanılmadı (%s): %s", why, w["title"])
+            desk["skipped"] = why
+        else:
+            w.update(new)
+            limits = {"short_title": 70, "seo_title": 62, "meta_description": 170}
+            for k, lim in limits.items():
+                v = str(out.get(k) or "").strip()
+                if v:
+                    w[k] = clip(v if k == "meta_description" else v.rstrip("."), lim)
+            line = self._cover_line(out.get("cover_headline"), out.get("cover_highlight"))
+            if line:
+                w.update(line)
+                w["cover_line_v"] = COVERLINE_V
+            pts = [clip(str(x).strip(), 130) for x in out.get("carousel_points") or [] if str(x or "").strip()][:4]
+            if len(pts) >= 3:
+                w["carousel_points"] = pts
+            if out.get("is_claim") and "iddia" not in w["flags"]:
+                w["flags"] = [*w["flags"], "iddia"]
+            self.fixer.post(w)
+        w["desk"] = desk
+        log.info("Yazı işleri: %s, puan %s, %d düzeltme (%s)%s", desk["verdict"], desk["score"], len(desk["problems"]),
+                 w["title"], " · " + " · ".join(desk["problems"][:3]) if desk["problems"] else "")
+        return w
+
+    def _desk_veto(self, d: dict) -> str:
+        """Yazı işleri masası haberi geri çevirdiyse nedeni ("" = yayınlanabilir). Çok önemli haber (8+) yalnızca kaynak
+        ana iddiayı desteklemiyorsa durur; puanı düşük ya da bilgisi az diye gündemin büyük haberi kaçmasın."""
+        k = d.get("desk") or {}
+        big = int(d.get("importance") or 0) >= 8
+        if k.get("verdict") == "yayinlama" and (k.get("hold") == "kaynak_desteklemiyor" or not big):
+            return {"kaynak_desteklemiyor": "kaynak ana iddiayı desteklemiyor", "haber_degil": "haber değeri yok",
+                    "bilgi_yetersiz": "kaynakta yeterli bilgi yok"}.get(k.get("hold") or "", "yayına uygun değil")
+        low = int(self.cfg.get("editorial", "desk_min_score", 5) or 0)
+        if not big and k.get("score") and k["score"] < low:
+            return f"kalite puanı düşük ({k['score']}/10)"
+        return ""
 
     def apply_maintenance(self) -> None:
         """Ayarlardaki bakım listesi (config.yaml → maintenance). Tekrar çalışması zararsızdır.
@@ -992,6 +1088,13 @@ class App:
                     log.warning("Paylaşım görseli yenilenemedi (%s): %s", p["id"], e)
             st.save_post(p)
             log.info("Haber düzeltildi: %s (%s)", p["id"], ", ".join(ch))
+        # reflow: {haber_id: [alt başlık, …]} → satır sonları kaybolmuş metin yeniden bölünür (bir kez; düzgün metne dokunmaz)
+        for pid, marks in (m.get("reflow") or {}).items():
+            p = st.load_post(str(pid))
+            if p and isinstance(marks, list) and collapsed(p.get("body") or ""):
+                p["body"] = reflow(p["body"], [str(x) for x in marks])
+                st.save_post(p)
+                log.info("Haber metni yeniden bölündü: %s", pid)
         # fix_text: {haber_id: [[eski, yeni], …]} → başlık, özet, metin ve paylaşım metinlerinde birebir değiştirme (bir kez)
         for pid, pairs in (m.get("fix_text") or {}).items():
             p = st.load_post(str(pid))
@@ -1006,15 +1109,22 @@ class App:
                 if not (isinstance(pair, (list, tuple)) and len(pair) == 2 and pair[0]):
                     continue
                 old_s, new_s = str(pair[0]), str(pair[1])
-                for k in ("title", "short_title", "seo_title", "summary", "meta_description", "body"):
+                for k in ("title", "short_title", "seo_title", "summary", "meta_description", "body", "focus_keyword",
+                          "cover_text", "cover_headline", "cover_highlight"):
                     if isinstance(p.get(k), str) and old_s in p[k]:
                         p[k] = p[k].replace(old_s, new_s)
                         changed.append(k)
-                if isinstance(p.get("carousel_points"), list):
-                    pts = [x.replace(old_s, new_s) if isinstance(x, str) else x for x in p["carousel_points"]]
-                    if pts != p["carousel_points"]:
-                        p["carousel_points"] = pts
-                        changed.append("carousel_points")
+                for k in ("carousel_points", "tags"):
+                    if isinstance(p.get(k), list):
+                        pts = [x.replace(old_s, new_s) if isinstance(x, str) else x for x in p[k]]
+                        if pts != p[k]:
+                            p[k] = pts
+                            changed.append(k)
+            if {"title", "short_title", "cover_headline"} & set(changed):
+                try:
+                    self._make_og(p)                   # paylaşım görselindeki yazı da düzelsin
+                except Exception as e:  # noqa: BLE001
+                    log.warning("Paylaşım görseli yenilenemedi (%s): %s", p["id"], e)
             if changed:
                 st.save_post(p)
                 log.info("Haber metni düzeltildi: %s (%s)", p["id"], ", ".join(dict.fromkeys(changed)))
@@ -1095,6 +1205,9 @@ class App:
             self._image_feedback(d["image"])
         st.bump(self.today(), "drafts")
         decision, reason = policy.decide(cfg, self.state, self.stats, d)
+        veto = self._desk_veto(d)
+        if veto and decision == "auto":
+            decision, reason = "drop", f"yazı işleri: {veto}"
         d["policy_reason"] = reason
         log.info("Taslak %s [%s] önem=%s güven=%s → %s (%s)", did, d["category"], d["importance"],
                  d["confidence"], decision, reason)
@@ -1156,6 +1269,9 @@ class App:
         }
         st.bump(self.today(), "updates")
         decision, reason = policy.decide(cfg, self.state, self.stats, d)
+        veto = self._desk_veto(d)
+        if veto and decision == "auto":
+            decision, reason = "drop", f"yazı işleri: {veto}"
         d["policy_reason"] = reason
         log.info("Güncelleme taslağı %s → %s: %s (%s)", did, post["id"], decision, reason)
         if decision == "drop":
@@ -1489,6 +1605,34 @@ class App:
         parts += ["", f"Kaynak: {', '.join(self._credits(post))}", "Haberin tamamı profildeki bağlantıda.", "",
                   " ".join("#" + t for t in tags[:8])]
         return "\n".join(parts)
+
+    def channel_tick(self) -> None:
+        """Telegram kanalı (site.telegram dolu ve bot kanalda yöneticiyse): seçilmiş haberler başlık, özet ve bağlantıyla
+        kanala gider. Büyük haber (önem 8+ ya da en az 3 yayın) seçilir; haber sitede açılmadan gönderilmez."""
+        name = str(self.cfg.site.get("telegram") or "").strip().lstrip("@")
+        if not (name and self.tg) or self.quiet() or self.state.get("paused"):
+            return
+        sent = self.state.setdefault("tgc_sent", [])
+        cap = int(self.cfg.get("social", "telegram_channel_per_day", 12) or 0)
+        if self.store.count(self.today(), "tg_channel") >= cap or hours_since(self.state.get("tgc_at")) * 60 < 40:
+            return
+        pool = [p for p in self.store.posts()[:60] if 0.2 <= hours_since(p.get("published_at")) <= 8 and p["id"] not in sent
+                and hot(p) >= 0 and (int(p.get("importance") or 0) >= 8 or outlet_count(p) >= 3)]
+        for p in sorted(pool, key=lambda p: -hot(p))[:2]:
+            url = self.cfg.post_url(p)
+            if head_ok(url + "/" if not url.endswith("/") else url) != 200:
+                continue
+            try:
+                self.tg.send_message("@" + name, f"<b>{esc(p['title'])}</b>\n\n{esc(p.get('summary') or '')}\n\n{url}", preview=True)
+            except TelegramError as e:
+                log.warning("Telegram kanalına gönderilemedi: %s", e)
+                self.state["tgc_at"] = iso(now_utc())
+                return
+            sent.append(p["id"])
+            del sent[:-200]
+            self.state["tgc_at"] = iso(now_utc())
+            self.store.bump(self.today(), "tg_channel")
+            return
 
     def _send_social(self, post: dict, force: bool = False) -> None:
         """Instagram için hazır carousel ve hikâyeyi Telegram'a gönder (elle paylaşım için).
@@ -2233,7 +2377,7 @@ class App:
         lookback = float(gc.get("lookback_days", 75) or 75)
         limit = int(gc.get("max_posts", 14) or 14)
         gap = float(gc.get("min_hours_between", 24) or 24)
-        posts = self.store.posts()[:1000]
+        posts = self.store.posts()   # related_posts lookback_days'te durur (eskiden ilk 1000 haberle sınırlıydı: 75 gün yerine ~27)
         tried = self.state.setdefault("guide_tried", {})
         wait = self.state.setdefault("guide_wait", {})
         for spec in specs:
@@ -2249,6 +2393,9 @@ class App:
                 continue        # yeni bilgi yok ya da bu haberlerle denendi, olmadı: yeni haber gelince tekrar
             if old and hours_since(old.get("updated_at")) < gap:
                 continue
+            if old and spec.get("carry") and not any(
+                    (p.get("refreshed_at") or p.get("published_at") or "") > (old.get("updated_at") or "") for p in rel):
+                continue        # eskiyen haber listeden düştü diye elle doğrulanmış rehber yeniden yazılmaz
             try:
                 return self._write_guide(spec, rel, old, sig)
             except Exception as e:  # noqa: BLE001
@@ -2265,6 +2412,9 @@ class App:
     def _write_guide(self, spec: dict, rel: list[dict], old: dict | None, sig: list[str]) -> bool:
         cfg = self.cfg
         user = guidesmod.guide_user(spec, rel, self.today(), cfg.tz, old)
+        carry = bool(spec.get("carry") and old and old.get("body"))     # elle doğrulanmış önceki sürüm de dayanak sayılır
+        base = rel + ([{"title": old.get("summary", ""), "body": old["body"] + " " +
+                        " ".join(f"{f.get('q')} {f.get('a')}" for f in old.get("faq") or [])}] if carry else [])
         for attempt in range(2):
             try:
                 out = self.llm.json(cfg.get("ai", "writer_model", "claude-sonnet-5"), guidesmod.guide_system(self.brand),
@@ -2280,13 +2430,15 @@ class App:
             summary = clip((out.get("summary") or "").strip(), 280)
             bad = guidesmod.unsupported_numbers(" ".join([body, summary, out.get("seo_title") or "",
                                                           out.get("meta_description") or ""]
-                                                         + [f"{f['q']} {f['a']}" for f in faq]), rel)
+                                                         + [f"{f['q']} {f['a']}" for f in faq]), base)
             if not bad or attempt:
                 break
             # bir kez düzelttir: rakamı haberdeki yazımıyla ver ya da çıkar (hesaplama, dönüştürme yok)
             user += ("\n\nCORRECTION: your previous draft contained numbers that do not appear in the RELATED ARTICLES "
                      f"with the same digits: {', '.join(bad[:12])}. Write every number exactly as it is written in the "
                      "articles, or leave it out. Do not compute, convert or round. Return the full guide again.")
+        if carry and len(body) < 0.8 * len(old["body"]):
+            bad = bad or ["önceki tablolar eksik"]
         if bad or len(body.split()) < 120:
             self.state.setdefault("guide_tried", {})[spec["slug"]] = sig
             log.warning("Rehber yayımlanmadı (%s): %s", spec["slug"],
@@ -2304,6 +2456,8 @@ class App:
              "meta_description": clip((out.get("meta_description") or "").strip() or summary, 160),
              "summary": summary, "body": body, "faq": faq, "based_on": used, "sig": sig,
              "created_at": (old or {}).get("created_at") or now, "updated_at": now, "history": hist[:12]}
+        if carry and old.get("checked"):
+            g["checked"] = old["checked"]
         guidesmod.save_guide(cfg, g)
         self.state.get("guide_tried", {}).pop(spec["slug"], None)
         self.state.get("guide_wait", {}).pop(spec["slug"], None)
@@ -2569,6 +2723,45 @@ class App:
         return (max(0, int(self._ig_cfg("instagram_daily_posts", 4) or 0) - posts),
                 max(0, int(self._ig_cfg("instagram_daily_stories", 7) or 0) - stories))
 
+    def ig_pace(self) -> tuple[int, int]:
+        """Şu saate kadar kullanılabilecek toplam (gönderi, hikâye) sayısı. Günün bütün hakkı sabah harcanmasın: haklar
+        güne yayılır (Aralık 2026: paylaşımların üçte biri sabah 8'deydi, akşam 19'dan sonra hiç yer kalmıyordu)."""
+        h = local(now_utc(), self.cfg.tz)
+        t = h.hour + h.minute / 60
+
+        def upto(key: str, total: int) -> int:
+            plan = self._ig_cfg(key, None)
+            return sum(1 for x in plan if float(x) <= t) if plan else total
+        return (upto("instagram_post_hours", int(self._ig_cfg("instagram_daily_posts", 4) or 0)),
+                upto("instagram_story_hours", int(self._ig_cfg("instagram_daily_stories", 7) or 0)))
+
+    @staticmethod
+    def _ig_huge(post: dict) -> bool:
+        """Saatini beklemeyen haber: günün en büyüğü (önem 9+ ve en az 6 ayrı yayın)."""
+        return int(post.get("importance") or 0) >= 9 and outlet_count(post) >= 6
+
+    def social_tick(self) -> None:
+        """Paylaşım saati gelince son 14 saatin henüz paylaşılmamış haberlerinden en büyüğü masaya gelir (kaç yayının
+        verdiği o ana kadar belli olduğu için seçim daha isabetli olur). Her turda en fazla bir paylaşım seçilir."""
+        if (not self._ig_cfg("instagram_story_hours", None) or not self.ig_enabled or self.state.get("ig_off")
+                or self.state.get("ig_queue")):
+            return
+        day = self._ig_day()
+        posts_ok, stories_ok = self.ig_pace()
+        used_p = sum(x.get("format") == "post" for x in day)
+        used_s = sum(x.get("format") == "story" for x in day)
+        if used_p >= posts_ok and used_s >= stories_ok:
+            return
+        cands = []
+        for p in self.store.posts():
+            if hours_since(p.get("published_at")) > 14:
+                break
+            if (p.get("social") or {}).get("format") == "later" and hot(p) >= 0:
+                cands.append(p)
+        for p in sorted(cands, key=lambda p: -hot(p))[:3]:
+            if self.social_desk(p, forced=True) in IG_FORMATS:
+                return
+
     def _social_fallback(self, post: dict, has_photo: bool) -> dict:
         """Yapay zeka yanıt vermezse kaba kural: çok büyük haber gönderi, büyük haber hikâye, gerisi paylaşılmaz."""
         appeal = int(post.get("appeal") or max(1, int(post.get("importance") or 6) - 1))
@@ -2577,11 +2770,20 @@ class App:
         return {"format": fmt, "score": appeal, "reason": "Yapay zeka yanıt vermedi; ilgi puanına göre karar verildi.",
                 "votes": []}
 
-    def social_desk(self, post: dict) -> str:
+    def social_desk(self, post: dict, forced: bool = False) -> str:
         """Sosyal medya masası (haber editörü, sosyal medya editörü, görsel yönetmen) yayınlanan haberi değerlendirir:
         "post" (kalıcı gönderi + hikâye), "story" (yalnızca hikâye) ya da "none". Günlük sınırlar ve alt puanlar kodda da
         uygulanır; seçilen haber Instagram sırasına girer."""
         posts_left, stories_left = self.ig_budget()
+        if self._ig_cfg("instagram_story_hours", None) and not self._ig_huge(post):
+            if not forced:       # sırasını bekler: paylaşım saatinde günün haberleri arasından seçilir (social_tick)
+                post["social"] = {"format": "later", "score": 0, "votes": [], "at": iso(now_utc()),
+                                  "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."}
+                self.store.save_post(post)
+                return "later"
+            day, (pp, ps) = self._ig_day(), self.ig_pace()
+            posts_left = max(0, min(posts_left, pp - sum(x.get("format") == "post" for x in day)))
+            stories_left = max(0, min(stories_left, ps - sum(x.get("format") == "story" for x in day)))
         ph = self.vis.best_photo(post)
         if not (stories_left or posts_left):
             out = {"format": "none", "score": 0, "reason": "Bugünkü Instagram sınırı doldu.", "votes": []}
@@ -3271,12 +3473,14 @@ class App:
         since = str(self.cfg.get("images", "photo_redo_since", "") or "")
         if not since:
             return
-        # 3: fotoğraf editörü gevşetildi, kaynağın ana görseli ve arşiv görseli eklendi; fotoğrafsız, dikey kapaklı,
-        # yalnızca Wikipedia görselli ya da bulanık kapaklı haberler yeniden denenir
-        done = self.state.setdefault("photo_redo3", [])
+        # 4: kaynakların özgün boyuttaki fotoğrafları alınabiliyor; fotoğrafsız, dikey kapaklı, yalnızca Wikipedia
+        # görselli ya da küçük / bulanık kapaklı haberler yeniden denenir (haber çıktıktan 6 saat sonra: o zamana kadar
+        # haberi veren başka kaynaklar da birikir, onların fotoğrafları da adaydır)
+        done = self.state.setdefault("photo_redo4", [])
         folder = self.cfg.images_dir
         todo = [p for p in self.store.posts()
                 if (p.get("published_at") or "") >= since and p["id"] not in done and not p.get("photos_removed")
+                and hours_since(p.get("published_at")) >= 6
                 and (p.get("image") or {}).get("source") != "ai"
                 and (not self._has_display_photo(p, folder) or self._cover_portrait(p)
                      or all(r.get("credit") == "Wikipedia" for r in p.get("photos") or [])
@@ -3284,7 +3488,9 @@ class App:
         for p in todo:
             done.append(p["id"])
             old = list(p.get("photos") or [])
-            if self._attach_photos(p, draft=False):
+            small = (self._has_display_photo(p, folder) and not self._cover_portrait(p)
+                     and any(r.get("credit") != "Wikipedia" for r in old))
+            if self._attach_photos(p, draft=False, better_than=self._cover_width(p) if small else 0):
                 p["updated_at"] = p.get("updated_at") or p.get("published_at")
                 log.info("Görsel yeniden seçildi: %s (%d fotoğraf)", p["id"], len(p["photos"]))
             elif old and any(photos.wiki_bad(r.get("src", ""), r.get("alt", "")) for r in old):
@@ -3298,7 +3504,12 @@ class App:
                     log.warning("Paylaşım görseli yenilenemedi (%s): %s", p["id"], e)
                 log.info("Uygunsuz Wikipedia görseli kaldırıldı: %s", p["id"])
             self.store.save_post(p)
-        del done[:-400]
+        del done[:-900]
+
+    def _cover_width(self, p: dict) -> int:
+        f = (p.get("image") or {}).get("photo")
+        rec = next((r for r in p.get("photos") or [] if f and r.get("file") == f), {})
+        return int(rec.get("w") or 0)
 
     def _cover_portrait(self, p: dict) -> bool:
         """Sitede kapak olarak gösterilen fotoğraf dikey mi (yatay alanda yalnızca bir şeridi görünür)."""
@@ -3344,8 +3555,26 @@ class App:
                 log.info("Fotoğrafsız habere fotoğraf bulundu: %s (%d → %d)", p["id"], before, len(p["photos"]))
             self.store.save_post(p)
 
-    def _attach_photos(self, d: dict, draft: bool, got: list[dict] | None = None) -> bool:
-        """Kaynaklardan gerçek fotoğrafları al ve kapağı üret. Bulunamazsa False."""
+    def _recent_covers(self, skip: str = "", days: int = 10) -> list[int]:
+        """Son günlerde yayımlanan haberlerin kapak fotoğraflarının parmak izleri (aynı fotoğraf üst üste kapak olmasın)."""
+        cache = self.__dict__.setdefault("_cover_hashes", {})
+        out = []
+        for p in self.store.posts():
+            if hours_since(p.get("published_at")) > 24 * days:
+                break
+            f = (p.get("image") or {}).get("photo")
+            if p["id"] == skip or not f:
+                continue
+            if f not in cache:
+                rec = next((r for r in p.get("photos") or [] if r.get("file") == f), {})
+                cache[f] = int(rec["dh"], 16) if rec.get("dh") else photos.cover_hash(self.cfg.images_dir / f)
+            if cache[f] is not None:
+                out.append(cache[f])
+        return out
+
+    def _attach_photos(self, d: dict, draft: bool, got: list[dict] | None = None, better_than: int = 0) -> bool:
+        """Kaynaklardan gerçek fotoğrafları al ve kapağı üret. Bulunamazsa False.
+        better_than: mevcut kapağın genişliği; yeni kapak belirgin biçimde büyük değilse eskisi kalır."""
         cfg = self.cfg
         if not cfg.get("images", "photos", True) or cfg.mock or cfg.fixtures_dir:
             return False
@@ -3374,12 +3603,17 @@ class App:
                 log.warning("Wikipedia fotoğrafı alınamadı (%s): %s", d.get("id"), e)
                 w = None
             vetted = self._vet_photos(d, [w]) if w else []
-        got = photos_by_quality(vetted)
+        recent = self._recent_covers(d.get("id") or "") if len(vetted) > 1 else []
+        got = photos_by_quality(vetted, (lambda g: bool(g.get("dh")) and any(photos.same_photo(int(g["dh"], 16), h)
+                                                                            for h in recent)) if recent else None)
         if not got or all(not g.get("graphic") and photos.is_portrait(g) for g in got):
             # son çare: aynı konudaki yakın tarihli haberimizin net, yatay fotoğrafı (yalnızca dikey görsel varsa öne geçer)
             arch = self._archive_photo(d)
             got = ([arch] if arch else []) + got
         if not got:
+            return False
+        if better_than and (photos.hero_rank({**got[0], "w": got[0]["image"].width}) > 1
+                            or got[0]["image"].width < better_than * 1.2):
             return False
         folder = self._photo_dir(draft)
         for f in self.store.gallery_files(d["id"], draft):
@@ -3392,6 +3626,8 @@ class App:
             rec = {"src": p["src"], "credit": p["credit"], "page": p["page"], "alt": p["alt"], "kind": p.get("kind", ""),
                    "graphic": bool(p.get("graphic")), "cover_ok": bool(p.get("cover_ok", not p.get("graphic"))),
                    "sharp": p.get("sharp"), "src_w": p["image"].width}
+            if p.get("dh"):
+                rec["dh"] = p["dh"]
             if p.get("archive"):
                 rec["archive"] = True
             if len([r for r in recs if r.get("file")]) < keep:
@@ -3652,9 +3888,14 @@ class App:
         except Exception as e:  # noqa: BLE001
             log.exception("Fotoğraflı kapak hatası: %s", e)
         try:
+            self.social_tick()
             self.ig_tick()
         except Exception as e:  # noqa: BLE001
             log.exception("Instagram hatası: %s", e)
+        try:
+            self.channel_tick()
+        except Exception as e:  # noqa: BLE001
+            log.exception("Telegram kanalı hatası: %s", e)
         self.refresh_covers()
         try:
             self.refresh_keyboards()

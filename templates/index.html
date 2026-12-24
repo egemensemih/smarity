@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import card, slide, rail, row, follow %}
+{% from "_macros.html" import card, slide, rail, row, follow, guide_strip, ad %}
 
 {% block head %}
 {% if featured and featured[0].img %}<link rel="preload" as="image" href="{{ featured[0].img }}" fetchpriority="high">{% endif %}
@@ -98,6 +98,9 @@
     <ol class="rows">{% for p in latest %}{{ row(p) }}{% endfor %}</ol>
   </section>
   {% endif %}
+
+  {{ guide_strip(guides, site.base) }}
+  {% if site.ads %}<div class="wrap">{{ ad(site, 'home') }}</div>{% endif %}
 
   {% if site.follow|length > 1 %}<div class="wrap">{{ follow(site) }}</div>{% endif %}
 

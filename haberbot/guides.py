@@ -113,7 +113,7 @@ def signature(posts: list[dict]) -> list[str]:
 def guide_system(site_name: str) -> str:
     return f"""You are the senior editor of "{site_name}", a Turkish technology news site. You maintain an evergreen
 GUIDE page in Türkiye Türkçesi that people find on Google when they search for the current Türkiye price, fee or
-rule of something (for example "Togg fiyat listesi", "IMEI kayıt ücreti", "elektrikli araç şarj ücretleri").
+rule of something, or the latest state of a product or campaign (for example "Togg fiyat listesi", "IMEI kayıt ücreti", "elektrikli araç şarj ücretleri").
 You write the guide ONLY from the RELATED ARTICLES, which our newsroom has already published with sources.
 
 Accuracy rules (most important):
@@ -127,6 +127,8 @@ Accuracy rules (most important):
 - Date every number by the article that actually contains it, also in the summary. Never present an older price as
   part of a newer list: if the newest list or article did not restate a price, write that the last announced price is
   from the older month (e.g. "Kasım listesinde model fiyatları yer almadı; son açıklanan fiyatlar Ekim 2026'ya ait").
+- If the guide is about something not released yet, separate clearly what the company has confirmed from what is leaked, and
+  attribute every leaked spec, price or date ("sızıntılara göre", "X'in iddiasına göre"); never present a leak as a fact.
 - If the articles do not contain something a reader would expect (a model's price, a campaign), do not invent it;
   leave it out or say in one short sentence that it has not been announced.
 
@@ -155,7 +157,13 @@ def guide_user(spec: dict, posts: list[dict], today: str, tz: str, previous: dic
                   f"title: {p.get('title', '')}", f"summary: {p.get('summary', '')}",
                   f"sources: {', '.join(s.get('name', '') for s in p.get('sources') or [])}",
                   (p.get("body") or "")[:5000], ""]
-    if previous and previous.get("body"):
+    if previous and previous.get("body") and spec.get("carry"):
+        parts += ["CURRENT GUIDE (published; its prices were checked by hand). It counts as a source: keep every table, row and "
+                  "price in it exactly as it is, and change ONLY what a RELATED ARTICLE published after "
+                  f"{tr_date(previous.get('updated_at'), tz, with_time=False)} changes. Update the FAQ accordingly:",
+                  previous["body"][:12000], "FAQ:",
+                  *[f"- {f.get('q')} → {f.get('a')}" for f in previous.get("faq") or []]]
+    elif previous and previous.get("body"):
         parts += ["PREVIOUS VERSION OF THE GUIDE (keep its useful structure; update the numbers from the articles):",
                   previous["body"][:6000]]
     return "\n".join(parts)

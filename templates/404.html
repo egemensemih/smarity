@@ -1,9 +1,20 @@
 {% extends "base.html" %}
+{% from "_macros.html" import card %}
 {% block title %}Sayfa bulunamadı — {{ site.name }}{% endblock %}
 {% block main %}
 <section class="empty">
   <h1>Bu sayfa radarımızda yok.</h1>
   <p>Aradığın haber kaldırılmış ya da adresi değişmiş olabilir.</p>
+  <form class="srch-form big" action="{{ site.search_url }}" method="get" role="search">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input type="search" name="q" placeholder="Haberlerde ara" autocomplete="off" enterkeyhint="search" aria-label="Aranacak sözcük">
+  </form>
   <p><a class="more" href="{{ site.base }}/">Ana sayfaya dön</a></p>
 </section>
+{% if latest %}
+<section class="sec wrap" aria-labelledby="h-son">
+  <div class="sec-head"><h2 id="h-son">Son haberler.</h2></div>
+  <div class="grid">{% for p in latest %}{{ card(p) }}{% endfor %}</div>
+</section>
+{% endif %}
 {% endblock %}

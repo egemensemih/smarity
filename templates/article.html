@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import rail, img, crumbs, follow %}
+{% from "_macros.html" import rail, img, crumbs, follow, ad, heat %}
 {% set active_cat = post.category %}
 {% block title %}{{ post.seo_title }} | {{ site.name }}{% endblock %}
 {% block description %}{{ post.meta_description }}{% endblock %}
@@ -9,8 +9,8 @@
 <meta property="og:description" content="{{ post.meta_description }}">
 <meta property="og:url" content="{{ post.abs_url }}">
 <meta property="og:image" content="{{ post.abs_og }}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{{ post.og_w }}">
+<meta property="og:image:height" content="{{ post.og_h }}">
 <meta property="og:image:alt" content="{{ post.img_alt }}">
 <meta name="twitter:image" content="{{ post.abs_og }}">
 <meta property="article:published_time" content="{{ post.iso }}">
@@ -52,6 +52,7 @@
       <time datetime="{{ post.iso }}">{{ post.date_str }}</time>
       <span class="muted">{{ post.minutes }} dk okuma</span>
       {% if 'iddia' in (post.flags or []) %}<span class="claim" title="Resmî olarak doğrulanmamış; kaynağına atfedilen bilgi">İddia</span>{% endif %}
+      {{ heat(post) }}
     </div>
     <h1>{{ post.title_disp }}</h1>
     <p class="dek">{{ post.summary }}</p>
@@ -94,6 +95,7 @@
   {% endif %}
 
   <div class="art-body">{{ post.body_html|safe }}</div>
+  {{ ad(site, 'article') }}
 
   {% if post.guide %}
   {% set g = post.guide %}
@@ -153,11 +155,17 @@
       </a></li>
       {% endfor %}
     </ol>
+    {% if post.also %}
+    <details class="also">
+      <summary>Bu haberi veren diğer yayınlar <span>{{ post.also|length }}</span></summary>
+      <ul>{% for s in post.also %}<li><a href="{{ s.url|weburl }}" rel="noopener" target="_blank"><b>{{ s.name }}</b> {{ s.title }}</a></li>{% endfor %}</ul>
+    </details>
+    {% endif %}
     <p class="disclosure">
       Bu haber, yukarıdaki kaynaklardan yapay zeka yardımıyla Türkçe derlenmiş
-      {%- if post.publish_mode == 'auto' %} ve yayın masasının doğruluk kuralları çerçevesinde otomatik yayımlanmıştır.{% else %} ve editör onayıyla yayımlanmıştır.{% endif %}
-      {% if post.has_photo %}Fotoğraflar, altlarında belirtilen kaynaklara aittir.{% endif %}
-      Ayrıntılar ve orijinal ifadeler için kaynaklara bakabilirsin.{% if post.updated_str %} Son güncelleme: {{ post.updated_str }}.{% endif %}
+      {%- if post.publish_mode == 'auto' %} ve yayın masasının doğruluk kuralları çerçevesinde otomatik yayımlanmıştır.{% else %} ve editör onayıyla yayımlanmıştır.{% endif %}{{ " " }}
+      {% if post.has_photo %}Fotoğraflar, altlarında belirtilen kaynaklara aittir.{% endif %}{{ " " }}
+      Ayrıntılar ve orijinal ifadeler için kaynaklara bakabilirsin.{% if post.updated_str %} Son güncelleme: {{ post.updated_str }}.{% endif %}{{ " " }}
       {% if legal.owner %}Sorumlu editör: {{ legal.owner }}. {% endif %}<a href="{{ site.base }}/hakkinda/#ilkeler">Yayın ilkelerimiz</a> ·
       Bir hata görürsen <a href="{{ site.base }}/iletisim/">bize bildir</a>.
     </p>

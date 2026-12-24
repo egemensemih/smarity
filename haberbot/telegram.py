@@ -82,12 +82,12 @@ class Telegram:
             for fh in handles:
                 fh.close()
 
-    def send_message(self, chat_id, text: str, keyboard=None, silent=False, reply_to=None) -> dict:
+    def send_message(self, chat_id, text: str, keyboard=None, silent=False, reply_to=None, preview=False) -> dict:
         return self._call("sendMessage", {
             "chat_id": chat_id, "text": text[:4096], "parse_mode": "HTML",
             "reply_markup": {"inline_keyboard": keyboard} if keyboard else None,
             "disable_notification": silent,
-            "link_preview_options": {"is_disabled": True},
+            "link_preview_options": {"is_disabled": not preview},
             "reply_parameters": {"message_id": reply_to, "allow_sending_without_reply": True} if reply_to else None,
         })
 

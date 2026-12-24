@@ -1,6 +1,7 @@
 """Gerçek fotoğraf hattı testleri (ağ yok: sayfa ve görseller sahte)."""
 import sys
 import tempfile
+from datetime import timedelta
 from pathlib import Path
 
 import yaml
@@ -302,6 +303,8 @@ def test_english_title_is_rewritten():
         real = a.llm.json
 
         def fake(model, system, user, schema, **k):
+            if "hold_reason" in schema["properties"]:              # yazı işleri masası ayrı testte
+                raise RuntimeError("masa kapalı")
             out = real(model, system, user, schema, **k)
             calls.append(user)
             if "body" in schema.get("properties", {}) and len(calls) == 1:
@@ -437,11 +440,12 @@ def test_wiki_fallback_rejects_logos_buildings_and_ai_art():
 def test_recent_posts_get_their_photos_reselected(monkeypatch):
     with _App() as (cfg, a):
         cfg.raw["images"]["photo_redo_since"] = "2000-01-01"
+        old = iso(now_utc() - timedelta(hours=8))          # haber çıktıktan 6 saat sonra denenir
         bad_wiki = [{"src": "https://upload.wikimedia.org/x/Sony_headquaters_2.jpg", "credit": "Wikipedia",
                      "page": "https://tr.wikipedia.org/wiki/Sony", "alt": "Sony", "kind": "wiki", "file": "p1-g0.webp",
                      "w": 800, "h": 600}]
-        a.store.save_post(_post(photos=bad_wiki, image={"source": "photo", "photo": "p1-g0.webp"}))
-        a.store.save_post(_post(id="p2", slug="iki", photos=[dict(bad_wiki[0], file="p2-g0.webp")],
+        a.store.save_post(_post(published_at=old, photos=bad_wiki, image={"source": "photo", "photo": "p1-g0.webp"}))
+        a.store.save_post(_post(id="p2", slug="iki", published_at=old, photos=[dict(bad_wiki[0], file="p2-g0.webp")],
                                 image={"source": "photo", "photo": "p2-g0.webp"}))
         shots = [{"image": _photo("#446", seed=1), "src": "https://cdn.ign.com/ps-plus.jpg", "credit": "IGN",
                   "page": "https://ign.com/a", "alt": "", "kind": "og", "graphic": False, "src_kind": "media"}]
@@ -454,7 +458,7 @@ def test_recent_posts_get_their_photos_reselected(monkeypatch):
         assert [r["src"] for r in p1["photos"]] == ["https://cdn.ign.com/ps-plus.jpg"]      # kaynak fotoğrafı geldi
         assert not p2.get("photos") and p2["image"]["source"] == "cover"                     # bina görseli kalktı
         a.redo_recent_photos()                                                               # bir kez çalışır
-        assert sorted(a.state["photo_redo3"]) == ["p1", "p2"]
+        assert sorted(a.state["photo_redo4"]) == ["p1", "p2"]
 
 
 def test_sharp_large_photos_lead_and_blurry_ones_drop():
@@ -551,3 +555,34 @@ def test_plain_edge_for_product_shots(tmp_path):
     _photo("#446", (1600, 900), seed=2).save(tmp_path / "foto.webp")
     assert photos.plain_edge(tmp_path / "urun.webp") == "#ffffff"
     assert photos.plain_edge(tmp_path / "foto.webp") is None
+
+
+def test_small_images_are_fetched_in_full_size(monkeypatch):
+    from haberbot import photos
+    dh = "https://www.donanimhaber.com/images/images/haber/214449/"
+    assert photos.originals("https://www.donanimhaber.com/cache-v2/?t=1&width=-1&text=0&path=" + dh + "oyun214449_0.jpg") \
+        == [dh + "src/oyun214449_0.jpg"]
+    assert photos.originals("https://www.log.com.tr/wp-content/uploads/2026/12/a-660x371.jpg") \
+        == ["https://www.log.com.tr/wp-content/uploads/2026/12/a.jpg"]
+    assert photos.originals("https://imgrosetta.webtekno.com/file/7/7-640xauto.jpg") \
+        == ["https://imgrosetta.webtekno.com/file/7/7-1200xauto.jpg"]
+    assert photos.originals("https://web-cdnprod.aa.com.tr/x/thumbs_b_c_46a.jpg") == ["https://web-cdnprod.aa.com.tr/x/46a.jpg"]
+    assert photos.originals("https://site.com/a.jpg") == []
+    big = _photo("#446", size=(1920, 1080), seed=1)
+    other = _photo("#a31", size=(1920, 1080), seed=9)
+    small = big.resize((660, 371))
+    files = {"https://s.com/a-660x371.jpg": small, "https://s.com/a.jpg": big,
+             "https://s.com/b-660x371.jpg": small, "https://s.com/b.jpg": None}
+    monkeypatch.setattr(photos, "fetch_image", lambda u, *a, **k: files.get(u))
+    assert photos.fetch_best("https://s.com/a-660x371.jpg").width == 1920        # özgün boyut
+    assert photos.fetch_best("https://s.com/b-660x371.jpg").width == 660         # özgünü yoksa eldeki
+    assert other is not None
+
+
+def test_same_cover_is_not_repeated_when_another_photo_fits():
+    from haberbot.app import photos_by_quality
+    a, b = _photo("#446", size=(1600, 900), seed=1), _photo("#a31", size=(900, 506), seed=9)
+    got = [{"image": a, "src": "a", "sharp": 40.0, "cover_ok": True}, {"image": b, "src": "b", "sharp": 40.0, "cover_ok": True}]
+    assert [g["src"] for g in photos_by_quality(got)] == ["a", "b"]
+    assert [g["src"] for g in photos_by_quality(got, lambda g: g["src"] == "a")] == ["b", "a"]
+    assert [g["src"] for g in photos_by_quality(got[:1], lambda g: True)] == ["a"]       # tek fotoğrafsa yine kullanılır

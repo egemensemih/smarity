@@ -79,7 +79,7 @@ def fetch_html(url: str) -> str:
     return html
 
 
-def full_text(url: str, max_chars: int = 7000) -> str:
+def full_text(url: str, max_chars: int = 9000) -> str:
     html = fetch_html(url)
     if not html:
         return ""
@@ -87,7 +87,7 @@ def full_text(url: str, max_chars: int = 7000) -> str:
     try:
         import trafilatura  # type: ignore
 
-        text = trafilatura.extract(html, include_comments=False, include_tables=False,
+        text = trafilatura.extract(html, include_comments=False, include_tables=True,
                                    favor_precision=True) or ""
     except ImportError:
         pass

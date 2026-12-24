@@ -164,7 +164,7 @@ class Fixer:
                   "update_note"):
             v = p.get(k)
             if isinstance(v, str) and v:
-                nv = self.text(v)
+                nv = self.text(repair_body(v) if k == "body" else v)
                 if k in ("title", "short_title", "seo_title", "summary", "meta_description"):
                     nv = self.cap_first(nv)
                 if nv != v:
@@ -187,7 +187,65 @@ SLIPS = ((re.compile(r"\b([Aa])ksı takdirde"), r"\1ksi takdirde"),
          (re.compile(r"\b([Şş])uan\b"), r"\1u an"), (re.compile(r"\b([Yy])anlız"), r"\1alnız"))
 
 
+# iPhone, iPad… Türkçe büyük İ ile yazılmış: "İphone 18" → "iPhone 18"
+I_BRANDS = {"phone": "iPhone", "pad": "iPad", "os": "iOS", "mac": "iMac", "cloud": "iCloud", "padOS".lower(): "iPadOS"}
+I_RE = re.compile(r"\bİ(phone|pados|pad|os|mac|cloud)\b")
+
+
+def repair_body(text: str) -> str:
+    """Yazarın bozuk döndürdüğü biçim: metne düz yazı olarak giren "\\n" satır sonu olur, cümleye yapışan alt başlık ayrılır."""
+    text = (text or "").replace("\\r", "").replace("\\n", "\n")
+    if "nn## " in text:      # ters bölüsü düşmüş satır sonları: "sunuldu.nn## Şubat ayında"
+        text = re.sub(r"nn(?=#{2,3} |[*-] |\*\*|[A-ZÇĞİÖŞÜ])", "\n\n", text)
+    text = re.sub(r"(?<=[.!?…])[ \t]*(#{2,3} )", r"\n\n\1", text)
+    return re.sub(r"\n{3,}", "\n\n", text)
+
+
+def collapsed(body: str) -> bool:
+    """Yazar satır sonlarını düşürmüş mü: alt başlık cümlenin içinde kalmış ya da uzun metin tek paragraf."""
+    b = repair_body(body)
+    return bool(re.search(r"(?<!\n)(?<!^)#{2,3} ", body or "")) or (len(b) > 900 and b.count("\n\n") < 2) \
+        or any(ln.startswith("#") and len(ln) > 130 for ln in b.split("\n"))
+
+
+def reflow(body: str, marks: list[str]) -> str:
+    """Satır sonları kaybolmuş metni yeniden böler: marks alt başlıklardır; "¶" ile başlayan işaret yeni paragrafın ilk
+    sözcükleridir. Liste maddeleri, tablo satırları ve "Neden önemli?" kendi satırına alınır, uzun paragraf bölünür."""
+    s = re.sub(r"\bnn(?=[A-ZÇĞİÖŞÜ])|(?<=[a-zçğıöşü?.!:])nn(?=[A-ZÇĞİÖŞÜ#*])", "\n\n", repair_body(body))
+    s = re.sub(r"(?<=[.)!?])n\* (?=\S)", "\n* ", s)
+    for m in marks:
+        if m.startswith("¶"):
+            s = s.replace(m[1:], "\n\n" + m[1:], 1)
+        else:
+            s = re.sub(r"\s*(?:#{2,3}\s*)+" + re.escape(m) + r"\s*(?:#{2,3}\s*)?", lambda _m, h=m: f"\n\n## {h}\n\n", s, count=1)
+    s = re.sub(r"\s*(?=\*\*Neden önemli\?)", "\n\n", s)
+    if len(re.findall(r"[ \n]\* \S", s)) > 1:
+        s = re.sub(r"(?<=:)[ \t]+\* ", "\n\n* ", s)
+        s = re.sub(r"(?<=\S)[ \t]+\* (?=\S)", "\n* ", s)
+    if "| |" in s:
+        s = re.sub(r"[ \t]+(?=\| [^|\n]+ \| [^|\n]+ \| \|)", "\n\n", s, count=1)
+        s = re.sub(r"\| +\|", "|\n|", s)
+        s = re.sub(r"(\|)[ \t]{2,}(?=[A-ZÇĞİÖŞÜ])", r"\1\n\n", s)
+    out = []
+    for block in re.split(r"\n{2,}", s):
+        block = block.strip()
+        if not block:
+            continue
+        if len(block) <= 480 or block[0] in "#*|-":
+            out.append(block)
+            continue
+        part = ""
+        for sent in re.split(r"(?<=[a-zçğıöşü\d)\"”%][.!?]) (?=[A-ZÇĞİÖŞÜ\"“])", block):
+            if part and len(part) + len(sent) > 400:
+                out.append(part)
+                part = ""
+            part = f"{part} {sent}".strip()
+        out.append(part)
+    return "\n\n".join(out)
+
+
 def slips(text: str) -> str:
+    text = I_RE.sub(lambda m: I_BRANDS[m.group(1)], text)
     for pat, rep in SLIPS:
         text = pat.sub(rep, text)
     return text
@@ -304,3 +362,67 @@ def looks_english(text: str) -> bool:
 
 TR_WORDS = {"ve", "ile", "bir", "yeni", "icin", "oldu", "geliyor", "tanitildi", "aciklandi", "sezon", "tarihi", "fiyati",
             "fiyat", "satis", "ozellikleri", "cikti", "duyurdu", "geldi", "artik"}
+
+
+# ── yayın öncesi metin denetimi (yazı işleri masasına ipucu) ──────────────
+FILLER = ("merakla beklenen", "dikkat çek", "öne çık", "gözler önüne ser", "yeni bir dönem", "önemli bir adım",
+          "teknoloji dünyası", "yerini koru", "olarak değerlendiril", "ses getir", "potansiyeli taşı", "kapı arala",
+          "büyük önem taşı", "bir kez daha göster", "merak konusu", "heyecan yarat", "iddialı bir", "çığır aç",
+          "deneyimini bir üst", "gün yüzüne çık", "önem arz et", "zemin hazırla", "fark yarat")
+# doğal ikilemeler: hata sayılmaz ("adım adım", "ayrı ayrı")
+TWIN_OK = {"adım", "ayrı", "zaman", "tekrar", "parça", "katman", "kelime", "hatta", "sık", "yavaş", "hızlı", "bire", "uzun",
+           "kısa", "derin", "sıcak", "kat", "çeşit", "türlü", "grup", "satır", "madde", "yer", "ara", "tek", "baştan"}
+_NUM = re.compile(r"\d+(?:[.,:]\d+)*")
+
+
+def _digits(text: str) -> set[str]:
+    out = set()
+    for n in _NUM.findall(text or ""):
+        d = re.sub(r"\D", "", n)
+        out.add(d)
+        out.add(d.rstrip("0") or d)                      # 5,30 ≈ 5,3 · 5.000 ≈ 5 bin
+    return out
+
+
+def unsourced_numbers(text: str, source: str) -> list[str]:
+    """Metinde olup kaynakta hiç geçmeyen sayılar. Tek haneliler atlanır (kaynakta yazıyla geçebilir)."""
+    known = _digits(source)
+    out = []
+    for n in _NUM.findall(text or ""):
+        d = re.sub(r"\D", "", n)
+        if len(d) > 1 and d not in known and (d.rstrip("0") or d) not in known and n not in out:
+            out.append(n)
+    return out
+
+
+def drop_lead_heading(body: str) -> str:
+    """Haber alt başlıkla başlamaz: ilk satır "## …" ise atılır (başlığın hemen altında ikinci bir başlık gibi duruyordu)."""
+    return re.sub(r"\A\s*#{1,4} [^\n]*\n+(?=\s*\S)", "", body or "")
+
+
+def copy_notes(res: dict, source: str) -> list[str]:
+    """Taslaktaki ölçülebilir sorunlar: kaynakta olmayan sayı, klişe, yinelenen sözcük, kaynak adıyla başlayan giriş."""
+    body = res.get("body") or ""
+    text = " ".join([res.get("title") or "", res.get("summary") or "", body])
+    low = tr_lower(text)
+    notes = []
+    nums = unsourced_numbers(text, source)
+    if nums:
+        notes.append("Numbers not found in the sources (verify each; delete or correct if unsupported): " + ", ".join(nums[:12]))
+    fill = [f for f in FILLER if f in low]
+    if fill:
+        notes.append("Filler phrases to remove (Turkish stems): " + ", ".join(fill))
+    twins = [m for m in dict.fromkeys(re.findall(r"\b([a-zçğıöşü]{3,}) \1\b", low)) if m not in TWIN_OK]
+    if twins:
+        notes.append("Accidentally repeated words: " + ", ".join(f"{t} {t}" for t in twins))
+    for k in ("summary", "body"):
+        if re.match(r"\W*[^.]{0,60}?(?:aktardığına|haberine|bildirdiğine|duyurusuna|açıklamasına|bilgilere) göre", res.get(k) or ""):
+            notes.append(f"The {k} opens with the source's name instead of the news")
+    if re.search(r"Türkiye[^.]{0,120}(?:henüz|bulunmuyor|yapılmadı|paylaşılmadı|açıklanmadı)", body):
+        notes.append("There is a 'nothing announced for Türkiye' sentence: keep it only if this is a consumer product normally "
+                     "sold in Türkiye, otherwise delete it")
+    sents = [re.sub(r"\W+", " ", tr_lower(x)).strip() for x in re.split(r"(?<=[.!?])\s+", body)]
+    longs = [x for x in sents if len(x) > 40]
+    if len(longs) != len(set(longs)):
+        notes.append("A sentence is repeated in the body")
+    return notes

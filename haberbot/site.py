@@ -1,6 +1,7 @@
 """Statik web sitesi üretici: content/posts/*.json → _site/"""
 from __future__ import annotations
 
+import heapq
 import html as htmlmod
 import json
 import math
@@ -19,7 +20,7 @@ from .markets import view as markets_view
 from .guides import matches as guide_matches
 from .photos import is_portrait, plain_edge
 from .store import Store
-from .textfix import primary_key, tag_display
+from .textfix import drop_lead_heading, primary_key, tag_display
 from .util import clip, hours_since, iso, local, log, now_utc, parse_iso, slugify, tr_date
 
 ASSET_V = "26"
@@ -29,7 +30,7 @@ H2_RE = re.compile(r"<h[1-3]>(.*?)</h[1-3]>", re.S)
 
 
 def render_body(md: str) -> str:
-    safe = htmlmod.escape(md or "", quote=False)
+    safe = htmlmod.escape(drop_lead_heading(md or ""), quote=False)
     out = markdown.markdown(safe, extensions=["sane_lists", "tables"], output_format="html")
     out = re.sub(r'href="(?!https?://)[^"]*"', 'href="#"', out)
     out = re.sub(r"<img\b[^>]*>", "", out)          # metne dışarıdan görsel gömülmez (fotoğraflar ayrı, kaynaklı eklenir)
@@ -63,11 +64,28 @@ def load_keep() -> set[str]:
     return {ln.strip() for ln in f.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")}
 
 
+TR_TOPIC = re.compile(r"türkiye|\btürk|\btl\b|istanbul|ankara|izmir|togg|\bbtk\b|e-devlet|bakanl", re.I)
+
+
+def about_turkiye(p: dict) -> bool:
+    """Türkiye'yi ilgilendiren haber mi (etiket ya da başlık / özet)? Türkçe okur için özgün değeri olan haberler."""
+    return "Türkiye" in (p.get("tags") or []) or bool(TR_TOPIC.search(f"{p.get('title') or ''} {p.get('summary') or ''}"))
+
+
 def is_thin(p: dict, words: int, seo: dict, keep: set[str]) -> bool:
-    """Zayıf sayfa: eski dönemde yazılmış, kısa ve tek kaynaklı, Google'da hiç gösterim almamış haber. Sitede kalır ama
-    arama motorlarına "dizine ekleme" denir ve site haritasına girmez (Kasım 2026 çekirdek güncellemesi sonrası)."""
+    """Zayıf sayfa: sitede kalır ama arama motorlarına "dizine ekleme" denir ve site haritasına girmez. İki kural:
+
+    - eski dönemde (prune_before) yazılmış, kısa ve tek kaynaklı haber (Kasım 2026 çekirdek güncellemesi sonrası)
+    - yayınından prune_single_days gün sonra hâlâ tek yayının verdiği yabancı haber: başka hiçbir yayın önemsememiş,
+      Türkiye'yle ilgisi yok, resmi duyuru değil. Google bunları "taradım, değersiz" diye sayıp siteyi aşağı çekiyor
+      (Aralık 2026: 1.008 sayfa "keşfedildi, dizine eklenmedi").
+    Google'da gösterim almış haberler (seo-keep.txt) her zaman dizinde kalır."""
     if not seo.get("prune_thin", True):
         return False
+    days = float(seo.get("prune_single_days") or 0)
+    if (days and hours_since(p.get("published_at")) > days * 24 and outlet_count(p) < 2 and p.get("slug") not in keep
+            and not about_turkiye(p) and not any(s.get("kind") == "official" for s in p.get("sources") or [])):
+        return True
     before = str(seo.get("prune_before") or "")
     if not before or (p.get("published_at") or "") >= before:
         return False
@@ -330,6 +348,8 @@ class SiteBuilder:
         short = p.get("short_title") or title
         summary = p.get("summary", "")
         seo_title = seo_title_of(p, title, short)
+        # eski haberin paylaşım kapağı siteye konmaz (yer: GitHub Pages sınırı 1 GB); paylaşım görseli fotoğrafı olur
+        old_og = hours_since(pub) > float(self.seo.get("og_days", 45) or 45) * 24
         meta = clean_meta(p.get("meta_description") or "")
         if len(meta) < 70:  # yedek: özet + ilk paragraf
             meta = summary if len(summary) >= 110 else f"{summary} {plain(p.get('body', ''))}"
@@ -367,7 +387,11 @@ class SiteBuilder:
             "tag_list": tags,
             "abs_url": cfg.post_url(p),
             "img": disp_url,
-            "abs_og": (og := f"{cfg.site_url}/img/{p['id']}-og.jpg" if has_og else f"{cfg.site_url}/static/og-default.jpg"),
+            "og_file": f"{p['id']}-og.jpg" if has_og and not (old_og and disp_url) else "",
+            "abs_og": (og := f"{cfg.site_url}/img/{p['id']}-og.jpg" if has_og and not (old_og and disp_url)
+                       else f"{cfg.site_url}{disp_url[len(b):]}" if disp_url else f"{cfg.site_url}/static/og-default.jpg"),
+            "og_w": disp.get("w") if old_og and disp_url else 1200, "og_h": disp.get("h") if old_og and disp_url else 630,
+            **self._heat(p),
             "abs_img": f"{cfg.site_url}{disp_url[len(b):]}" if disp_url else og,
             "date_str": tr_date(pub, cfg.tz),
             "date_short": tr_date(pub, cfg.tz, with_time=False),
@@ -394,6 +418,18 @@ class SiteBuilder:
             "update_list": [{"date": tr_date(u.get("at"), cfg.tz), "iso": u.get("at", ""), "note": u.get("note", "")}
                             for u in reversed(p.get("updates") or []) if u.get("note")],
         }
+
+    @staticmethod
+    def _heat(p: dict) -> dict:
+        """Haberin büyüklüğü: kaç ayrı yayın verdi. 4 ve üstünde kartta ve haberde görünür; haberin altında, metne kaynak
+        olmayan ama aynı haberi veren yayınlar da bağlantısıyla listelenir."""
+        own = {s.get("name") for s in p.get("sources") or []}
+        also: dict[str, dict] = {}
+        for s in p.get("coverage") or []:
+            if s.get("name") and s["name"] not in own and s["name"] not in also and re.match(r"https?://", s.get("url") or ""):
+                also[s["name"]] = {"name": s["name"], "url": s["url"], "title": s.get("title") or ""}
+        n = outlet_count(p)
+        return {"outlets_n": n if n >= 4 else 0, "also": list(also.values())[:14]}
 
     def _photos(self, p: dict, short: str) -> list[dict]:
         """Haberin gerçek fotoğrafları. Yerel kopyası olmayan fotoğraf kaynaktaki adresinden gösterilir."""
@@ -549,6 +585,29 @@ class SiteBuilder:
         return {"featured": featured, "top": top, "latest": latest, "discover": pool, "shown": shown,
                 "ranked": ranked}
 
+    @staticmethod
+    def _related_index(posts: list[dict]):
+        """İlgili haberler: ortak konu sayısı × 2 + aynı kategori, eşitlikte yeni olan önce. Konudan habere dizin kurulur;
+        her haber için bütün arşiv sıralanmaz (2.300 haberde site üretimi dakikalarca sürüyordu)."""
+        pos = {p["id"]: i for i, p in enumerate(posts)}
+        tags = {p["id"]: {t["slug"] for t in p["tag_list"]} for p in posts}
+        by_tag: dict[str, list[dict]] = {}
+        by_cat: dict[str, list[dict]] = {}
+        for p in posts:
+            by_cat.setdefault(p["category"], []).append(p)
+            for t in tags[p["id"]]:
+                by_tag.setdefault(t, []).append(p)
+
+        def related(p: dict, n: int) -> list[dict]:
+            mine = tags[p["id"]]
+            cand = {q["id"]: q for t in mine for q in by_tag[t]}
+            for q in by_cat[p["category"]][:n + 1] + posts[:n + 1]:
+                cand[q["id"]] = q
+            cand.pop(p["id"], None)
+            return heapq.nsmallest(n, cand.values(), key=lambda q: (
+                -(len(mine & tags[q["id"]]) * 2 + (q["category"] == p["category"])), pos[q["id"]]))
+        return related
+
     def build(self) -> int:
         cfg, b = self.cfg, self.base
         seo = cfg.raw.get("seo") or {}
@@ -614,6 +673,11 @@ class SiteBuilder:
             "cf_analytics": str(((cfg.raw.get("analytics") or {}).get("cloudflare_token") or "")).strip(),
         }
         site["follow"] = follow_links(site)
+        # reklam altyapısı: varsayılan kapalı. Açılınca (ads.enabled + AdSense yayıncı numarası) yerler ayrılmış olarak gelir
+        ads = cfg.raw.get("ads") or {}
+        client = str(ads.get("client") or "").strip()
+        site["ads"] = ({"client": client, "slots": ads.get("slots") or {}}
+                       if ads.get("enabled") and re.fullmatch(r"ca-pub-\d{10,20}", client) else None)
         legal = {k: str(v).strip() for k, v in (cfg.raw.get("legal") or {}).items() if v}
         ctx = {"site": site, "legal": legal}
         # sürekli güncel rehberler: ilgili haberlerin altında rehbere bağlantı çıkar (eski aylık listeden güncel olana)
@@ -636,7 +700,7 @@ class SiteBuilder:
         for p in posts:
             # yazılı kapak ({id}.webp) sitede kullanılmaz (paylaşım görseli -og.jpg ayrı); yalnızca görünen görsel kopyalanır
             names = [p["disp"]["file"]] if p["disp"].get("file") else []
-            names += [f"{p['id']}-og.jpg"]
+            names += [p["og_file"]] if p["og_file"] else []
             names += [ph["file"] for ph in p.get("photos") or [] if ph.get("file") and not ph.get("remote")]
             for name in dict.fromkeys(names):
                 src = cfg.images_dir / name
@@ -648,7 +712,7 @@ class SiteBuilder:
         home = self._home(posts, n_feat, int((cfg.raw.get("home") or {}).get("max_per_category", 3) or 0))
         featured = home["featured"]
         for p in featured:   # manşette tek, sakin bir zemin: görselden renk alınmaz (her slaytta başka renk olmasın)
-            p["slide_bg"], p["slide_dark"] = "#F5F5F7", False
+            p["slide_bg"], p["slide_dark"] = "", False
         shown = set(home["shown"])
         rails = []
         for c in sorted(cats, key=lambda c: -c["count"]):
@@ -660,7 +724,7 @@ class SiteBuilder:
         pages = max(1, (len(posts) + per - 1) // per)
         self._write("index.html", self.env.get_template("index.html").render(
             **ctx, featured=featured, top=home["top"], latest=home["latest"], discover=home["discover"],
-            rails=rails, tags=site["top_tags"], markets=markets_view(store.state),
+            rails=rails, tags=site["top_tags"], markets=markets_view(store.state), guides=guides[:8],
             latest_iso=max((q["iso"] for q in posts), default=site["built_iso"]),
             latest_str=tr_date(max((q.get("published_at") or "" for q in posts), default=None), cfg.tz),
             all_url=f"{b}/haberler/", canonical=cfg.site_url + "/"))
@@ -672,7 +736,7 @@ class SiteBuilder:
             self._write(rel, self.env.get_template("archive.html").render(
                 **ctx, posts=chunk, page=n, pages=pages, total=len(posts),
                 prev_url=url(n - 1) if n > 1 else None, next_url=url(n + 1) if n < pages else None,
-                canonical=cfg.site_url + url(n)[len(b):]))
+                canonical=cfg.site_url + url(n)[len(b):], noindex=n > 1))
         # eski arşiv adresleri (/sayfa/N/) yeni sayfalara yönlenir
         for n in range(2, pages + 2):
             target = f"{cfg.site_url}/haberler/" if n - 1 <= 1 else f"{cfg.site_url}/haberler/sayfa/{n - 1}/"
@@ -682,11 +746,9 @@ class SiteBuilder:
                         f'<a href="{target}">Tüm haberler</a>')
 
         # haber sayfaları
+        related_of = self._related_index(posts)
         for p in posts:
-            same_tag = {t["slug"] for t in p["tag_list"]}
-            related = sorted((q for q in posts if q["id"] != p["id"]),
-                             key=lambda q: (-(len(same_tag & {t["slug"] for t in q["tag_list"]}) * 2
-                                              + (q["category"] == p["category"])), posts.index(q)))[:8]
+            related = related_of(p, 8)
             # sıradaki haber: aynı kategoriden en dikkat çekici güncel haber, yoksa genel seçkiden
             pool = [q for q in home["ranked"][:24] if q["id"] != p["id"]]
             nxt = next((q for q in pool if q["category"] == p["category"]), pool[0] if pool else None)
@@ -705,21 +767,36 @@ class SiteBuilder:
             parts = p["path"].split("/")
             if len(parts) == 4:
                 months |= {"/".join(parts[:2]), "/".join(parts[:3])}
+        per_list = int(cfg.site.get("posts_per_list", 36) or 36)
+
+        def paged(rel: str, rows: list[dict], tpl: str, noindex: bool, limit: int = 0, **kw) -> None:
+            """Kategori / konu listesi sayfa sayfa yazılır; 2. sayfadan sonrası dizine eklenmez (yalnızca liste)."""
+            rows = rows[:limit] if limit else rows
+            n_pages = max(1, (len(rows) + per_list - 1) // per_list)
+            at = lambda k: f"{b}/{rel}/" if k == 1 else f"{b}/{rel}/sayfa/{k}/"  # noqa: E731
+            for n in range(1, n_pages + 1):
+                self._write(f"{rel}/index.html" if n == 1 else f"{rel}/sayfa/{n}/index.html",
+                            self.env.get_template(tpl).render(
+                                **ctx, **kw, posts=rows[(n - 1) * per_list:n * per_list], page=n, pages=n_pages,
+                                prev_url=at(n - 1) if n > 1 else None, next_url=at(n + 1) if n < n_pages else None,
+                                canonical=cfg.site_url + at(n)[len(b):], noindex=noindex or n > 1))
         for c in cats:
-            cp = [p for p in posts if p["category"] == c["slug"]][:120]
-            self._write(f"{c['slug']}/index.html", self.env.get_template("category.html").render(
-                **ctx, cat=c, posts=cp, active_cat=c["slug"], canonical=c["abs_url"], noindex=not cp))
+            cp = [p for p in posts if p["category"] == c["slug"]]
+            paged(c["slug"], cp, "category.html", not cp, cat=c, active_cat=c["slug"],
+                  guides=[g for g in guides if g.get("category") == c["slug"]])
             self._redirect(f"kategori/{c['slug']}/index.html", c["abs_url"], c["seo_title"])
         for m in sorted(months):
             cat = m.split("/")[0]
             if cat in CATEGORIES:
                 self._redirect(f"{m}/index.html", f"{cfg.site_url}/{cat}/", category_seo(cat)[0])
 
-        # konu (etiket) sayfaları: tek haberlik konular dizine eklenmez (ince içerik)
+        # konu (etiket) sayfaları: az haberli konular dizine eklenmez (ince içerik); tek haberlik konunun sayfası üretilmez
+        # (hiçbir yerden bağlantı almıyordu, 2.000 boş sayfa demekti)
+        tag_min = int(seo.get("tag_min_posts", 5) or 5)
         for t in tags:
-            self._write(f"etiket/{t['slug']}/index.html", self.env.get_template("tag.html").render(
-                **ctx, tag=t, posts=tag_posts[t["slug"]][:120], canonical=f"{cfg.site_url}/etiket/{t['slug']}/",
-                noindex=t["idx_count"] < 2))
+            if t["count"] >= 2:
+                paged(f"etiket/{t['slug']}", tag_posts[t["slug"]], "tag.html", t["idx_count"] < tag_min, limit=360, tag=t,
+                      guides=[g for g in guides if any(tag_slug(m) == t["slug"] for m in g["spec"].get("match") or [])])
 
         for g in guides:
             self._write(f"rehber/{g['slug']}/index.html", self.env.get_template("guide.html").render(
@@ -748,7 +825,8 @@ class SiteBuilder:
         ig_posts = sorted((p for p in posts if (p.get("ig") or {}).get("at")), key=lambda p: p["ig"]["at"], reverse=True)
         self._write("instagram/index.html", self.env.get_template("instagram.html").render(
             **ctx, posts=ig_posts[:36], canonical=f"{cfg.site_url}/instagram/", noindex=True))
-        self._write("404.html", self.env.get_template("404.html").render(**ctx, canonical=cfg.site_url + "/", noindex=True))
+        self._write("404.html", self.env.get_template("404.html").render(
+            **ctx, latest=posts[:3], canonical=cfg.site_url + "/", noindex=True))
         # arama sayfası (/ara/?q=…) ve tarayıcıda aranan haber dizini
         self._write("ara/index.html", self.env.get_template("search.html").render(
             **ctx, canonical=f"{cfg.site_url}/ara/", noindex=True, search_page=True))
@@ -776,7 +854,10 @@ class SiteBuilder:
             **ctx, posts=posts[:40], now_rfc=format_datetime(now_utc())))
         self._write("sitemap.xml", self.env.get_template("sitemap.xml").render(
             **ctx, posts=[p for p in posts if not p["thin"]], cats=[c for c in cats if c["count"]],
-            tags=[t for t in tags if t["idx_count"] >= 2], pages=pages, guides=guides))
+            tags=[t for t in tags if t["idx_count"] >= tag_min], pages=pages, guides=guides))
+        # reklam ağının istediği yetkili satıcı dosyası: yalnızca reklam açıksa ve yayıncı numarası yazılıysa
+        if site["ads"]:
+            self._write("ads.txt", f"google.com, {site['ads']['client'].removeprefix('ca-')}, DIRECT, f08c47fec0942fa0\n")
         # ana ekrana eklenebilir site (PWA bildirimi)
         self._write("manifest.webmanifest", json.dumps({
             "name": cfg.site.get("name", "Smarity"), "short_name": cfg.site.get("name", "Smarity"),

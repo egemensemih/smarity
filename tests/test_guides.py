@@ -108,3 +108,29 @@ def test_failing_guide_does_not_block_others():
         assert a.guides_tick() is False and a.state["guide_err"]["slug"] == "imei-kayit-ucreti"
         assert a.guides_tick() is True and seen == [True, False]           # IMEI beklerken Togg yazıldı
         assert G.guide_path(cfg, "togg-fiyat-listesi").exists()
+
+
+def test_hand_checked_guide_keeps_its_prices():
+    """carry: önceki sürümdeki (elle doğrulanmış) fiyatlar dayanak sayılır; tabloları düşüren sürüm yayımlanmaz."""
+    with _App() as (cfg, a):
+        spec = {**SPEC, "carry": True}
+        cfg.raw["guides"] = {"enabled": True, "min_posts": 2, "min_hours_between": 0, "list": [spec]}
+        _imei_posts(a)
+        rows = "\n\n".join(f"Servis {i} aylık {i}11,90 TL ve yıllık {i}99,90 TL olarak uygulanıyor." for i in range(2, 9)) * 3
+        old = {"slug": spec["slug"], "title": "T", "h1": "H", "body": rows, "faq": [], "sig": [], "summary": "Özet.",
+               "updated_at": "2020-01-01T00:00:00Z", "created_at": "2020-01-01T00:00:00Z", "checked": {"date": "1 Ocak", "sources": []}}
+        G.save_guide(cfg, old)
+
+        class LLM:
+            body = "Yeni ücret 69.358 TL. " + " ".join(["Kısa metin."] * 80)
+
+            def json(self, model, system, user, schema, **_k):
+                assert "CURRENT GUIDE" in user
+                return {"seo_title": "S", "meta_description": "M", "summary": "Özet.", "body": self.body, "faq": [], "changes": "c", "used": []}
+        a.llm = LLM()
+        assert not a.guides_tick()                                   # eski tablolar kaybolmuş: yayımlanmaz
+        a.state["guide_tried"] = {}
+        LLM.body = rows + "\n\nYeni ücret 69.358 TL."
+        assert a.guides_tick()
+        g = G.load_guides(cfg)[0]
+        assert "211,90 TL" in g["body"] and "69.358" in g["body"] and g["checked"]["date"] == "1 Ocak"
