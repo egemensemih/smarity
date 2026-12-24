@@ -65,25 +65,29 @@
   },
   "photos": [
     {
-      "src": "https://upload.wikimedia.org/wikipedia/en/9/9f/Epic_Games_Store_Screen_Shot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "credit": "Wikipedia",
-      "page": "https://en.wikipedia.org/wiki/Epic_Games_Store",
-      "alt": "Epic Games Store",
-      "kind": "wiki",
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261210224349&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214042/epic-games-1-149-tl-degerinde-oyun-hediye-ediyor214042_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/epic-games-1-149-tl-degerinde-oyun-hediye-ediyor--214042",
+      "alt": "",
+      "kind": "body",
       "graphic": false,
       "cover_ok": true,
-      "sharp": 60.4,
-      "src_w": 640,
+      "sharp": 53.7,
+      "src_w": 1920,
+      "dh": "1a1a3a9af333171f",
       "file": "02111a9db3-g0.webp",
-      "w": 640,
-      "h": 480
+      "w": 1600,
+      "h": 900
     }
   ],
   "photos_v": 2,
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "02111a9db3-g0.webp",
+    "credit": "DonanımHaber",
+    "page": "https://www.donanimhaber.com/epic-games-1-149-tl-degerinde-oyun-hediye-ediyor--214042",
+    "src": "https://www.donanimhaber.com/cache-v2/?t=20261210224349&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214042/epic-games-1-149-tl-degerinde-oyun-hediye-ediyor214042_0.jpg",
     "layout": "manset",
-    "palette": "gaming-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -124,5 +128,6 @@
     "format": "story",
     "at": "2026-12-11T05:01:57Z",
     "permalink": ""
-  }
+  },
+  "updated_at": "2026-12-10T21:09:13Z"
 }
