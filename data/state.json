@@ -888,7 +888,7 @@
       "drafts": 23,
       "published": 22,
       "auto": 22,
-      "instagram": 2,
+      "instagram": 3,
       "instagram_story": 5,
       "updates": 1,
       "updated": 1,
@@ -897,7 +897,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-24T16:23:57Z",
+  "last_build": "2026-12-24T16:30:18Z",
   "build_sig": "c423da015448444e",
   "commands_version": 6,
   "queue": [
@@ -1026,9 +1026,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/inovasyon/2026/12/kaan-p1-prototipi-ilk-ucusun-tamamladi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2699,30 +2697,7 @@
     "cf0b96afb3:t:b1b71b15",
     "5881c797ff:t:d3e6de72"
   ],
-  "ig_queue": [
-    {
-      "id": "a60c4795b4",
-      "queued_at": "2026-12-24T16:19:26Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Türkiye'nin en önemli savunma sanayii gelişmesi olması ve etkileyici bir görselle desteklenmesi nedeniyle günün son post hakkı için en yüksek önceliğe sahiptir.",
-      "mid": 3992,
-      "vtried": [
-        "auto",
-        "contain"
-      ],
-      "vcheck": {
-        "variant": "contain",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine uygun, okunaklı, güvenli alan kurallarına sadık ve profesyonel bir tasarıma sahip.",
-        "at": "2026-12-24T16:23:56Z"
-      },
-      "variant": "contain",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-18": [
@@ -3052,15 +3027,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-24T09:31:48Z",
+  "ig_last_at": "2026-12-24T16:26:05Z",
   "ig_done": [
-    {
-      "id": "095b6a780d",
-      "at": "2026-11-25T13:05:54Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "888cc32055",
       "at": "2026-11-25T19:13:10Z",
@@ -4453,6 +4421,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "a60c4795b4",
+      "at": "2026-12-24T16:26:05Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
