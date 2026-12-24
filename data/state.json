@@ -890,21 +890,19 @@
       "published": 12,
       "auto": 12,
       "instagram": 2,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "updates": 1,
       "updated": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-24T08:22:18Z",
+  "last_build": "2026-12-24T08:31:31Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/sosyal-medya-yas-dogrulama-vpn/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,29 +2569,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "dac035c5f3",
-      "queued_at": "2026-12-24T08:14:35Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Sosyal medya yas dogrulamasi ve VPN onlemleri ulke gundemi icin onemli olsa da, gorsel ve format dengesi goz onune alinarak story olarak paylasilmasi kararlastirildi.",
-      "mid": 3972,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel ve tipografi marka standartlarına tamamen uygun, güvenle paylaşılabilir.",
-        "at": "2026-12-24T08:22:17Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-18": [
@@ -2911,15 +2887,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-24T07:49:50Z",
+  "ig_last_at": "2026-12-24T08:24:14Z",
   "ig_done": [
-    {
-      "id": "6f3a7da363",
-      "at": "2026-11-25T11:32:46Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "77a474b940",
       "at": "2026-11-25T11:53:49Z",
@@ -4312,6 +4281,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "dac035c5f3",
+      "at": "2026-12-24T08:24:14Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4541,32 +4517,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-24T08:13:16Z",
-    "at": "2026-12-24T08:13:18Z",
+    "tried": "2026-12-24T08:28:14Z",
+    "at": "2026-12-24T08:28:15Z",
     "data": {
       "USD": {
-        "v": 51.6307,
+        "v": 51.6305,
         "ch": 0.28
       },
       "EUR": {
-        "v": 55.212,
-        "ch": 0.15
+        "v": 55.1844,
+        "ch": 0.1
       },
       "GBP": {
-        "v": 66.039,
-        "ch": 0.21
+        "v": 65.9957,
+        "ch": 0.15
       },
       "GRA": {
-        "v": 6063.82,
-        "ch": 1.19
+        "v": 6069.11,
+        "ch": 1.27
       },
       "XU100": {
-        "v": 11112.3,
-        "ch": 1.49
+        "v": 11130.21,
+        "ch": 1.65
       },
       "BTC": {
-        "v": 47988.67,
-        "ch": 1.383
+        "v": 48070.0,
+        "ch": 1.652
       }
     }
   }
