@@ -1,31 +1,26 @@
-{% extends "_base.html" %}
-{% block css %}
-.img { top: 0; right: 0; bottom: 0; width: 600px;
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 22%); mask-image: linear-gradient(to right, transparent 0, #000 22%); }
-.txt { position: absolute; top: 0; bottom: 0; left: 64px; width: 600px; display: flex; flex-direction: column; padding: 56px 0 50px; z-index: 2; }
-.txt .brand { font-size: 26px; }
-.txt .body { margin-top: auto; display: grid; gap: 14px; }
-.txt .kicker { font-size: 24px; }
-.txt h1 { font-size: 54px; max-height: 232px; }
-.txt .meta { margin-top: 26px; font-size: 20px; color: var(--muted); }
-.txt .stat { font-size: 116px; width: 100%; }
-.txt .stat-label { font-size: 22px; color: var(--muted); margin-top: -6px; }
-.l-stat .txt h1 { font-size: 34px; line-height: 1.12; max-height: 120px; margin-top: 8px; }
-{% endblock %}
-{% block body %}
-<div class="img"><img src="{{ hero }}" alt=""></div>
-<div class="txt">
-  {% include "_brand.html" %}
-  <div class="body">
-    <div class="kicker">{{ kicker }}</div>
-    {% if layout == "stat" %}
-      <div class="stat" data-fitw>{{ stat }}</div>
-      {% if stat_label %}<div class="stat-label">{{ stat_label }}</div>{% endif %}
-      <h1 data-max="120">{{ title }}</h1>
-    {% else %}
-      <h1 data-max="232">{{ title }}</h1>
-    {% endif %}
-  </div>
-  <div class="meta">Kaynak: {{ credits }} · {{ date }}</div>
-</div>
-{% endblock %}
+{# Paylaşım görseli (WhatsApp, X, Google): Instagram kartlarıyla aynı dil. Fotoğraf varsa her zaman gösterilir:
+   yatay fotoğraf tam zemin, dikey / düz zeminli / ekran görüntüsü sağda bütün hâliyle; yoksa kategori renginde düz zemin. #}
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><style>
+{% include "_kart.html" %}
+.logo { height: 40px; } .chip { font-size: 27px; padding: 12px 20px; } .meta { font-size: 21px; }
+</style></head>
+<body class="{{ '' if photo else 'solid' }}">
+{% if photo and fit %}
+  <div class="pic fit" style="right:0;top:0;bottom:0;width:560px">{% if not edge %}<img class="under" src="{{ photo }}" alt="">{% endif %}<img src="{{ photo }}" alt=""></div>
+  <img class="logo abs" src="{{ logo_light_uri }}" style="left:56px;top:52px" alt="">
+  <div class="abs" style="left:56px;width:536px;bottom:96px"><span class="chip">{{ label }}</span><h1 data-max="310" style="font-size:62px;margin-top:22px">{{ headline }}</h1></div>
+{% elif photo %}
+  <div class="pic" style="inset:0"><img src="{{ photo }}" alt=""></div>
+  <div class="abs" style="inset:0;background:linear-gradient(to top, rgba(8,9,14,.94) 0%, rgba(8,9,14,.80) 28%, rgba(8,9,14,0) 66%)"></div>
+  <div class="abs" style="left:0;top:0;width:420px;height:170px;background:radial-gradient(120% 120% at 0 0, rgba(8,9,14,.72), rgba(8,9,14,0) 70%)"></div>
+  <img class="logo abs" src="{{ logo_light_uri }}" style="left:56px;top:46px" alt="">
+  <div class="abs" style="left:56px;right:56px;bottom:74px"><span class="chip">{{ label }}</span><h1 data-max="150" style="font-size:68px;margin-top:20px">{{ headline }}</h1></div>
+{% else %}
+  <img class="logo abs" src="{{ logo_light_uri }}" style="left:56px;top:52px" alt="">
+  <div class="abs" style="left:56px;right:56px;bottom:80px">{% if stat %}<div class="num" data-fitw style="font-size:190px">{{ stat }}</div><div class="meta" style="font-size:30px;margin:8px 0 34px">{{ stat_label }}</div>{% endif %}
+  <span class="chip">{{ label }}</span><h1 data-max="{{ 140 if stat else 330 }}" style="font-size:{{ 60 if stat else 96 }}px;margin-top:22px">{{ headline }}</h1></div>
+{% endif %}
+{% if photo_credit %}<div class="abs meta" style="left:56px;bottom:32px">Görsel: {{ photo_credit }}</div>{% endif %}
+{% include "_kart_js.html" %}
+</body></html>

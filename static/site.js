@@ -543,3 +543,23 @@
     });
   });
 })();
+
+// Aydınlık / karanlık görünüm: varsayılan cihazın ayarı; düğmeye basılınca seçim bu tarayıcıda saklanır
+(function () {
+  var root = document.documentElement, btns = document.querySelectorAll("[data-theme-toggle]");
+  function get() { try { return localStorage.getItem("tema"); } catch (e) { return null; } }
+  function apply(t) {
+    root.setAttribute("data-theme", t);
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === "dark" ? "#0F0F12" : "#FFFFFF";
+    btns.forEach(function (b) { b.setAttribute("aria-label", t === "dark" ? "Aydınlık görünüme geç" : "Karanlık görünüme geç"); });
+  }
+  apply(root.getAttribute("data-theme") || "light");
+  btns.forEach(function (b) { b.addEventListener("click", function () {
+    var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    try { localStorage.setItem("tema", t); } catch (e) {}
+    apply(t);
+  }); });
+  var mq = window.matchMedia && matchMedia("(prefers-color-scheme: dark)");
+  if (mq && mq.addEventListener) mq.addEventListener("change", function (e) { if (!get()) apply(e.matches ? "dark" : "light"); });
+  window.addEventListener("storage", function (e) { if (e.key === "tema" && e.newValue) apply(e.newValue); });
+})();

@@ -106,6 +106,8 @@ Otomatik yayınlanan 2 haberi 3 gün içinde kaldırırsan otomatik yayın kendi
 Komutlar: /manset /secki /durum /bekleyen /mod /topla /duraklat /devam /kaynaklar /instagram /rapor"""
 
 
+OG_VERSION = 3          # paylaşım görselinin tasarım sürümü (değişince son 7 günün görselleri yenilenir)
+
 # bakım listesiyle (maintenance.fix_posts) düzeltilebilen alanlar
 FIXABLE = {"title", "short_title", "seo_title", "summary", "meta_description", "category", "carousel_points"}
 
@@ -3745,7 +3747,11 @@ class App:
         """Paylaşım görseli: fotoğraflı kapak (logo, kategori ve fotoğraf kredisiyle) ya da özet kartı."""
         st = self.store
         img = p.get("image") or {}
-        photo = self.cfg.images_dir / img["photo"] if img.get("source") == "photo" and img.get("photo") else None
+        p["og_v"] = OG_VERSION
+        if img.get("source") != "ai":
+            self.vis.render_card(p, "og", st.post_image(p["id"]), st.post_og(p["id"]))
+            return
+        photo = self.cfg.images_dir / img["photo"] if img.get("photo") else None
         if photo is not None and photo.exists():
             try:
                 self.vis.photo_cover(p, photo, st.post_og(p["id"]), size=(1200, 630), brand=True, kicker=True,
@@ -3797,6 +3803,24 @@ class App:
         else:
             p.pop("photos", None)
         p["photos_v"] = self.PHOTOS_V
+
+    def refresh_og(self, limit: int = 20, days: int = 7) -> None:
+        """Paylaşım görselinin tasarımı değişince son günlerin haberlerini yenile (eskiler olduğu gibi kalır: depo şişmesin)."""
+        n = 0
+        for p in self.store.posts():
+            if n >= limit or hours_since(p.get("published_at")) > 24 * days:
+                break
+            if p.get("og_v") == OG_VERSION:
+                continue
+            try:
+                self._make_og(p)
+            except Exception as e:  # noqa: BLE001
+                log.warning("Paylaşım görseli yenilenemedi (%s): %s", p["id"], e)
+                return
+            self.store.save_post(p)
+            n += 1
+        if n:
+            log.info("Paylaşım görselleri yenilendi: %d", n)
 
     def upgrade_photos(self, limit: int = 30) -> None:
         """Fotoğraflı haberleri yeni düzene geçir; fotoğraflı kapak tasarımı değişince kapakları yenile."""
@@ -3898,6 +3922,7 @@ class App:
                 log.exception("Fotoğraf işlemi hatası: %s", e)
         try:
             self.upgrade_photos()
+            self.refresh_og()
         except Exception as e:  # noqa: BLE001
             log.exception("Fotoğraflı kapak hatası: %s", e)
         try:

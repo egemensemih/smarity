@@ -9,13 +9,14 @@ from __future__ import annotations
 
 import base64
 import io
+import re
 import time
 from pathlib import Path
 
 import requests
-from PIL import Image
+from PIL import Image, ImageChops
 
-from . import covers
+from . import covers, photos
 from .config import Config, category_color, category_label
 from .render import Renderer
 from .util import clip, log, tr_date
@@ -23,7 +24,6 @@ from .util import clip, log, tr_date
 
 def nobr(text: str) -> str:
     """'GPT-6' gibi tireli sözcükler satır sonunda bölünmesin."""
-    import re
     return re.sub(r"(?<=\w)-(?=\w)", "\u2011", text or "")
 
 HERO_SIZE = (1280, 960)          # 4:3 — tüm formatlara kırpılabilir
@@ -288,6 +288,19 @@ class Visuals:
     # görsel yönetmenin denediği hâller: fotoğraf tam ekran / fotoğraf kırpılmadan çerçevede / fotoğrafsız renkli zemin
     VARIANTS = ("auto", "contain", "nophoto")
 
+    def trim_plain(self, path: Path, edge: str) -> tuple[Path, int, int]:
+        """Düz zeminli ürün fotoğrafının çevresindeki boş alanı atar (küçücük görünen bileklik büyük görünsün)."""
+        with Image.open(path) as im:
+            im = im.convert("RGB")
+            diff = ImageChops.difference(im, Image.new("RGB", im.size, edge)).convert("L").point(lambda v: 255 if v > 18 else 0)
+            box = diff.getbbox()
+            if not box or (box[2] - box[0]) * (box[3] - box[1]) > im.width * im.height * .9 or min(box[2] - box[0], box[3] - box[1]) < 60:
+                return path, im.width, im.height
+            out = self.renderer.cache / f"trim-{path.stem}.png"
+            crop = im.crop(box)
+            crop.save(out)
+            return out, crop.width, crop.height
+
     def manset_context(self, d: dict, kind: str, variant: str = "auto") -> dict:
         """Manşet tarzı Instagram kartı: haberin gerçek fotoğrafı tam ekran, koyu geçiş, beyaz başlık (sitenin mobil
         manşeti). Fotoğraf yoksa kategori renginde koyu zemin. Hikâyede fotoğraf kırpılmadan ortada durur.
@@ -296,19 +309,39 @@ class Visuals:
         ph = None if variant == "nophoto" else self.best_photo(d)
         credits = list(dict.fromkeys(s["name"] for s in d.get("sources", [])))
         w, h = ((ph.get("w") or 1600), (ph.get("h") or 900)) if ph else (16, 9)
+        edge = photos.plain_edge(ph["path"]) if ph else None        # düz zeminli ürün fotoğrafı: zemin o renkle uzar
+        if edge:
+            path, w, h = self.trim_plain(ph["path"], edge)          # ürün, çevresindeki boşluk atılıp büyük gösterilir
+            ph = {**ph, "path": path}
+        ratio = w / max(1, h)
+        accent = category_color(cat)
+        pc = (ph.get("credit") or "") if ph else ""
+        src, cr = ", ".join(credits[:2]), f" · Görsel: {pc}" if pc else ""
+        line = f"Kaynak: {src}{cr}"
+        stat = (d.get("hero_stat") or "").strip()
+        why, why_label = covers.why_card(d)
         return {
-            "mode": self.NEWS_MODES[kind],
+            "mode": self.NEWS_MODES.get(kind, kind),
+            "edge": edge, "light": bool(edge and covers._lum(edge) > .55), "focus": d.get("photo_focus") or "50% 38%",
+            "on_accent": "#14151B" if covers._lum(accent) > .5 else "#FFFFFF",
+            "headline": nobr(d.get("cover_headline") or d.get("short_title") or d.get("title", "")),
+            "stat": stat if len(stat) <= 14 and not re.fullmatch(r"(19|20)\d\d", stat) else "",
+            "stat_label": (d.get("hero_stat_label") or "").strip(),
+            "source_line": (f"Kaynak ve görsel: {src}" if pc and [pc] == credits else line if len(line) <= 48 else
+                            f"Kaynak: {credits[0]}{f' +{len(credits) - 1}' if len(credits) > 1 else ''}{cr}"),
+            "why_label": why_label,
             "photo": ph["path"].resolve().as_uri() if ph else "",
             "photo_credit": (ph.get("credit") or "") if ph else "",
-            "photo_ratio": max(.5, min(2.2, w / max(1, h))),
-            "fit": bool(ph and (ph.get("graphic") or variant == "contain")),
-            "accent": category_color(cat),
+            "photo_ratio": max(.5, min(2.2, ratio)),
+            # grafik, dikey / kare görsel ve düz zeminli ürün fotoğrafı kırpılmaz, bütün hâliyle gösterilir
+            "fit": bool(ph and (ph.get("graphic") or variant == "contain" or ratio < 1.2 or edge)),
+            "accent": accent,
             "label": category_label(cat),
             "title": nobr(d.get("title", "")),
             "short": nobr(d.get("short_title") or d.get("title", "")),
             "summary": d.get("summary", ""),
             "points": covers.carousel_points(d),
-            "why": covers.why_text(d),
+            "why": why,
             "credits": ", ".join(credits[:3]),
             "date": tr_date(d.get("published_at") or d.get("created_at"), self.cfg.tz, with_time=False),
             "page": self.CAROUSEL.index(kind) + 1 if kind in self.CAROUSEL else 0,
@@ -362,6 +395,11 @@ class Visuals:
 
     def render_card(self, d: dict, kind: str, hero: Path, out: Path, variant: str = "auto") -> Path:
         size = self.SIZES[kind]
+        if kind == "og":
+            try:
+                return self.renderer.html_to_image("og.html", self.manset_context(d, "og", variant), size, out, quality=86)
+            except Exception as e:  # noqa: BLE001
+                log.warning("Paylaşım görseli üretilemedi, kapak kartı kullanılıyor: %s", e)
         if kind in self.NEWS_MODES and self.card_style == "manset":
             try:
                 return self.renderer.html_to_image("manset.html", self.manset_context(d, kind, variant), size, out)

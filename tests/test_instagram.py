@@ -269,7 +269,7 @@ def test_visual_check_variants():
         assert a.stage_instagram(out) == 4
         it = a.state["ig_queue"][0]
         assert it["vok"] and it["variant"] == "contain" and it["vtried"] == ["auto", "contain"]
-        assert a.llm.seen[0][1] == 4 and "full-bleed" in a.llm.seen[0][0] and "uncropped" in a.llm.seen[1][0]
+        assert a.llm.seen[0][1] == 4 and "full width" in a.llm.seen[0][0] and "uncropped" in a.llm.seen[1][0]
         assert sorted(x.name for x in (out / "ig").iterdir()) == ["v1-c2.jpg", "v1-c3.jpg", "v1-post.jpg", "v1-story.jpg"]
         a.ig_tick()
         assert a.state["ig_queue"] == [] and FakeIG.calls[0][0] == "carousel"

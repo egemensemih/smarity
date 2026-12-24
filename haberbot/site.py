@@ -23,7 +23,7 @@ from .store import Store
 from .textfix import drop_lead_heading, primary_key, tag_display
 from .util import clip, hours_since, iso, local, log, now_utc, parse_iso, slugify, tr_date
 
-ASSET_V = "26"
+ASSET_V = "27"
 FOREIGN_PRICE = re.compile(r"(?=.*fiyat)(?=.*(\$|€|£|¥|dolar|euro|avro|sterlin|yuan|yen\b))", re.I)
 WHY_RE = re.compile(r"<p><strong>Neden önemli\?</strong>\s*(.*?)</p>", re.S)
 H2_RE = re.compile(r"<h[1-3]>(.*?)</h[1-3]>", re.S)
@@ -32,6 +32,12 @@ H2_RE = re.compile(r"<h[1-3]>(.*?)</h[1-3]>", re.S)
 def img_ver(rec: dict) -> str:
     """Fotoğraf yenilenince adresi de değişsin: dosya adı aynı kalıyor, tarayıcı ve Cloudflare eskisini 4 saat saklıyordu."""
     return f"?v={rec['dh'][:8]}" if rec.get("dh") else ""
+
+
+def og_ver(p: dict) -> str:
+    """Paylaşım görselinin sürümü: fotoğrafı ya da tasarımı değişince adresi de değişir (eski görsel önbellekte kalmasın)."""
+    v = ((p.get("photos") or [{}])[0].get("dh") or "")[:8] + (str(p["og_v"]) if p.get("og_v") else "")
+    return f"?v={v}" if v else ""
 
 
 def render_body(md: str) -> str:
@@ -394,7 +400,7 @@ class SiteBuilder:
             "abs_url": cfg.post_url(p),
             "img": disp_url,
             "og_file": f"{p['id']}-og.jpg" if has_og and not (old_og and disp_url) else "",
-            "abs_og": (og := f"{cfg.site_url}/img/{p['id']}-og.jpg{img_ver((p.get('photos') or [{}])[0])}" if has_og and not (old_og and disp_url)
+            "abs_og": (og := f"{cfg.site_url}/img/{p['id']}-og.jpg{og_ver(p)}" if has_og and not (old_og and disp_url)
                        else f"{cfg.site_url}{disp_url[len(b):]}" if disp_url else f"{cfg.site_url}/static/og-default.jpg"),
             "og_w": disp.get("w") if old_og and disp_url else 1200, "og_h": disp.get("h") if old_og and disp_url else 630,
             **self._heat(p),

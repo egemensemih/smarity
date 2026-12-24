@@ -1,0 +1,14 @@
+<script>
+function fitH(el, max, min) { var fs = parseFloat(getComputedStyle(el).fontSize); while (el.scrollHeight > max && fs > (min || 22)) { fs -= 2; el.style.fontSize = fs + "px"; } }
+function fitW(el) { var max = el.parentElement.clientWidth, r = document.createRange(); r.selectNodeContents(el);
+  var fs = parseFloat(getComputedStyle(el).fontSize); while (r.getBoundingClientRect().width > max && fs > 40) { fs -= 4; el.style.fontSize = fs + "px"; } }
+document.fonts.ready.then(function () {
+  document.querySelectorAll("[data-fitw]").forEach(fitW);
+  document.querySelectorAll("[data-max]").forEach(function (e) { fitH(e, +e.dataset.max); });
+  document.querySelectorAll("[data-col]").forEach(function (c) {          // sütun taşarsa başlık küçülür
+    var h = c.querySelector("h1"); if (!h) return; var fs = parseFloat(getComputedStyle(h).fontSize);
+    while (c.scrollHeight > c.clientHeight + 1 && fs > 40) { fs -= 2; h.style.fontSize = fs + "px"; } });
+  Promise.all([].slice.call(document.images).map(function (i) {
+    return i.complete ? 1 : new Promise(function (r) { i.onload = i.onerror = r; }); })).then(function () { window.__ready = true; });
+});
+</script>

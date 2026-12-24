@@ -326,6 +326,23 @@ def why_text(d: dict) -> str:
     return _cut(_plain(m.group(1)) if m else (d.get("summary") or ""), 230)
 
 
+def whole_sentences(text: str, soft: int = 230, hard: int = 340) -> str:
+    """Metni cümle sonunda keser: karta yarım cümle ("… kullanımını daha…") girmez. İlk cümle bile çok uzunsa boş döner."""
+    out = ""
+    for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9\"'“])", (text or "").strip()):
+        if out and len(out) + 1 + len(s) > soft:
+            break
+        out = f"{out} {s}".strip()
+    return out if len(out) <= hard else ""
+
+
+def why_card(d: dict) -> tuple[str, str]:
+    """Son sayfanın metni ve etiketi: haberde "Neden önemli?" varsa o, yoksa haberin özeti."""
+    m = WHY_RE.search(d.get("body") or "")
+    why = whole_sentences(_plain(m.group(1))) if m else ""
+    return (why, "Neden önemli?") if why else (whole_sentences(d.get("summary") or "") or _cut(d.get("summary") or "", 230), "Özetle")
+
+
 def carousel_points(d: dict) -> list[str]:
     """Carousel'in 2. sayfası için 3 madde: yazarın ürettiği maddeler, yoksa metnin paragraflarından."""
     pts = [_cut(_plain(x), 130) for x in (d.get("carousel_points") or []) if x and x.strip()]

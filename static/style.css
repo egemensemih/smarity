@@ -720,22 +720,27 @@ body.srch-on { overflow: hidden; }
 }
 
 /* ── koyu görünüm (cihaz ayarına göre) ── */
-@media (prefers-color-scheme: dark) {
-  :root { color-scheme: dark; --bg: #0F0F12; --bg-alt: #1A1A1F; --ink: #F5F5F7; --ink-2: #C9C9D1; --muted: #9A9AA3; --line: #34343B;
-    --link: #7FA8FF; --glass: rgba(15, 15, 18, .92); --card: #1E1E24; --hover: #2A2A31; --hover-2: #36363F; --hair: #2A2A31; --dot: #4A4A54;
-    --body: #DEDEE4; --mix: #fff; }
-  .skip { background: var(--card); }
-  .nav { border-bottom-color: rgba(255, 255, 255, .08); }
-  .mkt-item + .mkt-item::before { background: var(--line); }
-  .mkt-v i.up { color: #4ADE80; } .mkt-v i.dn { color: #FF8A8A; } .mkt-v i.eq { background: rgba(255, 255, 255, .08); }
-  .mkt.loading .mkt-v b { background: linear-gradient(90deg, #26262C 0%, #33333B 50%, #26262C 100%); }
-  .rcard, .next-in { box-shadow: none; border: 1px solid var(--hair); }
-  .follow { background: radial-gradient(120% 140% at 0% 0%, #17233F 0%, #14241F 55%, #1A1A1F 100%); border-color: var(--hair); }
-  .fl { border-color: var(--line); }
-  .badge.new { background: rgba(48, 209, 88, .18); color: #7CF0A0; }
-  .heat { background: rgba(255, 159, 64, .16); color: #FFC285; }
-  .meta-top .claim { background: rgba(255, 200, 80, .16); color: #FFD98A; }
-  .srch-form input::placeholder { color: var(--muted); }
-  .card img, .rcard-ph img, .slide-img, .row-img img { filter: brightness(.94); }
-  @media (min-width: 800px) { .slide .upd-chip { background: var(--hover-2); } }
-}
+/* Karanlık görünüm: <html data-theme="dark"> (sayfa başındaki betik cihaz ayarına ya da okurun seçimine göre koyar) */
+:root[data-theme="dark"] { color-scheme: dark; --bg: #0F0F12; --bg-alt: #1A1A1F; --ink: #F5F5F7; --ink-2: #C9C9D1; --muted: #9A9AA3; --line: #34343B;
+  --link: #7FA8FF; --glass: rgba(15, 15, 18, .92); --card: #1E1E24; --hover: #2A2A31; --hover-2: #36363F; --hair: #2A2A31; --dot: #4A4A54;
+  --body: #DEDEE4; --mix: #fff; }
+:root[data-theme="dark"] .skip { background: var(--card); }
+:root[data-theme="dark"] .nav { border-bottom-color: rgba(255, 255, 255, .08); }
+:root[data-theme="dark"] .mkt-item + .mkt-item::before { background: var(--line); }
+:root[data-theme="dark"] .mkt-v i.up { color: #4ADE80; } :root[data-theme="dark"] .mkt-v i.dn { color: #FF8A8A; } :root[data-theme="dark"] .mkt-v i.eq { background: rgba(255, 255, 255, .08); }
+:root[data-theme="dark"] .mkt.loading .mkt-v b { background: linear-gradient(90deg, #26262C 0%, #33333B 50%, #26262C 100%); }
+:root[data-theme="dark"] .rcard, :root[data-theme="dark"] .next-in { box-shadow: none; border: 1px solid var(--hair); }
+:root[data-theme="dark"] .follow { background: radial-gradient(120% 140% at 0% 0%, #17233F 0%, #14241F 55%, #1A1A1F 100%); border-color: var(--hair); }
+:root[data-theme="dark"] .fl { border-color: var(--line); }
+:root[data-theme="dark"] .badge.new { background: rgba(48, 209, 88, .18); color: #7CF0A0; }
+:root[data-theme="dark"] .heat { background: rgba(255, 159, 64, .16); color: #FFC285; }
+:root[data-theme="dark"] .meta-top .claim { background: rgba(255, 200, 80, .16); color: #FFD98A; }
+:root[data-theme="dark"] .srch-form input::placeholder { color: var(--muted); }
+:root[data-theme="dark"] .card img, :root[data-theme="dark"] .rcard-ph img, :root[data-theme="dark"] .slide-img, :root[data-theme="dark"] .row-img img { filter: brightness(.94); }
+@media (min-width: 800px) { :root[data-theme="dark"] .slide .upd-chip { background: var(--hover-2); } }
+/* Aydınlık / karanlık düğmesi */
+.theme-btn { width: 36px; height: 36px; border: 0; padding: 0; border-radius: 50%; background: transparent; color: inherit; display: grid; place-items: center; cursor: pointer; }
+@media (hover: hover) { .theme-btn:hover { background: var(--hover); } }
+.theme-btn .sun, :root[data-theme="dark"] .theme-btn .moon { display: none; }
+:root[data-theme="dark"] .theme-btn .sun { display: block; }
+

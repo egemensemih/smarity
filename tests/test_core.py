@@ -152,6 +152,15 @@ def test_image_helpers():
     assert "glass cubes" in pr and "no text" in pr.lower() and "macro" in pr
 
 
+def test_social_card_never_stops_mid_sentence():
+    from haberbot.covers import why_card, whole_sentences
+    a, b = "Apple bu ürünle yeni bir alana giriyor. ", "Rakipler de aynı yıl benzer kulaklıklar hazırlıyor. "
+    assert whole_sentences(a + b * 6) == (a + b * 3).strip()
+    assert why_card({"body": "**Neden önemli?** " + "uzun " * 90, "summary": "Kısa özet cümlesi."}) == ("Kısa özet cümlesi.", "Özetle")
+    assert why_card({"body": "**Neden önemli?** Çünkü ucuz.", "summary": "Özet."}) == ("Çünkü ucuz.", "Neden önemli?")
+    assert "…" not in whole_sentences(b * 20)
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

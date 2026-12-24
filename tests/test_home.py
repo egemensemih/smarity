@@ -532,3 +532,16 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_theme_toggle_is_on_every_page():
+    with _App() as (cfg, a):
+        a.store.save_post(_post(1, 3))
+        SiteBuilder(cfg).build()
+        for f in ("index.html", "hakkinda/index.html", "404.html"):
+            html = (cfg.out_dir / f).read_text(encoding="utf-8")
+            head = html.split("</head>")[0]
+            assert "/static/theme.js?v=" in head and "data-theme-toggle" in html
+            assert head.index("theme.js") < head.index("style.css") and "defer" not in head.split("theme.js")[1].split(">")[0]
+        css = (cfg.out_dir / "static" / "style.css").read_text(encoding="utf-8")
+        assert ':root[data-theme="dark"] {' in css and "prefers-color-scheme" not in css

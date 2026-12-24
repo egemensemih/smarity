@@ -1,0 +1,25 @@
+{# Ortak görsel dil: koyu zemin (kategori renginde hafif ışık), kırpılmayan gerçek fotoğraf, düz renk kategori etiketi,
+   beyaz kalın başlık. Instagram kartları (manset.html) ve paylaşım görseli (og.html) bunu kullanır. #}
+@font-face { font-family: "IS"; src: url("{{ font_dir }}/InstrumentSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "IS"; src: url("{{ font_dir }}/InstrumentSans-Bold.ttf"); font-weight: 700; }
+:root { --c: {{ accent }}; --on-c: {{ on_accent }}; --base: #0D0E14; --panel: color-mix(in oklab, var(--c) 16%, var(--base));
+  --deep: color-mix(in oklab, var(--c) 62%, #05060A); --soft: rgba(255,255,255,.76); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: {{ W }}px; height: {{ H }}px; overflow: hidden; }
+body { font-family: "IS", system-ui, sans-serif; color: #fff; position: relative; font-kerning: normal; -webkit-font-smoothing: antialiased;
+  background: linear-gradient(200deg, var(--panel) 0%, var(--base) 62%); }
+/* fotoğrafsız kart ve "neden önemli" sayfası: kategori renginin koyu, düz tonu */
+body.solid { background: linear-gradient(165deg, var(--deep) 0%, color-mix(in oklab, var(--deep) 46%, var(--base)) 100%); }
+.abs { position: absolute; }
+h1 { font-weight: 700; letter-spacing: -.035em; line-height: 1.06; text-wrap: balance; }
+.logo { display: block; height: 44px; }
+.chip { display: inline-block; background: var(--c); color: var(--on-c); font-weight: 700; line-height: 1; border-radius: 999px; letter-spacing: -.01em;
+  font-size: 32px; padding: 14px 24px; }
+.solid .chip { background: #fff; color: #14151B; }
+.meta { color: var(--soft); font-size: 29px; line-height: 1.2; }
+.pic { position: absolute; overflow: hidden; background: {{ edge or '#15161D' }}; }
+.pic > img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: {{ focus }}; display: block; }
+.pic.fit > img { object-fit: contain; object-position: center; padding: {{ '4%' if edge else '0' }}; }
+.pic > img.under { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); padding: 0; object-fit: cover; filter: blur(30px) brightness(.55); }
+.fade { position: absolute; left: 0; right: 0; }
+.num { font-weight: 700; line-height: .92; letter-spacing: -.055em; white-space: nowrap; }
