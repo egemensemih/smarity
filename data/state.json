@@ -888,7 +888,7 @@
       "drafts": 10,
       "published": 10,
       "auto": 10,
-      "instagram": 1,
+      "instagram": 2,
       "instagram_story": 2,
       "updates": 1,
       "updated": 1
@@ -896,7 +896,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-24T07:13:49Z",
+  "last_build": "2026-12-24T07:23:22Z",
   "build_sig": "14021cc62fe7a222",
   "commands_version": 6,
   "queue": [
@@ -960,9 +960,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/chatgpt-codex-yapay-zeka-ses-uretimi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2629,29 +2627,7 @@
     "16df9266e3:t:149f5d90",
     "abad6ec65b:1369017f"
   ],
-  "ig_queue": [
-    {
-      "id": "c1b7142706",
-      "queued_at": "2026-12-24T07:06:23Z",
-      "tries": 0,
-      "format": "post",
-      "note": "ChatGPT'nin ses üretme özelliği geniş kitleleri ilgilendiren güncel ve etkileyici bir teknolojik gelişme olduğu için paylaşıma uygundur.",
-      "mid": 3968,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, tipografi okunaklı ve içerik kuralları kusursuz uygulanmış.",
-        "at": "2026-12-24T07:13:48Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-18": [
@@ -2957,15 +2933,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-24T05:43:25Z",
+  "ig_last_at": "2026-12-24T07:16:08Z",
   "ig_done": [
-    {
-      "id": "9209321a7e",
-      "at": "2026-11-25T08:27:05Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "3d9e02a7c2",
       "at": "2026-11-25T10:45:58Z",
@@ -4358,6 +4327,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "c1b7142706",
+      "at": "2026-12-24T07:16:08Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4587,32 +4563,32 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-24T07:10:49Z",
-    "at": "2026-12-24T07:10:51Z",
+    "tried": "2026-12-24T07:20:09Z",
+    "at": "2026-12-24T07:20:11Z",
     "data": {
       "USD": {
-        "v": 51.6322,
+        "v": 51.6357,
         "ch": 0.28
       },
       "EUR": {
-        "v": 55.2416,
-        "ch": 0.2
+        "v": 55.234,
+        "ch": 0.18
       },
       "GBP": {
-        "v": 66.0614,
-        "ch": 0.22
+        "v": 66.0553,
+        "ch": 0.21
       },
       "GRA": {
-        "v": 6063.23,
-        "ch": 1.18
+        "v": 6063.78,
+        "ch": 1.19
       },
       "XU100": {
-        "v": 10949.43,
-        "ch": 0.0
+        "v": 11030.83,
+        "ch": 0.74
       },
       "BTC": {
-        "v": 47753.49,
-        "ch": 0.878
+        "v": 47740.68,
+        "ch": 0.758
       }
     }
   }
