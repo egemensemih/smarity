@@ -1,0 +1,110 @@
+{
+  "id": "804bb73383",
+  "created_at": "2026-12-24T11:49:33Z",
+  "title": "Microsoft, Windows 11 Fotoğraflar uygulamasını yapay zeka ile yeniden yazdı",
+  "summary": "Microsoft'un Windows 11 Fotoğraflar uygulamasının yeni arayüzü, yapay zeka kodlama ajanları kullanılarak tamamen web teknolojileriyle yeniden tasarlandı.",
+  "body": "Microsoft, Windows 11 Fotoğraflar uygulamasının yenilenen Galeri arayüzünü büyük ölçüde yapay zeka destekli kodlama ajanlarıyla geliştirdiğini açıkladı. Wccftech'in aktardığına göre, ilk olarak Anthropic tarafından geliştirilen Claude Code ve ardından GitHub Copilot kullanılarak hayata geçirilen proje, masaüstü için yerel bir Windows teknolojisi yerine Microsoft Edge WebView2 üzerinde çalışacak şekilde tasarlandı.\n\n## Yapay zeka ile geliştirme süreci ve zorluklar\n\nMart 2026'daki bir hackathon sırasında sıfırdan başlanan yenileme çalışmasında, işlevsel bir uygulama ilk haftanın sonunda ortaya çıktı. Beş hafta gibi kısa bir sürede 1.021 commit (kod değişikliği) birikti ve bunların büyük kısmı yapay zeka ajanları tarafından yazıldı. Kod dosyalarında \"VibePhotos\" referansları yer alırken, süreç tamamen pürüzsüz ilerlemedi. Microsoft, yapay zeka ajanlarının daha önceden çözülmüş hataları defalarca yeniden ürettiğini, erken sürümlerde ise bozuk küçük resim yüklemeleri ve kalite tutarsızlıkları görüldüğünü belirtti. Kararlılığı artırmak için insan onayı şart koşulurken, geliştirme ekibi yaklaşık 30 yeniden kullanılabilir ajan yeteneği ve otomatik doğrulama mekanizmaları geliştirdi. Yenilenen Galeri, 16 Kasım 2026 itibarıyla Windows 11'de varsayılan deneyim olarak sunulmaya başlandı.\n\n## Web teknolojilerine geçiş ve mimari farklar\n\nUygulama masaüstü için optimize edilmesine rağmen yerel WinUI arayüzü yerine web teknolojileri tercih edildi. Fotoğraf ızgarasını render etmek için WebGL kullanılırken, bağımsız Fotoğraf Görüntüleyicisi ve yerel düzenleyici gibi diğer kısımlar WinUI 3 gibi yerel teknolojileri kullanmaya devam ediyor. Bu durum, kullanıcıların farklı yollarla açtıkları fotoğraflarda birbirinden tamamen farklı uygulamalarla karşılaşmasına yol açabiliyor. Microsoft, yeni WebGL uygulamasının eski yaklaşımdaki performans ve bellek sıkıntılarını çözdüğünü savunurken, 47 bin fotoğrafla özel bir kaydırma testi gerçekleştirdiğini ifade etti.\n\n**Neden önemli?** Microsoft'un yerleşik Windows 11 uygulamalarında yapay zeka ajanlarına ve web teknolojilerine ağırlık vermesi, kod üretim hızını artırırken kararlılık sorunlarını ve yerel yazılım tutarlılığına yönelik tartışmaları da beraberinde getiriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Microsoft",
+    "Windows 11",
+    "Claude",
+    "GitHub Copilot",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Microsoft'tan yapay zeka destekli Fotoğraflar uygulaması",
+  "kicker": "Yazılım geliştirme",
+  "hero_stat": "47 bin",
+  "hero_stat_label": "test edilen fotoğraf",
+  "visual_style": "studio",
+  "visual_scene": "a modern minimalist desk with a glowing translucent glass tablet displaying abstract code lines in warm amber and cool blue light, soft shadows on a matte surface",
+  "focus_keyword": "Windows 11 Fotoğraflar",
+  "seo_title": "Microsoft, Windows 11 Fotoğraflar uygulamasını yapay zeka…",
+  "meta_description": "Microsoft, Windows 11 Fotoğraflar uygulamasının yeni arayüzünü yapay zeka kodlama ajanları ve web teknolojileriyle baştan sona yeniden geliştirdi.",
+  "seo_slug": "microsoft-windows-11-fotograflar-uygulamasini-yapay-zeka-ile",
+  "image_alt": "Soyut kod çizgileri ve ışık yansıması içeren minimalist cam tablet görseli",
+  "cover_text": "Windows 11 Fotoğraflar",
+  "carousel_points": [
+    "Windows 11 Fotoğraflar uygulamasının galerisi yapay zeka ile yeniden yazıldı.",
+    "Geliştirme sürecinde Claude Code ve GitHub Copilot modelleri kullanıldı.",
+    "Uygulama yerel WinUI yerine web teknolojileri ve WebGL ile çalışıyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Windows 11 Fotoğraflar yapay zeka ile yazıldı",
+  "cover_highlight": "yapay zeka",
+  "cover_line_v": 3,
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Microsoft'un Fotoğraflar uygulamasını Claude ile yeniden yazması dikkat çekici.",
+  "entities": [
+    "Microsoft",
+    "Anthropic",
+    "Claude"
+  ],
+  "topic": "Microsoft uses Claude to rebuild Windows 11 Photos app",
+  "sources": [
+    {
+      "name": "Wccftech",
+      "url": "https://wccftech.com/microsoft-is-now-vibe-coding-windows-11s-built-in-apps-using-claude-to-rebuild-photos-as-a-web-app-instead-of-native-winui/",
+      "title": "Microsoft Is Now Vibe Coding Windows 11’s Built-In Apps, Using Claude To Rebuild Photos As A Web App Instead Of Native WinUI",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-24T11:37:19Z",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Microsoft-Photos-1456x728.webp"
+    }
+  ],
+  "source_keys": [
+    "Wccftech"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 3981
+  },
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-2",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "microsoft-windows-11-fotograflar-uygulamasini-yapay-zeka-ile",
+  "published_at": "2026-12-24T11:49:49Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/microsoft-windows-11-fotograflar-uygulamasini-yapay-zeka-ile",
+  "social": {
+    "format": "none",
+    "score": 5,
+    "reason": "Konunun sadece teknik bir geliştirme süreci olması ve özgün bir görselinin bulunmaması nedeniyle paylaşılmamasına karar verilmiştir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Microsoft'un uygulama içi kod mimarisini değiştirmesi teknik bir detaydır, genel kullanıcı için pratik bir yenilik sunmuyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Kullanıcı arayüzünde devrimsel bir değişiklik yok, teknik bir arka plan haberi olduğu için takipçilerin ilgisini çekmeyecektir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 3,
+        "reason": "Görselin olmaması ve sadece teknik metin üzerine kurulu bir konu olması sosyal medyada paylaşılmaya uygun değil."
+      }
+    ],
+    "at": "2026-12-24T11:49:54Z"
+  },
+  "photos_filled": "2026-12-24T11:50:29Z",
+  "photos_tried": "2026-12-24T11:50:42Z"
+}
