@@ -106,11 +106,30 @@
   "path": "otomotiv/2026/12/ikinci-el-arac-satisinda-4-ay-kisitlamasi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-25T06:57:39Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "İkinci el araç düzenlemesiyle ilgili detaylar bugün daha erken saatlerde story formatında paylaşıldığı için akışta tekrar yaratmamak adına paylaşılmıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Konu daha önce bugün zaten story olarak paylaşıldığı için tekrara düşecektir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Günün erken saatlerinde benzer bir duyuru paylaşıldığından kitleyi sıkabilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Elimizde gerçek bir otomobil fotoğrafı olsa da, aynı haber gün içinde işlendiği için görsel olarak da tekrar oluşturacaktır."
+      }
+    ],
+    "at": "2026-12-25T17:46:54Z"
   },
   "photos_vetted": "2026-12-25T06:57:45Z",
   "photos_vet_v": 2,

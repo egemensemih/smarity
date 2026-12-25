@@ -110,11 +110,30 @@
   "path": "super-zeka/2026/12/spacex-2027de-nvidiadan-250-milyar-dolarlik-cip-alacak",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-25T13:15:28Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Bugünkü post bütçesi dolmuş durumda ve haber henüz kesinleşmemiş bir devasa yatırım beklentisi olduğu için paylaşılmıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 7,
+        "reason": "Devasa bir bütçe ve yapay zeka altyapısı haberi ancak henüz doğrulanmamış uzun vadeli bir beklenti niteliğinde."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Bugün zaten Tesla ile ilgili bir post paylaştık ve günün bütçesi doldu, ayrıca kitleyi doğrudan ilgilendiren pratik bir karşılığı yok."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Gerçek bir fotoğrafı olsa da devasa finansal rakamları ve çip tedarikini görsel olarak taşımak zor."
+      }
+    ],
+    "at": "2026-12-25T17:47:02Z"
   },
   "photos_vetted": "2026-12-25T13:15:35Z",
   "photos_vet_v": 2

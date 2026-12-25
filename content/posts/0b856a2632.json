@@ -108,11 +108,30 @@
   "path": "otomotiv/2026/12/ikinci-el-arac-satis-kurali-degisti",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-25T06:24:27Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "İkinci el araç düzenlemesi önemli bir haber olmasına rağmen, bugün aynı konuyla ilgili zaten bir hikaye paylaşıldığı için mükerrer içerik olmaması adına yayınlanmıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 8,
+        "reason": "Otomotiv piyasasını yakından ilgilendiren önemli bir kural değişikliği ancak bugün aynı konuda zaten bir hikaye paylaşıldı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 7,
+        "reason": "Takipçilerimiz için önemli bir gelişme olsa da bugün aynı başlıkla ilgili daha önce içerik çıktığı için tekrar etmek doğru olmaz."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 7,
+        "reason": "Görsel uygun olsa da günlük bütçe doluluk oranı ve mükerrer içerik kuralı nedeniyle paylaşım yapılmamalı."
+      }
+    ],
+    "at": "2026-12-25T17:46:50Z"
   },
   "photos_vetted": "2026-12-25T06:24:35Z",
   "photos_vet_v": 2,
