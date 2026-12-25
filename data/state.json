@@ -883,8 +883,8 @@
       "dropped": 1
     },
     "2026-12-25": {
-      "tok_in": 346980,
-      "tok_out": 22931,
+      "tok_in": 354234,
+      "tok_out": 23475,
       "cost_usd": 0.0,
       "drafts": 3,
       "published": 3,
@@ -894,7 +894,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-25T06:01:29Z",
+  "last_build": "2026-12-25T06:07:52Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1021,9 +1021,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/lr-health-beauty-systems-veri-ihlali/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2695,7 +2693,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "5705470829",
+      "queued_at": "2026-12-25T06:03:24Z",
+      "tries": 0,
+      "format": "post",
+      "note": "Tesla'nın gelecek planları geniş kitlelerin ilgisini çeken, güncel ve görsel kalitesi yüksek bir konu olduğu için günün tek post hakkını bu içerikte kullanıyoruz.",
+      "mid": 4002,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Tasarımlar marka kimliğiyle tam uyumlu, okunabilirlik yüksek ve teknik gereksinimleri eksiksiz karşılıyor.",
+        "at": "2026-12-25T06:07:52Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-19": [
@@ -2980,6 +3000,12 @@
         "format": "story",
         "at": "2026-12-25T05:00:46Z",
         "title": "Akkuyu Nükleer Güç Santrali'nde fiziksel başlatma aşaması başlıyor"
+      },
+      {
+        "id": "5705470829",
+        "format": "post",
+        "at": "2026-12-25T06:03:24Z",
+        "title": "Tesla'nın 2027 planları: Dört yeni model ve güncellemeler geliyor"
       }
     ]
   },
@@ -4614,8 +4640,8 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-25T05:53:28Z",
-    "at": "2026-12-25T05:53:29Z",
+    "tried": "2026-12-25T06:07:24Z",
+    "at": "2026-12-25T06:07:26Z",
     "data": {
       "USD": {
         "v": 51.6222,
@@ -4638,8 +4664,8 @@
         "ch": 1.32
       },
       "BTC": {
-        "v": 49673.35,
-        "ch": 3.881
+        "v": 49802.2,
+        "ch": 4.366
       }
     }
   },
