@@ -1,0 +1,176 @@
+{
+  "id": "19c95ce1dd",
+  "created_at": "2026-12-25T06:40:32Z",
+  "title": "WhatsApp'tan kuantum sonrası şifreleme koruması",
+  "summary": "WhatsApp, gelecekteki kuantum bilgisayar tehditlerine karşı Android, iOS ve web'de hibrit kuantum sonrası şifreleme altyapısını kullanıma sunuyor.",
+  "body": "WhatsApp, mesajlaşma güvenliğini artırmak amacıyla uçtan uca şifreleme altyapısına kuantum sonrası korumayı dahil ediyor. Android, iOS ve web platformlarında kademeli olarak dağıtılan bu özellik, ilk aşamada bire bir metin sohbetlerinde devreye alınıyor ve kademeli olarak bazı grup sohbetlerine de genişletiliyor.\n\n## Kuantum tehdidine karşı hibrit sistem\n\nMevcut açık anahtar şifrelemesi, gelecekte yeterince güçlü hale gelebilecek kuantum bilgisayarlar tarafından kırılabileceği için Meta, yeni matematiksel algoritmalardan yararlanıyor. Platform, mevcut uçtan uca şifrelemeyi kaldırmak yerine iki yaklaşımı birleştiren hibrit bir yöntem kullanıyor. Bu sayede, saldırganların bugün kaydettiği şifreli trafiği, yıllar sonra gelişmiş donanımlarla çözme ihtimalinin önüne geçilmesi hedefleniyor. Sunucular ile uygulama arasındaki bağlantıda halihazırda aktif olan bu korumanın, sesli aramalar için de önümüzdeki aylarda kullanıma sunulması planlanıyor.\n\n## Otomatik güncelleme ve erişim\n\nGüncelleme, uygulamanın güncel sürümlerini kullanan kullanıcılar için otomatik olarak aktif hale geliyor; herhangi bir ayar yapılmasına veya ek bir işlem gerçekleştirilmesine gerek bulunmuyor. Daha önce test edilen atom simgesinin kullanılmadığı süreçte, kullanıcılar sohbetlerin şifreleme durumunu bilgi ekranı üzerinden kontrol edebiliyor. Meta, bu güvenlik katmanını 2027 yılının ilk yarısında daha fazla platform ve alana yaymayı hedefliyor.",
+  "category": "teknoloji",
+  "tags": [
+    "WhatsApp",
+    "Meta",
+    "Android",
+    "iOS"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "WhatsApp'a kuantum sonrası şifreleme geliyor",
+  "kicker": "Güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a single solid geometric block of dark matte grey stone with a thin vein of glowing blue light running through its center, casting soft shadows on a neutral concrete surface",
+  "focus_keyword": "WhatsApp kuantum sonrası şifreleme",
+  "seo_title": "WhatsApp kuantum sonrası şifreleme özelliğini getiriyor",
+  "meta_description": "WhatsApp, gelecekteki kuantum bilgisayar tehditlerine karşı Android, iOS ve web'de hibrit kuantum sonrası şifreleme altyapısını kademeli olarak sunuyor.",
+  "seo_slug": "whatsapp-kuantum-sonrasi-sifreleme",
+  "image_alt": "Karanlık gri taş blok üzerinde parlayan ince mavi çizgiyi gösteren güvenlik temalı stüdyo görseli",
+  "cover_text": "WhatsApp Kuantum",
+  "carousel_points": [
+    "WhatsApp, mesajları gelecekteki kuantum tehditlerine karşı korumaya başlıyor.",
+    "Yeni hibrit sistem Android, iOS ve web için kademeli olarak dağıtılıyor.",
+    "Güncelleme otomatik olarak yapılıyor ve ek bir ayar gerektirmiyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "WhatsApp'tan Kuantum Koruması",
+  "cover_highlight": "Kuantum Koruması",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 9,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "DRAFT içeriği kaynaklarla uyumlu, ancak hitap dilini daha profesyonel hale getirdim.",
+      "Bire bir sohbetler ile grup sohbetleri arasındaki ayrımı kaynaklardaki gibi netleştirdim.",
+      "2027 planlamasını net bir şekilde belirttim."
+    ]
+  },
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "WhatsApp kuantum sonrasi sifrelemeyi tum mesajlar icin baslatiyor.",
+  "entities": [
+    "WhatsApp"
+  ],
+  "topic": "WhatsApp post-quantum encryption rollout for chat messages",
+  "sources": [
+    {
+      "name": "GSMArena",
+      "url": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+      "title": "Your WhatsApp messages are getting protection against a future threat",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://www.gsmarena.com/newscomm-76058.php",
+      "published": "2026-12-25T01:21:02Z",
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/-184x111/gsmarena_000.jpg"
+    },
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/whatsapp-kuantum-sonrasi-sifrelemeyi-devreye-aliyor/",
+      "title": "WhatsApp, kuantum sonrası şifrelemeyi devreye alıyor",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-25T06:33:49Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-25_09-26-36_VHxZL-660x371.jpg"
+    }
+  ],
+  "source_keys": [
+    "GSMArena",
+    "LOG"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4005
+  },
+  "photos": [
+    {
+      "src": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/inline/-1200/gsmarena_001.jpg",
+      "credit": "GSMArena",
+      "page": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+      "alt": "Your WhatsApp messages are getting protection against a future threat",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 44.5,
+      "src_w": 1200,
+      "dh": "e894961616161616",
+      "file": "19c95ce1dd-g0.webp",
+      "w": 1200,
+      "h": 674
+    },
+    {
+      "src": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/-952x498w6/gsmarena_000.jpg",
+      "credit": "GSMArena",
+      "page": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+      "alt": "",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 50.7,
+      "src_w": 1920,
+      "dh": "080f070f0f170b06",
+      "file": "19c95ce1dd-g1.webp",
+      "w": 1600,
+      "h": 1000
+    },
+    {
+      "src": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-25_09-26-36_VHxZL-660x371.jpg",
+      "credit": "LOG",
+      "page": "https://www.log.com.tr/whatsapp-kuantum-sonrasi-sifrelemeyi-devreye-aliyor/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 59.4,
+      "src_w": 1920,
+      "dh": "3f7dfdfde8fcf4ff",
+      "file": "19c95ce1dd-g2.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/-1220x526/gsmarena_000.jpg",
+      "credit": "GSMArena",
+      "page": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 46.8,
+      "src_w": 1220,
+      "dh": "07070f0f0f17170b",
+      "file": "19c95ce1dd-g3.webp",
+      "w": 1220,
+      "h": 526
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "19c95ce1dd-g0.webp",
+    "credit": "GSMArena",
+    "page": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+    "src": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/inline/-1200/gsmarena_001.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "whatsapp-kuantum-sonrasi-sifreleme",
+  "published_at": "2026-12-25T06:40:45Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/whatsapp-kuantum-sonrasi-sifreleme",
+  "og_v": 3,
+  "social": {
+    "format": "later",
+    "score": 0,
+    "votes": [],
+    "at": "2026-12-25T06:40:47Z",
+    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+  },
+  "photos_vetted": "2026-12-25T06:40:52Z",
+  "photos_vet_v": 2
+}
