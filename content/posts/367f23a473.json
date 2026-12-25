@@ -144,11 +144,30 @@
   "path": "super-zeka/2026/12/not-defteri-yapay-zeka-microsoft-365-abonelik-iddiasi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-25T11:38:16Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Günlük paylaşım limitleri dolduğu için bu haberin sosyal medya hesaplarımızda paylaşılması uygun görülmemiştir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Yapay zeka araçlarının ücretli hale gelmesi önemli ancak bugün limitimiz doldu ve halihazırda yoğun bir haber akışı geçtik."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Konu ilgi çekici olsa da günün sonuna gelindi ve mevcut limitlerimiz dolduğu için daha fazla içerik paylaşımı etkileşimi düşürebilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Görselin kaliteli olması güzel ama mevcut planlama ve limitler dahilinde bugün başka paylaşım yapmamak daha doğru."
+      }
+    ],
+    "at": "2026-12-25T17:53:20Z"
   },
   "photos_vetted": "2026-12-25T11:38:23Z",
   "photos_vet_v": 2
