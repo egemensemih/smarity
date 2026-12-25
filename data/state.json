@@ -883,8 +883,8 @@
       "dropped": 1
     },
     "2026-12-25": {
-      "tok_in": 627251,
-      "tok_out": 51890,
+      "tok_in": 633521,
+      "tok_out": 52156,
       "cost_usd": 0.0,
       "drafts": 11,
       "published": 11,
@@ -895,7 +895,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-25T08:41:24Z",
+  "last_build": "2026-12-25T09:45:08Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
@@ -2572,7 +2572,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "558a557a6e",
+      "queued_at": "2026-12-25T09:38:09Z",
+      "tries": 0,
+      "format": "post",
+      "note": "Türkiye'deki milyonlarca internet kullanıcısının gizliliğini ilgilendiren resmi veri ihlali duyurusu, günün kalan tek post hakkını kullanmaya fazlasıyla değer.",
+      "mid": 4012,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Görseller marka standartlarına tam uyumlu, okunabilir ve yayınlanmaya hazır.",
+        "at": "2026-12-25T09:45:08Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-19": [
@@ -2869,6 +2891,12 @@
         "format": "story",
         "at": "2026-12-25T08:00:21Z",
         "title": "İkinci el araç satışında 6 ay-6 bin kilometre kısıtlaması güncellendi"
+      },
+      {
+        "id": "558a557a6e",
+        "format": "post",
+        "at": "2026-12-25T09:38:09Z",
+        "title": "Ekşi Sözlük veri sızıntısı yaşandığını duyurdu: Hangi bilgiler etkilendi?"
       }
     ]
   },
@@ -4503,7 +4531,7 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-25T09:27:17Z",
+    "tried": "2026-12-25T09:42:10Z",
     "at": "2026-12-25T09:27:19Z",
     "data": {
       "USD": {
