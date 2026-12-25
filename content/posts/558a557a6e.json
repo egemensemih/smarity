@@ -1,0 +1,132 @@
+{
+  "id": "558a557a6e",
+  "created_at": "2026-12-25T08:36:36Z",
+  "title": "Ekşi Sözlük veri sızıntısı yaşandığını duyurdu: Hangi bilgiler etkilendi?",
+  "summary": "Ekşi Sözlük, bir çalışan oturumunun ele geçirilmesiyle bazı kullanıcı verilerine yetkisiz erişim sağlandığını ve gerekli yasal bildirimlerin yapıldığını duyurdu.",
+  "body": "Türkiye'nin en eski çevrim içi platformlarından Ekşi Sözlük, 21 Aralık 2026 tarihinde bir siber güvenlik ihlali yaşandığını ve bazı kullanıcı verilerine yetkisiz erişim sağlandığını açıkladı. Şirket yönetimi tarafından yapılan resmi bilgilendirmeye göre **Ekşi Sözlük veri sızıntısı**, bir güvenlik açığından yararlanılarak çalışanlardan birinin oturumunun ele geçirilmesi sonucu gerçekleşti. 22 Aralık gecesi 00.38'de tespit edilen sızma girişimine derhal müdahale edilerek erişim 00.55'te tamamen sonlandırıldı.\n\n## Hangi kullanıcı verileri etkilendi?\n\nPlatform yönetiminin aktardığı teknik inceleme sonuçlarına göre ihlalden kullanıcıların yalnızca bir kısmı ile destek kanalını kullanan bazı kişiler etkilendi. Saldırganların eriştiği veriler şu şekilde sıralandı:\n\n- Bazı kullanıcıların e-posta adresleri, kullanıcı adları ve doğum tarihleri\n- Kayıt tarihleri, son giriş tarihleri ve son 12 ay içinde kullanılan IP adresleri\n- 30 Ekim – 21 Aralık 2026 tarihleri arasındaki bazı destek talepleri ve dosya ekleri\n- Şikayet konusu edilmiş bazı **özel mesaj** içerikleri (diyalogların diğer kısımlarına erişilmedi)\n\n## Parolalar ve ödeme bilgileri güvende mi?\n\nEkşi Sözlük yönetimi, sunuculara veya veritabanına doğrudan erişim sağlanmadığını ve sistemdeki verilerin değiştirilmediğini vurguladı. Açıklamada, korumalı olarak saklanan kullanıcı parolalarının, ödeme ve abonelik bilgilerinin yanı sıra silinmiş entry ve mesajların güvende olduğu ifade edildi.\n\n## Hangi önlemler alındı?\n\nYapay zeka destekli olduğu değerlendirilen saldırının ardından güvenlik açığı kapatıldı, ilgili oturum sonlandırıldı ve yetkili hesapların parolaları yenilendi. Şirket, Kişisel Verileri Koruma Kurumu (KVKK) ile Siber Güvenlik Başkanlığı'na resmi bildirimlerin yapıldığını ve hukuki sürecin başlatılacağını açıkladı.\n\n**Neden önemli?** İhlalden etkilenen aktif kullanıcılara site içi mesaj, aktif olmayan kullanıcılara ise e-posta ile bilgilendirme yapılacağından Ekşi Sözlük kullanıcılarının bildirimlerini ve e-postalarını kontrol etmesi öneriliyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Ekşi Sözlük",
+    "siber güvenlik",
+    "veri sızıntısı",
+    "KVKK",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Ekşi Sözlük'te veri sızıntısı yaşandı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "A frosted dark glass door resting slightly ajar on a polished obsidian surface, with a soft amber light leaking through the thin gap against a clean studio backdrop",
+  "focus_keyword": "Ekşi Sözlük veri sızıntısı",
+  "seo_title": "Ekşi Sözlük veri sızıntısı yaşandı: Etkilenen veriler",
+  "meta_description": "Ekşi Sözlük veri sızıntısı yaşandığını duyurdu. Kullanıcı e-postaları ve IP adresleri etkilenirken parolalar ve ödeme bilgileri güvende kaldı.",
+  "seo_slug": "eksi-sozluk-veri-sizintisi-aciklamasi",
+  "image_alt": "Karanlık cam kapı aralığından sızan kehribar rengi ışıkla veri ihlalini temsil eden görsel",
+  "cover_text": "Ekşi Sözlük",
+  "carousel_points": [
+    "Ekşi Sözlük, bir çalışan oturumu üzerinden siber saldırıya uğradığını açıkladı.",
+    "Bazı kullanıcıların e-posta, IP adresi ve şikayet edilen özel mesajları sızdırıldı.",
+    "Sistemdeki parolalar, ödeme bilgileri ve silinen içerikler güvende kaldı."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Ekşi Sözlük'te kullanıcı verileri sızdı",
+  "cover_highlight": "verileri sızdı",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 8,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "Gereksiz 'Neden önemli?' başlığı kaldırılarak içerik doğal akışa dahil edildi."
+    ],
+    "skipped": "kaynakta olmayan sayı: 17"
+  },
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Ekşi Sözlük'te geniş çaplı veri sızıntısı yaşandı.",
+  "entities": [
+    "Eksi Sozluk"
+  ],
+  "topic": "Eksi Sozluk AI-supported data breach",
+  "sources": [
+    {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
+      "title": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-25T08:07:45Z",
+      "image": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg"
+    },
+    {
+      "name": "LOG",
+      "url": "https://www.log.com.tr/eksi-sozluk-platformunda-veri-sizintisi-yasandi/",
+      "title": "Ekşi Sözlük platformunda veri sızıntısı yaşandı: “28 yıllık tarihimizde ilk defa bu çapta bir sorun yaşadık, üzgünüz”",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-25T08:22:08Z",
+      "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-25_11-21-00_239I5-660x371.jpg"
+    }
+  ],
+  "source_keys": [
+    "Webtekno",
+    "LOG"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4011
+  },
+  "photos": [
+    {
+      "src": "https://imgrosetta.webtekno.com/file/704569/1200xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
+      "alt": "gorsel_20261225_101619",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 23.5,
+      "src_w": 1200,
+      "dh": "0c0c4565e5bdaf2f",
+      "file": "558a557a6e-g0.webp",
+      "w": 1200,
+      "h": 675
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "558a557a6e-g0.webp",
+    "credit": "Webtekno",
+    "page": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
+    "src": "https://imgrosetta.webtekno.com/file/704569/1200xauto.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "eksi-sozluk-veri-sizintisi-aciklamasi",
+  "published_at": "2026-12-25T08:36:51Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/eksi-sozluk-veri-sizintisi-aciklamasi",
+  "og_v": 3,
+  "social": {
+    "format": "later",
+    "score": 0,
+    "votes": [],
+    "at": "2026-12-25T08:36:53Z",
+    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+  },
+  "photos_vetted": "2026-12-25T08:36:58Z",
+  "photos_vet_v": 2,
+  "updated_at": "2026-12-25T08:36:58Z"
+}
