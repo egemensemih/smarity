@@ -104,11 +104,30 @@
   "path": "teknoloji/2026/12/justwatch-erisime-engellendi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-25T12:25:49Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "Haberin degeri yuksek ve gorseli uygun olsa da, bugun icin kalan story butcesi kalmadigi ve post limitine ulasildigi icin paylasim yapilmamistir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Populer bir platformun erisime engellenmesi toplumsal acidan onemli ancak kalan post butcesi ve gunluk denge nedeniyle story seviyesinde degerlendirilmeli."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Dizi ve film izleyicilerinin dogrudan ilgisini cekecek bir gelisme olsa da bugunku post kotasi doldugu icin sadece story olarak verilebilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Mevcut gercek gorsel materyal bir hikaye paylasimi icin yeterli kalitede."
+      }
+    ],
+    "at": "2026-12-25T17:40:43Z"
   },
   "photos_vetted": "2026-12-25T12:26:30Z",
   "photos_vet_v": 2,

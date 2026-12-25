@@ -109,11 +109,30 @@
   "path": "otomotiv/2026/12/audi-q9-kavisli-oled-lamba",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-25T14:32:26Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Bugün için kalan post ve story bütçesi kalmadığından ve gün içerisinde zaten bir otomotiv postu paylaşıldığından bu haber yayınlanmıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Audi Q9 ve yenilikçi far teknolojisi önemli ancak bütçe ve konu benzerliği nedeniyle bugün yer veremiyoruz."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Bugün zaten Tesla ile ilgili bir otomotiv postu paylaşıldığı için ikinci bir lüks otomobil haberi akışı yorar."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Gerçek otomobil fotoğrafı var ancak günlük post ve story bütçemiz dolduğu için paylaşım yapılamıyor."
+      }
+    ],
+    "at": "2026-12-25T17:40:39Z"
   },
   "photos_vetted": "2026-12-25T14:32:44Z",
   "photos_vet_v": 2

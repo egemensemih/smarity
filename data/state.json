@@ -883,8 +883,8 @@
       "dropped": 1
     },
     "2026-12-25": {
-      "tok_in": 1211108,
-      "tok_out": 130371,
+      "tok_in": 1214671,
+      "tok_out": 131070,
       "cost_usd": 0.0,
       "drafts": 23,
       "published": 23,
@@ -897,14 +897,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-25T17:38:49Z",
+  "last_build": "2026-12-25T17:45:03Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/openai-kendi-magazalarini-acmaya-hazirlaniyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4531,12 +4529,12 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-25T17:31:23Z",
-    "at": "2026-12-25T17:20:37Z",
+    "tried": "2026-12-25T17:44:43Z",
+    "at": "2026-12-25T17:44:44Z",
     "data": {
       "USD": {
-        "v": 51.6249,
-        "ch": 0.01
+        "v": 51.6217,
+        "ch": 0.0
       },
       "EUR": {
         "v": 55.2974,
@@ -4547,16 +4545,16 @@
         "ch": 0.44
       },
       "GRA": {
-        "v": 6035.94,
-        "ch": 0.01
+        "v": 6035.75,
+        "ch": 0.0
       },
       "XU100": {
         "v": 11073.51,
         "ch": -0.19
       },
       "BTC": {
-        "v": 49476.61,
-        "ch": -0.771
+        "v": 49356.12,
+        "ch": -0.984
       }
     }
   },
