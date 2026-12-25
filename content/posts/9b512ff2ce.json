@@ -76,9 +76,12 @@
     "message_id": 4013
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "9b512ff2ce-g0.webp",
+    "credit": "Anadolu Ajansı",
+    "page": "https://www.aa.com.tr/tr/bilim-teknoloji/altinay-teknoloji-grubu-yonetim-kurulu-baskani-altinay-2027-yilinin-sonuna-dogru-turk-kamuoyuyla-h01i-bulusturacagiz/4170807",
+    "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_4f52c033ab1a599342a0eb2e80054f9d.jpg",
     "layout": "manset",
-    "palette": "teknoloji-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -95,10 +98,27 @@
     "at": "2026-12-25T09:53:27Z",
     "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
   },
-  "photos_filled": "2026-12-25T11:56:12Z",
+  "photos_filled": "2026-12-25T13:58:49Z",
   "photos_tried": "2026-12-25T09:53:39Z",
   "photos_v": 2,
   "updated_at": "2026-12-25T12:02:25Z",
   "photos_vetted": "2026-12-25T12:02:21Z",
-  "photos_vet_v": 2
+  "photos_vet_v": 2,
+  "photos": [
+    {
+      "src": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_4f52c033ab1a599342a0eb2e80054f9d.jpg",
+      "credit": "Anadolu Ajansı",
+      "page": "https://www.aa.com.tr/tr/bilim-teknoloji/altinay-teknoloji-grubu-yonetim-kurulu-baskani-altinay-2027-yilinin-sonuna-dogru-turk-kamuoyuyla-h01i-bulusturacagiz/4170807",
+      "alt": "Altınay Teknoloji Grubu Yönetim Kurulu Başkanı Altınay: 2027 yılının sonuna doğru Türk kamuoyuyla H01'i buluşturacağız",
+      "kind": "og",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 33.5,
+      "src_w": 2400,
+      "dh": "0f1f1f371737351c",
+      "file": "9b512ff2ce-g0.webp",
+      "w": 1600,
+      "h": 900
+    }
+  ]
 }
