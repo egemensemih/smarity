@@ -889,13 +889,13 @@
       "drafts": 9,
       "published": 9,
       "auto": 9,
-      "instagram_story": 1,
+      "instagram_story": 2,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-25T08:04:47Z",
+  "last_build": "2026-12-25T08:10:52Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2615,29 +2615,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "c37b9c92db",
-      "queued_at": "2026-12-25T08:00:21Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Haberin toplumsal karşılığı ve Türkiye'deki geniş kitleler için önemi yüksek olduğundan kalan son hikaye bütçemizle paylaşıma uygundur.",
-      "mid": 4009,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity marka kimliğine ve Instagram hikaye standartlarına tamamen uygundur.",
-        "at": "2026-12-25T08:04:47Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-19": [
@@ -2937,15 +2915,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-25T06:12:37Z",
+  "ig_last_at": "2026-12-25T08:06:37Z",
   "ig_done": [
-    {
-      "id": "be083fe4b1",
-      "at": "2026-11-26T05:02:08Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "4d4b788c5c",
       "at": "2026-11-26T07:05:27Z",
@@ -4338,6 +4309,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "c37b9c92db",
+      "at": "2026-12-25T08:06:37Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
