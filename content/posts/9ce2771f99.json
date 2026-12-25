@@ -151,11 +151,30 @@
   "path": "teknoloji/2026/12/ios-27-icloud-fotograflari-hemen-esitleme",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-25T12:26:15Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Kullanıcıların günlük fotoğraf yedekleme süreçlerini etkileyen yararlı bir özellik olduğu için hikaye formatında paylaşılmaya uygun görüldü.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "iPhone kullanıcılarını doğrudan ilgilendiren pratik bir özellik, ancak büyük bir devrim niteliğinde değil."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Günlük kullanıcıların hayatını kolaylaştıracak bir detay, hikaye formatında etkileşim alabilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizdeki görsel materyal yeterli ve hikaye tasarımı için oldukça uygun."
+      }
+    ],
+    "at": "2026-12-25T16:18:29Z"
   },
   "photos_vetted": "2026-12-25T12:26:24Z",
   "photos_vet_v": 2
