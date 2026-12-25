@@ -883,8 +883,8 @@
       "dropped": 1
     },
     "2026-12-25": {
-      "tok_in": 806143,
-      "tok_out": 69300,
+      "tok_in": 811043,
+      "tok_out": 69593,
       "cost_usd": 0.0,
       "drafts": 14,
       "published": 14,
@@ -895,7 +895,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-25T12:00:44Z",
+  "last_build": "2026-12-25T12:07:27Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2614,7 +2614,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "48dccf7532",
+      "queued_at": "2026-12-25T12:02:59Z",
+      "tries": 0,
+      "format": "story",
+      "note": "Togg'un yeni uygun fiyatlı modeli geniş kitlelerin ilgisini çekecek önemli bir gelişme olsa da, günlük post bütçesi tükendiği için sadece story formatında paylaşılabilir.",
+      "mid": 4016,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Görsel, başlık ve yerleşim standartlara tamamen uygun, doğrudan yayına verilebilir.",
+        "at": "2026-12-25T12:07:26Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-19": [
@@ -2917,6 +2939,12 @@
         "format": "post",
         "at": "2026-12-25T09:38:09Z",
         "title": "Ekşi Sözlük veri sızıntısı yaşandığını duyurdu: Hangi bilgiler etkilendi?"
+      },
+      {
+        "id": "48dccf7532",
+        "format": "story",
+        "at": "2026-12-25T12:02:59Z",
+        "title": "Uygun fiyatlı Togg modeli için tarih verildi"
       }
     ]
   },
@@ -4551,12 +4579,12 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-25T11:55:17Z",
-    "at": "2026-12-25T10:10:41Z",
+    "tried": "2026-12-25T12:07:00Z",
+    "at": "2026-12-25T12:07:01Z",
     "data": {
       "USD": {
-        "v": 51.6205,
-        "ch": -0.1
+        "v": 51.6223,
+        "ch": 0.0
       },
       "EUR": {
         "v": 55.2974,
@@ -4567,16 +4595,16 @@
         "ch": 0.44
       },
       "GRA": {
-        "v": 6029.77,
-        "ch": -0.09
+        "v": 6035.44,
+        "ch": 0.0
       },
       "XU100": {
-        "v": 11060.27,
-        "ch": -0.31
+        "v": 11083.82,
+        "ch": -0.1
       },
       "BTC": {
-        "v": 50299.33,
-        "ch": 4.265
+        "v": 50372.08,
+        "ch": 4.225
       }
     }
   },
