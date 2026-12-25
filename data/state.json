@@ -889,7 +889,7 @@
       "drafts": 21,
       "published": 21,
       "auto": 21,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "instagram": 2,
       "updates": 3,
       "updated": 1
@@ -897,14 +897,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-25T16:23:01Z",
+  "last_build": "2026-12-25T16:28:57Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/dacia-striker-en-cok-beklenen-otomobiller-arasinda/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2576,30 +2574,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "2942625095",
-      "queued_at": "2026-12-25T16:18:35Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Platformdaki güncel ve kullanıcıyı doğrudan etkileyen bir değişiklik olduğu için hikaye formatında paylaşılması uygun görüldü.",
-      "mid": 4027,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel kullanılmaması kurumsal kimliğimize uygun, sade ve metin odaklı başarılı bir tasarım olmuş.",
-        "at": "2026-12-25T16:23:01Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-19": [
@@ -2923,15 +2898,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-25T12:09:31Z",
+  "ig_last_at": "2026-12-25T16:24:47Z",
   "ig_done": [
-    {
-      "id": "a71a8a810a",
-      "at": "2026-11-26T12:12:09Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "0479c75586",
       "at": "2026-11-27T05:01:41Z",
@@ -4321,6 +4289,13 @@
     {
       "id": "48dccf7532",
       "at": "2026-12-25T12:09:31Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "2942625095",
+      "at": "2026-12-25T16:24:47Z",
       "permalink": "",
       "story": true,
       "format": "story"
