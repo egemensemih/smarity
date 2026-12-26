@@ -888,19 +888,18 @@
       "drafts": 2,
       "published": 2,
       "auto": 2,
-      "instagram_story": 1
+      "instagram_story": 1,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-26T09:17:11Z",
+  "last_build": "2026-12-26T09:23:21Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/turk-telekom-upload-hizlari-btk-teklif/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2572,29 +2571,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "f1d97ddd3d",
-      "queued_at": "2026-12-26T09:12:51Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Milyonlarca internet kullanıcısını ilgilendiren bu yüksek etkileşim potansiyelli gelişme, kalan son post bütçemiz için uygundur.",
-      "mid": 4037,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, tipografi okunaklı ve içerik düzeni kusursuz.",
-        "at": "2026-12-26T09:17:10Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-20": [
@@ -2906,15 +2883,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-26T08:48:41Z",
+  "ig_last_at": "2026-12-26T09:19:08Z",
   "ig_done": [
-    {
-      "id": "7d3f3e4ca1",
-      "at": "2026-11-27T13:18:27Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "ec45de1bfb",
       "at": "2026-11-27T19:14:40Z",
@@ -4307,6 +4277,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "f1d97ddd3d",
+      "at": "2026-12-26T09:19:08Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4537,8 +4514,8 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-26T09:08:30Z",
-    "at": "2026-12-26T09:08:31Z",
+    "tried": "2026-12-26T09:23:08Z",
+    "at": "2026-12-26T09:23:10Z",
     "data": {
       "USD": {
         "v": 51.6242,
@@ -4561,8 +4538,8 @@
         "ch": -0.19
       },
       "BTC": {
-        "v": 49114.13,
-        "ch": -1.753
+        "v": 49140.73,
+        "ch": -1.758
       }
     }
   },
