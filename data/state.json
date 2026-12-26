@@ -888,13 +888,13 @@
       "drafts": 5,
       "published": 5,
       "auto": 5,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-26T14:16:52Z",
+  "last_build": "2026-12-26T14:22:59Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -981,9 +981,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/xiaomi-su7-ultra-2027-cikis-tarihi-ozellikleri/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2655,29 +2653,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "1b0c3fb982",
-      "queued_at": "2026-12-26T14:12:37Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Otomobil meraklılarının ilgisini çekecek yüksek performanslı bir model ancak 2027 çıkışlı olması ve günlük kalan bütçe nedeniyle post yerine story olarak paylaşıldı.",
-      "mid": 4042,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve yerleşim standartlarımıza tamamen uygun ve kusursuz görünüyor.",
-        "at": "2026-12-26T14:16:52Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-20": [
@@ -3001,15 +2977,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-26T11:44:10Z",
+  "ig_last_at": "2026-12-26T14:18:42Z",
   "ig_done": [
-    {
-      "id": "197ac85c43",
-      "at": "2026-11-27T19:30:37Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "45e1266b8d",
       "at": "2026-11-28T08:43:49Z",
@@ -4402,6 +4371,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "1b0c3fb982",
+      "at": "2026-12-26T14:18:42Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4632,8 +4608,8 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-26T14:09:20Z",
-    "at": "2026-12-26T14:09:22Z",
+    "tried": "2026-12-26T14:22:43Z",
+    "at": "2026-12-26T14:22:44Z",
     "data": {
       "USD": {
         "v": 51.6242,
@@ -4656,8 +4632,8 @@
         "ch": -0.19
       },
       "BTC": {
-        "v": 49438.84,
-        "ch": -0.8
+        "v": 49363.52,
+        "ch": -0.521
       }
     }
   },
