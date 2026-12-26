@@ -887,19 +887,18 @@
       "cost_usd": 0.0,
       "drafts": 1,
       "published": 1,
-      "auto": 1
+      "auto": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-26T08:46:31Z",
+  "last_build": "2026-12-26T08:52:57Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/maserati-granturismo-ve-grancabrio-turkiyeye-geliyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,29 +2570,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "cdb5f5f4f0",
-      "queued_at": "2026-12-26T08:42:16Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Otomobil meraklılarının ilgisini çekecek düzeyde bir gelişme olduğu için story formatında paylaşılıyor.",
-      "mid": 4035,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, marka şablonuna ve kurallara tamamen uygun, herhangi bir hata içermiyor.",
-        "at": "2026-12-26T08:46:31Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-20": [
@@ -2899,15 +2876,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-25T16:24:47Z",
+  "ig_last_at": "2026-12-26T08:48:41Z",
   "ig_done": [
-    {
-      "id": "0479c75586",
-      "at": "2026-11-27T05:01:41Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "7d3f3e4ca1",
       "at": "2026-11-27T13:18:27Z",
@@ -4297,6 +4267,13 @@
     {
       "id": "2942625095",
       "at": "2026-12-25T16:24:47Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "cdb5f5f4f0",
+      "at": "2026-12-26T08:48:41Z",
       "permalink": "",
       "story": true,
       "format": "story"
