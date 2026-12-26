@@ -890,12 +890,12 @@
       "published": 7,
       "auto": 7,
       "instagram_story": 3,
-      "instagram": 1
+      "instagram": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-26T15:12:12Z",
+  "last_build": "2026-12-26T15:18:26Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -982,9 +982,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/asus-rog-g1000-edition-20-tanitildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2656,29 +2654,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "0373483eae",
-      "queued_at": "2026-12-26T15:07:51Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Cihazın sıra dışı özellikleri ve yüksek fiyat etiketi geniş teknoloji kitlesinin dikkatini çekecek nitelikte.",
-      "mid": 4047,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine tam uygun, temiz, okunabilir ve tüm kurallara kusursuz biçimde uyuyor.",
-        "at": "2026-12-26T15:12:11Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-20": [
@@ -3008,15 +2984,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-26T14:18:42Z",
+  "ig_last_at": "2026-12-26T15:14:11Z",
   "ig_done": [
-    {
-      "id": "45e1266b8d",
-      "at": "2026-11-28T08:43:49Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "f0f53495a3",
       "at": "2026-11-28T09:09:06Z",
@@ -4409,6 +4378,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "0373483eae",
+      "at": "2026-12-26T15:14:11Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
