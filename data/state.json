@@ -888,13 +888,13 @@
       "drafts": 3,
       "published": 3,
       "auto": 3,
-      "instagram_story": 1,
+      "instagram_story": 2,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-26T11:42:18Z",
+  "last_build": "2026-12-26T11:48:26Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -982,9 +982,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/google-gemini-skills-kullanima-sunuldu-gems-kaldiriliyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2656,29 +2654,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "c17537d9b0",
-      "queued_at": "2026-12-26T11:36:42Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Google Gemini'daki Skills güncellemesi yapay zeka takipçileri için önemli bir yenilik olduğundan Hikaye olarak paylaşılmasına karar verildi.",
-      "mid": 4039,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel haber konusuyla tam uyumlu, metinler son derece okunaklı ve yerleşim standartlara uygundur.",
-        "at": "2026-12-26T11:42:18Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-20": [
@@ -2996,15 +2972,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-26T09:19:08Z",
+  "ig_last_at": "2026-12-26T11:44:10Z",
   "ig_done": [
-    {
-      "id": "ec45de1bfb",
-      "at": "2026-11-27T19:14:40Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "197ac85c43",
       "at": "2026-11-27T19:30:37Z",
@@ -4397,6 +4366,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "c17537d9b0",
+      "at": "2026-12-26T11:44:10Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4627,7 +4603,7 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-26T11:32:06Z",
+    "tried": "2026-12-26T11:48:10Z",
     "at": "2026-12-26T11:32:07Z",
     "data": {
       "USD": {
