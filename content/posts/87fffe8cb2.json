@@ -110,11 +110,30 @@
   "path": "otomotiv/2026/12/toyota-corolla-fiyat-listesi-aralik-2026",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-27T10:58:17Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 3,
+    "reason": "Fiyat listeleri ve kampanyalar kural geregi Instagram hesabinda paylasilmamaktadir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 4,
+        "reason": "Fiyat listeleri ve kampanyalar dogrudan haber degeri tasi sa da sosyal medya icin rutin iceriktir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 3,
+        "reason": "Fiyat listesi haberleri genis kitleleri durdurup etkilesim alacak nitelikte degildir, surekli tekrarlanan bir konudur."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 3,
+        "reason": "Bir otomobilin standart basin gorseli veya fiyat tablosu gorsel olarak beslemede ilgi cekici bir format sunmamaktadir."
+      }
+    ],
+    "at": "2026-12-27T11:13:31Z"
   },
   "photos_vetted": "2026-12-27T10:58:27Z",
   "photos_vet_v": 2
