@@ -888,13 +888,13 @@
       "drafts": 11,
       "published": 11,
       "auto": 11,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "instagram": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-27T17:52:35Z",
+  "last_build": "2026-12-27T17:58:47Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -983,9 +983,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/habas-yeni-yerli-otomobil-gebze-test/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2657,29 +2655,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "2b301bc054",
-      "queued_at": "2026-12-27T17:48:16Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yerli otomobil gelişmesi ve test fotoğrafı önemli ancak bugün zaten bir otomobil postu paylaşıldığı için dozu dengelemek adına bu haber Instagram'a sadece story olarak taşınmalıdır.",
-      "mid": 4070,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka kimliğimizle tam uyumlu, içerik profesyonel ve güven verici.",
-        "at": "2026-12-27T17:52:34Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-21": [
@@ -3015,15 +2991,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-27T14:58:04Z",
+  "ig_last_at": "2026-12-27T17:54:29Z",
   "ig_done": [
-    {
-      "id": "2d5b201531",
-      "at": "2026-11-28T13:03:10Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "e096ecc690",
       "at": "2026-11-29T05:01:15Z",
@@ -4416,6 +4385,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "2b301bc054",
+      "at": "2026-12-27T17:54:29Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4646,8 +4622,8 @@
   ],
   "last_weekly": "2026-12-21",
   "markets": {
-    "tried": "2026-12-27T17:45:58Z",
-    "at": "2026-12-27T17:45:59Z",
+    "tried": "2026-12-27T17:58:30Z",
+    "at": "2026-12-27T17:58:31Z",
     "data": {
       "USD": {
         "v": 51.6242,
@@ -4670,8 +4646,8 @@
         "ch": -0.19
       },
       "BTC": {
-        "v": 49985.0,
-        "ch": 1.153
+        "v": 50024.19,
+        "ch": 1.314
       }
     }
   },
