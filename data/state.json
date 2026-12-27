@@ -886,19 +886,18 @@
       "cost_usd": 0.0,
       "drafts": 1,
       "published": 1,
-      "auto": 1
+      "auto": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-27T10:15:58Z",
+  "last_build": "2026-12-27T10:22:10Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/samsung-qd-oled-monitor-1100-hz/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2570,29 +2569,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "54df0bd63e",
-      "queued_at": "2026-12-27T10:11:41Z",
-      "tries": 0,
-      "format": "story",
-      "note": "1.100 Hz gibi sıra dışı bir değer teknoloji meraklılarının ilgisini çekeceği için sadece story olarak paylaşılması uygundur.",
-      "mid": 4052,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve tasarım kurallarına tamamen uygun; güvenle paylaşılabilir.",
-        "at": "2026-12-27T10:15:58Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-21": [
@@ -2898,15 +2875,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-26T15:14:11Z",
+  "ig_last_at": "2026-12-27T10:17:50Z",
   "ig_done": [
-    {
-      "id": "f0f53495a3",
-      "at": "2026-11-28T09:09:06Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "df06500275",
       "at": "2026-11-28T09:28:21Z",
@@ -4299,6 +4269,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "54df0bd63e",
+      "at": "2026-12-27T10:17:50Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
