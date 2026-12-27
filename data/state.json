@@ -888,12 +888,12 @@
       "published": 8,
       "auto": 8,
       "instagram_story": 3,
-      "instagram": 1
+      "instagram": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-27T14:56:02Z",
+  "last_build": "2026-12-27T15:02:17Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -940,9 +940,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/volkswagen-id-up-kamuflajsiz-goruntulendi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2614,29 +2612,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "1ad0ab5ccd",
-      "queued_at": "2026-12-27T14:51:40Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Geniş bir kitleyi ilgilendiren uygun fiyatlı elektrikli Volkswagen modeli, gerçek görseli ve yüksek haber değeriyle günlük post kotamıza tam uyuyor.",
-      "mid": 4065,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel seti ve hikaye tasarımı marka kimliğine tam uygun, okunabilirliği yüksek ve hatasız.",
-        "at": "2026-12-27T14:56:02Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-21": [
@@ -2966,15 +2942,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-27T14:34:55Z",
+  "ig_last_at": "2026-12-27T14:58:04Z",
   "ig_done": [
-    {
-      "id": "e50ec21a8a",
-      "at": "2026-11-28T12:35:09Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "2d5b201531",
       "at": "2026-11-28T13:03:10Z",
@@ -4364,6 +4333,13 @@
     {
       "id": "66b7b16855",
       "at": "2026-12-27T14:34:55Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "1ad0ab5ccd",
+      "at": "2026-12-27T14:58:04Z",
       "permalink": "",
       "story": false,
       "format": "post"
