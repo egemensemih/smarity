@@ -1,43 +1,40 @@
 {
   "id": "41d9120ad6",
   "created_at": "2026-12-28T09:17:33Z",
-  "title": "Claude Desktop'ta kullanıcı verilerini toplayan gizli bir modül ortaya çıktı",
-  "summary": "Anthropic'in Claude Desktop uygulamasında, hesap güvenliğini artırmak için geliştirilen Umber Finch adlı test modülünün kullanıcı sistem bilgilerini topladığı belirlendi.",
-  "body": "Anthropic'in masaüstü uygulaması Claude Desktop'ta, kullanıcıların bilgisayar verilerini inceleyen 'Umber Finch' adlı gizli bir modülün varlığı tespit edildi. LiteLoaderCC projesi üzerinde çalışan geliştiricilerin gerçekleştirdiği teknik inceleme, modülün sistem üzerinde geniş kapsamlı sorgular yaptığını ortaya koydu. 25 Aralık 2026 tarihli rapora göre Umber Finch, donanım özellikleri, güvenlik yazılımları, ağ yapılandırmaları ve kullanıcı etkinliklerine dair 153 farklı sistem sorgusu yürüterek 136 ayrı veri alanından oluşan bir rapor hazırlıyordu.\n\n## Hangi veriler inceleniyordu?\n\nTeknik analizler, modülün bilgisayarın teknik ve yazılımsal yapısına dair detaylı bilgi toplayabildiğini gösteriyor. İncelenen veriler arasında işlemci, RAM, ekran kartı ve benzersiz donanım kimliklerinin yanı sıra yerel IP adresleri, VPN kullanımı, Windows Defender veya BitLocker gibi güvenlik araçları ve işletim sistemi ayarları bulunuyordu. Ayrıca modülün, bilgisayarın bir sanal makine veya bulut sunucusu olup olmadığını denetlediği ve beş saniyelik sürelerle klavye ile fare hareketlerini gözlemlediği belirtildi. Ancak incelemelerde, gerçek tuş vuruşlarının kaydedilmediği aktarıldı.\n\n## Anthropic'ten açıklama\n\nAnthropic çalışanı Addy Osmani, söz konusu modülün hesap paylaşımını, çalıntı hesap kullanımını ve sahte kullanıcıları tespit etmek amacıyla yürütülen sınırlı bir testin parçası olduğunu açıkladı. Şirketin, özellikle çok sayıda hesabın aynı amaçla kullanıldığı yapıları engellemeyi hedeflediği belirtildi. Osmani, kullanıcıların sohbet içeriklerinin okunmadığını doğrulayarak testin durdurulduğunu ifade etti. Şirket, ileride benzer bir sistemi kalıcı olarak uygulamaya koyması durumunda çalışma şekli hakkında daha fazla bilgi paylaşacağını duyurdu.\n\nKullanıcı bilgisayarlarından bu çapta sistem bilgilerinin toplanması, uygulamanın gizlilik politikalarına yönelik ciddi soru işaretleri yarattı.",
+  "title": "Anthropic, Claude Desktop'taki gizli modülü kaldırdı",
+  "summary": "Anthropic, kullanıcıların bilgisayarlarından sistem bilgisi toplayan ve tartışmalara yol açan Claude Desktop modülünü gelen tepkiler üzerine kaldırdı.",
+  "body": "Anthropic, Claude Desktop uygulamasında kullanıcıların bilgisayarlarından donanım ve güvenlik verileri toplayan gizli modülü gelen tepkiler üzerine kaldırdı. Gizmodo'nun aktardığına göre, Windows ve macOS sürümleri için yayınlanan 20.3155.2 numaralı güncelleme ile 'umber-finch.bin' adlı dosya ve ilgili kodlar yazılımdan tamamen çıkarıldı.\n\n## Gelişmeler nasıl ortaya çıktı?\n\nOlay, LiteLoaderCC projesi geliştiricisi WJZ_P'nin hesaplarının yasaklanmasının ardından 25 Aralık'ta Windows istemcisini incelemesiyle ortaya çıktı. Android Authority'nin haberine göre, şifreli dosya kullanıcı oturum açtıktan sonra Anthropic sunucuları üzerinden çözülüyordu. Yapılan incelemede, modülün 153 yerel sistem sorgusu yürüttüğü ve donanım kimlikleri, BitLocker durumu, TPM anahtarları, antivirüs yazılımları ile etkin TCP portlarını içeren 136 veri alanından oluşan bir rapor ürettiği belirlendi. Modülün ayrıca sanal makineleri ve proxy sunucularını kontrol ettiği, içerik kaydetmeden beş saniye boyunca fare ile klavye hareketlerini saydığı aktarıldı.\n\n## Anthropic'ten açıklama\n\nAnthropic mühendislerinden Addy Osmani, X platformu üzerinden yaptığı açıklamada uygulamanın bir test olduğunu doğruladı. Osmani, \"Bu, hesap çiftliklerini ve Claude erişimini yeniden satan kişileri yakalamamıza yardımcı olmak için bazı Claude Desktop hesaplarında yapılan bir testi. Sohbetlerinizi okumadı ve testi kapattık\" ifadelerini kullandı. \n\nEleştirmenler ise modülü casus yazılıma benzeterek yapay zeka şirketlerinin kullanıcı cihazları üzerindeki yetki sınırlarını sorguladı. Symbolic Software direktörü Nadim Kobeissi modülü 'casus yazılım' olarak nitelendirirken, yapay zeka araştırmacısı Gary Marcus da modülün internet aktivitesi ve klavye girdileri gibi verileri toplama kapasitesine dikkat çekti.",
   "category": "super-zeka",
   "tags": [
     "Anthropic",
     "Claude",
-    "gizlilik",
     "yapay zeka",
-    "yazılım"
+    "gizlilik"
   ],
   "confidence": "yuksek",
   "flags": [
     "iddia"
   ],
   "editor_note": "Gizli modülün varlığı ve işlevi teknik raporlarla doğrulanmış olup iddia etiketi, veri toplama kapsamının kullanıcılar üzerinde yarattığı endişe bağlamında kullanılmıştır.",
-  "short_title": "Claude Desktop'ta gizli veri toplama modülü",
-  "kicker": "Gizlilik",
-  "hero_stat": "136",
-  "hero_stat_label": "toplanan veri alanı",
+  "short_title": "Anthropic gizli modülü kaldırdı",
+  "kicker": "Yapay zeka",
   "visual_style": "studio",
   "visual_scene": "A translucent glass console window floating in a dark workspace, with thin laser-like lines extending from the window to various small, glowing metallic icons representing hardware components like processors and network nodes.",
   "focus_keyword": "Claude Desktop",
-  "seo_title": "Claude Desktop uygulamasında gizli veri toplama modülü",
-  "meta_description": "Anthropic'in Claude Desktop uygulamasında kullanıcı sistem bilgilerini toplayan Umber Finch adlı gizli bir modül tespit edildi.",
+  "seo_title": "Anthropic Claude Desktop gizli modülü kaldırdı",
+  "meta_description": "Anthropic, kullanıcıların bilgisayarlarından detaylı sistem bilgisi toplayan Claude Desktop uygulamasındaki gizli modülü gelen tepkiler üzerine kaldırdı.",
   "seo_slug": "claude-desktop-uygulamasinda-gizli-modul-ortaya-cikti",
-  "image_alt": "Bilgisayar ekranında beliren şeffaf ve karmaşık veri akışını temsil eden soyut grafik",
+  "image_alt": "Koyu zemin üzerinde minimalist masaüstü bilgisayar ve cam prizma",
   "cover_text": "Claude Desktop",
   "carousel_points": [
-    "Claude Desktop'ta Umber Finch adlı gizli bir modül tespit edildi.",
-    "Modül, donanım bilgilerinden ağ ayarlarına kadar 136 farklı veri topladı.",
-    "Anthropic, sahte hesapları engellemek için yürütülen testin durdurulduğunu açıkladı."
+    "Anthropic, Claude Desktop'taki gizli veri toplama modülünü kaldırdı.",
+    "Modülün donanım ve güvenlik yazılımları gibi 136 farklı alanı taradığı belirlendi.",
+    "Şirket, uygulamanın hesap paylaşımını tespit etmek amacıyla test edildiğini açıkladı."
   ],
   "appeal": 9,
   "update_note": "",
-  "cover_headline": "Claude Desktop'ta gizli modül",
-  "cover_highlight": "gizli modül",
+  "cover_headline": "Claude Desktop'taki gizli modül kaldırıldı",
+  "cover_highlight": "gizli modül kaldırıldı",
   "cover_line_v": 3,
   "desk": {
     "score": 9,
@@ -49,7 +46,7 @@
       "Başlık ve meta veriler haberin güncelliği ile uyumlu hale getirildi."
     ]
   },
-  "importance": 7,
+  "importance": 8,
   "big_brand": true,
   "preview": false,
   "replaces": "",
@@ -79,11 +76,33 @@
       "via_url": null,
       "published": "2026-12-28T08:58:04Z",
       "image": "https://www.donanimhaber.com/images/images/haber/214743/1200x675anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti.jpg"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+      "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/#respond",
+      "published": "2026-12-28T19:11:05Z",
+      "image": null
+    },
+    {
+      "name": "Gizmodo",
+      "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "title": "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174#respond",
+      "published": "2026-12-28T18:45:08Z",
+      "image": "https://gizmodo.com/app/uploads/2026/08/Claude2-1280x853.jpg"
     }
   ],
   "source_keys": [
     "Webtekno",
-    "DonanımHaber"
+    "DonanımHaber",
+    "Android Authority",
+    "Gizmodo"
   ],
   "rewrites": 0,
   "telegram": {
@@ -222,6 +241,34 @@
       "kind": "media",
       "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/claude-code-admin-work-on-desktop-pc.jpeg",
       "at": "2026-12-28T17:24:05Z"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+      "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
+      "kind": "media",
+      "image": null,
+      "at": "2026-12-28T19:25:55Z"
+    },
+    {
+      "name": "Gizmodo",
+      "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "title": "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash",
+      "kind": "media",
+      "image": "https://gizmodo.com/app/uploads/2026/08/Claude2-1280x853.jpg",
+      "at": "2026-12-28T19:25:55Z"
+    }
+  ],
+  "updated_at": "2026-12-28T19:28:07Z",
+  "refreshed_at": "2026-12-28T19:28:07Z",
+  "updates": [
+    {
+      "at": "2026-12-28T19:28:07Z",
+      "note": "Anthropic, Claude Desktop uygulamasındaki gizli veri toplama modülünü gelen tepkiler üzerine tamamen kaldırdığını açıkladı.",
+      "sources": [
+        "Android Authority",
+        "Gizmodo"
+      ]
     }
   ]
 }
