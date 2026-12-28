@@ -1,0 +1,169 @@
+{
+  "id": "41d9120ad6",
+  "created_at": "2026-12-28T09:17:33Z",
+  "title": "Claude Desktop'ta kullanıcı verilerini toplayan gizli bir modül ortaya çıktı",
+  "summary": "Anthropic'in Claude Desktop uygulamasında, hesap güvenliğini artırmak için geliştirilen Umber Finch adlı test modülünün kullanıcı sistem bilgilerini topladığı belirlendi.",
+  "body": "Anthropic'in masaüstü uygulaması Claude Desktop'ta, kullanıcıların bilgisayar verilerini inceleyen 'Umber Finch' adlı gizli bir modülün varlığı tespit edildi. LiteLoaderCC projesi üzerinde çalışan geliştiricilerin gerçekleştirdiği teknik inceleme, modülün sistem üzerinde geniş kapsamlı sorgular yaptığını ortaya koydu. 25 Aralık 2026 tarihli rapora göre Umber Finch, donanım özellikleri, güvenlik yazılımları, ağ yapılandırmaları ve kullanıcı etkinliklerine dair 153 farklı sistem sorgusu yürüterek 136 ayrı veri alanından oluşan bir rapor hazırlıyordu.\n\n## Hangi veriler inceleniyordu?\n\nTeknik analizler, modülün bilgisayarın teknik ve yazılımsal yapısına dair detaylı bilgi toplayabildiğini gösteriyor. İncelenen veriler arasında işlemci, RAM, ekran kartı ve benzersiz donanım kimliklerinin yanı sıra yerel IP adresleri, VPN kullanımı, Windows Defender veya BitLocker gibi güvenlik araçları ve işletim sistemi ayarları bulunuyordu. Ayrıca modülün, bilgisayarın bir sanal makine veya bulut sunucusu olup olmadığını denetlediği ve beş saniyelik sürelerle klavye ile fare hareketlerini gözlemlediği belirtildi. Ancak incelemelerde, gerçek tuş vuruşlarının kaydedilmediği aktarıldı.\n\n## Anthropic'ten açıklama\n\nAnthropic çalışanı Addy Osmani, söz konusu modülün hesap paylaşımını, çalıntı hesap kullanımını ve sahte kullanıcıları tespit etmek amacıyla yürütülen sınırlı bir testin parçası olduğunu açıkladı. Şirketin, özellikle çok sayıda hesabın aynı amaçla kullanıldığı yapıları engellemeyi hedeflediği belirtildi. Osmani, kullanıcıların sohbet içeriklerinin okunmadığını doğrulayarak testin durdurulduğunu ifade etti. Şirket, ileride benzer bir sistemi kalıcı olarak uygulamaya koyması durumunda çalışma şekli hakkında daha fazla bilgi paylaşacağını duyurdu.\n\nKullanıcı bilgisayarlarından bu çapta sistem bilgilerinin toplanması, uygulamanın gizlilik politikalarına yönelik ciddi soru işaretleri yarattı.",
+  "category": "super-zeka",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "gizlilik",
+    "yapay zeka",
+    "yazılım"
+  ],
+  "confidence": "yuksek",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "Gizli modülün varlığı ve işlevi teknik raporlarla doğrulanmış olup iddia etiketi, veri toplama kapsamının kullanıcılar üzerinde yarattığı endişe bağlamında kullanılmıştır.",
+  "short_title": "Claude Desktop'ta gizli veri toplama modülü",
+  "kicker": "Gizlilik",
+  "hero_stat": "136",
+  "hero_stat_label": "toplanan veri alanı",
+  "visual_style": "studio",
+  "visual_scene": "A translucent glass console window floating in a dark workspace, with thin laser-like lines extending from the window to various small, glowing metallic icons representing hardware components like processors and network nodes.",
+  "focus_keyword": "Claude Desktop",
+  "seo_title": "Claude Desktop uygulamasında gizli veri toplama modülü",
+  "meta_description": "Anthropic'in Claude Desktop uygulamasında kullanıcı sistem bilgilerini toplayan Umber Finch adlı gizli bir modül tespit edildi.",
+  "seo_slug": "claude-desktop-uygulamasinda-gizli-modul-ortaya-cikti",
+  "image_alt": "Bilgisayar ekranında beliren şeffaf ve karmaşık veri akışını temsil eden soyut grafik",
+  "cover_text": "Claude Desktop",
+  "carousel_points": [
+    "Claude Desktop'ta Umber Finch adlı gizli bir modül tespit edildi.",
+    "Modül, donanım bilgilerinden ağ ayarlarına kadar 136 farklı veri topladı.",
+    "Anthropic, sahte hesapları engellemek için yürütülen testin durdurulduğunu açıkladı."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "Claude Desktop'ta gizli modül",
+  "cover_highlight": "gizli modül",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 9,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "Neden önemli kısmı haberin ana metnine dahil edilerek özgünleştirildi.",
+      "İçerik, kaynaklarla uyumlu olacak şekilde netleştirildi.",
+      "Başlık ve meta veriler haberin güncelliği ile uyumlu hale getirildi."
+    ]
+  },
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Claude Desktop uygulamasındaki gizli veri toplama modülü ortaya çıktı.",
+  "entities": [
+    "Anthropic",
+    "Claude"
+  ],
+  "topic": "Anthropic Claude Desktop hidden module data collection",
+  "sources": [
+    {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html",
+      "title": "Claude Desktop'ta gizli modül ortaya çıktı: Hangi Bilgileri Topluyordu?",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-28T08:28:44Z",
+      "image": "https://imgrosetta.webtekno.com/file/704701/704701-640xauto.jpg"
+    },
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti--214743",
+      "title": "Anthropic'in Claude Desktop’a eklediği gizli modül ortaya çıktı: Kullanıcı verilerini topladı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-28T08:58:04Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214743/1200x675anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti.jpg"
+    }
+  ],
+  "source_keys": [
+    "Webtekno",
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4082
+  },
+  "photos": [
+    {
+      "src": "https://imgrosetta.webtekno.com/file/704701/704701-640xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 20.2,
+      "src_w": 1200,
+      "dh": "6944d4f0f2f0e8ce",
+      "file": "41d9120ad6-g0.webp",
+      "w": 1200,
+      "h": 674
+    },
+    {
+      "src": "https://imgrosetta.webtekno.com/file/704704/1200xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html",
+      "alt": "2",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 60.3,
+      "src_w": 1200,
+      "dh": "2d0d1d3b330f0f07",
+      "file": "41d9120ad6-g1.webp",
+      "w": 1200,
+      "h": 674
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "41d9120ad6-g0.webp",
+    "credit": "Webtekno",
+    "page": "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html",
+    "src": "https://imgrosetta.webtekno.com/file/704701/704701-640xauto.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "claude-desktop-uygulamasinda-gizli-modul-ortaya-cikti",
+  "published_at": "2026-12-28T09:17:51Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/claude-desktop-uygulamasinda-gizli-modul-ortaya-cikti",
+  "og_v": 3,
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Claude kullanıcılarını ilgilendiren önemli bir güvenlik gelişmesi olduğu için hikaye formatında paylaşılmasına karar verildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Kullanıcı verilerinin izinsiz toplanması önemli bir güvenlik konusu ancak post kotası dolduğu için hikaye formatı uygun."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Yapay zeka araçlarını kullanan geniş bir kitle var, bu tür güvenlik detayları kullanıcıların ilgisini çeker."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizde konuyla ilgili uygun bir görsel var ancak güvenlik içeriği olduğu için post yerine hikayede daha iyi durur."
+      }
+    ],
+    "at": "2026-12-28T09:18:07Z"
+  },
+  "photos_vetted": "2026-12-28T09:17:57Z",
+  "photos_vet_v": 2
+}
