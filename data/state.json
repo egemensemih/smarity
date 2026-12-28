@@ -886,12 +886,12 @@
       "published": 27,
       "auto": 27,
       "instagram": 2,
-      "instagram_story": 4
+      "instagram_story": 5
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-28T18:47:38Z",
+  "last_build": "2026-12-28T18:54:12Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -954,9 +954,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/skoda-turkiye-otv-uyarisi-son-noktaya-geldik/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2628,30 +2626,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "17db416790",
-      "queued_at": "2026-12-28T18:43:13Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Türkiye'de otomobil kullanıcılarını doğrudan etkileyen bir matrah uyarısı olduğu için hikaye formatında paylaşılmaya değer.",
-      "mid": 4109,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel, Smarity'nin marka kimliğine uygun, temiz ve okunabilir bir tasarıma sahip.",
-        "at": "2026-12-28T18:47:38Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-22": [
@@ -2975,15 +2950,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-28T16:29:00Z",
+  "ig_last_at": "2026-12-28T18:49:52Z",
   "ig_done": [
-    {
-      "id": "27b6010b00",
-      "at": "2026-11-30T06:44:28Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "c9097d3ede",
       "at": "2026-11-30T07:47:24Z",
@@ -4373,6 +4341,13 @@
     {
       "id": "bbc59605a2",
       "at": "2026-12-28T16:29:00Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "17db416790",
+      "at": "2026-12-28T18:49:52Z",
       "permalink": "",
       "story": true,
       "format": "story"
