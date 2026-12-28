@@ -885,12 +885,13 @@
       "cost_usd": 0.0,
       "drafts": 2,
       "published": 2,
-      "auto": 2
+      "auto": 2,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-28T06:57:48Z",
+  "last_build": "2026-12-28T07:04:16Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -938,9 +939,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/google-gemini-super-lig-is-birligi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2612,29 +2611,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "d67019bea9",
-      "queued_at": "2026-12-28T06:53:25Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Türkiye'deki geniş futbol kitlesine hitap eden ve yapay zeka kullanımını pratik bir alana taşıyan güncel bir iş birliği.",
-      "mid": 4075,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller Smarity'nin premium marka kimliğine uygun, düzenli ve okunabilir durumda; tüm teknik gereksinimler eksiksiz karşılanmış.",
-        "at": "2026-12-28T06:57:48Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-22": [
@@ -2922,15 +2899,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-27T17:54:29Z",
+  "ig_last_at": "2026-12-28T06:59:55Z",
   "ig_done": [
-    {
-      "id": "e096ecc690",
-      "at": "2026-11-29T05:01:15Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "16fb147afc",
       "at": "2026-11-29T05:17:21Z",
@@ -4323,6 +4293,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "d67019bea9",
+      "at": "2026-12-28T06:59:55Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4553,32 +4530,32 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-28T06:51:23Z",
-    "at": "2026-12-28T05:59:54Z",
+    "tried": "2026-12-28T07:03:56Z",
+    "at": "2026-12-28T07:03:57Z",
     "data": {
       "USD": {
-        "v": 51.6562,
+        "v": 51.6549,
         "ch": 0.07
       },
       "EUR": {
-        "v": 55.2221,
-        "ch": -0.14
+        "v": 55.2654,
+        "ch": -0.04
       },
       "GBP": {
-        "v": 65.9759,
-        "ch": -0.33
+        "v": 66.026,
+        "ch": -0.24
       },
       "GRA": {
-        "v": 5987.43,
+        "v": 5987.59,
         "ch": -0.8
       },
       "XU100": {
         "v": 11073.51,
-        "ch": -0.19
+        "ch": 0.0
       },
       "BTC": {
-        "v": 48407.82,
-        "ch": -1.715
+        "v": 48493.35,
+        "ch": -1.863
       }
     }
   },
