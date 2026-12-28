@@ -885,12 +885,12 @@
       "drafts": 11,
       "published": 11,
       "auto": 11,
-      "instagram": 1
+      "instagram": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-28T10:11:19Z",
+  "last_build": "2026-12-28T10:17:42Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -977,9 +977,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/playstation-verileri-yapay-zeka-egitimi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2651,29 +2649,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "65fb64a398",
-      "queued_at": "2026-12-28T10:06:56Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Sony'nin oyuncu verilerini yapay zeka eğitiminde kullanma kararı geniş kitlelerin dikkatini çekecek nitelikte olduğu için post formatında paylaşıma uygundur.",
-      "mid": 4085,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller ve hikaye tasarımı Smarity marka kimliğine tam uygun, okunabilirliği yüksek ve hatasız.",
-        "at": "2026-12-28T10:11:19Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-22": [
@@ -2967,15 +2943,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-28T06:59:55Z",
+  "ig_last_at": "2026-12-28T10:13:23Z",
   "ig_done": [
-    {
-      "id": "16fb147afc",
-      "at": "2026-11-29T05:17:21Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "f5656c2391",
       "at": "2026-11-29T06:47:44Z",
@@ -4365,6 +4334,13 @@
     {
       "id": "d67019bea9",
       "at": "2026-12-28T06:59:55Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "65fb64a398",
+      "at": "2026-12-28T10:13:23Z",
       "permalink": "",
       "story": false,
       "format": "post"
