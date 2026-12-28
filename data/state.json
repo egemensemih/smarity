@@ -888,19 +888,17 @@
       "published": 13,
       "auto": 13,
       "instagram": 2,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-28T11:19:15Z",
+  "last_build": "2026-12-28T11:25:23Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/alpine-a390-yangin-riski-geri-cagirma/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2572,29 +2570,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "1d2837ef56",
-      "queued_at": "2026-12-28T11:14:58Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Günlük post bütçesi dolmuş olmasına rağmen kalan tek hikaye bütçesiyle küresel otomobil geri çağırma uyarısı paylaşıldı.",
-      "mid": 4089,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, yerleşim ve marka kimliği kurallarına tamamen uygun, doğrudan paylaşıma hazır.",
-        "at": "2026-12-28T11:19:14Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-22": [
@@ -2900,15 +2876,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-28T10:32:33Z",
+  "ig_last_at": "2026-12-28T11:21:05Z",
   "ig_done": [
-    {
-      "id": "67a4838ffc",
-      "at": "2026-11-29T07:07:22Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "73cd3351f9",
       "at": "2026-11-29T17:23:50Z",
@@ -4298,6 +4267,13 @@
     {
       "id": "1886dab9f3",
       "at": "2026-12-28T10:32:33Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "1d2837ef56",
+      "at": "2026-12-28T11:21:05Z",
       "permalink": "",
       "story": true,
       "format": "story"
