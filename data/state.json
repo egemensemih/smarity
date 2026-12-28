@@ -879,8 +879,8 @@
       "updates": 1
     },
     "2026-12-28": {
-      "tok_in": 1002343,
-      "tok_out": 145592,
+      "tok_in": 1006104,
+      "tok_out": 146820,
       "cost_usd": 0.0,
       "drafts": 24,
       "published": 24,
@@ -891,7 +891,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-28T16:55:46Z",
+  "last_build": "2026-12-28T17:07:07Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1578,7 +1578,9 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [],
+  "indexnow_queue": [
+    "https://smarity.com.tr/rehber/playstation-plus-oyunlari/"
+  ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -5199,32 +5201,32 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-28T16:55:27Z",
-    "at": "2026-12-28T16:33:01Z",
+    "tried": "2026-12-28T17:06:49Z",
+    "at": "2026-12-28T17:06:50Z",
     "data": {
       "USD": {
-        "v": 51.6493,
-        "ch": 0.06
+        "v": 51.6573,
+        "ch": 0.07
       },
       "EUR": {
-        "v": 55.1903,
-        "ch": -0.18
+        "v": 55.2211,
+        "ch": -0.14
       },
       "GBP": {
-        "v": 66.0074,
-        "ch": -0.27
+        "v": 65.9778,
+        "ch": -0.32
       },
       "GRA": {
-        "v": 5959.03,
-        "ch": -1.27
+        "v": 5961.62,
+        "ch": -1.23
       },
       "XU100": {
         "v": 11043.34,
         "ch": -0.27
       },
       "BTC": {
-        "v": 48414.37,
-        "ch": -2.99
+        "v": 48607.3,
+        "ch": -2.697
       }
     }
   },
