@@ -108,11 +108,30 @@
   "path": "otomotiv/2026/12/2027-otomobil-otv-oranlari-degisti-mi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-28T13:38:37Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "Haberin değeri yüksek ve geniş bir kitleyi ilgilendiriyor olsa da günün kalan post kotasının sıfır olması ve görselin vergi içeriği nedeniyle karğımız 'none' olarak belirlenmiştir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "post",
+        "score": 9,
+        "reason": "Otomobil ÖTV oranları ve matrah güncellemeleri Türkiye'deki milyonlarca araç alıcısını doğrudan ilgilendiren kritik bir ekonomik gelişmedir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Konu çok geniş bir kitleyi ilgilendirse de bugünkü post kotası dolmuştur ve karmaşık vergi detayları Instagram akışında etkileşim için fazla kuru kalabilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizde yüksek kaliteli gerçek bir otomobil görseli var ancak vergi haberleri görsel açıdan grid postu için yeterince dinamik durmuyor."
+      }
+    ],
+    "at": "2026-12-28T15:16:33Z"
   },
   "photos_vetted": "2026-12-28T13:38:47Z",
   "photos_vet_v": 2
