@@ -1,0 +1,166 @@
+{
+  "id": "07191e9cad",
+  "created_at": "2026-12-28T07:06:10Z",
+  "title": "Magibu Melez duyuruldu: 34,3 milyar parametreli yerli yapay zeka modeli",
+  "summary": "Dr. Mehmet Ali Bayram tarafından kurulan yerli girişim Magibu AI, 34,3 milyar parametreden oluşan çok kipli yeni yapay zeka modeli Magibu Melez'i tanıttı.",
+  "body": "İstanbul merkezli Magibu AI, Türkçe odaklı büyük dil modelleri geliştirmek amacıyla Dr. Mehmet Ali Bayram tarafından kuruldu. Girişimin doktora araştırmalarına dayanan yeni yapay zeka modeli **Magibu Melez**, 34,3 milyar parametreden oluşuyor ve 15 Aralık'ta Hugging Face üzerinden erişime açıldı.\n\n## Mamba-3 ve attention hibrit mimarisi\n\nTürkçe ve İngilizce başta olmak üzere 40'tan fazla dili doğrudan destekleyen model, metinlerin yanı sıra görsel girdileri de işleyebiliyor. Magibu Melez, mevcut modelleri Türkçeye uyarlamak yerine kendi kodunu, model mimarisini ve tokenizasyon altyapısını kullanıyor. Modelin temelini oluşturan hibrit yapı, Mamba-3 ile dikkat mekanizmasını bir araya getiriyor. Toplam 60 katmandan oluşan sistemin 50 katmanında Mamba-3, 10 katmanında ise global attention mekanizması yer alıyor.\n\nGirişimin Türkçeye özel olarak geliştirdiği Magibu4 adlı tokenizer, 204 bin 800 tokenlık sözlüğünde 19 bin 800 birleşik Türkçe token barındırıyor. Bu altyapı sayesinde aynı Türkçe metin yüzde 18 daha az token kullanılarak işlenebiliyor. Ayrıca modelin 4-bit sürümü, 32 GB belleğe sahip bir Mac bilgisayarda veya tek bir NVIDIA grafik işlemcisinde çalışabiliyor.\n\n## Test sonuçları ve performans\n\nGirişimin paylaştığı verilere göre Magibu Melez, çeşitli alanlardaki testlerde şu başarı oranlarını elde etti:\n\n* **Türkçe MMLU:** %77,5\n* **Belebele (okuduğunu anlama):** %90,9\n* **HumanEval (Python kodu):** %95,7\n\nTest sonuçlarına göre model, Türkçe odaklı yedi görevin ortalamasında 76,4 puan alırken Qwen4-35B-A3B 69, Mistral Small 3.2 ise 64,9 puan elde etti. Girişim, modelin görsel analiz testlerinde benzer büyüklükteki bazı rakiplerinin gerisinde kaldığını da belirtiyor. Apache 2.0 lisansıyla yayımlanan modelin ağırlıklarına ve test detaylarına Hugging Face üzerinden ulaşılabiliyor.",
+  "category": "super-zeka",
+  "tags": [
+    "Magibu AI",
+    "yapay zeka",
+    "büyük dil modeli",
+    "Hugging Face",
+    "Türkiye"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Magibu Melez tanıtıldı",
+  "kicker": "Yeni model",
+  "hero_stat": "34,3 milyar",
+  "hero_stat_label": "parametre sayısı",
+  "visual_style": "studio",
+  "visual_scene": "a single monolithic sculpture made of matte dark grey stone, featuring subtle carved grooves that trace abstract neural network patterns across its curved surface, set against a muted warm background with soft directional light",
+  "focus_keyword": "Magibu Melez",
+  "seo_title": "Magibu Melez tanıtıldı: 34,3 milyar parametreli yerli model",
+  "meta_description": "Dr. Mehmet Ali Bayram tarafından kurulan Magibu AI, 34,3 milyar parametreli yeni yapay zeka modeli Magibu Melez'i Hugging Face'te yayınladı.",
+  "seo_slug": "magibu-melez-tanitildi-343-milyar-parametreli-yerli-model",
+  "image_alt": "Koyu gri taştan yapılmış, üzerinde soyut sinir ağı desenleri bulunan minimalist bir heykeli temsil eden stüdyo görseli",
+  "cover_text": "Magibu Melez",
+  "carousel_points": [
+    "Magibu AI tarafından geliştirilen Magibu Melez 34,3 milyar parametreden oluşuyor.",
+    "Model Mamba-3 ve dikkat mekanizmasını birleştiren hibrit bir mimari kullanıyor.",
+    "Türkçe odaklı geliştirilen model Hugging Face üzerinden erişime açıldı."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Magibu Melez 34,3 milyar parametreyle çıktı",
+  "cover_highlight": "34,3 milyar parametreyle",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 9,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": []
+  },
+  "importance": 8,
+  "big_brand": false,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Türkçe odaklı yeni yerli yapay zeka girişimi.",
+  "entities": [
+    "Magibu AI"
+  ],
+  "topic": "Turkish AI startup Magibu AI develops Turkish-focused LLM",
+  "sources": [
+    {
+      "name": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+      "title": "Türkçe odaklı 34,3 milyar parametreli yapay zeka modeli geliştiren yerli girişim: Magibu AI",
+      "kind": "media",
+      "via": null,
+      "via_url": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/#comments",
+      "published": "2026-12-28T07:00:00Z",
+      "image": "https://cdn.webrazzi.com/uploads/2026/12/magibu-589.png"
+    }
+  ],
+  "source_keys": [
+    "Webrazzi"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4076
+  },
+  "photos": [
+    {
+      "src": "https://cdn.webrazzi.com/uploads/2026/12/magibu-589.png",
+      "credit": "Webrazzi",
+      "page": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 38.6,
+      "src_w": 1280,
+      "dh": "39b91ed8d8834503",
+      "file": "07191e9cad-g0.webp",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "src": "https://cdn.webrazzi.com/uploads/2026/12/magibu-chat-847.png",
+      "credit": "Webrazzi",
+      "page": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 65.1,
+      "src_w": 2400,
+      "dh": "0b38383838382322",
+      "file": "07191e9cad-g1.webp",
+      "w": 1600,
+      "h": 873
+    },
+    {
+      "src": "https://cdn.webrazzi.com/uploads/2026/12/magibumelez-bench-2-249.png",
+      "credit": "Webrazzi",
+      "page": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+      "alt": "",
+      "kind": "body",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 53.8,
+      "src_w": 1258,
+      "dh": "02099c9c9c8d8d99",
+      "file": "07191e9cad-g2.webp",
+      "w": 1258,
+      "h": 1298
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "07191e9cad-g0.webp",
+    "credit": "Webrazzi",
+    "page": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+    "src": "https://cdn.webrazzi.com/uploads/2026/12/magibu-589.png",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "magibu-melez-tanitildi-343-milyar-parametreli-yerli-model",
+  "published_at": "2026-12-28T07:06:18Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/magibu-melez-tanitildi-343-milyar-parametreli-yerli-model",
+  "og_v": 3,
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Bugunku post kotasi doldugu ve gorsel yonetmenin cekinceleri nedeniyle haberi paylasmama karari aldik.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Turkce odakli yerli yapay zeka modelinin duyurulmasi ulusal teknoloji gundemi acisindan degerli ve onemli."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yerli girisim haberleri teknoloji meraklilarinin ilgisini ceker ancak bugun post hakki kalmadigi icin story seviyesinde degerlendirilmeli."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Elimizde gercek bir gorsel olmasina ragmen, bu tarz yapay zeka duyurularinda gorsel kalite genelde ekran goruntusu veya logo seviyesinde kaliyor."
+      }
+    ],
+    "at": "2026-12-28T07:06:37Z"
+  },
+  "photos_vetted": "2026-12-28T07:06:26Z",
+  "photos_vet_v": 2
+}
