@@ -140,11 +140,30 @@
   "path": "super-zeka/2026/12/chatgpt-spotify-entegrasyonu-muzik-calma",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-28T13:09:23Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Bugünkü hikaye kotasının dolmuş olması ve post bütçesinin korunması gerekliliği nedeniyle bu haber paylaşılmamıştır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "OpenAI ve Spotify entegrasyonu sektörel açıdan büyük bir yenilik."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Bugün zaten iki post paylaşıldı ve hikaye kotası dolduğu için bu içerik değerini kaybediyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Kullanılabilen gerçek bir ekran görseli mevcut ancak kota nedeniyle değerlendirilemiyor."
+      }
+    ],
+    "at": "2026-12-28T15:09:57Z"
   },
   "photos_vetted": "2026-12-28T13:09:38Z",
   "photos_vet_v": 2

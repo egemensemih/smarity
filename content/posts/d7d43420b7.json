@@ -112,11 +112,30 @@
   "path": "super-zeka/2026/12/grok-4-8-cikis-tarihi-ve-performansi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-28T12:17:39Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Sızdırılmış bir yapay zeka modeli haberi kesinleşmiş bir gelişme olmadığından ve günlük bütçe ile kategori dengesi göz önüne alındığında paylaşılmamalıdır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Sızdırılmış bir yapay zeka modelinin çıkış tarihi ve test puanları niş bir konudur, kesinleşmiş resmi bir gelişme değildir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Bugün zaten yapay zeka odaklı içerikler paylaşıldı ve sızıntı haberleri geniş kitleler için yeterince heyecan yaratmıyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Sızıntı haberine eşlik eden görsel güçlü bir fiziksel ürün veya etkileyici bir sahne sunmadığı için akışta dikkat çekmez."
+      }
+    ],
+    "at": "2026-12-28T15:08:38Z"
   },
   "photos_vetted": "2026-12-28T12:17:46Z",
   "photos_vet_v": 2

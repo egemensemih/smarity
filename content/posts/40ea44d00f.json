@@ -108,11 +108,30 @@
   "path": "super-zeka/2026/12/trump-cip-ihracati-kisitlamalari-yasasi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-28T12:04:50Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Politik ve hukuki süreç odaklı bu gelişme geniş kitleler için niş kaldığından ve günlük hikaye kotası dolduğundan paylaşılmamıştır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "ABD siyaseti ve çip krizine dair bu iddialı yasa tasarısı haberi teknik ve politik açıdan önemli olsa da genel kitleye doğrudan etki etmiyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Takipçilerimiz yapay zeka çipi kısıtlamaları gibi karmaşık politik metinlerden ziyade doğrudan ürünlere ve gelişmelere odaklanıyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Gerçek fotoğraf bulunsa bile siyasi bir tasarı haberi görsel olarak akışta kullanıcıların dikkatini çekecek nitelikte değil."
+      }
+    ],
+    "at": "2026-12-28T15:09:07Z"
   },
   "photos_vetted": "2026-12-28T12:04:54Z",
   "photos_vet_v": 2
