@@ -887,12 +887,12 @@
       "published": 23,
       "auto": 23,
       "instagram": 2,
-      "instagram_story": 3
+      "instagram_story": 4
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-28T16:27:05Z",
+  "last_build": "2026-12-28T16:33:14Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1134,9 +1134,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/ikinci-el-otomobil-fiyatlari-degisimi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2808,29 +2806,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "bbc59605a2",
-      "queued_at": "2026-12-28T16:22:49Z",
-      "tries": 0,
-      "format": "story",
-      "note": "İkinci el otomobil piyasasındaki güncel durumu özetleyen bu rapor takipçilerimizin ilgisini çeker ancak günün son kalan bütçesinde story formatı için uygundur.",
-      "mid": 4101,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin uyumu tam, kurallara uygun ve sorunsuz bir Instagram hikâyesi tasarımı.",
-        "at": "2026-12-28T16:27:05Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-22": [
@@ -3148,15 +3124,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-28T12:11:20Z",
+  "ig_last_at": "2026-12-28T16:29:00Z",
   "ig_done": [
-    {
-      "id": "e5e6b9c9db",
-      "at": "2026-11-30T06:12:02Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "27b6010b00",
       "at": "2026-11-30T06:44:28Z",
@@ -4549,6 +4518,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "bbc59605a2",
+      "at": "2026-12-28T16:29:00Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4779,32 +4755,32 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-28T16:19:22Z",
-    "at": "2026-12-28T15:59:41Z",
+    "tried": "2026-12-28T16:33:00Z",
+    "at": "2026-12-28T16:33:01Z",
     "data": {
       "USD": {
-        "v": 51.6501,
-        "ch": 0.05
+        "v": 51.6493,
+        "ch": 0.06
       },
       "EUR": {
-        "v": 55.1677,
-        "ch": -0.22
+        "v": 55.1903,
+        "ch": -0.18
       },
       "GBP": {
-        "v": 66.0331,
-        "ch": -0.23
+        "v": 66.0074,
+        "ch": -0.27
       },
       "GRA": {
-        "v": 5969.12,
-        "ch": -1.11
+        "v": 5959.03,
+        "ch": -1.27
       },
       "XU100": {
         "v": 11043.34,
         "ch": -0.27
       },
       "BTC": {
-        "v": 48544.74,
-        "ch": -2.781
+        "v": 48414.37,
+        "ch": -2.99
       }
     }
   },
