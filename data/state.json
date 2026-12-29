@@ -880,8 +880,8 @@
       "updated": 1
     },
     "2026-12-29": {
-      "tok_in": 345740,
-      "tok_out": 39469,
+      "tok_in": 348648,
+      "tok_out": 39813,
       "cost_usd": 0.0,
       "drafts": 4,
       "published": 4,
@@ -890,7 +890,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-29T05:08:39Z",
+  "last_build": "2026-12-29T05:15:26Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2608,7 +2608,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "aa247dbc15",
+      "queued_at": "2026-12-29T05:11:03Z",
+      "tries": 0,
+      "format": "story",
+      "note": "Tesla'nın FSD 15.2 güncellemesi teknoloji tutkunları için önemli bir gelişme olduğundan, story formatında paylaşılmasına karar verildi.",
+      "mid": 4117,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 9,
+        "issues": [],
+        "reason": "Görsel, Smarity marka kimliğine uygun, profesyonel ve kurallara tam olarak riayet ediyor.",
+        "at": "2026-12-29T05:15:25Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-23": [
@@ -2875,7 +2897,14 @@
         "title": "Skoda Türkiye'den ÖTV matrahı uyarısı: Son noktaya geldik"
       }
     ],
-    "2026-12-29": []
+    "2026-12-29": [
+      {
+        "id": "aa247dbc15",
+        "format": "story",
+        "at": "2026-12-29T05:11:03Z",
+        "title": "Tesla FSD 15.2 güncellemesi ile Grok üzerinden sesli otonom sürüş başladı"
+      }
+    ]
   },
   "ig_last_at": "2026-12-28T18:49:52Z",
   "ig_done": [
