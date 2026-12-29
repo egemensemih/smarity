@@ -884,7 +884,7 @@
       "drafts": 23,
       "published": 23,
       "auto": 23,
-      "instagram_story": 3,
+      "instagram_story": 4,
       "instagram": 2,
       "updates": 2,
       "updated": 1
@@ -892,7 +892,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-29T16:21:29Z",
+  "last_build": "2026-12-29T16:27:38Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1127,10 +1127,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/abd-yeni-yapay-zeka-yasasi-cin-kisitlamalari/",
-    "https://smarity.com.tr/gaming/2026/12/gta-6-karakteri-boobie-ike-davasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2802,29 +2799,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "dc19feed94",
-      "queued_at": "2026-12-29T16:17:04Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Konunun ciddiyeti ve güncelliği nedeniyle hikaye formatında paylaşılması yeterli görülmüştür.",
-      "mid": 4143,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi tüm kurallarımıza uygun, haber değeri taşıyan profesyonel bir içerik.",
-        "at": "2026-12-29T16:21:28Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-23": [
@@ -3130,15 +3105,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-29T15:15:29Z",
+  "ig_last_at": "2026-12-29T16:23:25Z",
   "ig_done": [
-    {
-      "id": "b5abe3a6ea",
-      "at": "2026-12-01T05:35:18Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "94a62f68f0",
       "at": "2026-12-01T07:17:15Z",
@@ -4531,6 +4499,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "dc19feed94",
+      "at": "2026-12-29T16:23:25Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
