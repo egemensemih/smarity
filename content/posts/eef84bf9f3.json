@@ -120,11 +120,30 @@
   "path": "teknoloji/2026/12/2027-lg-gram-pro-serisi-duyuruldu",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-29T07:46:24Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Kalan son story bütçesiyle, gerçek ürün görseline sahip bu yeni dizüstü bilgisayar duyurusu story formatında paylaşılmaya uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yeni LG gram Pro dizüstü bilgisayarlar güncel donanımlarla duyuruldu ancak genel kitle için erken bir teknoloji haberi."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "Teknoloji meraklılarının ilgisini çekebilir fakat genel kitleyi durduracak kadar büyük bir gündem değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Ürüne ait gerçek ve kaliteli bir fotoğraf mevcut, bu da dikey story formatı için uygun bir görsel sunuyor."
+      }
+    ],
+    "at": "2026-12-29T08:02:51Z"
   },
   "photos_vetted": "2026-12-29T07:46:30Z",
   "photos_vet_v": 2
