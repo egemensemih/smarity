@@ -884,14 +884,14 @@
       "drafts": 16,
       "published": 16,
       "auto": 16,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "instagram": 1,
       "updates": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-29T13:20:31Z",
+  "last_build": "2026-12-29T13:26:42Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1082,9 +1082,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/yeni-toyota-corolla-tasarimi-sizdi-2027/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2756,29 +2754,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "454aa663c7",
-      "queued_at": "2026-12-29T13:14:09Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Türkiye'de popüler olan Toyota Corolla'nın sızıntı tasarımı hikaye formatı için yeterince ilgi çekici ve uygun görsel barındırıyor.",
-      "mid": 4133,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, yerleşim ve içerik Smarity marka kimliğine ve Instagram hikâye standartlarına tamamen uygundur.",
-        "at": "2026-12-29T13:20:31Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-23": [
@@ -3072,15 +3048,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-29T08:09:18Z",
+  "ig_last_at": "2026-12-29T13:22:28Z",
   "ig_done": [
-    {
-      "id": "82df12c650",
-      "at": "2026-12-01T05:01:37Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "716508f6ef",
       "at": "2026-12-01T05:18:24Z",
@@ -4470,6 +4439,13 @@
     {
       "id": "a6f8c54e30",
       "at": "2026-12-29T08:09:18Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "454aa663c7",
+      "at": "2026-12-29T13:22:28Z",
       "permalink": "",
       "story": true,
       "format": "story"
