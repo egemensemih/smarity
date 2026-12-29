@@ -885,13 +885,13 @@
       "published": 21,
       "auto": 21,
       "instagram_story": 3,
-      "instagram": 1,
+      "instagram": 2,
       "updates": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-29T15:13:51Z",
+  "last_build": "2026-12-29T15:19:42Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1100,9 +1100,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/bmwden-yeni-giris-seviyesi-elektrikli-otomobil-hamlesi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2774,29 +2772,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "fa10f3f952",
-      "queued_at": "2026-12-29T15:09:29Z",
-      "tries": 0,
-      "format": "post",
-      "note": "BMW'nin yeni elektrikli modeli geniş bir kitleye hitap ediyor ve görseli post formatı için uygun.",
-      "mid": 4139,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller kurumsal kimliğe tam uygun, metinler okunaklı ve güvenli alan içinde yer alıyor.",
-        "at": "2026-12-29T15:13:51Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-23": [
@@ -3096,15 +3072,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-29T13:22:28Z",
+  "ig_last_at": "2026-12-29T15:15:29Z",
   "ig_done": [
-    {
-      "id": "716508f6ef",
-      "at": "2026-12-01T05:18:24Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "b5abe3a6ea",
       "at": "2026-12-01T05:35:18Z",
@@ -4497,6 +4466,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "fa10f3f952",
+      "at": "2026-12-29T15:15:29Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
