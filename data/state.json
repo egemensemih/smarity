@@ -884,7 +884,7 @@
       "drafts": 26,
       "published": 26,
       "auto": 26,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "instagram": 2,
       "updates": 3,
       "updated": 2
@@ -892,7 +892,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-29T18:53:59Z",
+  "last_build": "2026-12-29T19:00:34Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -940,9 +940,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/tesla-kapi-kollari-incelemesi-genisletildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2614,29 +2612,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "a8ca3e6ac1",
-      "queued_at": "2026-12-29T18:49:38Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Tesla ile ilgili bugün zaten içerik paylaştığımız için bu önemli gelişmeyi story formatında aktarmak daha dengeli olacaktır.",
-      "mid": 4149,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity marka kimliğine uygun, okunaklı ve güvenli alanlara tam uyum sağlıyor.",
-        "at": "2026-12-29T18:53:59Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-23": [
@@ -2948,15 +2924,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-29T16:23:25Z",
+  "ig_last_at": "2026-12-29T18:56:21Z",
   "ig_done": [
-    {
-      "id": "94a62f68f0",
-      "at": "2026-12-01T07:17:15Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "a8402dc9be",
       "at": "2026-12-01T09:27:25Z",
@@ -4346,6 +4315,13 @@
     {
       "id": "dc19feed94",
       "at": "2026-12-29T16:23:25Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "a8ca3e6ac1",
+      "at": "2026-12-29T18:56:21Z",
       "permalink": "",
       "story": true,
       "format": "story"
