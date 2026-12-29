@@ -884,12 +884,13 @@
       "drafts": 5,
       "published": 5,
       "auto": 5,
-      "instagram_story": 1
+      "instagram_story": 1,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-29T06:07:53Z",
+  "last_build": "2026-12-29T06:14:26Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2648,31 +2649,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "94d92675f0",
-      "queued_at": "2026-12-29T06:02:17Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Türk bir araştırmacının güneş enerjisi alanındaki dünya rekoru hem prestijli hem de geniş kitlelerin ilgisini çekecek düzeyde bir başarı.",
-      "mid": 4119,
-      "vtried": [
-        "auto",
-        "contain",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller marka kimliğine uygun, profesyonel, okunaklı ve tüm kurallara tam olarak riayet edilmiş şekilde hazırlanmıştır.",
-        "at": "2026-12-29T06:07:52Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-23": [
@@ -2954,15 +2931,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-29T05:18:02Z",
+  "ig_last_at": "2026-12-29T06:10:14Z",
   "ig_done": [
-    {
-      "id": "baa47cae0b",
-      "at": "2026-11-30T08:42:20Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "f3bb132862",
       "at": "2026-11-30T11:03:19Z",
@@ -4355,6 +4325,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "94d92675f0",
+      "at": "2026-12-29T06:10:14Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
