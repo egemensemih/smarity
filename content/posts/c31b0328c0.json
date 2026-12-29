@@ -91,11 +91,30 @@
   "path": "otomotiv/2026/12/turkiyede-elektrikli-arac-sayisi-520-bini-asti",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-29T08:56:10Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Rutin EPDK verileri kalıcı bir ızgara gönderisi için yetersiz kalıyor ve günlük story bütçemiz tükendiği için paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "EPDK'nin güncel verileri Türkiye'deki elektrikli araç pazarının büyümesini göstermesi açısından değerli ancak rutin bir istatistik paylaşımı niteliğinde."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 6,
+        "reason": "Otomotiv meraklılarının ilgisini çekebilecek bir veri olsa da akışı durduracak veya kalıcı post olarak kaydedilecek bir etkiye sahip değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Fotoğraf gerçek olsa da standart şarj istasyonu görüntüsü profil ızgarasında fark yaratacak görsel güce sahip değil."
+      }
+    ],
+    "at": "2026-12-29T09:33:52Z"
   },
   "photos_vetted": "2026-12-29T08:56:17Z",
   "photos_vet_v": 2,

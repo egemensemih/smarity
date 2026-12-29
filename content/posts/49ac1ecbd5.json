@@ -1,0 +1,139 @@
+{
+  "id": "49ac1ecbd5",
+  "created_at": "2026-12-29T09:30:24Z",
+  "title": "Starlink terminallerine sızan iki öğrenciye 100 bin dolar ödül",
+  "summary": "Viyana Teknik Üniversitesi'nden iki öğrenci, Starlink terminallerinde fiziksel müdahale gerektirmeyen bir güvenlik açığı bularak SpaceX'ten 100 bin dolar kazandı.",
+  "body": "Viyana Teknik Üniversitesi'nden Georg Felber ve Johannes Berndorfer, Starlink uydu internet terminallerinde, cihazın kasasını açmaya veya donanıma fiziksel müdahalede bulunmaya gerek bırakmayan bir güvenlik açığı keşfetti. Mart ayında SpaceX'e bildirilen ve CVE-2026-90478 koduyla tanımlanan zafiyet, şirket tarafından aynı gün yayınlanan yazılım güncellemesiyle giderildi.\n\n## Saldırı yöntemi nasıl işliyor?\nAraştırmacıların geliştirdiği yöntem, saldırganın cihaza doğrudan ağ bağlantısı kurmasına dayanıyor. Ethernet kablosu veya yönlendiricinin bypass modu üzerinden terminale bağlanan kişi, SpaceX'in cihaz üzerinde çalışan yazılımındaki açıktan yararlanarak kendi kodunu çalıştırabiliyor. Ardından işletim sistemindeki başka bir zafiyet kullanılarak terminal üzerinde tam kontrol sağlanıyor. Felber ve Berndorfer, geliştirdikleri bu yöntemi Almanya'daki Chaos Communication Congress etkinliğinde tanıttı.\n\n## SpaceX'in yanıtı ve ödül\nSpaceX, hata ödül programı kapsamında bu açığı bildiren öğrencilere 100 bin dolar ödedi. Bu tutar, şirketin Starlink donanımı için belirlediği en yüksek ödül miktarına denk geliyor. SpaceX, öğrencilerin terminal güvenliğini artırmaya yönelik önerilerini sistem güncellemelerine dahil etti. Şirket ayrıca iki araştırmacıyı ağustos ayında Redmond'daki merkezine davet ederek yeni çalışmaları için donanım desteği sağladı.\n\nStarlink terminalleri, 11 binden fazla aktif uydudan oluşan SpaceX ağının temelini oluşturuyor. Uydu ağının askeri operasyonlar dahil kritik iletişim altyapılarında kullanılması, terminaller üzerindeki yetkisiz kontrolü ciddi bir güvenlik riski haline getiriyor.",
+  "category": "teknoloji",
+  "tags": [
+    "SpaceX",
+    "Starlink",
+    "güvenlik",
+    "yazılım"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Starlink hacklendi: 100 bin dolar ödül",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "100 bin $",
+  "hero_stat_label": "ödül miktarı",
+  "visual_style": "studio",
+  "visual_scene": "A sleek, metallic satellite terminal casing sits on a dark pedestal, with a delicate web of translucent blue light threads emanating from its ports, dissolving into digital dust particles that drift into the shadows, symbolizing the bypassed security layers.",
+  "focus_keyword": "Starlink",
+  "seo_title": "Starlink terminallerine sızan iki öğrenciye 100 bin dolar ödül",
+  "meta_description": "Viyana Teknik Üniversitesi'nden iki öğrenci, Starlink terminallerinde keşfettikleri kritik güvenlik açığı ile SpaceX'ten 100 bin dolar ödül kazandı.",
+  "seo_slug": "starlink-terminal-guvenlik-acigi-odul",
+  "image_alt": "Starlink terminalini temsil eden dijital sanat çalışması",
+  "cover_text": "Starlink",
+  "carousel_points": [
+    "İki öğrenci, Starlink terminallerinde fiziksel müdahale gerektirmeyen ciddi bir açık buldu.",
+    "SpaceX, bildirimin yapıldığı gün açığı kapattı ve hata ödül programının en yüksek tutarını ödedi.",
+    "Şirket, öğrencileri merkeze davet ederek donanım desteği sundu."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "İki öğrenci Starlink'i hackledi",
+  "cover_highlight": "Starlink'i hackledi",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 10,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "Sözcük tekrarları ve dolgulu ifadeler temizlendi.",
+      "Haber metni daha akıcı ve doğrudan bir dille yeniden düzenlendi."
+    ]
+  },
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "SpaceX'in hack ödülü geniş kitlenin ilgisini çeker.",
+  "entities": [
+    "SpaceX",
+    "Starlink"
+  ],
+  "topic": "Starlink terminal security hack",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi--214782",
+      "title": "İki öğrenci Starlink'i hackledi, SpaceX 100 bin dolar ödül verdi",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-29T09:22:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214782/1200x675iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4126
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261229110351&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214782/iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi214782_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi--214782",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 38.2,
+      "src_w": 1540,
+      "dh": "1b13c3d3b1b3b3b3",
+      "file": "49ac1ecbd5-g0.webp",
+      "w": 1540,
+      "h": 1100
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "49ac1ecbd5-g0.webp",
+    "credit": "DonanımHaber",
+    "page": "https://www.donanimhaber.com/iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi--214782",
+    "src": "https://www.donanimhaber.com/cache-v2/?t=20261229110351&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214782/iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi214782_0.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "starlink-terminal-guvenlik-acigi-odul",
+  "published_at": "2026-12-29T09:32:34Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/starlink-terminal-guvenlik-acigi-odul",
+  "og_v": 3,
+  "social": {
+    "format": "none",
+    "score": 8,
+    "reason": "Günlük post bütçesi dolduğu ve görsel yetersizliği nedeniyle içerik story formatında değerlendirilmiştir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "post",
+        "score": 8,
+        "reason": "SpaceX ve Starlink gibi küresel ölçekte bilinen bir markanın güvenlik açığı ve öğrencilerin büyük ödül kazanması yüksek haber değerine sahip."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "post",
+        "score": 9,
+        "reason": "İki gencin SpaceX'ten 100 bin dolar kazanması Türk sosyal medya kullanıcılarının ilgisini çekecek ve etkileşim getirecek bir hikaye."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "DonanımHaber kaynaklı gerçek bir görsel var ancak bu ölçekte bir teknoloji haberi için görsel standartları bir karusel postu taşımaya tam yetmiyor."
+      }
+    ],
+    "at": "2026-12-29T09:32:56Z"
+  },
+  "photos_vetted": "2026-12-29T09:32:45Z",
+  "photos_vet_v": 2
+}

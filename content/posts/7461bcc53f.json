@@ -106,11 +106,30 @@
   "path": "girisimcilik/2026/12/vestel-borc-yapilandirmasi-tamamlandi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-28T21:11:44Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 3,
+    "reason": "Tüketiciyi doğrudan ilgilendirmeyen kurumsal ve finansal bir borç yapılandırma haberi olduğu için Instagram için uygun değildir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 4,
+        "reason": "Kurumsal finans ve bankacılık alanını ilgilendiren borç yapılandırma haberi, doğrudan tüketici teknolojisi değeri taşımıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 3,
+        "reason": "Instagram takipçilerinin ilgisini çekmeyecek, etkileşimi düşük tamamen kurumsal bir finans haberi."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 3,
+        "reason": "Şirket binası veya logo dışında görsel potansiyeli olmayan, gridde ilgi çekmeyecek bir içerik."
+      }
+    ],
+    "at": "2026-12-29T09:33:58Z"
   },
   "photos_vetted": "2026-12-28T21:12:16Z",
   "photos_vet_v": 2
