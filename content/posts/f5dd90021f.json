@@ -1,0 +1,138 @@
+{
+  "id": "f5dd90021f",
+  "created_at": "2026-12-29T15:26:44Z",
+  "title": "Google Gemini 4 kodları sızdırıldı: Test ortamına giren saldırgan iki modelin kodunu kopyaladı",
+  "summary": "Google, Noel tatilinde bir test ortamına sızan saldırganın Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kodları kopyaladığını açıkladı.",
+  "body": "Google, Noel tatilinde bir test ortamına sızan saldırganın Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kodları kopyaladığını açıkladı. Şirket, olayı salı günü yayımladığı bir blog yazısıyla duyurdu.\n\n## Hangi modeller etkilendi?\n\nSaldırı, 24 ve 25 Aralık tarihlerinde gerçekleşti. Google, saldırganın \"bir çalışan kimliğini içeren bir açığı\" kullandığını belirtti ancak ayrıntı vermedi. Hedeflenen modellerden Carbon, kasım ayında ücretli geliştiricilerin kullanımına sunulmuştu. Daha hızlı ve ucuz bir sürüm olan Hydrogen de aynı ay çıkmış, ancak Google bu modeli 18 Aralık'ta Helium ile değiştirmişti.\n\n## Müşteri verileri güvende mi?\n\nGoogle, saldırı sırasında model ağırlıklarının ele geçirildiğine dair bir bilgi paylaşmadı. Model kodları sistemin nasıl kurulduğunu açıklarken, model ağırlıkları yapay zekanın eğitim sürecinde öğrendiği sayılardan oluşuyor. Şirket, model manipülasyonu, içeriden yardım veya müşteri, kullanıcı ve eğitim verilerine yetkisiz erişim olduğuna dair herhangi bir bulgu bulunmadığını vurguladı.\n\n## Soruşturma süreci\n\nGüvenlik ekipleri saldırganın erişimini engellerken, Google olayı ABD piyasa regülatörü SEC'e \"Maddi Siber Güvenlik Olayları\" başlığı altında bildirdi ve kolluk kuvvetleriyle ortaklaşa yürütülen soruşturmanın sürdüğünü açıkladı.",
+  "category": "super-zeka",
+  "tags": [
+    "Google",
+    "Gemini",
+    "siber güvenlik"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Google Gemini 4 kodları sızdırıldı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "2",
+  "hero_stat_label": "etkilenen model",
+  "visual_style": "studio",
+  "visual_scene": "a dark minimalist studio setup with a glowing translucent glass cube resting on a matte dark pedestal, fine cracks of amber light running across one side of the surface",
+  "focus_keyword": "Google Gemini 4",
+  "seo_title": "Google Gemini 4 kodları saldırganlar tarafından kopyalandı",
+  "meta_description": "Google, test ortamına giren bir saldırganın Gemini 4 Hydrogen ve Carbon modellerine ait kodları kopyaladığını duyurdu. Detaylar haberimizde.",
+  "seo_slug": "google-gemini-4-kodlari-sizdirildi",
+  "image_alt": "Karanlık bir stüdyoda hafif ışık sızıntıları olan şeffaf cam küp görseli",
+  "cover_text": "Gemini 4",
+  "carousel_points": [
+    "Google'ın test ortamına Noel tatilinde bir saldırı düzenlendi.",
+    "Gemini 4 Hydrogen ve Carbon modellerinin kodları kopyalandı.",
+    "Müşteri ve eğitim verilerine erişildiğine dair bir bulgu yok."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Gemini 4 kodları sızdırıldı",
+  "cover_highlight": "Gemini 4",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 8,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "Draft had minor wording issues corrected to closely match sources."
+    ]
+  },
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Google, Gemini modellerinin kaynak kodunun çalındığını doğruladı",
+  "entities": [
+    "Google",
+    "Gemini"
+  ],
+  "topic": "Google Gemini models source code theft",
+  "sources": [
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+      "title": "Google says an attacker stole code from two Gemini AI models",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-29T15:11:38Z",
+      "image": "https://media.thenextweb.com/2026/10/blurred-google-logo-neon-dark-background.avif"
+    }
+  ],
+  "source_keys": [
+    "The Next Web"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4140
+  },
+  "photos": [
+    {
+      "src": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "credit": "WIRED",
+      "page": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.5,
+      "src_w": 1600,
+      "dh": "0f1e181b1a1e3c3c",
+      "archive": true,
+      "file": "f5dd90021f-g0.webp",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "f5dd90021f-g0.webp",
+    "credit": "WIRED",
+    "page": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "src": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "google-gemini-4-kodlari-sizdirildi",
+  "published_at": "2026-12-29T15:26:49Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/google-gemini-4-kodlari-sizdirildi",
+  "og_v": 3,
+  "social": {
+    "format": "none",
+    "score": 7,
+    "reason": "Gunun kalan post butcesi ve mevcut icerik dengesi goz onune alindiginda, teknik bir sizinti haberi ana akim Instagram kitlesi icin 'none' seviyesinde kalmalidir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "post",
+        "score": 8,
+        "reason": "Google'in yeni yapay zeka modellerinin kodlarinin sizdirilmasi buyuk ve onemli bir haber degeri tasiyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "post",
+        "score": 7,
+        "reason": "Google ve Gemini markalari genis kitlelerin ilgisini ceker ancak s sizinti teknik detay icerdigi icin sinirli kalabilir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "post",
+        "score": 7,
+        "reason": "WIRED kaynakli gercek ve nitelikli gorsel kullanilmaya uygundur."
+      }
+    ],
+    "at": "2026-12-29T15:27:12Z"
+  },
+  "photos_vetted": "2026-12-29T15:26:57Z",
+  "photos_vet_v": 2
+}
