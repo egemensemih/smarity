@@ -272,11 +272,40 @@
   "path": "super-zeka/2026/12/gpt-63-astra-oda-videosunu-3d-modele-donusturdu",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-28T22:44:58Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "story",
+    "score": 8,
+    "reason": "Yapay zekanın etkileyici oda simülasyonu yeteneği geniş kitlelerin ilgisini çekecek düzeyde ancak günlük post bütçesi tükendiği için sadece hikaye olarak paylaşıma uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 9,
+        "reason": "OpenAI'ın yeni modelinin video tabanlı 3D oda simülasyonu üretmesi teknoloji gündemi için oldukça çarpıcı ve yenilikçi bir gelişme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Görsel olarak dikkat çekici ve merak uyandıran bir yapay zeka yeteneği, takipçilerin ilgisini çeker."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 8,
+        "reason": "Elimizde gerçek bir ekran/ürün görseli var ve hikaye formatı için gayet uygun ancak post bütçemiz tükendiği için story olmalı."
+      }
+    ],
+    "at": "2026-12-29T05:04:07Z",
+    "vfail": {
+      "format": "story",
+      "variant": "contain",
+      "score": 5,
+      "issues": [
+        "Görsel üzerinde XDA logosu ve filigranı bulunuyor, bu markamızın premium algısını zedeliyor.",
+        "Görselin arkasındaki deniz arka planı ile görselin kendisi arasında görsel bir uyumsuzluk var."
+      ],
+      "at": "2026-12-29T05:08:38Z"
+    }
   },
   "photos_vetted": "2026-12-28T22:45:05Z",
   "photos_vet_v": 2
