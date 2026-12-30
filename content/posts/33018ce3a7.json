@@ -89,11 +89,30 @@
   "path": "super-zeka/2026/12/gemini-live-uygulamalari-sesle-yonetebilir",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-30T08:14:32Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Sızıntı aşamasında olan ve görsel desteği bulunmayan bir konu olduğu için paylaşılmamasına karar verilmiştir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Google'ın yapay zeka entegrasyonu önemli ancak şu an sadece kodlarda keşfedilen bir sızıntı, henüz kesinleşmiş bir gelişme değil."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Görseli olmayan ve sadece bir sızıntıdan ibaret olan bu haber, Instagram'daki genel kullanıcı kitlesi için fazla teknik ve heyecan yaratmıyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 3,
+        "reason": "Paylaşılabilir nitelikte bir fotoğraf yok, sadece metin tabanlı bir içerik görsel kalitesi sunamıyor."
+      }
+    ],
+    "at": "2026-12-30T08:44:14Z"
   },
   "photos_filled": "2026-12-30T08:14:47Z",
   "photos_tried": "2026-12-30T08:14:50Z"
