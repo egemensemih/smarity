@@ -888,12 +888,13 @@
       "auto": 10,
       "instagram_story": 2,
       "updates": 2,
-      "updated": 2
+      "updated": 2,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-30T09:32:37Z",
+  "last_build": "2026-12-30T09:39:08Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -939,10 +940,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/girisimcilik/2026/12/netranks-1-2-milyon-dolar-yatirim-aldi/",
-    "https://smarity.com.tr/teknoloji/2026/12/yurt-disi-cihazlara-trt-bandrol-ucreti/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2614,30 +2612,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "f38f33400a",
-      "queued_at": "2026-12-30T09:26:11Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Geniş bir kullanıcı kitlesini maddi olarak etkileyen ve güncel önemi yüksek bir düzenleme olduğu için post formatında paylaşılması kararlaştırıldı.",
-      "mid": 4166,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel düzen ve metin yerleşimi marka kimliğimizle uyumlu, içerik temiz ve bilgilendirici.",
-        "at": "2026-12-30T09:32:35Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-24": [
@@ -2913,15 +2888,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-30T08:31:53Z",
+  "ig_last_at": "2026-12-30T09:34:49Z",
   "ig_done": [
-    {
-      "id": "0c4cb9dbb2",
-      "at": "2026-12-02T07:16:20Z",
-      "permalink": "",
-      "story": true,
-      "format": "post"
-    },
     {
       "id": "b14f757dbd",
       "at": "2026-12-02T07:33:39Z",
@@ -4314,6 +4282,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "f38f33400a",
+      "at": "2026-12-30T09:34:49Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
