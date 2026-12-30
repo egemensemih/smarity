@@ -111,11 +111,30 @@
   "path": "gaming/2026/12/steam-en-cok-satan-oyunlar-2026",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-30T13:30:33Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Günlük gönderi kotası dolmuş durumda ve liste haberleri aciliyet içermediği için paylaşıma uygun görülmedi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Yıl sonu listeleri genel bir bilgilendirme niteliğinde, acil bir haber değeri taşımıyor ve gün içinde paylaşılan diğer içeriklerin gölgesinde kalıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Bugün zaten yoğun bir içerik akışı oldu, bu tür listeler etkileşim alsa da mevcut bütçenin tükenmesi ve içerik kalabalığı nedeniyle pas geçilmeli."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Elimizde gerçek bir görsel olsa da, liste içerikleri tasarım açısından artık takipçiler için yorucu ve ilgi çekici olmaktan uzaklaşıyor."
+      }
+    ],
+    "at": "2026-12-30T16:03:42Z"
   },
   "photos_vetted": "2026-12-30T13:32:39Z",
   "photos_vet_v": 2,

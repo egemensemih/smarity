@@ -112,11 +112,30 @@
   "path": "super-zeka/2026/12/oracle-openai-jalapeno-cipleri-kredi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-30T15:10:00Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Kurumsal finansman haberi olması ve ana sayfada zaten yeterli post limitine ulaşılması nedeniyle paylaşılmamıştır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Yatırım ve kurumsal borçlanma haberi olduğu için genel okuyucu için fazla teknik ve uzak kalıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Oracle ve OpenAI arasındaki karmaşık finansal anlaşma, geniş kitlenin ilgisini çekecek bir teknoloji içeriği değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Elimizdeki fotoğraf bir ürün lansmanından ziyade kurumsal bir ortaklığı anımsattığı için etkileyicilikten uzak."
+      }
+    ],
+    "at": "2026-12-30T16:03:48Z"
   },
   "photos_vetted": "2026-12-30T15:10:18Z",
   "photos_vet_v": 2
