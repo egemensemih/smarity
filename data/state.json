@@ -882,8 +882,8 @@
       "updated": 2
     },
     "2026-12-30": {
-      "tok_in": 1292613,
-      "tok_out": 159215,
+      "tok_in": 1298954,
+      "tok_out": 159490,
       "cost_usd": 0.0,
       "drafts": 20,
       "published": 20,
@@ -896,14 +896,12 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-30T14:59:40Z",
+  "last_build": "2026-12-30T15:06:54Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2026/12/byd-denza-z-tanitildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2575,7 +2573,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "d5d9e2dc14",
+      "queued_at": "2026-12-30T15:02:23Z",
+      "tries": 0,
+      "format": "post",
+      "note": "1604 beygir gücü ve 5 dakikada şarj batarya teknolojisiyle öne çıkan Denza Z, yüksek görsel kalitesi ve geniş kitle ilgisiyle gönderi olarak paylaşılmaya uygun.",
+      "mid": 4180,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Görsel seti marka kimliğine tamamen uygun, okunaklı, şık ve sorunsuz.",
+        "at": "2026-12-30T15:06:53Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-24": [
@@ -2860,6 +2880,12 @@
         "format": "post",
         "at": "2026-12-30T12:59:13Z",
         "title": "iOS 27 ile Siri, bağımsız bir uygulama olarak ana ekrana geldi"
+      },
+      {
+        "id": "d5d9e2dc14",
+        "format": "post",
+        "at": "2026-12-30T15:02:23Z",
+        "title": "BYD Denza Z tanıtıldı: 5 dakikada şarj olan elektrikli spor otomobil"
       }
     ]
   },
