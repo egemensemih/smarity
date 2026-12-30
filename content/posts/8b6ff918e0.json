@@ -96,11 +96,30 @@
     "haber/anthropic-halka-arz-basvurusunu-yapti"
   ],
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-30T14:02:24Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Bugün paylaşılan içeriklerin yoğunluğu ve haberin genel kullanıcı kitlesi için fazla teknik/finansal kalması nedeniyle paylaşılmamasına karar verildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Finansal bir gelişme olsa da Anthropic halka arzı teknik bir konu ve bugün halihazırda SpaceX üzerinden Anthropic ile ilgili bir paylaşım yaptık."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Halka arz rakamları genel kitle için fazla teknik kalıyor ve bugün zaten çok fazla yapay zeka/teknoloji içeriği paylaştık."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Görsel yeterli olsa da haberin içeriği Instagram'daki kullanıcı etkileşimi için yeterince çarpıcı değil."
+      }
+    ],
+    "at": "2026-12-30T17:32:30Z"
   },
   "photos_filled": "2026-12-30T16:03:11Z",
   "photos_tried": "2026-12-30T14:02:53Z",
