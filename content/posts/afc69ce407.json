@@ -112,13 +112,50 @@
   "path": "super-zeka/2026/12/spacex-muhendisleri-grok-egitimi-icin-anthropic-kullandi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-30T15:39:51Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "story",
+    "score": 8,
+    "reason": "Elon Musk ve yapay zeka dünyasındaki bu dikkat çekici gelişme, teknoloji meraklıları için güncel ve önemli bir konu.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Elon Musk'ın şirketindeki bu etik tartışma ve teknoloji dünyasındaki rekabet önemli bir haber niteliği taşıyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Yapay zeka devlerinin birbirini kopyalaması veya izinsiz kullanması takipçilerimizin ilgisini çekecek, dikkat çekici bir konu."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Eldeki görsel konuyla ilgili ve kaliteli, hikaye formatında kullanıma oldukça uygun."
+      }
+    ],
+    "at": "2026-12-30T16:10:47Z"
   },
   "photos_vetted": "2026-12-30T15:39:57Z",
   "photos_vet_v": 2,
-  "updated_at": "2026-12-30T15:39:57Z"
+  "updated_at": "2026-12-30T15:39:57Z",
+  "coverage": [
+    {
+      "name": "Electrek",
+      "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+      "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+      "kind": "media",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "at": "2026-12-30T16:09:54Z"
+    },
+    {
+      "name": "Bloomberg Teknoloji",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+      "kind": "media",
+      "image": null,
+      "at": "2026-12-30T16:09:54Z"
+    }
+  ]
 }
