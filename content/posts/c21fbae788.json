@@ -77,9 +77,12 @@
     "message_id": 4169
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "c21fbae788-g0.webp",
+    "credit": "ShiftDelete.Net",
+    "page": "https://shiftdelete.net/galaxy-s27-tanitim-tarihi-sizdi",
+    "src": "https://ares.shiftdelete.net/static/img/content/26-12/30/galaxy-s26-ultra-buds4-pro-temsili-kapak-3012b.jpg",
     "layout": "manset",
-    "palette": "teknoloji-3",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -115,7 +118,7 @@
     ],
     "at": "2026-12-30T12:24:36Z"
   },
-  "photos_filled": "2026-12-30T12:24:15Z",
+  "photos_filled": "2026-12-30T14:27:18Z",
   "photos_tried": "2026-12-30T12:24:24Z",
   "coverage": [
     {
@@ -150,5 +153,39 @@
       "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/galaxy-s26-ultra-buds4-pro-temsili-kapak-3012b.jpg",
       "at": "2026-12-30T14:01:25Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://ares.shiftdelete.net/static/img/content/26-12/30/galaxy-s26-ultra-buds4-pro-temsili-kapak-3012b.jpg",
+      "credit": "ShiftDelete.Net",
+      "page": "https://shiftdelete.net/galaxy-s27-tanitim-tarihi-sizdi",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 36.8,
+      "src_w": 1600,
+      "dh": "30e0c0c0f0f4f8d0",
+      "file": "c21fbae788-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261230160215&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214850/samsung-s27-ne-zaman-cikacak-galaxy-unpacked-tarihi-sizdirildi214850_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/samsung-s27-ne-zaman-cikacak-galaxy-unpacked-tarihi-sizdirildi--214850",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 22.5,
+      "src_w": 1200,
+      "dh": "69c8e8e0e0e0606c",
+      "file": "c21fbae788-g1.webp",
+      "w": 1200,
+      "h": 675
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-30T12:23:47Z"
 }
