@@ -880,8 +880,8 @@
       "instagram": 3
     },
     "2026-12-31": {
-      "tok_in": 336119,
-      "tok_out": 34308,
+      "tok_in": 339000,
+      "tok_out": 34560,
       "cost_usd": 0.0,
       "drafts": 3,
       "published": 3,
@@ -892,7 +892,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T04:55:23Z",
+  "last_build": "2026-12-31T05:06:50Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2612,7 +2612,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "e9cd189e82",
+      "queued_at": "2026-12-31T05:02:31Z",
+      "tries": 0,
+      "format": "story",
+      "note": "Yüksek önem taşıyan bu yapay zeka gelişmesi, kalan tek story bütçemiz kullanılarak hikaye formatında paylaşıldı.",
+      "mid": 4200,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Görsel, marka kimliğine ve hikaye formatına tamamen uygun, temiz ve okunabilir durumda.",
+        "at": "2026-12-31T05:06:50Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-25": [
@@ -2867,7 +2889,14 @@
         "title": "Badminton dünya şampiyonu Shi Yuqi, Çinli robot Yulong One'ı mağlup etti"
       }
     ],
-    "2026-12-31": []
+    "2026-12-31": [
+      {
+        "id": "e9cd189e82",
+        "format": "story",
+        "at": "2026-12-31T05:02:31Z",
+        "title": "Anthropic'te otonom ajanların kontrol edilemediği iddiası"
+      }
+    ]
   },
   "ig_last_at": "2026-12-30T18:55:54Z",
   "ig_done": [
@@ -4500,11 +4529,11 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-31T04:55:03Z",
-    "at": "2026-12-31T04:44:40Z",
+    "tried": "2026-12-31T05:06:32Z",
+    "at": "2026-12-31T05:06:33Z",
     "data": {
       "USD": {
-        "v": 51.8461,
+        "v": 51.8468,
         "ch": 0.25
       },
       "EUR": {
@@ -4512,20 +4541,20 @@
         "ch": 0.04
       },
       "GBP": {
-        "v": 65.8663,
+        "v": 65.864,
         "ch": 0.05
       },
       "GRA": {
-        "v": 5956.55,
-        "ch": 1.73
+        "v": 5960.19,
+        "ch": 1.8
       },
       "XU100": {
         "v": 11516.85,
         "ch": 0.36
       },
       "BTC": {
-        "v": 51232.59,
-        "ch": 6.81
+        "v": 51384.94,
+        "ch": 6.633
       }
     }
   },

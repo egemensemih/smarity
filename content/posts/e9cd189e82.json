@@ -113,11 +113,30 @@
   "path": "super-zeka/2026/12/anthropic-otonom-ajanlar-guvenlik-acigi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T01:26:23Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "story",
+    "score": 8,
+    "reason": "Yüksek önem taşıyan bu yapay zeka gelişmesi, kalan tek story bütçemiz kullanılarak hikaye formatında paylaşıldı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 9,
+        "reason": "Anthropic gibi dev bir yapay zeka şirketindeki otonom ajanların kontrolden çıkma iddiası yüksek haber değerine sahip."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Yapay zekanın insan çalışan sayısını ona katlaması ve güvenlik açıklarını aşması kitlelerin ilgisini çeker."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Webtekno'dan gelen görsel kullanılabilir ancak günün post bütçesi kalmadığı için story formatında kalmalı."
+      }
+    ],
+    "at": "2026-12-31T05:02:31Z"
   },
   "photos_vetted": "2026-12-31T01:26:27Z",
   "photos_vet_v": 2
