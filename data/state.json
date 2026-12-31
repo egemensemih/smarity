@@ -880,22 +880,22 @@
       "instagram": 3
     },
     "2026-12-31": {
-      "tok_in": 841087,
-      "tok_out": 97802,
+      "tok_in": 852562,
+      "tok_out": 99213,
       "cost_usd": 0.0,
       "drafts": 12,
       "published": 11,
       "auto": 11,
       "updates": 2,
       "updated": 1,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "instagram": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T12:24:31Z",
+  "last_build": "2026-12-31T12:34:38Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1024,7 +1024,7 @@
   ],
   "last_activity": "2026-11-25T13:55:43Z",
   "indexnow_queue": [
-    "https://smarity.com.tr/inovasyon/2026/12/paribu-siber-saldiri-kayip-kapatildi/"
+    "https://smarity.com.tr/rehber/galaxy-s27/"
   ],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
@@ -2697,29 +2697,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "73b164ad50",
-      "queued_at": "2026-12-31T12:20:14Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Günlük post kotası dolduğu ve finansal siber güvenlik konusu genel takipçiden ziyade ilgili kullanıcıları doğrudan ilgilendirdiği için hikaye formatı uygundur.",
-      "mid": 4213,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve yerleşim standartlarımıza tam uyum sağlıyor, güven veren profesyonel bir haber sunumu olmuş.",
-        "at": "2026-12-31T12:24:31Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-25": [
@@ -3007,15 +2985,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-31T12:11:32Z",
+  "ig_last_at": "2026-12-31T12:30:18Z",
   "ig_done": [
-    {
-      "id": "907c7dbb82",
-      "at": "2026-12-03T12:51:54Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "170d2331fa",
       "at": "2026-12-03T15:45:13Z",
@@ -4408,6 +4379,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "73b164ad50",
+      "at": "2026-12-31T12:30:18Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4638,7 +4616,7 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-31T12:24:15Z",
+    "tried": "2026-12-31T12:34:19Z",
     "at": "2026-12-31T10:24:24Z",
     "data": {
       "USD": {
