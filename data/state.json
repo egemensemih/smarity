@@ -888,12 +888,13 @@
       "auto": 5,
       "updates": 1,
       "updated": 1,
-      "instagram_story": 1
+      "instagram_story": 1,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T06:08:25Z",
+  "last_build": "2026-12-31T06:15:08Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
@@ -2570,29 +2571,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "97fcb9717d",
-      "queued_at": "2026-12-31T06:04:00Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Genç kullanıcıları ve ebeveynlerini doğrudan ilgilendiren önemli bir uzlaşma haberi olduğu için post olarak paylaşılmasına karar verildi.",
-      "mid": 4203,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel set tasarım dili, okunaklılık ve hikaye güvenli alan kurallarına tam uyum sağlıyor, içerik Smarity'nin premium marka kimliğini yansıtıyor.",
-        "at": "2026-12-31T06:08:24Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-25": [
@@ -2862,15 +2841,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-31T05:09:21Z",
+  "ig_last_at": "2026-12-31T06:10:47Z",
   "ig_done": [
-    {
-      "id": "34f05bee3f",
-      "at": "2026-12-03T09:25:22Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "9baf43671c",
       "at": "2026-12-03T11:59:34Z",
@@ -4263,6 +4235,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "97fcb9717d",
+      "at": "2026-12-31T06:10:47Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4493,32 +4472,32 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-31T06:02:39Z",
-    "at": "2026-12-31T06:02:41Z",
+    "tried": "2026-12-31T06:14:48Z",
+    "at": "2026-12-31T06:14:49Z",
     "data": {
       "USD": {
-        "v": 51.8412,
+        "v": 51.841,
         "ch": 0.26
       },
       "EUR": {
-        "v": 54.9585,
-        "ch": 0.02
+        "v": 54.96,
+        "ch": 0.04
       },
       "GBP": {
-        "v": 65.8728,
-        "ch": 0.06
+        "v": 65.8842,
+        "ch": 0.08
       },
       "GRA": {
-        "v": 5948.72,
-        "ch": 1.6
+        "v": 5947.54,
+        "ch": 1.58
       },
       "XU100": {
         "v": 11516.85,
         "ch": 0.36
       },
       "BTC": {
-        "v": 51415.98,
-        "ch": 5.54
+        "v": 51338.69,
+        "ch": 5.405
       }
     }
   },
