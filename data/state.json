@@ -889,13 +889,13 @@
       "updates": 2,
       "updated": 1,
       "instagram_story": 2,
-      "instagram": 1,
+      "instagram": 2,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T12:09:26Z",
+  "last_build": "2026-12-31T12:15:48Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1023,9 +1023,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/huawei-nova-17-se-12100-mah-batarya/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2697,29 +2695,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "3556444d33",
-      "queued_at": "2026-12-31T12:05:02Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Pazardaki en büyük bataryalardan birine sahip olan bu model, geniş kitlelerin ilgisini çekecek nitelikte olduğundan günün son postu olarak paylaşılmaya uygundur.",
-      "mid": 4211,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel seti ve hikaye tasarımı marka kimliğine tam uygun, okunabilirliği yüksek ve sorunsuz.",
-        "at": "2026-12-31T12:09:26Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-25": [
@@ -3001,15 +2977,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-31T08:22:01Z",
+  "ig_last_at": "2026-12-31T12:11:32Z",
   "ig_done": [
-    {
-      "id": "170197ba76",
-      "at": "2026-12-03T12:33:32Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "907c7dbb82",
       "at": "2026-12-03T12:51:54Z",
@@ -4402,6 +4371,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "3556444d33",
+      "at": "2026-12-31T12:11:32Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
