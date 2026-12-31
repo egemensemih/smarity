@@ -1,0 +1,144 @@
+{
+  "id": "0584cb36b2",
+  "created_at": "2026-12-31T14:30:20Z",
+  "title": "Ücretsiz yazılım aracı GeForce GTX 1650 modelini RTX 2070 seviyesine çıkardı",
+  "summary": "Açık kaynaklı bir araç sayesinde GeForce GTX 1650 ekran kartındaki kapalı çekirdekler aktif hale getirilerek RTX 2070 donanımına ulaşıldı.",
+  "body": "GeForce GTX 1650 ekran kartı, açık kaynaklı bir yazılım aracı kullanılarak üst segment bir modelin donanım kapasitesine ulaştırıldı. Webtekno ve Wccftech'in aktardığına göre, GitHub kullanıcısı ZuzeTt tarafından paylaşılan testlerde, kartın içerisindeki kapatılmış işlem birimleri tamamen devreye sokuldu.\n\n## RTX 2070 seviyesine ulaşan donanım\n\nNVIDIA'nın fabrikada kapattığı birimleri açan nv-uefi-unlocker adlı araç, TU106 silikonunu kullanan bir GeForce GTX 1650 modelinde 2.304 CUDA çekirdeğinin tamamını aktif hale getirdi. Kart varsayılan olarak yalnızca 896 aktif çekirdekle satışa sunuluyordu. Yapılan testlerde, kartın ray tracing (ışın izleme) ve tensor çekirdekleri de çalışır duruma geldi. Matrix çarpım testinde skor 0,79 TFLOPS seviyesinden 45 TFLOPS üzerine çıkarken, Cyberpunk 2077 oyununda DLSS açık halde 85 FPS'ye varan değerler kaydedildi.\n\n## İşlem nasıl yapılıyor ve sınırlamaları neler?\n\nİşlem sistem açılmadan önce USB bellekten çalışan bir araçla gerçekleştiriliyor ve kartta kalıcı bir değişiklik yaratmıyor; bu nedenle her bilgisayar yeniden başlatıldığında işlemin tekrarlanması gerekiyor. Ayrıca araç manuel olarak imzalanmadığı sürece Secure Boot'un kapatılması şart. Öte yandan her GeForce GTX 1650 aynı silikonu içermiyor ve bazı çipler kusurlu birimler barındırabiliyor. Modifiye edilen kart yine de 4 GB bellek ve 90 watt güç sınırına sahip olduğu için her senaryoda tam bir RTX 2070 deneyimi sunmuyor.\n\n**Neden önemli?** Bu açık kaynaklı araç, eski ve bütçe dostu bir ekran kartının yazılım müdahalesiyle donanımsal sınırlarını aşarak ışın izleme ve yapay zekâ yetenekleri kazanabileceğini gösterdi.",
+  "category": "teknoloji",
+  "tags": [
+    "NVIDIA",
+    "GeForce GTX 1650",
+    "RTX 2070",
+    "ekran kartı",
+    "GitHub"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "GTX 1650, yazılımla RTX 2070 seviyesine ulaştı",
+  "kicker": "Donanım",
+  "hero_stat": "2.304",
+  "hero_stat_label": "aktif CUDA çekirdeği",
+  "visual_style": "studio",
+  "visual_scene": "a single dark graphite computer graphics card resting vertically on a sleek matte surface, illuminated by a sharp cool blue light strip along its edge, with tiny glowing amber points floating delicately near the center",
+  "focus_keyword": "GeForce GTX 1650",
+  "seo_title": "GeForce GTX 1650 yazılımla RTX 2070 seviyesine çıkarıldı",
+  "meta_description": "Açık kaynaklı bir yazılım aracı sayesinde GeForce GTX 1650 ekran kartındaki kapalı çekirdekler aktif hale getirilerek RTX 2070 seviyesine ulaşıldı.",
+  "seo_slug": "geforce-gtx-1650-rtx-2070-seviyesine-cikti",
+  "image_alt": "Koyu renkli bir ekran kartının stüdyo ortamında mavi ışıkla aydınlatılmış minimalist görünümü",
+  "cover_text": "GeForce GTX 1650",
+  "carousel_points": [
+    "Açık kaynaklı yazılım aracı GTX 1650 modelindeki kapalı çekirdekleri açtı.",
+    "Kart, RTX 2070 ile aynı olan 2.304 CUDA çekirdeğine ulaştı.",
+    "İşlem her yeniden başlatmada tekrarlanıyor ve kalıcı değişiklik yapmıyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "GeForce GTX 1650 yazılımla RTX 2070 oldu",
+  "cover_highlight": "RTX 2070",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 9,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": []
+  },
+  "importance": 7,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "GTX 1650 kartının gizli çekirdeklerinin açılması oyuncular arasında viral olur.",
+  "entities": [
+    "NVIDIA",
+    "GeForce GTX 1650"
+  ],
+  "topic": "NVIDIA GTX 1650 unlocked to RTX performance with hidden CUDA cores",
+  "sources": [
+    {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/ucretsiz-bir-arac-gtx-1650-performansini-rtx-2070-seviyesine-cikardi-h231647.html",
+      "title": "Ücretsiz Bir Araç GTX 1650'nin Performansını RTX 2070 Seviyesine Çıkardı: Peki Nasıl?",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-31T14:21:13Z",
+      "image": "https://imgrosetta.webtekno.com/file/705754/705754-640xauto.jpg"
+    },
+    {
+      "name": "Wccftech",
+      "url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
+      "title": "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-31T14:17:22Z",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/1650-Feature-1456x819.jpg"
+    }
+  ],
+  "source_keys": [
+    "Webtekno",
+    "Wccftech"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4221
+  },
+  "photos": [
+    {
+      "src": "https://imgrosetta.webtekno.com/file/705757/1200xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/ucretsiz-bir-arac-gtx-1650-performansini-rtx-2070-seviyesine-cikardi-h231647.html",
+      "alt": "gorsel_20261231_155705",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 42.2,
+      "src_w": 1200,
+      "dh": "7db93dbdf5e8ccec",
+      "file": "0584cb36b2-g0.webp",
+      "w": 1200,
+      "h": 675
+    },
+    {
+      "src": "https://imgrosetta.webtekno.com/file/705754/705754-640xauto.jpg",
+      "credit": "Webtekno",
+      "page": "https://www.webtekno.com/ucretsiz-bir-arac-gtx-1650-performansini-rtx-2070-seviyesine-cikardi-h231647.html",
+      "alt": "",
+      "kind": "feed",
+      "graphic": true,
+      "cover_ok": false,
+      "sharp": 53.0,
+      "src_w": 1200,
+      "dh": "0c1c1e2f2f0f0606",
+      "file": "0584cb36b2-g1.webp",
+      "w": 1200,
+      "h": 675
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "0584cb36b2-g0.webp",
+    "credit": "Webtekno",
+    "page": "https://www.webtekno.com/ucretsiz-bir-arac-gtx-1650-performansini-rtx-2070-seviyesine-cikardi-h231647.html",
+    "src": "https://imgrosetta.webtekno.com/file/705757/1200xauto.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "geforce-gtx-1650-rtx-2070-seviyesine-cikti",
+  "published_at": "2026-12-31T14:30:31Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/geforce-gtx-1650-rtx-2070-seviyesine-cikti",
+  "og_v": 3,
+  "social": {
+    "format": "later",
+    "score": 0,
+    "votes": [],
+    "at": "2026-12-31T14:30:32Z",
+    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+  },
+  "photos_vetted": "2026-12-31T14:30:36Z",
+  "photos_vet_v": 2
+}
