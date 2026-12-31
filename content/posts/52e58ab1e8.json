@@ -126,11 +126,30 @@
   "path": "otomotiv/2026/12/volkswagen-golf-turkiyeden-cekilebilir",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T13:41:37Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "post",
+    "score": 9,
+    "reason": "Türkiye'de çok geniş bir sürücü kitlesine sahip olan VW Golf'ün pazardan çekilme riski yüksek haber değeri ve geniş kitle ilgisi nedeniyle post olarak paylaşılmaya uygundur.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "post",
+        "score": 9,
+        "reason": "VW Golf'ün üretim yeri değişimi nedeniyle Türkiye pazarından çekilme riski Türk otomotiv tüketicisi için çok kritik bir gelişmedir."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "post",
+        "score": 9,
+        "reason": "Türkiye'de son derece popüler olan Golf modeliyle ilgili bu haber sosyal medyada yüksek etkileşim ve kaydetme alacaktır."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "post",
+        "score": 8,
+        "reason": "Aracın kaliteli ve net bir görsele sahip olması akışta dikkat çeken güçlü bir içerik oluşturacaktır."
+      }
+    ],
+    "at": "2026-12-31T15:12:53Z"
   },
   "photos_vetted": "2026-12-31T13:41:43Z",
   "photos_vet_v": 2

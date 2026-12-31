@@ -880,8 +880,8 @@
       "instagram": 3
     },
     "2026-12-31": {
-      "tok_in": 1138433,
-      "tok_out": 137221,
+      "tok_in": 1144731,
+      "tok_out": 137487,
       "cost_usd": 0.0,
       "drafts": 18,
       "published": 17,
@@ -895,7 +895,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T15:09:25Z",
+  "last_build": "2026-12-31T15:17:14Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2820,7 +2820,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "52e58ab1e8",
+      "queued_at": "2026-12-31T15:12:53Z",
+      "tries": 0,
+      "format": "post",
+      "note": "Türkiye'de çok geniş bir sürücü kitlesine sahip olan VW Golf'ün pazardan çekilme riski yüksek haber değeri ve geniş kitle ilgisi nedeniyle post olarak paylaşılmaya uygundur.",
+      "mid": 4222,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Görseller marka kimliğine tam uygun, tasarımlar temiz ve okunabilirliği yüksek, paylaşmaya hazır.",
+        "at": "2026-12-31T15:17:13Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-25": [
@@ -3105,6 +3127,12 @@
         "format": "story",
         "at": "2026-12-31T12:20:14Z",
         "title": "Paribu: 13,6 milyon dolarlık kayıp öz kaynaklarla kapatıldı"
+      },
+      {
+        "id": "52e58ab1e8",
+        "format": "post",
+        "at": "2026-12-31T15:12:53Z",
+        "title": "Volkswagen Golf Türkiye'den çekilebilir: 2028'de üretim değişiyor"
       }
     ]
   },
