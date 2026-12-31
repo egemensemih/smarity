@@ -1,40 +1,40 @@
 {
   "id": "41d9120ad6",
   "created_at": "2026-12-28T09:17:33Z",
-  "title": "Anthropic, Claude Desktop'taki gizli modülü kaldırdı",
-  "summary": "Anthropic, kullanıcıların bilgisayarlarından sistem bilgisi toplayan ve tartışmalara yol açan Claude Desktop modülünü gelen tepkiler üzerine kaldırdı.",
-  "body": "Anthropic, Claude Desktop uygulamasında kullanıcıların bilgisayarlarından donanım ve güvenlik verileri toplayan gizli modülü gelen tepkiler üzerine kaldırdı. Gizmodo'nun aktardığına göre, Windows ve macOS sürümleri için yayınlanan 20.3155.2 numaralı güncelleme ile 'umber-finch.bin' adlı dosya ve ilgili kodlar yazılımdan tamamen çıkarıldı.\n\n## Gelişmeler nasıl ortaya çıktı?\n\nOlay, LiteLoaderCC projesi geliştiricisi WJZ_P'nin hesaplarının yasaklanmasının ardından 25 Aralık'ta Windows istemcisini incelemesiyle ortaya çıktı. Android Authority'nin haberine göre, şifreli dosya kullanıcı oturum açtıktan sonra Anthropic sunucuları üzerinden çözülüyordu. Yapılan incelemede, modülün 153 yerel sistem sorgusu yürüttüğü ve donanım kimlikleri, BitLocker durumu, TPM anahtarları, antivirüs yazılımları ile etkin TCP portlarını içeren 136 veri alanından oluşan bir rapor ürettiği belirlendi. Modülün ayrıca sanal makineleri ve proxy sunucularını kontrol ettiği, içerik kaydetmeden beş saniye boyunca fare ile klavye hareketlerini saydığı aktarıldı.\n\n## Anthropic'ten açıklama\n\nAnthropic mühendislerinden Addy Osmani, X platformu üzerinden yaptığı açıklamada uygulamanın bir test olduğunu doğruladı. Osmani, \"Bu, hesap çiftliklerini ve Claude erişimini yeniden satan kişileri yakalamamıza yardımcı olmak için bazı Claude Desktop hesaplarında yapılan bir testi. Sohbetlerinizi okumadı ve testi kapattık\" ifadelerini kullandı. \n\nEleştirmenler ise modülü casus yazılıma benzeterek yapay zeka şirketlerinin kullanıcı cihazları üzerindeki yetki sınırlarını sorguladı. Symbolic Software direktörü Nadim Kobeissi modülü 'casus yazılım' olarak nitelendirirken, yapay zeka araştırmacısı Gary Marcus da modülün internet aktivitesi ve klavye girdileri gibi verileri toplama kapasitesine dikkat çekti.",
+  "title": "Claude Desktop, sohbet başlıklarını gizli alt alan adıyla üçüncü taraflara aktarmış",
+  "summary": "Claude Desktop uygulamasının, şifrelenmemiş sohbet başlıkları ile donanım detaylarını Sift adlı dolandırıcılık önleme servisine ilettiği ortaya çıktı.",
+  "body": "Claude Desktop uygulaması üzerinden macOS ve Windows cihazlarında sohbet başlıkları ile donanım detaylarının Sift adlı üçüncü taraf dolandırıcılık önleme servisine aktarıldığı belirlendi. Yapay zeka araştırma bilim insanı David Bellamy tarafından yapılan keşif, verilerin gizli bir alt alan adı üzerinden paylaşıldığını ve kurumsal müşterilerin dahi bu durumdan muaf tutulmadığını gösterdi.\n\n## Veriler nasıl paylaşıldı?\n\nBellamy, macOS sürümünün yerel önbelleğini incelerken CNAME maskelemesi adı verilen yöntemle verilerin Sift'e yönlendirildiğini fark etti. Yazılım geliştiricisi Priyesh tarafından yapılan tam denetim, bu durumun sadece Mac'te değil Windows uygulamasında da geçerli olduğunu doğruladı. Paylaşılan veriler arasında şifrelenmemiş sohbet başlıkları, sohbet bağlantıları, zaman damgaları, cihaz parmak izleri ve kullanıcı hesap kimlikleri yer aldı. Şirketin alt işlemci listesinde yer alan Sift'in bu kapsamda veri topladığı daha önce bilinmiyordu.\n\n## Aralık ayında yapılan değişiklik\n\nGeliştiricinin adli denetimi, Anthropic'in aralık ayında veya daha öncesinde Sift entegrasyonunda kısıtlamaya gittiğini ve sohbet başlıkları ile kullanıcı e-posta adresleri gibi 41 sorgu parametresinin artık paylaşılmadığını ortaya koydu. Bu değişikliğin, kullanıcıların cihazlarından sistem bilgisi toplayan ve tartışmalara yol açan Umber Finch modülüne gelen eleştirilerden önce yapıldığı kaydedildi. Anthropic ise Sift veri aktarımı konusunda henüz bir açıklama yapmadı.",
   "category": "super-zeka",
   "tags": [
     "Anthropic",
     "Claude",
-    "yapay zeka",
-    "gizlilik"
+    "Claude Desktop",
+    "yapay zeka"
   ],
   "confidence": "yuksek",
   "flags": [
     "iddia"
   ],
   "editor_note": "Gizli modülün varlığı ve işlevi teknik raporlarla doğrulanmış olup iddia etiketi, veri toplama kapsamının kullanıcılar üzerinde yarattığı endişe bağlamında kullanılmıştır.",
-  "short_title": "Anthropic gizli modülü kaldırdı",
-  "kicker": "Yapay zeka",
+  "short_title": "Claude Desktop verileri üçüncü taraflara aktarmış",
+  "kicker": "Gizlilik",
   "visual_style": "studio",
   "visual_scene": "A translucent glass console window floating in a dark workspace, with thin laser-like lines extending from the window to various small, glowing metallic icons representing hardware components like processors and network nodes.",
   "focus_keyword": "Claude Desktop",
-  "seo_title": "Anthropic Claude Desktop gizli modülü kaldırdı",
-  "meta_description": "Anthropic, kullanıcıların bilgisayarlarından detaylı sistem bilgisi toplayan Claude Desktop uygulamasındaki gizli modülü gelen tepkiler üzerine kaldırdı.",
+  "seo_title": "Claude Desktop sohbet başlıklarını üçüncü taraflara aktarmış",
+  "meta_description": "Tom's Hardware'in haberine göre Claude Desktop, şifrelenmemiş sohbet başlıkları ve donanım verilerini gizli alt alan adıyla Sift'e aktarmış.",
   "seo_slug": "claude-desktop-uygulamasinda-gizli-modul-ortaya-cikti",
-  "image_alt": "Koyu zemin üzerinde minimalist masaüstü bilgisayar ve cam prizma",
+  "image_alt": "Koyu renkli monolit ile cam plakalar arasında uzanan fiber kabloları temsil eden soyut görsel",
   "cover_text": "Claude Desktop",
   "carousel_points": [
-    "Anthropic, Claude Desktop'taki gizli veri toplama modülünü kaldırdı.",
-    "Modülün donanım ve güvenlik yazılımları gibi 136 farklı alanı taradığı belirlendi.",
-    "Şirket, uygulamanın hesap paylaşımını tespit etmek amacıyla test edildiğini açıkladı."
+    "Claude Desktop uygulamasının sohbet başlıklarını üçüncü tarafa aktardığı ortaya çıktı.",
+    "Verilerin Sift adlı servise gizli alt alan adı üzerinden gönderildiği belirlendi.",
+    "Anthropic aralık ayında entegrasyonda kısıtlamaya giderek veri paylaşımını durdurdu."
   ],
   "appeal": 9,
   "update_note": "",
-  "cover_headline": "Claude Desktop'taki gizli modül kaldırıldı",
-  "cover_highlight": "gizli modül kaldırıldı",
+  "cover_headline": "Claude Desktop verileri üçüncü taraflara aktarmış",
+  "cover_highlight": "Claude Desktop",
   "cover_line_v": 3,
   "desk": {
     "score": 9,
@@ -96,13 +96,24 @@
       "via_url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174#respond",
       "published": "2026-12-28T18:45:08Z",
       "image": "https://gizmodo.com/app/uploads/2026/08/Claude2-1280x853.jpg"
+    },
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-31T13:57:20Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/zyXAyc2V5GoqBmRjfWRAxk-1920-80.jpg"
     }
   ],
   "source_keys": [
     "Webtekno",
     "DonanımHaber",
     "Android Authority",
-    "Gizmodo"
+    "Gizmodo",
+    "Tom's Hardware"
   ],
   "rewrites": 0,
   "telegram": {
@@ -347,8 +358,8 @@
       "at": "2026-12-31T07:36:46Z"
     }
   ],
-  "updated_at": "2026-12-28T19:28:07Z",
-  "refreshed_at": "2026-12-28T19:28:07Z",
+  "updated_at": "2026-12-31T14:18:13Z",
+  "refreshed_at": "2026-12-31T14:18:13Z",
   "updates": [
     {
       "at": "2026-12-28T19:28:07Z",
@@ -356,6 +367,13 @@
       "sources": [
         "Android Authority",
         "Gizmodo"
+      ]
+    },
+    {
+      "at": "2026-12-31T14:18:13Z",
+      "note": "Claude Desktop uygulamasının sohbet başlıkları ve donanım verilerini üçüncü taraf takipçi Sift'e gizli bir alt alan adıyla aktardığı ortaya çıktı.",
+      "sources": [
+        "Tom's Hardware"
       ]
     }
   ]
