@@ -127,11 +127,30 @@
   "path": "super-zeka/2026/12/tesla-optimus-gen-3-tanitildi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T17:00:15Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Bugün zaten Tesla ve Elon Musk ile ilgili birden fazla içerik paylaşıldığı için marka tekrarından kaçınmak adına bu haber akış dışı bırakıldı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 7,
+        "reason": "Tesla'nin insansı robotu önemli bir teknolojik gelişme olsa da bugünkü Elon Musk ve Tesla odaklı yoğun paylaşımlar nedeniyle atlanmalı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Takipçilerimiz yapay zeka ve robotları sever ancak bugün zaten Elon Musk hakkında bir hikaye paylaştığımız için tekrarı önlemeliyiz."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 7,
+        "reason": "Gerçek bir robot görseli mevcut ancak günlük içerik dengesini korumak ve aynı markaya boğulmamak adına paylaşım yapmamak daha doğru."
+      }
+    ],
+    "at": "2026-12-31T17:32:57Z"
   },
   "photos_vetted": "2026-12-31T17:00:21Z",
   "photos_vet_v": 2

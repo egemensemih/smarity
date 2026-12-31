@@ -110,11 +110,30 @@
   "path": "super-zeka/2026/12/google-gemini-yapay-zeka-siber-saldiri-fbi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T16:43:57Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Gün içindeki benzer yapay zeka içerik yoğunluğu ve kalan hikaye bütçesinin sıfır olması nedeniyle bu haber paylaşılmamalıdır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 7,
+        "reason": "Google yapay zeka modellerine yönelik siber saldırı ve FBI soruşturması önemli bir haber ancak gün içinde benzer yapay zeka haberleri paylaşıldı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Bugün yapay zeka odaklı birden fazla hikaye paylaşıldığı için bu konuyu tekrar etmek kitleyi sıkar ve bütçe sınırlarına takılır."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Gerçek fotoğraf mevcut olsa da günün kalan bütçesi ve konu tekrarı nedeniyle Instagram için uygun değil."
+      }
+    ],
+    "at": "2026-12-31T17:33:09Z"
   },
   "photos_vetted": "2026-12-31T16:44:02Z",
   "photos_vet_v": 2
