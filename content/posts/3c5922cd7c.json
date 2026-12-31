@@ -107,11 +107,30 @@
   "path": "teknoloji/2026/12/google-play-odeme-degisikligi-yururlukte",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T05:41:46Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Kalan hikaye butcesi sifir oldugu ve haber daha cok gelistiricileri ilgilendirdigi icin paylasilmamistir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Google Play odeme sistemindeki bu degisiklik sektorel olarak onemli ancak genel tuketiciyi dogrudan etkileyen acil bir durumu yok."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Gelistiricileri ve uygulamalari ilgilendiren teknik bir haber, genis kitlelerin akisinda etkilesim almasi zor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Ortada guclu bir gorsel malzeme olmadigindan post formatina uygun degil, yalnizca story olarak gecebilir."
+      }
+    ],
+    "at": "2026-12-31T06:03:57Z"
   },
   "photos_vetted": "2026-12-31T05:41:53Z",
   "photos_vet_v": 2

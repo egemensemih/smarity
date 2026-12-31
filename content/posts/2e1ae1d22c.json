@@ -113,11 +113,30 @@
   "path": "teknoloji/2026/12/spacex-ay-lunarlink-uydu-agi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T05:41:31Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "Haber değeri yüksek ve görseli var ancak bütçe kısıtı nedeniyle post yerine story formatında paylaşılmasına karar verildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "post",
+        "score": 8,
+        "reason": "SpaceX'in Ay için uydu ağı kurma hamlesi stratejik ve küresel açıdan çok önemli bir haber."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "post",
+        "score": 8,
+        "reason": "Uzay ve SpaceX her zaman geniş kitlelerin ilgisini çeker, etkileşim potansiyeli yüksek."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizde gerçek bir görsel var ancak detaylı bir grid postu için teknik şemaya ihtiyaç duyabiliriz."
+      }
+    ],
+    "at": "2026-12-31T06:03:49Z"
   },
   "photos_vetted": "2026-12-31T05:41:59Z",
   "photos_vet_v": 2
