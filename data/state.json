@@ -880,8 +880,8 @@
       "instagram": 3
     },
     "2026-12-31": {
-      "tok_in": 1174802,
-      "tok_out": 142015,
+      "tok_in": 1178987,
+      "tok_out": 142440,
       "cost_usd": 0.0,
       "drafts": 18,
       "published": 17,
@@ -895,7 +895,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T15:24:24Z",
+  "last_build": "2026-12-31T16:09:27Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2654,7 +2654,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "299af78f30",
+      "queued_at": "2026-12-31T16:04:58Z",
+      "tries": 0,
+      "format": "story",
+      "note": "Bugün için post bütçesi kalmadığı ve daha önce benzer yapay zekâ haberleri paylaşıldığı için bu gelişme sadece story formatında ve bütçe dahilinde paylaşılabilir.",
+      "mid": 4223,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 9,
+        "issues": [],
+        "reason": "Görsel ve metin uyumu mükemmel, tasarım Smarity marka kimliğine tam uygun ve sorunsuz.",
+        "at": "2026-12-31T16:09:26Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-25": [
@@ -2945,6 +2967,12 @@
         "format": "post",
         "at": "2026-12-31T15:12:53Z",
         "title": "Volkswagen Golf Türkiye'den çekilebilir: 2028'de üretim değişiyor"
+      },
+      {
+        "id": "299af78f30",
+        "format": "story",
+        "at": "2026-12-31T16:04:58Z",
+        "title": "Google Gemini için çevrimdışı yapay zekâ özelliği geliştiriliyor"
       }
     ]
   },
@@ -4579,32 +4607,32 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-31T15:55:40Z",
-    "at": "2026-12-31T15:55:42Z",
+    "tried": "2026-12-31T16:08:58Z",
+    "at": "2026-12-31T16:08:59Z",
     "data": {
       "USD": {
-        "v": 51.8414,
+        "v": 51.8445,
         "ch": 0.26
       },
       "EUR": {
-        "v": 54.8506,
-        "ch": -0.15
+        "v": 54.8409,
+        "ch": -0.17
       },
       "GBP": {
-        "v": 65.8195,
-        "ch": 0.0
+        "v": 65.8848,
+        "ch": 0.09
       },
       "GRA": {
-        "v": 5960.02,
-        "ch": 1.79
+        "v": 5947.62,
+        "ch": 1.58
       },
       "XU100": {
         "v": 11762.39,
         "ch": 2.13
       },
       "BTC": {
-        "v": 49817.54,
-        "ch": 1.939
+        "v": 49483.94,
+        "ch": 1.296
       }
     }
   },

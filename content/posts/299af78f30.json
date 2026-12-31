@@ -123,11 +123,30 @@
   "path": "super-zeka/2026/12/google-gemini-cevrimdisi-yapay-zeka-ozelligi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T12:40:24Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "story",
+    "score": 7,
+    "reason": "Bugün için post bütçesi kalmadığı ve daha önce benzer yapay zekâ haberleri paylaşıldığı için bu gelişme sadece story formatında ve bütçe dahilinde paylaşılabilir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Google'ın çevrimdışı yapay zekâ hamlesi önemli ve güncel bir teknolojik gelişme."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Mobil kullanıcıların ilgisini çekebilecek bir özellik ancak bugün için post bütçemiz tükendi."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "DonanımHaber'den gerçek bir görsel mevcut, story formatı için uygun."
+      }
+    ],
+    "at": "2026-12-31T16:04:58Z"
   },
   "photos_vetted": "2026-12-31T12:40:28Z",
   "photos_vet_v": 2
