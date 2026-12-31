@@ -80,29 +80,56 @@
   },
   "photos": [
     {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/CRS-18_Mission_%2848380511427%29.jpg/960px-CRS-18_Mission_%2848380511427%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "credit": "Wikipedia",
-      "page": "https://tr.wikipedia.org/wiki/SpaceX",
-      "alt": "SpaceX",
-      "kind": "wiki",
+      "src": "https://cdn.mos.cms.futurecdn.net/S3o7yVtf9RBakZjLuaTghd-1920-80.png",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+      "alt": "",
+      "kind": "feed",
       "graphic": false,
-      "cover_ok": true,
-      "sharp": 25.8,
-      "src_w": 960,
-      "dh": "07171f0f171f0f0f",
+      "cover_ok": false,
+      "sharp": 29.2,
+      "src_w": 1920,
+      "dh": "0a23010904040638",
       "file": "2e1ae1d22c-g0.webp",
-      "w": 960,
-      "h": 640
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/S3o7yVtf9RBakZjLuaTghd.png",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 28.3,
+      "src_w": 1440,
+      "dh": "0643400c12062338",
+      "file": "2e1ae1d22c-g1.webp",
+      "w": 1440,
+      "h": 1080
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/S3o7yVtf9RBakZjLuaTghd.png",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": false,
+      "sharp": 26.4,
+      "src_w": 1080,
+      "dh": "0581800c23436578",
+      "file": "2e1ae1d22c-g2.webp",
+      "w": 1080,
+      "h": 1080
     }
   ],
   "photos_v": 2,
   "image": {
-    "source": "photo",
-    "photo": "2e1ae1d22c-g0.webp",
-    "credit": "Wikipedia",
-    "page": "https://tr.wikipedia.org/wiki/SpaceX",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/CRS-18_Mission_%2848380511427%29.jpg/960px-CRS-18_Mission_%2848380511427%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "cover",
     "layout": "manset",
+    "palette": "teknoloji-1",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -149,5 +176,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/S3o7yVtf9RBakZjLuaTghd-1920-80.png",
       "at": "2026-12-31T11:04:26Z"
     }
-  ]
+  ],
+  "updated_at": "2026-12-31T05:41:29Z"
 }
