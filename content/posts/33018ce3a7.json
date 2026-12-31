@@ -76,9 +76,12 @@
     "message_id": 4157
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "33018ce3a7-g0.webp",
+    "credit": "DonanımHaber",
+    "page": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+    "src": "https://www.donanimhaber.com/cache-v2/?t=20261231124338&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214883/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti214883_0.jpg",
     "layout": "manset",
-    "palette": "super-zeka-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -114,7 +117,7 @@
     ],
     "at": "2026-12-30T08:44:14Z"
   },
-  "photos_filled": "2026-12-31T15:04:51Z",
+  "photos_filled": "2026-12-31T17:06:42Z",
   "photos_tried": "2026-12-30T08:14:50Z",
   "coverage": [
     {
@@ -133,5 +136,25 @@
       "image": "https://www.technopat.net/www.technopat.net/wp-content/uploads/2026/12/gemini-971.webp",
       "at": "2026-12-31T04:19:43Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261231124338&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214883/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti214883_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+      "alt": "",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 42.2,
+      "src_w": 1600,
+      "dh": "0715e455555570f4",
+      "archive": true,
+      "file": "33018ce3a7-g0.webp",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "photos_v": 2,
+  "updated_at": "2026-12-30T08:14:31Z"
 }

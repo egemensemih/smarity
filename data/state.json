@@ -880,8 +880,8 @@
       "instagram": 3
     },
     "2026-12-31": {
-      "tok_in": 1292507,
-      "tok_out": 159042,
+      "tok_in": 1297816,
+      "tok_out": 159063,
       "cost_usd": 0.0,
       "drafts": 21,
       "published": 20,
@@ -895,7 +895,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T17:04:40Z",
+  "last_build": "2026-12-31T17:11:04Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -982,9 +982,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2026/12/tesla-optimus-gen-3-tanitildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -4587,32 +4585,32 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-31T16:58:56Z",
-    "at": "2026-12-31T16:58:57Z",
+    "tried": "2026-12-31T17:10:48Z",
+    "at": "2026-12-31T17:10:49Z",
     "data": {
       "USD": {
-        "v": 51.8419,
-        "ch": 0.26
+        "v": 51.8365,
+        "ch": 0.25
       },
       "EUR": {
-        "v": 54.7651,
-        "ch": -0.31
+        "v": 54.74,
+        "ch": -0.36
       },
       "GBP": {
-        "v": 65.8225,
-        "ch": 0.0
+        "v": 65.8136,
+        "ch": -0.02
       },
       "GRA": {
-        "v": 5960.33,
-        "ch": 1.8
+        "v": 5968.14,
+        "ch": 1.93
       },
       "XU100": {
         "v": 11762.39,
         "ch": 2.13
       },
       "BTC": {
-        "v": 49103.69,
-        "ch": 0.809
+        "v": 49069.26,
+        "ch": 0.722
       }
     }
   },
