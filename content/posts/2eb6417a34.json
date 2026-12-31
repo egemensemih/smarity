@@ -104,11 +104,30 @@
   "path": "teknoloji/2026/12/samsung-galaxy-s27-cikis-tarihi-ve-fiyat-iddialari",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T12:53:54Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Henüz doğrulanmamış sızıntılar ve erken aşama fiyat iddiaları olduğu, ayrıca kalan bütçe ve içerik kalitesi kriterlerini karşılamadığı için paylaşılmamıştır.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Henüz çok erken aşamada olan ve doğrulanmamış sızıntılar ile fiyat iddiaları haber değeri taşısa da kesinlik içermiyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Telefon sızıntıları ve fiyat artışı iddiaları sürekli tekrarlanan içerikler olduğundan geniş kitleleri heyecanlandırmıyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Ortada henüz resmi bir ürün görseli olmadığı için kullanılacak fotoğraflar sadece konsept çizim veya render seviyesinde kalacaktır."
+      }
+    ],
+    "at": "2026-12-31T15:04:56Z"
   },
   "photos_filled": "2026-12-31T14:58:14Z",
   "photos_tried": "2026-12-31T12:54:28Z",
@@ -140,5 +159,7 @@
     }
   ],
   "photos_v": 2,
-  "updated_at": "2026-12-31T12:53:52Z"
+  "updated_at": "2026-12-31T12:53:52Z",
+  "photos_vetted": "2026-12-31T15:04:39Z",
+  "photos_vet_v": 2
 }
