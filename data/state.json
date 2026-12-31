@@ -888,14 +888,14 @@
       "auto": 24,
       "updates": 4,
       "updated": 3,
-      "instagram_story": 4,
+      "instagram_story": 5,
       "instagram": 3,
       "dropped": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2026-12-31T18:41:48Z",
+  "last_build": "2026-12-31T18:48:06Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -942,9 +942,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/teknoloji/2026/12/asus-rog-zephyrus-g14-ve-g16-tanitildi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2616,29 +2614,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "373088764b",
-      "queued_at": "2026-12-31T18:37:25Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Asus ROG'un yeni oyuncu bilgisayarlari teknoloji takipcileri icin ilgi cekici bir gelisme oldugu ve gercek fotografi bulundugu icin hikaye olarak paylasilmaya uygundur.",
-      "mid": 4234,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve yerleşim standartlarımıza tamamen uygun, hatasız ve premium bir teknoloji haberi görünümünde.",
-        "at": "2026-12-31T18:41:48Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-25": [
@@ -2944,15 +2920,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-31T16:12:15Z",
+  "ig_last_at": "2026-12-31T18:43:47Z",
   "ig_done": [
-    {
-      "id": "c5b8064ff0",
-      "at": "2026-12-04T05:16:39Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "1e4c661e54",
       "at": "2026-12-04T05:35:40Z",
@@ -4345,6 +4314,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "373088764b",
+      "at": "2026-12-31T18:43:47Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4575,32 +4551,32 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2026-12-31T18:35:28Z",
-    "at": "2026-12-31T18:35:29Z",
+    "tried": "2026-12-31T18:47:46Z",
+    "at": "2026-12-31T18:47:47Z",
     "data": {
       "USD": {
-        "v": 51.8409,
+        "v": 51.8387,
         "ch": 0.26
       },
       "EUR": {
-        "v": 54.7119,
-        "ch": -0.41
+        "v": 54.7203,
+        "ch": -0.4
       },
       "GBP": {
-        "v": 65.751,
+        "v": 65.7466,
         "ch": -0.12
       },
       "GRA": {
-        "v": 5981.38,
-        "ch": 2.16
+        "v": 5961.99,
+        "ch": 1.83
       },
       "XU100": {
         "v": 11762.39,
         "ch": 2.13
       },
       "BTC": {
-        "v": 49062.66,
-        "ch": 1.356
+        "v": 49112.07,
+        "ch": 1.396
       }
     }
   },
