@@ -169,11 +169,30 @@
   "path": "otomotiv/2026/12/volkswagen-id-era-9x-vietnamda-satis-cikti",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T16:30:59Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Bugün Volkswagen hakkında daha büyük bir içeriğin paylaşılmış olması ve modelin Vietnam pazarında satışa çıkması nedeniyle bu haber sosyal medya hesaplarımızda yer almayacak.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Vietnam pazarına özel bir lansman olması ve Türkiye ile doğrudan ilgisinin bulunmaması haber değerini düşürüyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Bugün zaten Volkswagen hakkında bir post paylaşıldığı için takipçilerde marka yorgunluğu yaratır."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Araç görseli mevcut ancak aynı marka için bugün detaylı bir içerik paylaşıldığı için görsel tekrarı oluşacaktır."
+      }
+    ],
+    "at": "2026-12-31T17:39:03Z"
   },
   "photos_vetted": "2026-12-31T16:31:08Z",
   "photos_vet_v": 2
