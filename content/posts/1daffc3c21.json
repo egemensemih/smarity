@@ -66,9 +66,12 @@
     "message_id": 3077
   },
   "image": {
-    "source": "cover",
+    "source": "photo",
+    "photo": "1daffc3c21-g0.webp",
+    "credit": "Wikipedia",
+    "page": "https://tr.wikipedia.org/wiki/Alibaba_Group",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/TaobaoCity_Alibaba_Xixi_Park.jpg/960px-TaobaoCity_Alibaba_Xixi_Park.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "layout": "manset",
-    "palette": "super-zeka-2",
     "cover_v": 2
   },
   "policy_tier": "auto",
@@ -103,7 +106,7 @@
     ],
     "at": "2026-12-05T12:17:35Z"
   },
-  "photos_filled": "2026-12-28T11:44:15Z",
+  "photos_filled": "2026-12-31T11:49:52Z",
   "photos_tried": "2026-12-29T12:43:22Z",
   "coverage": [
     {
@@ -114,5 +117,25 @@
       "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/FI-17-1456x819.jpg",
       "at": "2026-12-05T15:37:25Z"
     }
-  ]
+  ],
+  "photos": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/TaobaoCity_Alibaba_Xixi_Park.jpg/960px-TaobaoCity_Alibaba_Xixi_Park.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "credit": "Wikipedia",
+      "page": "https://tr.wikipedia.org/wiki/Alibaba_Group",
+      "alt": "Alibaba Group",
+      "kind": "wiki",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 66.0,
+      "src_w": 960,
+      "dh": "07078381c1830303",
+      "file": "1daffc3c21-g0.webp",
+      "w": 960,
+      "h": 541
+    }
+  ],
+  "photos_v": 2,
+  "og_v": 3,
+  "updated_at": "2026-12-05T12:17:25Z"
 }
