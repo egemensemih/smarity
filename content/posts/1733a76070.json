@@ -1,0 +1,121 @@
+{
+  "id": "1733a76070",
+  "created_at": "2026-12-31T16:43:47Z",
+  "title": "Google'ın yapay zeka modellerine siber saldırı: FBI soruşturma başlattı",
+  "summary": "Google'ın Gemini 4 Hydrogen ve Carbon modellerinin kaynak kodlarının hedef alındığı siber saldırı için FBI soruşturma başlattı.",
+  "body": "Google'ın Gemini yapay zeka modellerine yönelik siber saldırı FBI'ın soruşturmasına konu oldu. Bilgisayar korsanları, Gemini 4 Hydrogen ve Gemini 4 Carbon modellerinin kaynak kodlarının kopyalarını ele geçirdi. Google saldırganların erişimini engellediğini açıklarken çalınan verilerin kapsamı araştırılıyor.\n\n## Çalışanların kimlik bilgileri kullanıldı\n\nSaldırı, 24 ve 25 Aralık tarihlerinde gerçekleşti. Bilgisayar korsanları, Gemini modellerinin barındırıldığı bağımsız bir bulut test ortamına sızdı. Saldırının, Google çalışanlarına ait kimlik bilgilerinden yararlanılarak bir güvenlik açığının istismar edilmesiyle gerçekleştirildiği belirtildi.\n\nŞirket, saldırganların Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kodların kopyalarını elde ettiğini doğruladı. Ancak hangi kodların ele geçirildiği ve saldırının teknik kapsamı hakkında ayrıntılı bilgi paylaşılmadı. Google'ın açıklamasında modellerde herhangi bir değişiklik yapıldığına, şirket içinde bir kişinin saldırıya dahil olduğuna veya müşteri verilerine yetkisiz erişim sağlandığına dair bulgu bulunmadığı vurgulandı.\n\n## Model ağırlıkları tartışması\n\nFinancial Times'ın haberine göre Google, saldırıyla ilgili FBI ile birlikte çalışıyor. Soruşturmanın odağında, saldırganların hangi kodları ele geçirdiği ve saldırının yapay zeka modellerine yönelik ne ölçüde başarılı olduğu bulunuyor. X ve Reddit gibi platformlarda saldırganların kaynak kodlarının yanı sıra yapay zeka modellerinin ağırlıklarını da ele geçirmiş olabileceği ihtimali tartışılıyor. Model ağırlıklarının ele geçirilmesi, saldırganların modelin çalışma yapısını incelemesine olanak tanıdığı için kaynak kodu hırsızlığından daha ciddi bir güvenlik riski oluşturuyor. Ancak Gemini modellerinin ağırlıklarının çalındığına ilişkin şu ana kadar doğrulanmış bir bilgi bulunmuyor. Hedefteki Gemini 4 Hydrogen ve Carbon modelleri, Kasım 2026'da kullanıma sunulmuştu.",
+  "category": "super-zeka",
+  "tags": [
+    "Google",
+    "Gemini",
+    "FBI",
+    "siber güvenlik",
+    "yapay zeka"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "Google'ın yapay zeka modellerine siber saldırı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "studio",
+  "visual_scene": "a dark minimalist server rack in a blue lit room, with a single rack unit glowing with soft amber warning light, cinematic depth of field",
+  "focus_keyword": "Gemini yapay zeka",
+  "seo_title": "Google Gemini yapay zeka modellerine siber saldırı",
+  "meta_description": "Google'ın Gemini 4 Hydrogen ve Carbon modellerine yönelik siber saldırı için FBI soruşturma başlattı. Detaylar haberimizde.",
+  "seo_slug": "google-gemini-yapay-zeka-siber-saldiri-fbi",
+  "image_alt": "Sunucu odasında yanan uyarı ışığıyla siber saldırıyı temsil eden stüdyo görseli",
+  "cover_text": "Gemini",
+  "carousel_points": [
+    "Google'ın Gemini 4 modellerine siber saldırı düzenlendi.",
+    "Saldırganlar çalışan kimlik bilgilerini kullanarak test ortamına sızdı.",
+    "FBI olayla ilgili ortak soruşturma başlattı."
+  ],
+  "appeal": 8,
+  "update_note": "",
+  "cover_headline": "Gemini modellerine siber saldırı",
+  "cover_highlight": "siber saldırı",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 9,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "Filler phrase 'gözler önüne ser' removed from the text."
+    ]
+  },
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "FBI Gemini siber saldırısına el attı",
+  "entities": [
+    "Google",
+    "FBI",
+    "Gemini"
+  ],
+  "topic": "FBI investigates cyberattack on Google Gemini models",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+      "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-31T16:29:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214883/1200x675fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4226
+  },
+  "photos": [
+    {
+      "src": "https://www.donanimhaber.com/cache-v2/?t=20261231124338&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214883/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti214883_0.jpg",
+      "credit": "DonanımHaber",
+      "page": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+      "alt": "",
+      "kind": "body",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 42.2,
+      "src_w": 1920,
+      "dh": "0715e455555570f4",
+      "file": "1733a76070-g0.webp",
+      "w": 1600,
+      "h": 1067
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "1733a76070-g0.webp",
+    "credit": "DonanımHaber",
+    "page": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+    "src": "https://www.donanimhaber.com/cache-v2/?t=20261231124338&width=-1&text=0&path=https://www.donanimhaber.com/images/images/haber/214883/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti214883_0.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "google-gemini-yapay-zeka-siber-saldiri-fbi",
+  "published_at": "2026-12-31T16:43:56Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2026/12/google-gemini-yapay-zeka-siber-saldiri-fbi",
+  "og_v": 3,
+  "social": {
+    "format": "later",
+    "score": 0,
+    "votes": [],
+    "at": "2026-12-31T16:43:57Z",
+    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+  },
+  "photos_vetted": "2026-12-31T16:44:02Z",
+  "photos_vet_v": 2
+}
