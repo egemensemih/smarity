@@ -1,0 +1,172 @@
+{
+  "id": "5dafa7a71e",
+  "created_at": "2026-12-31T19:57:24Z",
+  "title": "ABD kurumlarından yapay zeka ve şifreleme uyarısı",
+  "summary": "ABD'li kurumlar, yapay zekanın açık anahtarlı şifrelemede zayıflıklar keşfettiğini duyurarak post-kuantum şifrelemeye geçişi hızlandırma çağrısı yaptı.",
+  "body": "ABD federal kurumları, yapay zekanın açık anahtarlı şifrelemede zayıflıklar keşfettiğini belirterek özel sektörün post-kuantum şifrelemeye (PQC) geçişini hızlandırmasını istedi. Ulusal İstihbarat Direktörlüğü Ofisi (ODNI), Ulusal Siber Güvenlik Direktörlüğü (ONCD), Ulusal Güvenlik Ajansı (NSA), Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA) ile Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) tarafından yayınlanan ortak açıklamada; DSA, kullanım dışı kalan Diffie-Hellman grupları, eşleme tabanlı eliptik eğri şifrelemesi ve P-384 ile P-521 dışındaki asal alan eliptik eğrilerine dayanan şifrelemeler için acil önlem çağrısı yapıldı.\n\n## P-256 şifrelemesi için takvim öne çekildi\n\nNIST'in daha önceki yol haritası P-256 ve benzeri algoritmaların 2035'e kadar kullanım dışı bırakılmasını öngörüyordu. Ancak 30 Aralık'ta yapılan açıklama, internetin omurgasını oluşturan P-256 için çok daha sıkı bir geçiş takvimi benimsenmesini teşvik ediyor. Akıllı telefonlar, dizüstü bilgisayarlar, Bluetooth kulaklıklar ve dijital araç anahtarları gibi pek çok cihazda kullanılan P-256, modern güvenliğin temelini oluşturuyor.\n\n## Tarayıcılar desteği sonlandırıyor\n\nCloudflare, Google ve Mozilla gibi büyük şirketler erken adımlar atarak kuantum güvenliliğine geçiş sürelerini öne çekti. Google Chrome, Microsoft Edge ve Mozilla Firefox tarayıcıları, 15 Mart 2027 itibarıyla P-256 sertifika yetkililerine duydukları güveni sonlandırmaya hazırlanıyor. ABD hükümeti, yapay zekanın geleneksel şifreleme yöntemlerine oluşturduğu tehdidin henüz \"anında ve yaygın\" olmadığını vurgularken, tespit edilen zayıflıkların saldırganlar tarafından pratik olarak kullanılıp kullanılamayacağı konusunda bilgi paylaşmadı.",
+  "category": "teknoloji",
+  "tags": [
+    "NSA",
+    "NIST",
+    "Google",
+    "Mozilla",
+    "Chrome",
+    "Firefox"
+  ],
+  "confidence": "yuksek",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "ABD'den yapay zeka ve şifreleme uyarısı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "2027",
+  "hero_stat_label": "tarayıcı desteği bitiş yılı",
+  "visual_style": "studio",
+  "visual_scene": "a dense web of fine luminous threads made of translucent glass stretching between smooth stone blocks, some threads glowing with a sharp amber light where they cross",
+  "focus_keyword": "yapay zeka şifreleme",
+  "seo_title": "ABD kurumlarından yapay zeka ve şifreleme uyarısı",
+  "meta_description": "ABD federal kurumları yapay zekanın şifrelemede zayıflıklar bulduğunu duyurarak post-kuantum şifrelemeye geçiş çağrısı yaptı.",
+  "seo_slug": "abd-kurumlarindan-yapay-zeka-ve-sifreleme-uyarisi",
+  "image_alt": "Saydam cam bloklar arasında uzanan parlak fiber optik kabloları temsil eden stüdyo görseli",
+  "cover_text": "Kuantum güvenliği",
+  "carousel_points": [
+    "ABD kurumları yapay zekanın şifrelemede zayıflık bulduğunu açıkladı.",
+    "P-256 ve temel şifreleme algoritmaları için geçiş çağrısı yapıldı.",
+    "Chrome ve Firefox gibi tarayıcılar Mart 2027'de desteği kesecek."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "ABD'den yapay zeka ve şifreleme uyarısı",
+  "cover_highlight": "şifreleme uyarısı",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 8,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "Haber metni bir yayın organının adı ile başlatılmıştı, düzeltildi.",
+      "Kaynaklardaki net detaylar ve kurum isimleri korundu."
+    ]
+  },
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Yapay zekanın kriptografi açığı bulması ve ABD uyarısı.",
+  "entities": [
+    "NSA",
+    "NIST",
+    "Google Chrome"
+  ],
+  "topic": "AI discovers weaknesses in public-key cryptography prompting US government warning",
+  "sources": [
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2026-12-31T19:52:04Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg"
+    }
+  ],
+  "source_keys": [
+    "Tom's Hardware"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4237
+  },
+  "photos": [
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "alt": "",
+      "kind": "feed",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 41.4,
+      "src_w": 1920,
+      "dh": "07a3290a0e9b1747",
+      "file": "5dafa7a71e-g0.webp",
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/aQBvudA5G9cbEMbhQSGxE6.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 35.3,
+      "src_w": 1440,
+      "dh": "a76148090d1b13d7",
+      "file": "5dafa7a71e-g1.webp",
+      "w": 1440,
+      "h": 1080
+    },
+    {
+      "src": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/aQBvudA5G9cbEMbhQSGxE6.jpg",
+      "credit": "Tom's Hardware",
+      "page": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "alt": "",
+      "kind": "ld",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 29.6,
+      "src_w": 1080,
+      "dh": "27c04c190d1c1296",
+      "file": "5dafa7a71e-g2.webp",
+      "w": 1080,
+      "h": 1080
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "5dafa7a71e-g0.webp",
+    "credit": "Tom's Hardware",
+    "page": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+    "src": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "abd-kurumlarindan-yapay-zeka-ve-sifreleme-uyarisi",
+  "published_at": "2026-12-31T19:57:34Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2026/12/abd-kurumlarindan-yapay-zeka-ve-sifreleme-uyarisi",
+  "og_v": 3,
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Haber çok teknik ve niş olduğu, ayrıca günlük hikaye kotası dolduğu için paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 7,
+        "reason": "Kuantum şifreleme ve yapay zeka güvenliği önemli bir teknik gelişme olsa da ortalama takipçi için fazlasıyla teknik ve karmaşık."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Geniş kitlelerin günlük hayatında doğrudan karşılığı olmayan kurumsal uyarılar Instagram akışında etkileşim üretmez."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Haberin konusu görsel olarak zayıf; teknik şifreleme uyarılarını estetik ve ilgi çekici bir kareyle desteklemek çok zor."
+      }
+    ],
+    "at": "2026-12-31T19:58:00Z"
+  },
+  "photos_vetted": "2026-12-31T19:57:44Z",
+  "photos_vet_v": 2
+}
