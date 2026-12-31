@@ -137,11 +137,30 @@
   "path": "super-zeka/2026/12/anthropic-siber-saldiriya-ugradi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T08:45:56Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Bugün daha önce Anthropic hakkında paylaşımlar yapıldığı ve sızıntı yaşanmadığı için bu haberin sosyal medyada yer almasına gerek yok.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Google ile aynı dönemde yaşansa da veri sızıntısı olmaması ve sadece siber saldırı girişimi kalması haber değerini bir miktar düşürüyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Bugün zaten Anthropic hakkında iki içerik paylaşıldığı için marka tekrarına düşmemek adına bunu paylaşmamalıyız."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Mevcut görsel siber saldırı haberini çarpıcı bir şekilde yansıtmakta yetersiz kalıyor."
+      }
+    ],
+    "at": "2026-12-31T09:34:52Z"
   },
   "photos_vetted": "2026-12-31T08:46:02Z",
   "photos_vet_v": 2

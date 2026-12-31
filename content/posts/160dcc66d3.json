@@ -109,11 +109,30 @@
   "path": "teknoloji/2026/12/2027-teknolojide-degisen-kurallar",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T08:28:40Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Farklı alanlardaki mali ve hukuki düzenlemeleri içeren genel bir derleme olduğu, sosyal medya kitlesi için yeterince odaklı ve çarpıcı bir görsel unsura sahip bulunmadığı için paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "IMEI, vergi ve elektrik gibi çok farklı konuları tek başlıkta topladığı ve genel bir derleme olduğu için haber değeri dağınık."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Geniş kitlelerin akışta durup okuyacağı tek bir vurucu teknoloji gelişmesi yerine karmaşık yasal düzenlemeler içeriyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Genel mali düzenlemeleri ve yeni yılı temsil eden stok veya jenerik görseller dışında güçlü bir odak noktası bulunmuyor."
+      }
+    ],
+    "at": "2026-12-31T09:34:57Z"
   },
   "photos_vetted": "2026-12-31T08:28:48Z",
   "photos_vet_v": 2
