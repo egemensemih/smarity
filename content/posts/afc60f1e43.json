@@ -108,11 +108,30 @@
   "path": "otomotiv/2027/01/arac-muayene-ucreti-2027-belli-oldu",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2027-01-01T03:52:36Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "story",
+    "score": 8,
+    "reason": "Milyonlarca araba sahibini dogrudan ilgilendiren bu zam haberi genis kitlelerin ilgisini cekecegi icin kalan story butcesiyle paylasildi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Milyonlarca arac sahibini ilgilendiren guncel bir gelisme ancak gunluk posta bittigi icin story seviyesinde degerlendirildi."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Arac sahiplerinin dogrudan ceplerini etkileyen bir haber oldugu icin Instagram'da cok etkilesim alir."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Gercek bir arac muayene istasyonu fotografi story formati icin yeterli gorsel guca sahip."
+      }
+    ],
+    "at": "2027-01-01T05:03:08Z"
   },
   "photos_vetted": "2027-01-01T03:52:42Z",
   "photos_vet_v": 2

@@ -880,8 +880,8 @@
       "dropped": 1
     },
     "2027-01-01": {
-      "tok_in": 297499,
-      "tok_out": 25782,
+      "tok_in": 300373,
+      "tok_out": 26132,
       "cost_usd": 0.0,
       "drafts": 4,
       "published": 4,
@@ -890,7 +890,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-01T04:08:58Z",
+  "last_build": "2027-01-01T05:07:25Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
@@ -2567,7 +2567,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "afc60f1e43",
+      "queued_at": "2027-01-01T05:03:08Z",
+      "tries": 0,
+      "format": "story",
+      "note": "Milyonlarca araba sahibini dogrudan ilgilendiren bu zam haberi genis kitlelerin ilgisini cekecegi icin kalan story butcesiyle paylasildi.",
+      "mid": 4242,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Görsel ve metin yerleşimi Smarity marka kimliğine ve Instagram hikaye standartlarına tamamen uygundur.",
+        "at": "2027-01-01T05:07:24Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-26": [
@@ -2828,7 +2850,14 @@
         "title": "Asus ROG, CES 2027 öncesi Zephyrus G14 ve G16 modellerini duyurdu"
       }
     ],
-    "2027-01-01": []
+    "2027-01-01": [
+      {
+        "id": "afc60f1e43",
+        "format": "story",
+        "at": "2027-01-01T05:03:08Z",
+        "title": "Araç muayene ücreti 2027 için belli oldu"
+      }
+    ]
   },
   "ig_last_at": "2026-12-31T18:43:47Z",
   "ig_done": [
