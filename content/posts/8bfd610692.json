@@ -117,11 +117,30 @@
   "path": "super-zeka/2027/01/openai-masustu-uygulamasi-gizlilik-ayarlarina-ragmen-kod",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2027-01-01T10:17:04Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "Önem ve ilgi puanı hikâye için yetersiz. Geliştiricileri yakından ilgilendiren önemli bir gizlilik hatası olduğu için kalan son hikaye hakkımızı bu içerik için kullanıyoruz.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "OpenAI'ın geliştiricileri ilgilendiren ciddi bir gizlilik ihlali ve güvenlik açığı söz konusu."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yazılımcılar ve teknoloji takipçileri için ilgi çekici ancak genel kitle için biraz niş bir konu."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Konuyla ilgili gerçek bir görsel mevcut, Hikaye formatı için oldukça uygun."
+      }
+    ],
+    "at": "2027-01-01T12:06:36Z"
   },
   "photos_vetted": "2027-01-01T10:17:39Z",
   "photos_vet_v": 2,
