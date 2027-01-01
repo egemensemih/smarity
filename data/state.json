@@ -887,7 +887,7 @@
       "drafts": 17,
       "published": 17,
       "auto": 17,
-      "instagram_story": 2,
+      "instagram_story": 3,
       "instagram": 3,
       "updates": 1,
       "updated": 1
@@ -895,7 +895,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-01T19:46:59Z",
+  "last_build": "2027-01-01T19:53:40Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -984,9 +984,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2027/01/xiaomi-su7-videosu-fenomen-hapis-cezasi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2658,29 +2656,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "c4eebe60a3",
-      "queued_at": "2027-01-01T19:42:35Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Xiaomi'nin elektrikli otomobili hakkındaki bu ilginç mahkeme kararı otomobil meraklılarının ilgisini çekecektir, bu yüzden story formatında paylaşıyoruz.",
-      "mid": 4264,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, hatasız ve sorunsuzca paylaşılabilir.",
-        "at": "2027-01-01T19:46:59Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-26": [
@@ -2980,15 +2956,8 @@
       }
     ]
   },
-  "ig_last_at": "2027-01-01T19:15:27Z",
+  "ig_last_at": "2027-01-01T19:49:25Z",
   "ig_done": [
-    {
-      "id": "e93750a1b3",
-      "at": "2026-12-04T13:44:47Z",
-      "permalink": "",
-      "story": false,
-      "format": "post"
-    },
     {
       "id": "5f05cb0654",
       "at": "2026-12-04T15:16:40Z",
@@ -4381,6 +4350,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "c4eebe60a3",
+      "at": "2027-01-01T19:49:25Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
