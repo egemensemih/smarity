@@ -110,11 +110,30 @@
   "path": "teknoloji/2027/01/iphone-18-pro-hedefleyen-casus-yazilim-tespit-edildi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T22:02:21Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Henüz piyasada olmayan cihazları hedefleyen erken aşama bir güvenlik açığı geniş kitleleri ilgilendirmediği ve görsel açıdan zayıf olduğu için paylaşılmıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Henüz çıkmamış iPhone 18 Pro ve gelecekteki bir iOS sürümünü hedefleyen casus yazılım iddiası teknik olarak ilginç ancak henüz erken aşamada."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Gelecekteki cihazları hedefleyen erken aşama bir güvenlik açığı geniş kitleler için pratik bir tehdit oluşturmuyor, bu yüzden etkileşim almaz."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Konuyla ilgili somut ve dikkat çekici bir ürün görseli yerine Wikipedia'dan genel bir fotoğraf bulunuyor, bu da paylaşıma uygun değil."
+      }
+    ],
+    "at": "2027-01-01T06:11:14Z"
   },
   "photos_vetted": "2026-12-31T22:02:26Z",
   "photos_vet_v": 2,
