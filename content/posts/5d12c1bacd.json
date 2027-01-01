@@ -93,11 +93,30 @@
   "path": "teknoloji/2027/01/standart-iphone-18-lansman-tarihi-ertelendi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2027-01-01T08:18:29Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 5,
+    "reason": "Doğrulanmamış bir sızıntıya dayandığı ve hikaye kotası kalmadığı için paylaşılmadı.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Henüz Apple tarafından doğrulanmamış bir iddiaya dayandığı için post değerinde değil."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "iPhone başlığı ilgi çekse de kesinleşmemiş bir sızıntı için kalan tek post hakkımızı harcamamalıyız."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 5,
+        "reason": "Henüz tanıtılmamış modele dair sadece temsili görsel bulunuyor, akışta zayıf kalır."
+      }
+    ],
+    "at": "2027-01-01T09:34:25Z"
   },
   "photos_filled": "2027-01-01T08:18:47Z",
   "photos": [

@@ -880,8 +880,8 @@
       "dropped": 1
     },
     "2027-01-01": {
-      "tok_in": 618458,
-      "tok_out": 54218,
+      "tok_in": 625906,
+      "tok_out": 54767,
       "cost_usd": 0.0,
       "drafts": 11,
       "published": 11,
@@ -892,7 +892,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-01T09:11:07Z",
+  "last_build": "2027-01-01T09:39:35Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2611,7 +2611,29 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "89ba3c7da9",
+      "queued_at": "2027-01-01T09:34:36Z",
+      "tries": 0,
+      "format": "post",
+      "note": "Türkiye'de çok geniş bir kitleyi doğrudan ilgilendiren ve yüksek kaydetme potansiyeline sahip resmi ÖTV düzenlemesi günün son post hakkını hak ediyor.",
+      "mid": 4253,
+      "vtried": [
+        "auto"
+      ],
+      "vcheck": {
+        "variant": "auto",
+        "ok": true,
+        "score": 10,
+        "issues": [],
+        "reason": "Görseller marka diline tamamen uygun, yerleşim kuralları kusursuz uygulanmış ve metinler telefon boyutunda son derece okunaklı.",
+        "at": "2027-01-01T09:39:35Z"
+      },
+      "variant": "auto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-26": [
@@ -2890,6 +2912,12 @@
         "format": "story",
         "at": "2027-01-01T08:00:05Z",
         "title": "Yurt dışı alışverişte 30 euro kuralı değişti mi?"
+      },
+      {
+        "id": "89ba3c7da9",
+        "format": "post",
+        "at": "2027-01-01T09:34:36Z",
+        "title": "2027 engelli araç alımı ÖTV limiti 3 milyon 673 bin 700 TL oldu"
       }
     ]
   },
