@@ -887,14 +887,14 @@
       "published": 16,
       "auto": 16,
       "instagram_story": 2,
-      "instagram": 2,
+      "instagram": 3,
       "updates": 1,
       "updated": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-01T19:13:26Z",
+  "last_build": "2027-01-01T19:19:40Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -1024,9 +1024,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2027/01/openai-tensor-geometrisi-matematik-teorisi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2698,29 +2696,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "e48d5e8cc3",
-      "queued_at": "2027-01-01T19:09:04Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Yapay zekanin yeni matematik teorisi uretmesi cok buyuk bir haber degeri tasiyor ve genis kitlelerin ilgisini cekecek nitelikte.",
-      "mid": 4262,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görseller ve metinler marka kimliğine tam uygun, yerleşim ve okunabilirlik kusursuz.",
-        "at": "2027-01-01T19:13:25Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-26": [
@@ -3014,15 +2990,8 @@
       }
     ]
   },
-  "ig_last_at": "2027-01-01T09:43:06Z",
+  "ig_last_at": "2027-01-01T19:15:27Z",
   "ig_done": [
-    {
-      "id": "207b365b98",
-      "at": "2026-12-04T12:51:15Z",
-      "permalink": "",
-      "story": false,
-      "format": "post"
-    },
     {
       "id": "e93750a1b3",
       "at": "2026-12-04T13:44:47Z",
@@ -4412,6 +4381,13 @@
     {
       "id": "89ba3c7da9",
       "at": "2027-01-01T09:43:06Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
+    },
+    {
+      "id": "e48d5e8cc3",
+      "at": "2027-01-01T19:15:27Z",
       "permalink": "",
       "story": false,
       "format": "post"
