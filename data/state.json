@@ -886,20 +886,18 @@
       "drafts": 9,
       "published": 9,
       "auto": 9,
-      "instagram_story": 1,
+      "instagram_story": 2,
       "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-01T08:04:23Z",
+  "last_build": "2027-01-01T08:10:25Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2027/01/maxus-t60-subat-ayinda-turkiyede-satisa-cikiyor/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2571,29 +2569,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "c6e73c95f3",
-      "queued_at": "2027-01-01T08:00:05Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Yurt dışı alışveriş limitlerindeki güncellemeyi merak eden kitle için güncel ve faydalı bir hikaye içeriği.",
-      "mid": 4249,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel, başlık ve yerleşim tamamen Smarity marka kimliğine ve Instagram hikaye kurallarına uygun.",
-        "at": "2027-01-01T08:04:23Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-26": [
@@ -2875,15 +2851,8 @@
       }
     ]
   },
-  "ig_last_at": "2027-01-01T07:32:24Z",
+  "ig_last_at": "2027-01-01T08:06:11Z",
   "ig_done": [
-    {
-      "id": "feb283ed89",
-      "at": "2026-12-04T06:50:42Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "1ae1ac3f46",
       "at": "2026-12-04T08:35:22Z",
@@ -4276,6 +4245,13 @@
       "permalink": "",
       "story": false,
       "format": "post"
+    },
+    {
+      "id": "c6e73c95f3",
+      "at": "2027-01-01T08:06:11Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4506,12 +4482,12 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2027-01-01T07:58:49Z",
-    "at": "2027-01-01T07:58:50Z",
+    "tried": "2027-01-01T08:10:11Z",
+    "at": "2027-01-01T08:10:12Z",
     "data": {
       "USD": {
-        "v": 51.8408,
-        "ch": 0.02
+        "v": 51.8397,
+        "ch": 0.01
       },
       "EUR": {
         "v": 55.2974,
@@ -4522,7 +4498,7 @@
         "ch": 0.01
       },
       "GRA": {
-        "v": 5963.85,
+        "v": 5963.7,
         "ch": 0.21
       },
       "XU100": {
@@ -4530,8 +4506,8 @@
         "ch": 2.13
       },
       "BTC": {
-        "v": 49425.51,
-        "ch": -3.548
+        "v": 49396.39,
+        "ch": -3.363
       }
     }
   },
