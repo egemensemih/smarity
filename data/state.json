@@ -885,12 +885,13 @@
       "cost_usd": 0.0,
       "drafts": 4,
       "published": 4,
-      "auto": 4
+      "auto": 4,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-01T05:07:25Z",
+  "last_build": "2027-01-01T05:13:46Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
@@ -2567,29 +2568,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "afc60f1e43",
-      "queued_at": "2027-01-01T05:03:08Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Milyonlarca araba sahibini dogrudan ilgilendiren bu zam haberi genis kitlelerin ilgisini cekecegi icin kalan story butcesiyle paylasildi.",
-      "mid": 4242,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi Smarity marka kimliğine ve Instagram hikaye standartlarına tamamen uygundur.",
-        "at": "2027-01-01T05:07:24Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-26": [
@@ -2859,15 +2838,8 @@
       }
     ]
   },
-  "ig_last_at": "2026-12-31T18:43:47Z",
+  "ig_last_at": "2027-01-01T05:09:28Z",
   "ig_done": [
-    {
-      "id": "1e4c661e54",
-      "at": "2026-12-04T05:35:40Z",
-      "permalink": "",
-      "story": true,
-      "format": "story"
-    },
     {
       "id": "f24c6f3030",
       "at": "2026-12-04T05:51:07Z",
@@ -4260,6 +4232,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "afc60f1e43",
+      "at": "2027-01-01T05:09:28Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4490,7 +4469,7 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2027-01-01T05:02:15Z",
+    "tried": "2027-01-01T05:13:28Z",
     "at": "2027-01-01T04:20:08Z",
     "data": {
       "USD": {
