@@ -886,19 +886,18 @@
       "drafts": 7,
       "published": 7,
       "auto": 7,
-      "instagram_story": 1
+      "instagram_story": 1,
+      "instagram": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-01T07:30:18Z",
+  "last_build": "2027-01-01T07:36:41Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/otomotiv/2027/01/togg-2026-yilinda-kac-arac-satti/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2570,29 +2569,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "89fd1ed198",
-      "queued_at": "2027-01-01T07:25:55Z",
-      "tries": 0,
-      "format": "post",
-      "note": "Togg'un 2026 teslimat rakamları geniş kitlelerin ilgisini çekecek nitelikte ve uygun görsel materyale sahip.",
-      "mid": 4246,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 10,
-        "issues": [],
-        "reason": "Görsel ve metin yerleşimi marka standartlarına tamamen uygun, kusursuz bir set olmuş.",
-        "at": "2027-01-01T07:30:18Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-26": [
@@ -2868,15 +2845,8 @@
       }
     ]
   },
-  "ig_last_at": "2027-01-01T05:09:28Z",
+  "ig_last_at": "2027-01-01T07:32:24Z",
   "ig_done": [
-    {
-      "id": "f24c6f3030",
-      "at": "2026-12-04T05:51:07Z",
-      "permalink": "",
-      "story": false,
-      "format": "post"
-    },
     {
       "id": "feb283ed89",
       "at": "2026-12-04T06:50:42Z",
@@ -4269,6 +4239,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "89fd1ed198",
+      "at": "2027-01-01T07:32:24Z",
+      "permalink": "",
+      "story": false,
+      "format": "post"
     }
   ],
   "guide_tried": {
@@ -4499,8 +4476,8 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2027-01-01T07:24:33Z",
-    "at": "2027-01-01T07:24:34Z",
+    "tried": "2027-01-01T07:36:25Z",
+    "at": "2027-01-01T07:36:26Z",
     "data": {
       "USD": {
         "v": 51.842,
@@ -4515,7 +4492,7 @@
         "ch": 0.01
       },
       "GRA": {
-        "v": 5963.92,
+        "v": 5963.85,
         "ch": 0.21
       },
       "XU100": {
@@ -4523,8 +4500,8 @@
         "ch": 2.13
       },
       "BTC": {
-        "v": 49331.01,
-        "ch": -3.3
+        "v": 49357.98,
+        "ch": -3.67
       }
     }
   },
