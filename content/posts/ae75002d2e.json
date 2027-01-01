@@ -111,11 +111,30 @@
   "path": "teknoloji/2027/01/zeed-akilli-telefonlar-turk-telekomda",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2027-01-01T00:50:26Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Yeni çıkan az bilinen bir telefon markası genel kitle için yeterince cazip değil ve günlük hikaye bütçesi dolmuş durumda.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Yerli üretim ve yeni bir markanın Türkiye pazarında satışa çıkması haber değeri taşıyor ancak genel kitle için önemi sınırlı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 5,
+        "reason": "Bilinmeyen bir telefon markası geniş kitlelerin dikkatini çekmez ve etkileşim getirmez."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 6,
+        "reason": "Elimizde cihazın gerçek fotoğrafı var ancak marka yeni olduğu için grid postu taşımaya yetmez."
+      }
+    ],
+    "at": "2027-01-01T06:04:27Z"
   },
   "photos_vetted": "2027-01-01T00:50:30Z",
   "photos_vet_v": 2

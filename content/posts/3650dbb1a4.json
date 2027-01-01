@@ -106,11 +106,30 @@
   "path": "super-zeka/2027/01/anthropic-yapay-zeka-bekleme-suresi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2027-01-01T05:31:44Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 7,
+    "reason": "Gunun hikaye kotasi doldugu ve genel kitle icin fazla teknik oldugu icin paylasilmamistir.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Yapay zekanin kendi kendini gelistirmesine getirilen sinir onemli bir gelisme ancak genel kitle icin biraz teknik."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Takipcilerimizin ilgisini cekecek bir yapay zeka haberi fakat gunluk hikaye kotamiz doldugu icin paylasamayiz."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 6,
+        "reason": "Elimizde gercek bir gorsel var ancak hikaye butcemiz sifir oldugu icin degerlendiremiyoruz."
+      }
+    ],
+    "at": "2027-01-01T06:04:15Z"
   },
   "photos_vetted": "2027-01-01T05:31:51Z",
   "photos_vet_v": 2

@@ -109,11 +109,30 @@
   "path": "super-zeka/2027/01/grok-5-beta-surumu-yayinlandi",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2026-12-31T21:15:31Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "none",
+    "score": 6,
+    "reason": "Grok 5 beta sürümünün çıkışı niş bir yazılım ve geliştirici haberi olduğundan ve hikaye bütçemiz kalmadığından paylaşılmıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Grok 5 gibi önemli bir yapay zeka modelinin beta sürümünün çıkması haber değeri taşıyor ancak genel kitle için erken aşamada."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "none",
+        "score": 6,
+        "reason": "Yapay zeka modellerinin beta sürümleri ve API fiyatları Türkiye'deki genel Instagram kitlesinin ilgisini çekecek düzeyde değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizde gerçek bir görsel var ancak detay seviyesi yüksek olduğu için post yerine sadece hikaye formatında kullanılabilir."
+      }
+    ],
+    "at": "2027-01-01T06:04:22Z"
   },
   "photos_vetted": "2026-12-31T21:15:36Z",
   "photos_vet_v": 2,
