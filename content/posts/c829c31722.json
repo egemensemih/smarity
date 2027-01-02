@@ -1,0 +1,145 @@
+{
+  "id": "c829c31722",
+  "created_at": "2027-01-02T14:32:23Z",
+  "title": "WhatsApp Business anahtarları çalındı: 16 bin şirket risk altında",
+  "summary": "CloudSEK raporuna göre siber korsanlar, yapay zeka ajanlarıyla 23 bin 900'den fazla WhatsApp Business erişim anahtarını ele geçirdi. Kurumsal hesaplar risk altında.",
+  "body": "Güvenlik firması CloudSEK'in yayımladığı rapora göre siber korsanlar, şirketlerin WhatsApp Business üzerinden mesaj göndermesini sağlayan 23.900'den fazla dijital erişim anahtarını ele geçirdi. Saldırganların yapay zeka ajanları kullanarak yürüttüğü süreçte kişisel WhatsApp hesapları zarar görmedi; ancak kurumsal hesaplar üzerinden sahte mesaj gönderilme riski bulunuyor.\n\n## Yapay zeka ajanları yönetti\nCloudSEK raporuna göre insan müdahalesi sadece hedef belirleme aşamasında kaldı. Süreci yöneten ana yapay zeka ajanı, diğer ajanları 30-40 dakikada bir denetleyerek takılanları yeniden başlattı. Ajanlar, kamuya açık kod depolarında anahtar aradı, şifre denemeleri yaptı ve bulunan anahtarları anında test etti. Saldırılarda SpaceX'in yakın zamanda Grok Build adını verdiği Cursor kodlama uygulamasından yararlanıldı.\n\n## Mavi tık güvence vermiyor\nSiber korsanlar ellerindeki anahtarlarla, şirketin telefonuna ya da SIM kartına ihtiyaç duymadan resmi hesap üzerinden mesaj atabiliyor. Yapılan testlerde, büyük bir bankanın doğrulanmış (mavi tık onaylı) hesabından gönderilen sahte mesajın doğrudan kullanıcının mevcut sohbet penceresine ulaştığı görüldü. Müşteri son 24 saatte şirkete mesaj yazmadıysa korsanlar yalnızca önceden onaylanmış mesaj şablonlarını kullanabiliyor.\n\n## 16 bin kuruluş etkilenebilir\nSaldırganlar, şirketlerin WhatsApp trafiğini yöneten 90'dan fazla üçüncü taraf tedarikçiyi hedef aldı ve bunların 55'ten fazlasına sızdı. Kamusal koda sızdırılan ya da tedarikçilerden çalınan anahtarların bankacılık, perakende ve kamu da dahil 16 binden fazla kuruluşu etkilemiş olabileceği tahmin ediliyor. Meta'nın son kullanma tarihi olmayan kalıcı erişim anahtarlarına izin vermesi ise riski artırıyor.\n\nCloudSEK, mavi tık taşısa dahi sohbet üzerinden gelen para taleplerine karşı dikkatli olunması, şüpheli durumlarda doğrudan şirketin resmi uygulamasının veya telefon numarasının kullanılması gerektiğini vurguluyor.",
+  "category": "super-zeka",
+  "tags": [
+    "WhatsApp",
+    "güvenlik",
+    "yapay zeka",
+    "siber saldırı",
+    "Meta"
+  ],
+  "confidence": "yuksek",
+  "flags": [
+    "iddia"
+  ],
+  "editor_note": "CloudSEK raporuna dayanan bulgular, saldırıların ölçeği hakkında iddia niteliğinde veriler içerdiği için iddia bayrağı eklendi.",
+  "short_title": "WhatsApp Business hesaplarına siber tehdit",
+  "kicker": "Güvenlik uyarısı",
+  "hero_stat": "23.900",
+  "hero_stat_label": "çalınan anahtar sayısı",
+  "visual_style": "studio",
+  "visual_scene": "A series of translucent glass key shapes suspended in mid-air, with subtle digital light particles flickering around them, representing encrypted access tokens in a secure digital space.",
+  "focus_keyword": "WhatsApp Business anahtarları",
+  "seo_title": "WhatsApp Business anahtarları çalındı: Şirketler riskte",
+  "meta_description": "CloudSEK raporu, yapay zeka ajanlarının 23 bin 900'den fazla WhatsApp Business erişim anahtarını çaldığını ortaya koydu. Doğrulanmış hesaplar da risk altında.",
+  "seo_slug": "whatsapp-business-anahtarlari-calindi",
+  "image_alt": "Dijital ortamda uçuşan şeffaf cam anahtar sembolleri.",
+  "cover_text": "WhatsApp Business",
+  "carousel_points": [
+    "Siber korsanlar yapay zeka ajanlarıyla 23 bin 900'den fazla WhatsApp Business anahtarını çaldı.",
+    "Çalınan anahtarlar korsanların doğrulanmış mavi tık rozetli hesaplardan mesaj atmasına yol açıyor.",
+    "Saldırının bankacılık, perakende ve kamu sektörü dahil 16 binden fazla kuruluşu etkilediği belirtildi."
+  ],
+  "appeal": 9,
+  "update_note": "",
+  "cover_headline": "WhatsApp Business anahtarları çalındı",
+  "cover_highlight": "WhatsApp Business",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 8,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "İddia niteliğindeki haber için is_claim true olarak ayarlandı.",
+      "Kaynakta yer almayan genel 'uzmanlar' ifadesi kaldırıldı ve kaynak doğruluğu sağlandı.",
+      "Banka mavi tık testi ve 24 saatlik şablon kuralı gibi önemli teknik detaylar eklendi.",
+      "Gereksiz 'Neden önemli?' başlığı kaldırılarak metin akışına entegre edildi."
+    ]
+  },
+  "importance": 8,
+  "big_brand": true,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "WhatsApp iş süreçleri ve güvenlik açıklarını ilgilendiren önemli dolandırıcılık riski.",
+  "entities": [
+    "WhatsApp",
+    "CloudSEK"
+  ],
+  "topic": "WhatsApp business key theft",
+  "sources": [
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/whatsapp-business-keys-stolen-ai-agents-cloudsek",
+      "title": "Stolen WhatsApp keys could let scammers write as your bank, CloudSEK says",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2027-01-02T14:04:17Z",
+      "image": "https://media.thenextweb.com/2027/01/whatsapp-icon-menu-iphone-home-screen-hand.avif"
+    }
+  ],
+  "source_keys": [
+    "The Next Web"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4272
+  },
+  "photos": [
+    {
+      "src": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/inline/-1200/gsmarena_001.jpg",
+      "credit": "GSMArena",
+      "page": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+      "alt": "Your WhatsApp messages are getting protection against a future threat",
+      "kind": "archive",
+      "graphic": false,
+      "cover_ok": true,
+      "sharp": 44.5,
+      "src_w": 1200,
+      "dh": "e894961616161616",
+      "archive": true,
+      "file": "c829c31722-g0.webp",
+      "w": 1200,
+      "h": 674
+    }
+  ],
+  "photos_v": 2,
+  "image": {
+    "source": "photo",
+    "photo": "c829c31722-g0.webp",
+    "credit": "GSMArena",
+    "page": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+    "src": "https://fdn.gsmarena.com/imgroot/news/26/12/whatsapp-post-quantum-encryption/inline/-1200/gsmarena_001.jpg",
+    "layout": "manset",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "whatsapp-business-anahtarlari-calindi",
+  "published_at": "2027-01-02T14:32:30Z",
+  "publish_mode": "auto",
+  "path": "super-zeka/2027/01/whatsapp-business-anahtarlari-calindi",
+  "og_v": 3,
+  "social": {
+    "format": "story",
+    "score": 8,
+    "reason": "Binlerce WhatsApp Business hesabını ve mavi tikleri tehdit eden bu önemli siber güvenlik gelişmesi genel kitleyi ilgilendirdiği için story formatında paylaşılıyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "16 binden fazla kurumsal hesabı ve doğrulanmış rozetleri etkileyen büyük bir siber güvenlik olayı."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "WhatsApp kullanıcılarının ve şirketlerin güvenliğini doğrudan ilgilendirdiği için yüksek etkileşim potansiyeli taşıyor."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizde gerçek bir görsel var ancak güvenlik açığı haberi olması nedeniyle post yerine story formatına daha uygun."
+      }
+    ],
+    "at": "2027-01-02T14:32:58Z"
+  },
+  "photos_vetted": "2027-01-02T14:32:41Z",
+  "photos_vet_v": 2
+}
