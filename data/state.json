@@ -889,12 +889,12 @@
       "drafts": 7,
       "published": 7,
       "auto": 7,
-      "instagram_story": 1
+      "instagram_story": 2
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-02T14:39:16Z",
+  "last_build": "2027-01-02T14:45:33Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -942,9 +942,7 @@
     }
   ],
   "last_activity": "2026-11-25T13:55:43Z",
-  "indexnow_queue": [
-    "https://smarity.com.tr/super-zeka/2027/01/whatsapp-business-anahtarlari-calindi/"
-  ],
+  "indexnow_queue": [],
   "last_prune": "2026-09-27",
   "keyboard_v": 4,
   "manset_mid": 370,
@@ -2616,29 +2614,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "c829c31722",
-      "queued_at": "2027-01-02T14:32:58Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Binlerce WhatsApp Business hesabını ve mavi tikleri tehdit eden bu önemli siber güvenlik gelişmesi genel kitleyi ilgilendirdiği için story formatında paylaşılıyor.",
-      "mid": 4273,
-      "vtried": [
-        "auto"
-      ],
-      "vcheck": {
-        "variant": "auto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Tasarım, güvenli alan kurallarına ve görsel bütünlüğe tam uyum sağlıyor; paylaşıma hazır.",
-        "at": "2027-01-02T14:39:16Z"
-      },
-      "variant": "auto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-27": [
@@ -2920,15 +2896,8 @@
       }
     ]
   },
-  "ig_last_at": "2027-01-02T05:09:55Z",
+  "ig_last_at": "2027-01-02T14:41:20Z",
   "ig_done": [
-    {
-      "id": "7bd1802475",
-      "at": "2026-12-05T05:01:49Z",
-      "permalink": "",
-      "story": false,
-      "format": "post"
-    },
     {
       "id": "3c88db3e0a",
       "at": "2026-12-05T05:17:27Z",
@@ -4318,6 +4287,13 @@
     {
       "id": "5b4b0a1a4c",
       "at": "2027-01-02T05:09:55Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
+    },
+    {
+      "id": "c829c31722",
+      "at": "2027-01-02T14:41:20Z",
       "permalink": "",
       "story": true,
       "format": "story"
