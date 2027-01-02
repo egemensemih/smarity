@@ -1,0 +1,116 @@
+{
+  "id": "b474ec3a6f",
+  "created_at": "2027-01-02T14:19:16Z",
+  "title": "Tek piksellik görselle kart bilgileri çalınıyor: Ödeme formlarını kopyalayan yeni tehdit",
+  "summary": "Siber güvenlik uzmanları, web sayfalarına gizlenen 1 piksellik görseller üzerinden kredi kartı bilgilerini çalan yeni bir dolandırıcılık yöntemi tespit etti.",
+  "body": "Siber güvenlik araştırmacıları, çevrim içi alışveriş yapan kullanıcıları hedef alan yeni bir dolandırıcılık yöntemi tespit etti. Web sayfalarına yerleştirilen 1 piksel boyutundaki görsellerle tetiklenen zararlı yazılım, ödeme formunu sahtesiyle değiştirerek kredi kartı bilgilerini çalıyor.\n\n## Saldırı mekanizması nasıl çalışıyor?\n\nReport URI CEO'su Scott Helme'nin aktardığı bilgilere göre saldırı, web sayfasına yüklenen 1 piksel büyüklüğündeki bir görselle tetikleniyor. Görselin yüklenmesiyle tarayıcının onload olayı devreye giriyor ve yazı tipi dosyasına ya da simge içerisine gizlenmiş zararlı JavaScript kodu çalışıyor.\n\nDevreye giren zararlı yazılım ödeme aşamasında şu adımları izliyor:\n\n- Sayfadaki gerçek ödeme formunu (örneğin Stripe arayüzünü) gizliyor.\n- Gerçek formun birebir kopyası olan sahte bir ödeme arayüzü gösteriyor.\n- Kullanıcının girdiği kart numarası, son kullanma tarihi ve güvenlik kodunu ele geçiriyor.\n\n## Kullanıcılar hırsızlığı neden fark edemiyor?\n\nYöntemin en tehlikeli yanı, alışveriş sürecinin aksamadan devam etmesi. Zararlı kod, ele geçirdiği kart bilgilerini kullanarak ödeme işlemini arka planda gerçekten tamamlıyor. Satıcı ödemesini alırken müşteri de sipariş ettiği ürünü teslim alıyor. Kullanıcı tarafında görünür hiçbir aksaklık yaşanmadığı için kart bilgilerinin çalındığı fark edilemiyor.",
+  "category": "teknoloji",
+  "tags": [
+    "Siber Güvenlik",
+    "Dolandırıcılık",
+    "Kredi Kartı",
+    "Stripe",
+    "İnternet Alışverişi"
+  ],
+  "confidence": "orta",
+  "flags": [],
+  "editor_note": "",
+  "short_title": "1 piksellik görselle kart dolandırıcılığı",
+  "kicker": "Siber güvenlik",
+  "hero_stat": "",
+  "hero_stat_label": "",
+  "visual_style": "still_life",
+  "visual_scene": "A single microscopic glowing glass cube resting on a dark polished obsidian table, casting a faint crimson light across sub-surface circuitry.",
+  "focus_keyword": "tek piksellik görsel dolandırıcılığı",
+  "seo_title": "Tek piksellik görsel dolandırıcılığı tespit edildi",
+  "meta_description": "Web sayfalarına gizlenen 1 piksel boyutundaki görseller üzerinden kredi kartı bilgilerini çalan yeni siber güvenlik tehdidinin tüm detayları.",
+  "seo_slug": "tek-piksellik-gorsel-dolandiriciligi-kart-bilgilerini-caliyor",
+  "image_alt": "Karanlık yüzey üzerinde tek bir cam küp ve siber güvenlik tehdidini temsil eden kırmızı ışık yansıması",
+  "cover_text": "Siber Tehlike",
+  "carousel_points": [
+    "Web sayfasına gizlenen 1 piksel boyutundaki görsel zararlı kod çalıştırıyor.",
+    "Ödeme ekranındaki Stripe formu gizlenerek sahtesiyle değiştiriliyor.",
+    "İşlem tamamlandığı için kullanıcı kart bilgilerinin çalındığını fark edemiyor."
+  ],
+  "appeal": 7,
+  "update_note": "",
+  "cover_headline": "Tek piksellik görselle kart çalınıyor",
+  "cover_highlight": "kart çalınıyor",
+  "cover_line_v": 3,
+  "desk": {
+    "score": 8,
+    "verdict": "yayinla",
+    "hold": "",
+    "problems": [
+      "Türkiye için açıklama yapılmadı cümlesi bir tüketici ürünü haberi olmadığı için çıkarıldı.",
+      "Neden önemli bölümündeki genel sektör yorumu temizlendi."
+    ]
+  },
+  "importance": 8,
+  "big_brand": false,
+  "preview": false,
+  "replaces": "",
+  "triage_reason": "Genel tüketiciyi ilgilendiren online alışveriş kredi kartı hırsızlığı uyarısı.",
+  "entities": [],
+  "topic": "Credit card skimming via malicious pixels",
+  "sources": [
+    {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/tek-piksellik-gorselle-kredi-karti-bilgileri-caliniyor--214929",
+      "title": "Online alışverişte yeni tehdit: Tek piksellik görselle kredi kartı bilgileri çalınıyor!",
+      "kind": "media",
+      "via": null,
+      "via_url": null,
+      "published": "2027-01-02T14:00:00Z",
+      "image": "https://www.donanimhaber.com/images/images/haber/214929/1200x675tek-piksellik-gorselle-kredi-karti-bilgileri-caliniyor.jpg"
+    }
+  ],
+  "source_keys": [
+    "DonanımHaber"
+  ],
+  "rewrites": 0,
+  "telegram": {
+    "message_id": 4271
+  },
+  "image": {
+    "source": "cover",
+    "layout": "manset",
+    "palette": "teknoloji-1",
+    "cover_v": 2
+  },
+  "policy_tier": "auto",
+  "auto_reason": "Tam otonom: yayın yönetmeni seçti",
+  "slug": "tek-piksellik-gorsel-dolandiriciligi-kart-bilgilerini-caliyor",
+  "published_at": "2027-01-02T14:19:32Z",
+  "publish_mode": "auto",
+  "path": "teknoloji/2027/01/tek-piksellik-gorsel-dolandiriciligi-kart-bilgilerini-caliyor",
+  "og_v": 3,
+  "social": {
+    "format": "none",
+    "score": 6,
+    "reason": "Haber önemli bir güvenlik uyarısı içerse de, etkileyici bir görsel materyal (fotoğraf) bulunmadığı için paylaşım kriterlerimize uymuyor.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "Kullanıcıları doğrudan ilgilendiren önemli bir güvenlik riski ancak görsel materyal eksikliği post için yetersiz."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 7,
+        "reason": "İnsanların dikkatini çekecek bir uyarı ancak post olacak kadar görsel zenginliği veya etkileşim potansiyeli yüksek değil."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "none",
+        "score": 4,
+        "reason": "Haberin anlatımını destekleyecek hiçbir özgün görsel bulunmuyor, metin odaklı paylaşım yapamayız."
+      }
+    ],
+    "at": "2027-01-02T14:20:26Z"
+  },
+  "photos_filled": "2027-01-02T14:19:52Z",
+  "photos_tried": "2027-01-02T14:20:03Z"
+}
