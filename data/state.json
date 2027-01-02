@@ -888,12 +888,13 @@
       "updates": 1,
       "drafts": 1,
       "published": 1,
-      "auto": 1
+      "auto": 1,
+      "instagram_story": 1
     }
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-02T05:08:16Z",
+  "last_build": "2027-01-02T05:14:10Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2654,30 +2655,7 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [
-    {
-      "id": "5b4b0a1a4c",
-      "queued_at": "2027-01-02T05:03:50Z",
-      "tries": 0,
-      "format": "story",
-      "note": "Gunun kalan tek story butcesi, oyuncu kitlesinin ilgisini cekecek bu buyuk oyun duyurusu icin harlandi.",
-      "mid": 4266,
-      "vtried": [
-        "auto",
-        "nophoto"
-      ],
-      "vcheck": {
-        "variant": "nophoto",
-        "ok": true,
-        "score": 9,
-        "issues": [],
-        "reason": "Görsel uygun bir fotoğraf bulunmadığı için kategori renginde düz arka plan ile tasarlanmış, metinler okunaklı ve güvenli alanlara tam oturuyor.",
-        "at": "2027-01-02T05:08:15Z"
-      },
-      "variant": "nophoto",
-      "vok": true
-    }
-  ],
+  "ig_queue": [],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-27": [
@@ -2953,15 +2931,8 @@
       }
     ]
   },
-  "ig_last_at": "2027-01-01T19:49:25Z",
+  "ig_last_at": "2027-01-02T05:09:55Z",
   "ig_done": [
-    {
-      "id": "5f05cb0654",
-      "at": "2026-12-04T15:16:40Z",
-      "permalink": "",
-      "story": false,
-      "format": "post"
-    },
     {
       "id": "7bd1802475",
       "at": "2026-12-05T05:01:49Z",
@@ -4354,6 +4325,13 @@
       "permalink": "",
       "story": true,
       "format": "story"
+    },
+    {
+      "id": "5b4b0a1a4c",
+      "at": "2027-01-02T05:09:55Z",
+      "permalink": "",
+      "story": true,
+      "format": "story"
     }
   ],
   "guide_tried": {
@@ -4584,8 +4562,8 @@
   ],
   "last_weekly": "2026-12-28",
   "markets": {
-    "tried": "2027-01-02T05:02:53Z",
-    "at": "2027-01-02T05:02:54Z",
+    "tried": "2027-01-02T05:13:55Z",
+    "at": "2027-01-02T05:13:57Z",
     "data": {
       "USD": {
         "v": 51.8418,
@@ -4608,8 +4586,8 @@
         "ch": 2.13
       },
       "BTC": {
-        "v": 46937.07,
-        "ch": -4.488
+        "v": 46992.18,
+        "ch": -4.516
       }
     }
   },
