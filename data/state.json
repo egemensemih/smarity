@@ -882,8 +882,8 @@
       "updated": 1
     },
     "2027-01-02": {
-      "tok_in": 262329,
-      "tok_out": 19136,
+      "tok_in": 267004,
+      "tok_out": 19503,
       "cost_usd": 0.0,
       "updates": 1,
       "drafts": 1,
@@ -893,7 +893,7 @@
   },
   "last_error_notice": null,
   "chat_id_hint_sent": [],
-  "last_build": "2027-01-02T04:57:05Z",
+  "last_build": "2027-01-02T05:08:16Z",
   "build_sig": "26051da4fe23954c",
   "commands_version": 6,
   "queue": [
@@ -2654,7 +2654,30 @@
     "5881c797ff:t:d3e6de72",
     "587d66a72d:t:2feef506"
   ],
-  "ig_queue": [],
+  "ig_queue": [
+    {
+      "id": "5b4b0a1a4c",
+      "queued_at": "2027-01-02T05:03:50Z",
+      "tries": 0,
+      "format": "story",
+      "note": "Gunun kalan tek story butcesi, oyuncu kitlesinin ilgisini cekecek bu buyuk oyun duyurusu icin harlandi.",
+      "mid": 4266,
+      "vtried": [
+        "auto",
+        "nophoto"
+      ],
+      "vcheck": {
+        "variant": "nophoto",
+        "ok": true,
+        "score": 9,
+        "issues": [],
+        "reason": "Görsel uygun bir fotoğraf bulunmadığı için kategori renginde düz arka plan ile tasarlanmış, metinler okunaklı ve güvenli alanlara tam oturuyor.",
+        "at": "2027-01-02T05:08:15Z"
+      },
+      "variant": "nophoto",
+      "vok": true
+    }
+  ],
   "ig_warned_at": "2026-11-24T05:01:18Z",
   "ig_log": {
     "2026-12-27": [
@@ -2921,7 +2944,14 @@
         "title": "Xiaomi SU7 videosu çeken fenomene hapis cezası onandı"
       }
     ],
-    "2027-01-02": []
+    "2027-01-02": [
+      {
+        "id": "5b4b0a1a4c",
+        "format": "story",
+        "at": "2027-01-02T05:03:50Z",
+        "title": "Wolfenstein 3 ve yeni Id Software oyunu resmi olarak duyuruldu"
+      }
+    ]
   },
   "ig_last_at": "2027-01-01T19:49:25Z",
   "ig_done": [

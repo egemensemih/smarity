@@ -110,11 +110,30 @@
   "path": "gaming/2027/01/wolfenstein-3-ve-yeni-doom-oyunu-duyuruldu",
   "og_v": 3,
   "social": {
-    "format": "later",
-    "score": 0,
-    "votes": [],
-    "at": "2027-01-02T02:44:21Z",
-    "reason": "Paylaşım saatinde diğer haberlerle birlikte değerlendirilecek."
+    "format": "story",
+    "score": 8,
+    "reason": "Gunun kalan tek story butcesi, oyuncu kitlesinin ilgisini cekecek bu buyuk oyun duyurusu icin harlandi.",
+    "votes": [
+      {
+        "role": "haber_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Wolfenstein 3 ve yeni Id Software oyununun resmi duyurusu oyuncular icin buyuk onem tasiyor."
+      },
+      {
+        "role": "sosyal_medya_editoru",
+        "format": "story",
+        "score": 8,
+        "reason": "Oyuncu kitlesinin ilgisini cekecek guzel bir haber ancak detay olmadigi icin story seviyesinde kalmali."
+      },
+      {
+        "role": "gorsel_yonetmen",
+        "format": "story",
+        "score": 7,
+        "reason": "Elimizde oyunla ilgili gercek bir gorsel var fakat henuz detay paylasilmadigi icin post yerine story daha uygun."
+      }
+    ],
+    "at": "2027-01-02T05:03:50Z"
   },
   "photos_vetted": "2027-01-02T02:44:26Z",
   "photos_vet_v": 2
